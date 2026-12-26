@@ -1,0 +1,32 @@
+const __P=require('path');const ROOT=process.env.FORGE_ROOT||(__P.join(__dirname,'..')+'/');
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const errs=[],bad=[];const ck=(c,n)=>{if(!c)bad.push(n)};
+const p=await b.newPage({viewport:{width:1400,height:900}});p.on('pageerror',e=>errs.push('dm '+e.message));await p.goto('file://'+ROOT+'GrandForge.html');await p.waitForTimeout(3500);
+const r=await p.evaluate(()=>{SND.on=false;REN.pnrOff=1;REN.vcOff=1;const o={};
+ skinSet('hell');o.skin=document.getElementById('gfSkin').textContent.indexOf('#ef4444')>=0&&document.body.dataset.skin==='hell';try{closeO('ebO')}catch(e){}
+ S=fresh('weapon');S.picks.material=0;confirmMaterial();
+ FX.p.length=0;RM=false;sparks(.3,'#123456');o.sparkCol=FX.p.filter(q=>q.c!=='#fff7d6').every(q=>q.c!=='#123456');
+ while(cur().kind!=='method')S.si++;S.picks[cur().id]=0;strike(20);next();while(cur().kind!=='method')S.si++;S.picks[cur().id]=0;strike(1);r1Tick();o.live=!!document.getElementById('gfLive');o.face=!!document.getElementById('gfFace')&&/svg/.test(document.getElementById('gfFace').innerHTML);
+ o.mood=smithMood();
+ const x={forge:F().title,tier:'Legendary',mt:'Iron',tx:['Quench — Bone Ash Bath'],c:{flame:3},date:123,name:'Test'};o.glow=/iaw halo/.test(armArt(x));o.mat2=mat2For(x)==='bone';
+ const pl=itemPayload(Object.assign({},x,{eng:{r:[1,2],p:'stars',t:'Hi'}}));o.pay=pl&&pl.ti===7&&pl.eng&&pl.eng.t==='Hi';
+ // engrave a saved item
+ const a=armory();a.unshift(Object.assign({},x,{date:999,owner:'Ann'}));localStorage.setItem(AK,JSON.stringify(a));openEngrave(0);engRune(3);ENGD.e.t='For Ann';ENGD.e.p='vines';engSave();o.eng=armory()[0].eng&&armory()[0].eng.t==='For Ann'&&armory()[0].eng.r[0]===3;
+ o.engPic=/iaeng/.test(armArt(armory()[0]));
+ openLookFx();o.fxPanel=/Living forge background/.test(document.getElementById('ebB').textContent);r1Set('glow',false);o.glowOff=!/iaw/.test(armArt(x));r1Set('glow',true);
+ REN.tvCase=1;const ts=tableState();o.ts=ts.skin==='hell'&&Array.isArray(ts.cs)&&ts.cs.length>0&&'hol' in ts&&!!ts.r1;
+ o.hol=[gfHolKey(new Date(2026,11,20)),gfHolKey(new Date(2026,9,25)),gfHolKey(new Date(2026,6,5))].join(',');
+ REN.musR=1;musRStart();musRTick();o.mus=true;REN.musR=0;
+ o.menu=!!document.querySelector('.nb[onclick="openSkins()"]');
+ try{closeO('ebO')}catch(e){}return o});
+console.log('dm',JSON.stringify(r));
+ck(r.skin,'skin');ck(r.sparkCol,'spark colours');ck(r.live&&r.face,'live/face');ck(r.glow,'glow');ck(r.mat2,'mat2');ck(r.pay,'payload');ck(r.eng&&r.engPic,'engrave');ck(r.fxPanel&&r.glowOff,'fx panel');ck(r.ts,'tableState');ck(r.hol==='winter,spooky,','holidays '+r.hol);ck(r.menu,'menu');
+const q=await b.newPage({viewport:{width:1280,height:720}});q.on('pageerror',e=>errs.push('tv '+e.message));await q.goto('file://'+ROOT+'Player.html');await q.waitForTimeout(2500);
+const t=await q.evaluate(()=>{const o={};const it=parseItem({id:'5',name:'Blade',tier:'Godslayer',ti:13,mt:'Iron',mt2:'bone',eng:{r:[1],p:'stars',t:'X'},forge:'Weapon',pw:[]},'5');o.parse=it.ti===13&&it.mt2==='bone'&&it.eng.t==='X';o.art=/iaw god/.test(itArt(it))&&/iaeng/.test(itArt(it));
+ PL.name='Ann';MYI['5']=it;o.card=/My hammer, anvil and engravings/.test(lookHtml());pengPick('5');pengRune(2);o.peng=/Send to the forge/.test(lookHtml());lookSet(0,3);o.look=lookMine()[0]===3;
+ document.body.classList.add('tv');const ST={skin:'moon',hol:'winter',face:['Ann','panic'],look:[3,2],wall:[['Owlbear Heart',2]],cs:[{n:'Blade',ti:13,f:'Weapon',w:'',m:'Iron',c:{flame:2},d:5}],r1:{cut:1}};window.f3St=function(){return ST};r1Tv();
+ o.tvFace=!!document.getElementById('r1Face')&&/Trident maul/.test(document.getElementById('r1Face').textContent);o.wall=/Owlbear Heart ×2/.test((document.getElementById('r1Wall')||{}).textContent||'');o.cs=/THE PARTY'S FINEST/.test((document.getElementById('r1Case')||{}).textContent||'');o.skin=document.body.dataset.skin==='moon';o.hol=!!document.getElementById('gfHol');
+ const fx=[0,3,5,6,7,9,12,14].map(i=>r1CutFx(i).h.length>20);o.fx=fx.every(Boolean);
+ return o});await q.waitForTimeout(100);const t2=await q.evaluate(async()=>{const o={};try{tvCut({tier:'Godslayer',frac:1,name:'Blade',date:5});for(let i=0;i<40&&!document.getElementById('r1Cut');i++)await new Promise(r=>setTimeout(r,250));o.cut=!!document.getElementById('r1Cut')}catch(e){o.cut='err '+e.message}const ST=window.f3St();
+ delete ST.cs;r1Tv();o.csGone=!document.getElementById('r1Case');return o});
+Object.assign(t,t2);console.log('tv',JSON.stringify(t));ck(t.parse&&t.art,'phone item');ck(t.card&&t.peng&&t.look,'phone card');ck(t.tvFace&&t.wall&&t.cs&&t.skin&&t.hol,'tv');ck(t.fx,'cut fx');ck(t.cut===true,'cut');ck(t.csGone,'case hide');
+console.log(bad.length?'FAIL '+bad.join(', '):'pass');console.log('errs',JSON.stringify(errs));await b.close()})();
