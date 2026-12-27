@@ -53,7 +53,13 @@ var SITE = (function () {
     var b = document.createElement('button');
     b.textContent = 'Reload';
     b.style.cssText = 'background:#b45309;color:#fff;border:0;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer';
-    b.onclick = function () { location.reload(); };
+    b.onclick = function () {
+      b.textContent = 'Updating…'; b.disabled = true;
+      var done = function () { location.reload(); };
+      var clear = ('caches' in window) ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }).catch(function () {}) : Promise.resolve();
+      var upd = (navigator.serviceWorker && navigator.serviceWorker.getRegistration) ? navigator.serviceWorker.getRegistration().then(function (r) { return r && r.update(); }).catch(function () {}) : Promise.resolve();
+      Promise.all([clear, upd]).then(done, done); setTimeout(done, 3000);
+    };
     var x = document.createElement('button');
     x.textContent = 'Later';
     x.style.cssText = 'background:none;color:#a8a29e;border:0;cursor:pointer';
@@ -84,7 +90,7 @@ var SITE = (function () {
       var a = document.createElement('link'); a.rel = 'apple-touch-icon'; a.href = base + 'icons/app-192.png'; document.head.appendChild(a);
     } catch (e) {}
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      addEventListener('load', function () { navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(function () {}); });
+      addEventListener('load', function () { navigator.serviceWorker.register(base + 'sw.js', { scope: base, updateViaCache: 'none' }).catch(function () {}); });
     }
   };
 
