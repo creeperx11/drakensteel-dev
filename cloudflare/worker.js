@@ -88,7 +88,8 @@ export default {
       return env.VAULT.get(env.VAULT.idFromName(m[1])).fetch(request);
     }
 
-    if (/^\/GrandForge(\.html)?\/?$/i.test(p)) {
+    const dmJs = /^\/dm\/[a-f0-9]{16}\.js$/.test(p);
+    if (dmJs || /^\/GrandForge(\.html)?\/?$/i.test(p)) {
       if (!dmAllowed(request, env)) {
         return new Response('The DM page needs the DM password.\n', {
           status: 401,
@@ -98,6 +99,7 @@ export default {
       const res = await env.ASSETS.fetch(request);
       const out = new Response(res.body, res);
       if (env.DM_PASSWORD) out.headers.set('Cache-Control', 'private, no-cache');
+      if (dmJs) out.headers.set('Cache-Control', (env.DM_PASSWORD ? 'private' : 'public') + ', max-age=31536000, immutable');
       return out;
     }
 
@@ -110,6 +112,7 @@ export default {
     if (p === '/api/license') return handleLicense(request, env, url);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
+    if (/^\/p\/[a-f0-9]{16}\.js$/.test(p)) { const r = await env.ASSETS.fetch(request); const o = new Response(r.body, r); o.headers.set('Cache-Control', 'public, max-age=31536000, immutable'); return o; }
     return env.ASSETS.fetch(request);
   }
 };
