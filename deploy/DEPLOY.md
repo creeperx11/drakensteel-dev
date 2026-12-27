@@ -231,7 +231,7 @@ Over plain http (Part 1 with other devices), the browser sends this password une
 - `Content-Security-Policy`: the pages may only load from the site itself, plus the connection services the forge needs (PeerJS and three public MQTT brokers). Plugins are blocked. Only the site itself, D&D Beyond (for the extension panel) and browser extensions may show the forge inside a frame. This stops other sites embedding it.
 - `X-Content-Type-Options: nosniff`
 - `Referrer-Policy: strict-origin-when-cross-origin`
-- `Permissions-Policy`: camera, microphone, location, payments, USB and ad-topics are switched off.
+- `Permissions-Policy`: camera, location, payments, USB and ad-topics are switched off. The microphone is allowed only for the forge's own pages (for 🎙 voice commands, which are off until the DM switches them on).
 - `Cross-Origin-Opener-Policy: same-origin`
 - The nginx version is hidden.
 
