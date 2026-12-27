@@ -2967,7 +2967,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "a2d847e7e3b5", api: null };
+  var S = { build: "4a04e9f62554", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -14077,7 +14077,7 @@ function petTick(){var P=document.getElementById('gfPet'),k=petKey(),D=PETS.find
 // 5. weather window
 function s1Season(){var c={};try{c=cal()}catch(e){}var m=new Date().getMonth();return{s:String(c.s||(m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn')),w:String(c.w||'clear')}}
 var winSvg=winSvgP;
-function winTick(){var W=document.getElementById('gfWin'),M=document.querySelector('.meters');if(!r1On('win')||!M){if(W)W.remove();return}if(!W){W=document.createElement('div');W.id='gfWin';W.setAttribute('aria-hidden','true');W.style.cssText='width:84px;height:68px;margin:6px auto 0;pointer-events:none;opacity:.92'}var A=document.getElementById('gfOrbs')||M;if(A.nextSibling!==W)A.parentNode.insertBefore(W,A.nextSibling);var q=s1Season(),hr=new Date().getHours(),k=q.s+'|'+q.w+'|'+(hr>=20||hr<6?'n':hr<8||hr>=18?'d':'y');if(W.dataset.k!==k){W.dataset.k=k;W.innerHTML=winSvg(q.s,q.w,hr);W.title=q.s+', '+q.w}}
+function winTick(){var W=document.getElementById('gfWin'),D=document.getElementById('dcR');if(!r1On('win')||!D){if(W)W.remove();return}if(!W){W=document.createElement('span');W.id='gfWin';W.style.cssText='display:inline-block;width:40px;height:32px;vertical-align:middle;margin:0 4px;cursor:default'}if(D.previousSibling!==W)D.parentNode.insertBefore(W,D);var q=s1Season(),hr=new Date().getHours(),k=q.s+'|'+q.w+'|'+(hr>=20||hr<6?'n':hr<8||hr>=18?'d':'y');if(W.dataset.k!==k){W.dataset.k=k;W.innerHTML=winSvg(q.s,q.w,hr);W.title='Outside: '+q.s+', '+q.w}}
 // 8. essence orbs
 var ORBF=0;
 function orbsDraw(){var M=document.querySelector('.meters'),O=document.getElementById('gfOrbs');if(!M)return;if(!r1On('orbs')||!S){if(O)O.remove();return}if(!O){O=document.createElement('div');O.id='gfOrbs';O.setAttribute('aria-hidden','true');O.style.cssText='display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:6px 2px;min-height:10px';M.parentNode.insertBefore(O,M.nextSibling)}var an={};try{an=analyzeEss()}catch(e){}var c=an.c||{},K=Object.keys(c).filter(function(e){return c[e]>0&&ESS[e]}).sort(function(a,b){return c[b]-c[a]}).slice(0,8),nf=(an.fus||[]).length,k=K.map(function(e){return e+c[e]}).join(',')+'|'+nf;if(O.dataset.k===k)return;var merge=nf>ORBF&&!RM;ORBF=nf;O.dataset.k=k;O.innerHTML=K.map(function(e){var col=ESS[e].c,z=Math.min(34,14+c[e]*3);return'<span class="s1orb'+(merge?' s1merge':'')+'" title="'+esc(ESS[e].n)+': '+c[e]+'" style="width:'+z+'px;height:'+z+'px;background:radial-gradient(circle at 32% 30%,#fff 0,'+col+' 32%,'+col+'88 70%,#0000 72%);box-shadow:0 0 10px '+col+'"><b>'+c[e]+'</b></span>'}).join('')+(nf?'<span style="font-size:.75rem;color:var(--gold)">⚗ '+nf+' fusion'+(nf>1?'s':'')+'</span>':'')}
