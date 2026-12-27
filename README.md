@@ -1326,3 +1326,10 @@ All in ⚙ Settings → Look → ✨ Look and effects, each with its own switch:
 - **Town** (`t`: prosperity, fear, fame, order, 0-10): moves with every forged item (`townFromItem`), choices and customers. It changes market prices (`pPrice`, `mpPrice`), gossip (`townGossip`) and the watch's gear (`guardGear`). Shown on phones as 🏘 The town.
 - **Lasting choices** (`DIL`, 12 with two answers each): set `flags`, change the town and unlock customers.
 - **Legacy vault**: `legacyExport` saves items to a file and `legacyImport` loads them into another campaign as relics (`x.relic`) with an extra power naming the old owner. Test: `tests/batchT3.js`.
+
+## Forge campaign, planes, mine delve, forging books (batch T4)
+
+- **📖 Forge campaign** (Session → Before the night; `FCAMP`, `FEND`, `REN.fcamp`): 8 chapters, each with a read-aloud scene (📺 shows it on the TV for 90 s via `tableState().fcs`) and a goal checked by the forge itself (customers, fame, choices, mine depth, planar items, item tiers). The ending follows the town (`wld().t`).
+- **🌀 Planar forges** (Forge → At the anvil; `FPLANES`, 10 generic planes plus 4 Eberron ones in the full edition): pick one before the first step. Each changes the DCs and the Awakening, adds a free essence and a planar power to the item, and has a danger rule in the `strike` wrapper.
+- **⛏ Mine delve** (World → Adventure; `REN.mine`, `MROOMS`): floors of 3-5 rooms, DCs rising with depth, loot from `TROPHIES`, mythic `EXMATS` from floor 8 and parts. The lamp counts down; if it runs out, the party keeps half. On the TV as `#t4Mine`; phones vote with `presence.mvote`.
+- **📚 Forging books** (Forge → Smiths; `BOOKS`, 24, `REN.books`): the DM sets each player's read %. Rewards unlock at thresholds: check bonuses (`bookChk`, through `roomCheck`), Awakening bonuses (`bookAwk`), parts, Forging skill XP, and ✍ table rules. Phones show 📚 My books. Test: `tests/batchT4.js`.
