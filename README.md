@@ -1317,3 +1317,12 @@ All in ⚙ Settings → Look → ✨ Look and effects, each with its own switch:
 
 - **Parts** (`PARTS`, 340): 5 slots per item (`PROLES` core, guard, grip, crest, gem; each forge names them its own way in `PSLOT`), 2 parts per essence per slot (Uncommon and Rare) plus 40 legendary ones. A part's slot count depends on the item's rarity (`partCap`), and an item can't take a part more than one rarity above its own. Parts drop from great forgings (Heroic tier and up) to the item's owner. Fit and swap with `partFit` (DM: 🔩 Parts on the item card; phones: 🔩 My parts, sent as `presence.refit`). A removed part goes back to its owner. 🎒 Item parts (Collection → Materials) shows every collection and gives parts.
 - **Metals** (`METALS`, `metalOf`, `alloyOf`): hardness, weight, flexibility, magic conductivity, melting point (1-10), shown in the material table. Hard metals add +1 to shaping DCs (soft −1), very flexible ones absorb the first Instability from a failure (brittle add one), conductive ones give +1 at the Awakening, and the melting point sets the width of the heat window. Finished items get traits (`metalTraits`). ⚗ Alloy mixes a second material before confirming. Test: `tests/batchT2.js`.
+
+## Living world (batch T3)
+
+🌍 Living world (World → Where you are), state in `REN.wld` (`wld()`):
+- **Travelling items**: `travelScan` notices items that leave the Armory (up to 4 at once, so loading another save doesn't count) and keeps them in `trav`. `travelAdvance` (each new session, or ⏩ Move the world on) adds news from `TRAVE`.
+- **Story customers** (`CUSTS`, 20): a problem, a forge, helpful essences and a difficulty. Hand over an item and the ending (`custReports`) arrives next session. Some customers come only after a choice, or once the forge is famous.
+- **Town** (`t`: prosperity, fear, fame, order, 0-10): moves with every forged item (`townFromItem`), choices and customers. It changes market prices (`pPrice`, `mpPrice`), gossip (`townGossip`) and the watch's gear (`guardGear`). Shown on phones as 🏘 The town.
+- **Lasting choices** (`DIL`, 12 with two answers each): set `flags`, change the town and unlock customers.
+- **Legacy vault**: `legacyExport` saves items to a file and `legacyImport` loads them into another campaign as relics (`x.relic`) with an extra power naming the old owner. Test: `tests/batchT3.js`.
