@@ -1428,3 +1428,15 @@ Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn 
 - **🏗 Room levels (93):** extends the existing smithy rooms with levels 2 and 3. Every two levels above the first give +1 at the Awakening.
 - **🎓 Apprentice stories (94):** extends the existing apprentices with 10 story beats, each with two choices (xp, coin).
 - **📣 World events (96):** 8 events that make a forge type or essences wanted for 7 days (bonus coin). One can also start by itself when days pass. Test: `tests/batchU5.js`.
+
+## Batch U6: Free, Basic and Full editions
+
+One sellable file, three tiers. Your own forge (with the setting) is always Full.
+
+- **Free:** the Weapon, Armor, Ranged and Arcane forges with every step, the Awakening, the armory, phones and the TV, settings, saving and help. Extra rules (mutations, accidents, disasters, ghosts, dreams, molds, chance legends, ticker) stay off.
+- **Basic:** Free plus the Jewelry, Instrument and Tattoo forges, markets, harvest, expeditions, collection and recipes, homebrew and forge setups, session tools (Tonight, DM screen, timers, recaps), the museum, journals, cards, Discord, packs, the TV extras, the tablet and voice.
+- **Full:** everything else: the world, factions, the mine, planes, rivals, guilds, campaign tools.
+
+How it works: `U6K` lists the menu tools for Free and Basic; anything not listed is Full. Tools above the tier are hidden from the menus (class `u6x`, so beginner view still works). Calling one any other way (search, shortcuts) shows the ⭐ upgrade card, which has a key box. Forge tabs above the tier are locked.
+
+The tier comes from the license key. With `LICENSE_PROVIDER` unset on the server, everything stays open, as before. With it set, no key means Free. `LICENSE_PRODUCT` is the Full product and the new `LICENSE_PRODUCT_BASIC` is the Basic product (Gumroad: product ids; Lemon Squeezy: product ids). `/api/license` now returns `tier: 'full'|'basic'`, and keys saved before this change count as Full. To test a tier from a local file, set `localStorage['grandforge.u6test']` to 0, 1 or 2. Test: `tests/batchU6.js`.

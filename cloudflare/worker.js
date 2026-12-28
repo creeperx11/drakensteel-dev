@@ -154,20 +154,27 @@ async function handleLicense(request, env, url) {
   let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad body' }, 400); }
   const key = String(b.key || '').trim().slice(0, 100);
   if (!/^[A-Za-z0-9-]{8,100}$/.test(key)) return json({ ok: false, why: 'That does not look like a license key.' });
-  let ok = false, why = 'The store does not know this key.';
+  let ok = false, why = 'The store does not know this key.', tier = 'full';
   try {
     if (prov === 'gumroad') {
-      const f = new URLSearchParams({ product_id: env.LICENSE_PRODUCT || '', license_key: key, increment_uses_count: 'false' });
-      const r = await fetch('https://api.gumroad.com/v2/licenses/verify', { method: 'POST', body: f });
-      const d = await r.json(); const pu = d.purchase || {};
-      ok = !!d.success && !pu.refunded && !pu.chargebacked && !pu.disputed; if (d.success && !ok) why = 'This purchase was refunded or disputed.';
+      // LICENSE_PRODUCT is the Full edition; LICENSE_PRODUCT_BASIC (optional) is the Basic edition.
+      for (const [prod, t] of [[env.LICENSE_PRODUCT || '', 'full'], [env.LICENSE_PRODUCT_BASIC || '', 'basic']]) {
+        if (!prod && t === 'basic') continue;
+        const f = new URLSearchParams({ product_id: prod, license_key: key, increment_uses_count: 'false' });
+        const r = await fetch('https://api.gumroad.com/v2/licenses/verify', { method: 'POST', body: f });
+        const d = await r.json(); const pu = d.purchase || {};
+        ok = !!d.success && !pu.refunded && !pu.chargebacked && !pu.disputed; if (d.success && !ok) why = 'This purchase was refunded or disputed.';
+        if (d.success) { tier = t; break; }
+      }
     } else if (prov === 'lemonsqueezy') {
       const r = await fetch('https://api.lemonsqueezy.com/v1/licenses/validate', { method: 'POST', headers: { Accept: 'application/json' }, body: new URLSearchParams({ license_key: key }) });
       const d = await r.json(); const pid = d.meta && String(d.meta.product_id || '');
-      ok = !!d.valid && (!env.LICENSE_PRODUCT || pid === String(env.LICENSE_PRODUCT)); if (d.valid && !ok) why = 'This key is for a different product.';
+      const basic = env.LICENSE_PRODUCT_BASIC && pid === String(env.LICENSE_PRODUCT_BASIC);
+      ok = !!d.valid && (!env.LICENSE_PRODUCT || pid === String(env.LICENSE_PRODUCT) || basic); if (d.valid && !ok) why = 'This key is for a different product.';
+      tier = basic ? 'basic' : 'full';
     } else why = 'Licensing is set to an unknown store.';
   } catch (e) { return json({ ok: false, retry: true, why: 'The store could not be reached. Try again in a minute.' }, 502); }
-  return json(ok ? { ok: true, exp: Date.now() + 30 * 864e5 } : { ok: false, why });
+  return json(ok ? { ok: true, tier, exp: Date.now() + 30 * 864e5 } : { ok: false, why });
 }
 
 /* ------------------------------------------------------------------ */
