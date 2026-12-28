@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "a792cb74d619", api: null };
+  var S = { build: "e49ad90b476c", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -5597,6 +5597,20 @@ setInterval(t6Tv,700);
 var ENDSEEN=null;
 function endSTv(){var st=f3St(),E=st&&st.endS;if(!Array.isArray(E)){var e0=document.getElementById('endSOv');if(e0)e0.remove();return}var k=String(E[0]);if(ENDSEEN===null){ENDSEEN=k;if(Date.now()-num(E[0],0,9e15)>15000)return}if(f3Tv()){var el=r1El('endSOv','position:fixed;inset:0;z-index:95;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(28,25,23,.96),rgba(0,0,0,.97));color:#fde68a;text-align:center;pointer-events:none');if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML='<div style="font-size:5rem">🏁</div><div style="font:700 3.4rem Georgia,serif;margin:10px 0">Session over</div><div style="font-size:1.6rem;color:#e7e5e4">'+num(E[1],0,999)+' item'+(num(E[1],0,999)===1?'':'s')+' forged · '+num(E[2],0,999)+' natural 20'+(num(E[2],0,999)===1?'':'s')+'</div><div style="font-size:1.3rem;color:#a8a29e;margin-top:18px">The forge cools. Thanks for playing. See you next time!</div>'}}else if(ENDSEEN!==k){try{toast('🏁 The session is over. Thanks for playing!')}catch(e){}}ENDSEEN=k}
 setInterval(endSTv,1000);
+// ======== Batch U2 on phones: help the smith, bet on a step, final polish ========
+var U2P={pol:'',done:{},bet:{},ast:{},g:null};
+function u2PlMe(){return String(PL.name||'').trim().toLowerCase()}
+function u2PlTick(){try{if(document.body.classList.contains('tv'))return;var st=f3St(),card=document.getElementById('u2Pc');var U=st&&st.u2;if(!U||!st||!PL.name){if(card)card.remove();return}var own=String(U.own||'').toLowerCase(),me=u2PlMe(),step=U.sid;var h='';
+ if(U.pol&&U.pol[1].toLowerCase()===me&&!U2P.done[U.pol[0]]){h='<b>✨ Final polish</b><div class="hint">Tap when the glint crosses the gold band. Five passes.</div><div id="u2Pbar" style="position:relative;height:26px;border-radius:8px;background:#27272a;margin:8px 0;overflow:hidden"><div style="position:absolute;left:44%;width:12%;top:0;bottom:0;background:#a16207"></div><div id="u2Pg" style="position:absolute;top:0;bottom:0;width:6px;background:#fff;left:0"></div></div><button class="b pr" style="width:100%" onclick="u2PolTap()">✨ Polish</button><div class="hint" id="u2Ps"></div>';if(!U2P.g||U2P.g.sid!==U.pol[0])u2PolStart(U.pol[0])}
+ else if(own&&own!==me&&!U.done&&U.sid){var a=U2P.ast[step],b=U2P.bet[step];h='<b>⚒ '+esc(U.own)+' is at the anvil</b><div class="row" style="margin-top:6px">'+(U.ast?'<span class="hint">Someone is already helping.</span>':a?'<span class="hint">You rolled '+a+' to help.</span>':'<button class="b" onclick="u2PlAssist()">🤝 Lend a hand (d20, 10+ gives +2)</button>')+(b?'<span class="hint">You bet '+b+' coin.</span>':'<button class="b" onclick="u2PlBet(5)">🎲 Bet 5 coin on a Great roll</button>')+'</div>'+(U.mw?'<div class="hint">🌟 This step glows golden: a masterwork moment.</div>':'')+(U.fin?'<div class="hint">⛓ Finishing Blow: +3 on this step.</div>':'')}
+ if(!h){if(card)card.remove();return}if(!card){card=document.createElement('div');card.id='u2Pc';card.style.cssText='position:fixed;left:10px;right:10px;bottom:74px;z-index:60;background:#18181bf2;border:1px solid #a1620766;border-radius:14px;padding:10px 12px;box-shadow:0 8px 30px #000a';document.body.appendChild(card)}if(card.getAttribute('data-h')!==h){card.innerHTML=h;card.setAttribute('data-h',h)}}catch(e){}}
+setInterval(u2PlTick,800);
+function u2PlStep(){var st=f3St();return st&&st.u2?st.u2.sid:''}
+function u2PlAssist(){var n=1+Math.floor(Math.random()*20),k=u2PlStep();U2P.ast[k]=n;plSend({kind:'assist',die:20,res:[n],total:n});toast('🤝 You rolled '+n+(n>=10?': +2 to the smith':': no help this time'));try{navigator.vibrate&&navigator.vibrate(30)}catch(e){}u2PlTick()}
+function u2PlBet(n){var k=u2PlStep();U2P.bet[k]=n;plSend({kind:'sbet2',gp:n});toast('🎲 Bet placed: '+n+' coin');u2PlTick()}
+function u2PolStart(sid){U2P.g={sid:sid,t0:performance.now(),hits:[],n:0};var go=function(){var G=U2P.g;if(!G||G.sid!==sid)return;var el=document.getElementById('u2Pg');if(el){var x=((performance.now()-G.t0)/1100)%2;x=x>1?2-x:x;G.x=x;el.style.left=(x*100)+'%'}if(G.n<5)requestAnimationFrame(go)};requestAnimationFrame(go)}
+function u2PolTap(){var G=U2P.g;if(!G||G.n>=5)return;var d=Math.abs((G.x||0)-.5),sc=Math.max(0,Math.round(100-d*240));G.hits.push(sc);G.n++;var s=document.getElementById('u2Ps');if(s)s.textContent='Pass '+G.n+'/5: '+sc;try{navigator.vibrate&&navigator.vibrate(sc>70?[20,30,20]:15)}catch(e){}if(G.n>=5){var tot=Math.round(G.hits.reduce(function(a,b){return a+b},0)/5);U2P.done[G.sid]=1;try{NET.room&&NET.room.presence({polish:[G.sid,tot]})}catch(e){}toast('✨ Shine '+tot+'/100');U2P.g=null;setTimeout(u2PlTick,300)}}
+
 // ======== Batch U1 on phones and TV: quiet reconnects, take back a choice, TV text presets, rule cards, grouped toasts ========
 var U1T={L:[],t:0};
 (function(){var ot=toast;toast=function(m,bad){var now=Date.now();if(now-U1T.t>2200||bad)U1T.L=[];U1T.t=now;U1T.L.push(String(m));U1T.L=U1T.L.slice(-3);var r=ot.call(this,U1T.L.join('\n'),bad);try{var t=document.getElementById('toast');t.style.whiteSpace='pre-line';if(U1T.L.length>1){clearTimeout(window.tT);window.tT=setTimeout(function(){t.classList.remove('vi');U1T.L=[]},2600)}}catch(e){}return r}})();

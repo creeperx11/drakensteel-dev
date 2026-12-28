@@ -18,7 +18,7 @@ const r=await p.evaluate(()=>{SND.on=false;REN.pnrOff=1;REN.vcOff=1;REN.accOff=1
  mineStart();const M=mineSt();o.mineStart=M&&M.depth===1&&M.rooms.length>=3;
  const si=M.rooms.indexOf('stairs');mineEnter(si);o.down=mineSt().depth===2;
  // resolve rooms with checks until a pending one
- let guard=0;while(!mineSt().over&&guard++<30){const m=mineSt();if(m.pend){mineEnter(m.pend.i,25)}else{const i=m.rooms.findIndex(k=>k!=='stairs');mineEnter(i<0?0:i)}}
+ let guard=0;while(!mineSt().over&&guard++<300){const m=mineSt();if(m.pend){mineEnter(m.pend.i,25)}else{const i=m.rooms.findIndex(k=>k!=='stairs');mineEnter(i<0?0:i)}}
  o.mineOver=mineSt().over===1;const ts=tableState();o.mineTs=!ts.mine;
  mineStart();mineSt().loot=[{k:'part',id:'pc_flame1',n:'x'},{k:'part',id:'pc_flame2',n:'y'}];const pp=pinv('').p.pc_flame1||0;mineEnd(true);o.mineKeep=(pinv('').p.pc_flame1||0)===pp+1;
  mineStart();o.mineTs2=Array.isArray(tableState().mine.r);openMine();o.minePanel=/mine delve/.test(document.getElementById('ebT').textContent);

@@ -1367,3 +1367,29 @@ All in ⚙ Settings → Look → ✨ Look and effects, each with its own switch:
 - **TV:** size presets Small, Normal, Large and Across the room (`u1TvSet`). The 3D canvas is capped at 1.5× pixel density for 4K TVs. The TV loads in about 0.3 s and uses under 1% CPU at idle.
 - **Proofreading:** the build injects `rules2024` as `r24` (`/*__R24__*/`), which gives finds, trophies, item parts and monster harvests the same D&D 2024 wording as the material tables (about 2,600 lines). It also fixes "damage rolls Rolls".
 - **🔰 Simple Mode** (`openSimple`, `simpleSet`): 1 = First forge (Light size, beginner menus, events roll themselves), 2 = Getting comfortable (Light, the table rolls events), 3 = Standard, 0 = back to your own size. Test: `tests/batchU1.js`.
+
+## Batch U2: at the anvil
+
+Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn by `u2Bar()` through a `render` wrapper) holds the controls. `roomCheck` adds `u2Bonus()` and `dcOf` adds the risk, affinity and weather changes, so every existing roll path picks them up.
+
+- **⛓ Combo chains:** three Great-or-better rolls in a row make the next technique a Finishing Blow (+3).
+- **👁 Read the metal:** a Wisdom check (DC 12) shows the step's DC, the forge's bonus and the chance of success.
+- **🛡 Safe / 🔥 Bold:** Safe lowers the DC by 2 but gives −1 at the Awakening. Bold raises the DC by 3 and gives +1 at the Awakening on a Great roll or better.
+- **⏱ Step timer** (optional, `REN.u2timer`): +1 when the step is rolled within 30 s.
+- **🤝 Assist:** a phone sends `kind:'assist'` with a d20 in `total`. On 10+ the step gets +2. One helper per step; the owner can't help themselves.
+- **🌕 Rituals:** forging at midnight, under a full moon (computed) or in a storm (TV weather or real weather) adds a ritual power.
+- **🩸 Blood price:** lose 5, 10 or 15 HP for +1 to +3 on this step.
+- **🔨 Hammer memory:** each smith's essences are counted in `REN.hmem`; their favourite gives +1 (5+ uses) or +2 (15+).
+- **🔁 Echo strike:** after a natural 20, the next technique can repeat that result.
+- **🪨 Flaws:** a failed step leaves a flaw on the item; **Work out a flaw** in the armory (downtime, DC 15) turns it into ⚒ Tempered.
+- **🙏 Blessings:** dedicate the forging to one of 8 gods (`U2BL`). Signs give +1 on some steps, and the god's blessing is added to the item.
+- **🧲 Affinity:** essence pairs that help (`AFFL`, +1) or fight (`AFFD`, DC +1).
+- **✦ Secret steps:** about 1 technique in 7 hides one, found on a Great roll; DC 16 gives +2 at the Awakening and a power.
+- **🎲 Smith's gambit:** once per forging, roll twice and keep the better; +2 Instability.
+- **✨ Final polish:** the owner's phone plays a 5-tap timing game (presence `polish:[sid,score]`); shine 50+ gives +1 at the Awakening, 85+ gives +2. The DM can polish instead.
+- **🎲 Step bets:** phones send `kind:'sbet2'` with the coin in `gp`, settled on the next roll.
+- **🌟 Masterwork moments:** 2% of steps; a Great roll or better adds a masterwork power.
+- **🌦 Real weather:** the town name goes to open-meteo.com (allowed in `_headers`); rain, snow, frost, heat and storms change some steps.
+- **🔥 Overforge:** in the armory, DC 12 + 3 per earlier overforge; success adds a power, failure cracks the item, and a natural 1 shatters it.
+- **🤝 Two-handed:** `u2Duo(a,b)` alternates the techniques between two players (`relayNext` / `notTheirs` wrappers).
+- **Fix:** `cleanRoll` now accepts `undo`, `assist` and `sbet2`, so U1's phone undo reaches the DM over the network. Test: `tests/batchU2.js`.
