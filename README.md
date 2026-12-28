@@ -1405,3 +1405,12 @@ Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn 
 - **📝 Notes (63):** the phone keeps personal notes in `grandforge.pnotes`, shown in a timeline with the forging date of each item.
 - **🎖 Titles on the TV (64):** `u3t=[owner,title]` while someone forges.
 - **👥 Characters (70):** a phone stores each character's keys (`U3K`: name, sheet link, items, player id, wallet, notes…) in `grandforge.chars`. Switching swaps them and reloads, so the DM sees a separate player. Test: `tests/batchU3.js`.
+
+## Batch U4: the TV
+
+- **🎬 Intro (71):** `u4Intro()` sends `u4.intro=[ts,names,title]` for 20 s, and the TV plays a 9 s title sequence with rising embers and the players' names.
+- **✨ Reveal by rarity (73):** a `tvCut` wrapper waits for the reveal card (after the existing cinematic), then adds `u4RevealFx`: dust (Common), rings (Uncommon), lightning (Rare), turning runes (Very Rare), golden rays with shake (Legendary) or a black hole (Artifact). Each has its own chord.
+- **🖼 Idle gallery (75):** while no material is picked, `u4.gal` sends up to 10 items. After 45 s without changes, the TV swings each item in turn with a reflection; any change closes it.
+- **🔊 Step sounds (76):** a `g3Play` wrapper calls `u4Snd(g3SceneType(name))` (hammer, quench, pour, infuse, polish, string, event, awaken), using the page's own `tone` and `noise`.
+- **⏪ Natural 20 replays (78):** the TV records each step rolled on a natural 20 (`ro`). After the Awakening it replays up to 3 of them on the finished-item 3D view at about 0.4× speed, captioned "Replay".
+- **🌨 Weather and seasons (79, 80):** `u4.w` is the TV weather, then the real weather, then the calendar weather; `u4.s` is the calendar season. A full-screen particle canvas (`#u4Fx`) draws rain, storms with lightning and thunder, snow, ash or fog, and leaves, petals, snow or motes for the season. It idles when there is nothing to draw. Switch: 🌨 TV weather looks. Test: `tests/batchU4.js`.
