@@ -1414,3 +1414,17 @@ Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn 
 - **🔊 Step sounds (76):** a `g3Play` wrapper calls `u4Snd(g3SceneType(name))` (hammer, quench, pour, infuse, polish, string, event, awaken), using the page's own `tone` and `noise`.
 - **⏪ Natural 20 replays (78):** the TV records each step rolled on a natural 20 (`ro`). After the Awakening it replays up to 3 of them on the finished-item 3D view at about 0.4× speed, captioned "Replay".
 - **🌨 Weather and seasons (79, 80):** `u4.w` is the TV weather, then the real weather, then the calendar weather; `u4.s` is the calendar season. A full-screen particle canvas (`#u4Fx`) draws rain, storms with lightning and thunder, snow, ash or fog, and leaves, petals, snow or motes for the season. It idles when there is nothing to draw. Switch: 🌨 TV weather looks. Test: `tests/batchU4.js`.
+
+## Batch U5: DM and world
+
+- **⏱ Quick path (82):** extends the existing pacing helper. Once a forging passes the pacing target, a bar above the forge offers `u5Quick()`, which rolls every remaining step and stops at the Awakening.
+- **🎬 Scripted forging (83):** `openScript()` sets a result per step (`S.u5s`). A `resolveCheck` wrapper returns it, so the dice are still rolled and shown. Optionally the Awakening rolls a natural 20.
+- **🧔 NPC smiths on the TV (84):** `u5NpcStart()` makes an NPC forge 8 steps, one every 9 s. The TV and tablet show a card at the next anvil.
+- **🔒 DM notes (87):** `x.dmn` on armory items, edited from the armory. It is not part of `itemPayload` or share links.
+- **🏛 Factions (88):** 7 factions with liked and disliked essences. Each Awakening moves their mood (−10 to +10); the TV shows the reaction.
+- **📌 Calendar (89):** extends the existing calendar with coming-up events that fire when days pass. Full forge only, since the calendar is setting-specific.
+- **Session zero (90):** already existed (`openSessionZero`); unchanged.
+- **📱 DM tablet (92):** `Player.html?tablet` shows a large read-only dashboard: the anvil, the last roll, the calendar, world events and players.
+- **🏗 Room levels (93):** extends the existing smithy rooms with levels 2 and 3. Every two levels above the first give +1 at the Awakening.
+- **🎓 Apprentice stories (94):** extends the existing apprentices with 10 story beats, each with two choices (xp, coin).
+- **📣 World events (96):** 8 events that make a forge type or essences wanted for 7 days (bonus coin). One can also start by itself when days pass. Test: `tests/batchU5.js`.
