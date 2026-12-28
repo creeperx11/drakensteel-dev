@@ -1,0 +1,12 @@
+const __P=require('path');const ROOT=process.env.FORGE_ROOT||(__P.join(__dirname,'..')+'/');
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const errs=[],bad=[];const p=await b.newPage({viewport:{width:1300,height:900}});p.on('pageerror',e=>errs.push('dm '+e.message));await p.goto('file://'+ROOT+'GrandForge.html');await p.waitForTimeout(3000);
+const r=await p.evaluate(()=>{const o={};o.btn=!!document.querySelector('.nb[onclick="openEndSess()"]');SESS.forged=[{name:'Frostbrand'}];SESS.n20=[1,2];saveSess();
+ openEndSess();const B=document.getElementById('ebB').innerHTML;o.panel=/Frostbrand/.test(B)&&/esBak/.test(B)&&document.getElementById('esDc').disabled;
+ localStorage.setItem(AK,JSON.stringify([{name:'Frostbrand',date:Date.now(),forge:'Weapon Forge',tier:'Heroic'}]));o.prog=hasProgress();const before=snaps().length;let ns=0;const on=newSession;newSession=function(ok){ns++;return on.apply(this,arguments)};const res=endSess();newSession=on;
+ o.ran=ns===1&&res.bak&&res.tv&&!res.dc;o.cleared=(SESS.forged||[]).length===0;o.snap=snaps()[0]&&snaps()[0].why==='end of session';const ts=tableState();o.tv=Array.isArray(ts.endS)&&ts.endS[1]===1&&ts.endS[2]===2;return o});
+console.log('dm',JSON.stringify(r));Object.keys(r).forEach(k=>{if(r[k]!==true)bad.push(k)});
+const q=await b.newPage({viewport:{width:1300,height:760}});q.on('pageerror',e=>errs.push('tv '+e.message));await q.goto('file://'+ROOT+'Player.html?tv');await q.waitForTimeout(2000);
+const t=await q.evaluate(async()=>{const o={};const E=[Date.now(),3,1];window.f3St=()=>({endS:E});window.f3Tv=()=>true;endSTv();endSTv();const el=document.getElementById('endSOv');o.tv=!!el&&/Session over/.test(el.textContent)&&/3 items forged/.test(el.textContent);window.f3St=()=>({});endSTv();o.gone=!document.getElementById('endSOv');
+ window.f3Tv=()=>false;let msg='';const tt=toast;window.toast=m=>{msg=m};window.f3St=()=>({endS:[Date.now()+5,1,0]});endSTv();window.toast=tt;o.phone=/session is over/.test(msg);return o});
+console.log('tv',JSON.stringify(t));Object.keys(t).forEach(k=>{if(t[k]!==true)bad.push('tv '+k)});
+console.log(bad.length?'FAIL '+bad.join(', '):'pass');console.log('errs',JSON.stringify(errs));await b.close()})();

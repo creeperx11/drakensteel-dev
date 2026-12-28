@@ -1349,3 +1349,7 @@ All in ⚙ Settings → Look → ✨ Look and effects, each with its own switch:
 
 - `src/player.html`, `g3Play(V,stepName,outcome)`: each roll plays a 4–5 s scene in the 3D forge. `g3SceneType` maps the step name to pour, hammer, quench, infuse, polish, string, event or awaken. `g3SceneItem` moves the item, `g3SceneDraw` draws the props and effects, and `g3SceneT` sets the camera, which always stays in front of the furnace. The outcome (fail, basic, great, crit, legendary) changes the scene, and a caption names the step and the result. The DM sends the step name as `ro[2]` in the table state. The finished item plays the Awakening scene once.
 - TV dice (`tvDice`): the die rolls in from the left, turning only in the screen's plane, so it never shows edge-on. When the 3D forge is on, it rolls in the top-right corner. Test: `tests/scenes.js`.
+
+## End session
+
+- `openEndSess()` (🎲 Session → After the night → 🏁 End session) shows tonight's numbers and four choices: back up the save (`snapshot('end of session')`), copy the recap, post it to Discord (`dcSession`, only when a webhook is set), and show the end screen on the TV. `endSess()` then calls `newSession(true)`, which also moves the living world forward. `REN.endS=[time,items,nat20s]` goes out in the table state for 45 s; on the player page, `endSTv` shows "Session over" on the TV and a toast on phones. Test: `tests/endsess.js`.

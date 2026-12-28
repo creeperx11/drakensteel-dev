@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "155f9486f0b9", api: null };
+  var S = { build: "d4b8225e2c9f", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -5592,6 +5592,9 @@ function irxReact(m){var die=num(m.die,2,100),nat=num(m.nat,0,100);var it=irxPic
 (function(){if(typeof gotDdb!=='function')return;var g=gotDdb;gotDdb=function(m){try{return g.apply(this,arguments)}finally{try{if(m&&m.gfddb==='roll')irxReact(m)}catch(e){}}}})();
 function t6Tv(){if(!f3Tv())return;var st=f3St(),q=st&&st.irx,el=document.getElementById('t6Irx');if(Array.isArray(q)&&Date.now()-num(q[2],0,9e15)<9000){el=r1El('t6Irx','position:fixed;left:50%;top:14vh;transform:translateX(-50%);z-index:80;max-width:70vw;background:rgba(12,10,9,.94);border:2px solid #facc15;border-radius:20px;padding:16px 26px;color:#fef3c7;font-size:1.7rem;text-align:center;box-shadow:0 0 40px rgba(250,204,21,.35)');var k=String(q[2]);if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML=(q[3]==='n20'?'⭐ ':q[3]==='n1'?'💧 ':'✨ ')+esc(str(q[1],200))}}else if(el)el.remove()}
 setInterval(t6Tv,700);
+var ENDSEEN=null;
+function endSTv(){var st=f3St(),E=st&&st.endS;if(!Array.isArray(E)){var e0=document.getElementById('endSOv');if(e0)e0.remove();return}var k=String(E[0]);if(ENDSEEN===null){ENDSEEN=k;if(Date.now()-num(E[0],0,9e15)>15000)return}if(f3Tv()){var el=r1El('endSOv','position:fixed;inset:0;z-index:95;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(28,25,23,.96),rgba(0,0,0,.97));color:#fde68a;text-align:center;pointer-events:none');if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML='<div style="font-size:5rem">🏁</div><div style="font:700 3.4rem Georgia,serif;margin:10px 0">Session over</div><div style="font-size:1.6rem;color:#e7e5e4">'+num(E[1],0,999)+' item'+(num(E[1],0,999)===1?'':'s')+' forged · '+num(E[2],0,999)+' natural 20'+(num(E[2],0,999)===1?'':'s')+'</div><div style="font-size:1.3rem;color:#a8a29e;margin-top:18px">The forge cools. Thanks for playing. See you next time!</div>'}}else if(ENDSEEN!==k){try{toast('🏁 The session is over. Thanks for playing!')}catch(e){}}ENDSEEN=k}
+setInterval(endSTv,1000);
 
 function g3View(id){var it=MYI&&MYI[id];if(!it)return;var o=document.getElementById('g3Ov');if(o)o.remove();o=document.createElement('div');o.id='g3Ov';o.style.cssText='position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px';o.innerHTML='<div style="color:#fde68a;margin-bottom:8px;font-size:1.1rem"><b>'+esc(it.name)+'</b> · drag to turn it</div><div id="g3OvH" style="width:min(94vw,560px)"></div><button class="nb" style="margin-top:10px" onclick="var o=document.getElementById(\'g3Ov\');if(o){o.remove()}">Close</button>';document.body.appendChild(o);var c=it.c||{},dom=Object.keys(c).sort(function(a,b){return(c[b]||0)-(c[a]||0)})[0],col='#f59e0b';try{if(dom&&ESS[dom])col=ESS[dom].c}catch(e){}var V=g3Start(document.getElementById('g3OvH'),{spin:1});if(!V){document.getElementById('g3OvH').innerHTML='<p class="hint">This device can\'t show 3D.</p>';return}V.st={forge:it.forge,kind:'done',col:col};V.dead=1}
 // ---- team forging on phones ----
