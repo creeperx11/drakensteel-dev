@@ -657,6 +657,7 @@ function rules2024(t) {
     .replace(/\bReroll 1 Atk\/d\b/g, 'Reroll 1 attack roll per day').replace(/\b1d4 Fire Atk\b/g, '1d4 Fire damage on attacks').replace(/\(Atk You\)/g, '(attacks you)');
   x = x.replace(/([+\-−]\d+) Init\b/g, '$1 to Initiative').replace(/\b(\d)\/d\b/g, '$1/day');
   COND.forEach(c => { x = x.replace(new RegExp('\\b' + c.toLowerCase() + '\\b', 'g'), c); });
+  x = x.replace(/\b(attack|damage) rolls Rolls\b/g, '$1 rolls').replace(/\b(attack|damage) rolls rolls\b/g, '$1 rolls');
   return x;
 }
 let rulesFixes = 0;
@@ -684,7 +685,8 @@ let usFixes = 0;
 console.log('American spelling fixes:', usFixes);
 
 Object.values(forges).forEach(f => f.stages.forEach(st => (st.rows || []).forEach(r => { delete r._exp; })));
-const tplSrc = fs.readFileSync(path.join(ROOT, 'src', 'app.html'), 'utf8').replace('/*__NEWFX__*/{}', () => JSON.stringify(require('./newforges.js').FX));
+const R24JS = 'var R24AB=' + JSON.stringify(AB) + ',R24COND=' + JSON.stringify(COND) + ';var r24=' + rules2024.toString().replace(/\bAB\b/g, 'R24AB').replace(/\bCOND\b/g, 'R24COND') + ';';
+const tplSrc = fs.readFileSync(path.join(ROOT, 'src', 'app.html'), 'utf8').replace('/*__R24__*/', () => R24JS).replace('/*__NEWFX__*/{}', () => JSON.stringify(require('./newforges.js').FX));
 /* Editions. The full edition is the owner's campaign forge (Eberron). The core edition is the
  * sellable forge: everything between the markers  /*@EB{*\/ ... /*}@EB*\/  is cut out, or replaced
  * by the text after a colon:  /*}@EB:[]*\/ . Then CORE_WORDS renames stray setting words, and the

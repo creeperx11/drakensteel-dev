@@ -1353,3 +1353,17 @@ All in ⚙ Settings → Look → ✨ Look and effects, each with its own switch:
 ## End session
 
 - `openEndSess()` (🎲 Session → After the night → 🏁 End session) shows tonight's numbers and four choices: back up the save (`snapshot('end of session')`), copy the recap, post it to Discord (`dcSession`, only when a webhook is set), and show the end screen on the TV. `endSess()` then calls `newSession(true)`, which also moves the living world forward. `REN.endS=[time,items,nat20s]` goes out in the table state for 45 s; on the player page, `endSTv` shows "Session over" on the TV and a toast on phones. Test: `tests/endsess.js`.
+
+## Batch U1: polish
+
+- **Health check** (`healthRows` wrapper): flags menu buttons that call a missing function, features switched off, empty material tables, hidden menu buttons and storage use. **💾 Storage** (`openStore`) shows usage and trims old automatic backups.
+- **🧹 Tidy the menus** (`openTidy`): menu clicks are counted in `REN.mu`; hidden buttons in `REN.mhide` are hidden with CSS and nothing is deleted.
+- **One look / help:** a shared style for every window (`#u1Look`); `ebShow` adds a **?** that shows `U1HELP[title]` or the opening button's `title`.
+- **🃏 Rule cards** (`RCARDS`, `openRuleCards`): "Show on TV" sends `rcard` in the table state for 60 s; the TV draws it (`u1CardTv`).
+- **Search everything:** `findList` (Ctrl+K) also returns materials, finds, monsters, harvest parts, item parts, books and rule cards (`u1Content`).
+- **Take back a choice:** after a forge roll, phones show "↩ Take it back" for 10 s and send `kind:'undo'`. The DM undoes it if it was that player's last forge action less than 15 s ago.
+- **Keyboard:** `1`–`6` pick a row, `D` rolls the step's d20, `E` the event d10, `W` the Awakening (added to `KEYS`).
+- **Offline:** `dcSend` queues text posts in `grandforge.outq` while offline and sends them on `online`. On phones, the reconnecting bar appears only after 6 s offline.
+- **TV:** size presets Small, Normal, Large and Across the room (`u1TvSet`). The 3D canvas is capped at 1.5× pixel density for 4K TVs. The TV loads in about 0.3 s and uses under 1% CPU at idle.
+- **Proofreading:** the build injects `rules2024` as `r24` (`/*__R24__*/`), which gives finds, trophies, item parts and monster harvests the same D&D 2024 wording as the material tables (about 2,600 lines). It also fixes "damage rolls Rolls".
+- **🔰 Simple Mode** (`openSimple`, `simpleSet`): 1 = First forge (Light size, beginner menus, events roll themselves), 2 = Getting comfortable (Light, the table rolls events), 3 = Standard, 0 = back to your own size. Test: `tests/batchU1.js`.

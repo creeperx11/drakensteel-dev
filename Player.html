@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "d4b8225e2c9f", api: null };
+  var S = { build: "a792cb74d619", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -5537,7 +5537,7 @@ function g3Item(kind,p){var L=[],T=M3.tr.bind(M3),Sc=M3.sc.bind(M3),m=M3.mul.bin
  else if(kind==='instrument'){add('cyl',m(T(-.3,0,0),Sc(.8,.18,.6)),'grip',.2);if(p>.4)add('cube',m(T(.45+.4*p,0,0),Sc(.8*p+.2,.06,.12)),'metal',.6);if(p>.7)for(i=0;i<4;i++)add('cube',m(T(.3,.1,-.06+i*.04),Sc(1.4,.01,.01)),'gem',1)}
  else{add('cube',m(T(0,0,0),Sc(1.1,.02,.8)),'grip',0);var q=Math.round(2+6*p);for(i=0;i<q;i++)add('cube',m(T(-.4+i*.11,.02,Math.sin(i*1.7)*.25),m(M3.ry(i*.7),Sc(.3,.01,.04))),'gem',2)}
  return L}
-function g3Start(host,opt){opt=opt||{};var cv=document.createElement('canvas');cv.width=host.clientWidth*(window.devicePixelRatio||1)||640;cv.height=Math.round(cv.width*.72);cv.style.cssText='width:100%;height:auto;display:block;border-radius:14px;touch-action:none;cursor:grab';var R=g3Init(cv);if(!R)return null;host.appendChild(cv);var V={cv:cv,R:R,yaw:-.6,pitch:.38,drag:null,spin:opt.spin?1:0,sp:[],ham:0,st:opt.st||{},last:0,t0:performance.now()};
+function g3Start(host,opt){opt=opt||{};var cv=document.createElement('canvas');cv.width=Math.round(host.clientWidth*Math.min(1.5,window.devicePixelRatio||1))||640;cv.height=Math.round(cv.width*.72);cv.style.cssText='width:100%;height:auto;display:block;border-radius:14px;touch-action:none;cursor:grab';var R=g3Init(cv);if(!R)return null;host.appendChild(cv);var V={cv:cv,R:R,yaw:-.6,pitch:.38,drag:null,spin:opt.spin?1:0,sp:[],ham:0,st:opt.st||{},last:0,t0:performance.now()};
  cv.addEventListener('pointerdown',function(e){V.drag=[e.clientX,e.clientY,V.yaw,V.pitch];V.held=Date.now();try{cv.setPointerCapture(e.pointerId)}catch(er){}});cv.addEventListener('pointermove',function(e){if(!V.drag)return;V.yaw=V.drag[2]+(e.clientX-V.drag[0])*.01;V.pitch=Math.max(-.2,Math.min(1.2,V.drag[3]+(e.clientY-V.drag[1])*.01))});cv.addEventListener('pointerup',function(){V.drag=null;V.held=Date.now()});
  function frame(now){if(!cv.isConnected&&V.dead)return;if(!document.hidden&&cv.isConnected)g3Frame(V,now);requestAnimationFrame(frame)}requestAnimationFrame(frame);return V}
 function g3Strike(V,oc){V.ham=1;var c=oc==='crit'?'#fde047':oc==='great'?'#f59e0b':oc==='fail'?'#ef4444':'#fb923c',n=oc==='crit'?60:oc==='fail'?14:30;for(var i=0;i<n;i++)V.sp.push({x:0,y:.2,z:0,vx:(Math.random()-.5)*3,vy:1+Math.random()*2.6,vz:(Math.random()-.5)*3,l:1,c:g3Hex(c)})}
@@ -5597,6 +5597,26 @@ setInterval(t6Tv,700);
 var ENDSEEN=null;
 function endSTv(){var st=f3St(),E=st&&st.endS;if(!Array.isArray(E)){var e0=document.getElementById('endSOv');if(e0)e0.remove();return}var k=String(E[0]);if(ENDSEEN===null){ENDSEEN=k;if(Date.now()-num(E[0],0,9e15)>15000)return}if(f3Tv()){var el=r1El('endSOv','position:fixed;inset:0;z-index:95;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(28,25,23,.96),rgba(0,0,0,.97));color:#fde68a;text-align:center;pointer-events:none');if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML='<div style="font-size:5rem">🏁</div><div style="font:700 3.4rem Georgia,serif;margin:10px 0">Session over</div><div style="font-size:1.6rem;color:#e7e5e4">'+num(E[1],0,999)+' item'+(num(E[1],0,999)===1?'':'s')+' forged · '+num(E[2],0,999)+' natural 20'+(num(E[2],0,999)===1?'':'s')+'</div><div style="font-size:1.3rem;color:#a8a29e;margin-top:18px">The forge cools. Thanks for playing. See you next time!</div>'}}else if(ENDSEEN!==k){try{toast('🏁 The session is over. Thanks for playing!')}catch(e){}}ENDSEEN=k}
 setInterval(endSTv,1000);
+// ======== Batch U1 on phones and TV: quiet reconnects, take back a choice, TV text presets, rule cards, grouped toasts ========
+var U1T={L:[],t:0};
+(function(){var ot=toast;toast=function(m,bad){var now=Date.now();if(now-U1T.t>2200||bad)U1T.L=[];U1T.t=now;U1T.L.push(String(m));U1T.L=U1T.L.slice(-3);var r=ot.call(this,U1T.L.join('\n'),bad);try{var t=document.getElementById('toast');t.style.whiteSpace='pre-line';if(U1T.L.length>1){clearTimeout(window.tT);window.tT=setTimeout(function(){t.classList.remove('vi');U1T.L=[]},2600)}}catch(e){}return r}})();
+// -- 8: the reconnecting bar waits 6 seconds, so short blips go unnoticed
+(function(){var ou=offUpdate;offUpdate=function(){var on=!!(NET.room&&NET.conn);if(!NET.room||on){OFF.since=0;return ou.apply(this,arguments)}if(!OFF.since)OFF.since=Date.now();if(Date.now()-OFF.since<6000)return;return ou.apply(this,arguments)}})();
+// -- 13: take back the last choice for 10 seconds
+var U1U={t:0};
+(function(){var ps=plSend;plSend=function(r){var res=ps.apply(this,arguments);try{if(r&&['check','event','awaken','mat','rhythm'].indexOf(r.kind)>=0&&!document.body.classList.contains('tv'))u1UndoChip()}catch(e){}return res}})();
+function u1UndoChip(){U1U.t=Date.now();var c=document.getElementById('u1Undo');if(!c){c=document.createElement('button');c.id='u1Undo';c.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:76px;z-index:120;background:#27272a;color:#fde68a;border:1px solid #b45309;border-radius:999px;padding:9px 16px;font-weight:700;box-shadow:0 6px 20px #000a';c.onclick=u1UndoSend;document.body.appendChild(c)}var tick=function(){var left=10-Math.floor((Date.now()-U1U.t)/1000);if(left<=0||!c.isConnected){c.remove();return}c.textContent='↩ Take it back ('+left+')';setTimeout(tick,500)};tick()}
+function u1UndoSend(){if(Date.now()-U1U.t>10500)return;var c=document.getElementById('u1Undo');if(c)c.remove();U1U.t=0;try{plSend({kind:'undo',label:'Take back my last choice',die:2,res:[],nat:0,mod:0,total:0})}catch(e){}toast('↩ Asked the DM to take it back')}
+// -- 17: TV text size for the room
+function u1TvZ(){try{return localStorage.getItem('grandforge.tvzoom')||''}catch(e){return''}}
+function u1TvApply(){var z={s:.85,l:1.18,r:1.45}[u1TvZ()]||1;if(document.body.classList.contains('tv'))document.body.style.zoom=z===1?'':String(z)}
+function u1TvSet(k){try{localStorage.setItem('grandforge.tvzoom',k)}catch(e){}u1TvApply();try{openDisplay()}catch(e){}}
+(function(){var dh=dispHtml;dispHtml=function(){var h=dh.apply(this,arguments);if(!document.body.classList.contains('tv'))return h;var z=u1TvZ();return'<div class="fl" style="margin-top:0">TV size</div><div class="seg">'+[['s','Small'],['','Normal'],['l','Large'],['r','Across the room']].map(function(o){return'<button class="'+(z===o[0]?'on s':'')+'" onclick="u1TvSet(\''+o[0]+'\')">'+o[1]+'</button>'}).join('')+'</div>'+h}})();
+setTimeout(u1TvApply,300);setInterval(u1TvApply,4000);
+// -- 9: rule cards on the TV
+function u1CardTv(){var st=f3St(),c=st&&st.rcard,el=document.getElementById('u1Card');if(!f3Tv()||!Array.isArray(c)||Date.now()-num(c[2],0,9e15)>60000){if(el)el.remove();return}el=r1El('u1Card','position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:85;width:min(70vw,900px);background:rgba(20,17,15,.97);border:3px solid #f59e0b;border-radius:24px;padding:28px 36px;color:#fef3c7;box-shadow:0 0 60px rgba(245,158,11,.35);pointer-events:none');var k=String(c[2]);if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML='<div style="font:700 2.6rem Georgia,serif;margin-bottom:12px">'+esc(str(c[0],60))+'</div><div style="font-size:1.6rem;line-height:1.45">'+esc(str(c[1],600))+'</div>'}}
+setInterval(u1CardTv,800);
+
 
 function g3View(id){var it=MYI&&MYI[id];if(!it)return;var o=document.getElementById('g3Ov');if(o)o.remove();o=document.createElement('div');o.id='g3Ov';o.style.cssText='position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px';o.innerHTML='<div style="color:#fde68a;margin-bottom:8px;font-size:1.1rem"><b>'+esc(it.name)+'</b> · drag to turn it</div><div id="g3OvH" style="width:min(94vw,560px)"></div><button class="nb" style="margin-top:10px" onclick="var o=document.getElementById(\'g3Ov\');if(o){o.remove()}">Close</button>';document.body.appendChild(o);var c=it.c||{},dom=Object.keys(c).sort(function(a,b){return(c[b]||0)-(c[a]||0)})[0],col='#f59e0b';try{if(dom&&ESS[dom])col=ESS[dom].c}catch(e){}var V=g3Start(document.getElementById('g3OvH'),{spin:1});if(!V){document.getElementById('g3OvH').innerHTML='<p class="hint">This device can\'t show 3D.</p>';return}V.st={forge:it.forge,kind:'done',col:col};V.dead=1}
 // ---- team forging on phones ----
