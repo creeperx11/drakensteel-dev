@@ -1393,3 +1393,15 @@ Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn 
 - **🔥 Overforge:** in the armory, DC 12 + 3 per earlier overforge; success adds a power, failure cracks the item, and a natural 1 shatters it.
 - **🤝 Two-handed:** `u2Duo(a,b)` alternates the techniques between two players (`relayNext` / `notTheirs` wrappers).
 - **Fix:** `cleanRoll` now accepts `undo`, `assist` and `sbet2`, so U1's phone undo reaches the DM over the network. Test: `tests/batchU2.js`.
+
+## Batch U3: items and players
+
+- **📜 Growing names (43):** at item levels 2 to 5, `u3Epi` gives an epithet from the item's main essence (`U3EPI`, 4 per essence). It is added in the `gotIxp` wrapper, sent to phones as `epi`, and shown on the TV for 30 s (`u3grow`). Item levels from D&D Beyond damage rolls (41) and the character link with real skill bonuses (67) were already in the forge.
+- **⚔ Wear and repair (42):** a phone that sees a natural 1 with an item on D&D Beyond sends `kind:'u3n1'`, which adds one wear (owner only, once a minute; it can be switched off in 🔨 Repairs). Players send `kind:'u3rep'` from a worn item; **🔨 Repairs** charges `wearCost` from their wallet, repairs for free, or refuses.
+- **🏛 Museum (50):** `openMuseum` shows every armory item with its picture and plaque, filtered by rarity or broken/lost. "Show on TV" sends up to 24 items (`u3mus`), and the TV shows one every 8 s.
+- **🐉 D&D Beyond homebrew (52):** `openDdbExport(i)` gives Name, Item type, Rarity, Attunement and Description fields to copy; phones get "Copy for D&D Beyond homebrew".
+- **🜏 Curse reveals (54):** the armory shows "Reveal the curse" (DM only) for hidden curses. The reveal sets `curse.rev`, shows an overlay on the owner's phone and the TV (`u3cur`, 60 s), and the curse appears on the phone's item card.
+- **🧑‍🏭 Smith profiles (56):** `openProfiles`, built from `jstat`, the armory, `REN.hmem` and `titleFor`. Phones get their title and favourite essence in the smith journal (`u3p`).
+- **📝 Notes (63):** the phone keeps personal notes in `grandforge.pnotes`, shown in a timeline with the forging date of each item.
+- **🎖 Titles on the TV (64):** `u3t=[owner,title]` while someone forges.
+- **👥 Characters (70):** a phone stores each character's keys (`U3K`: name, sheet link, items, player id, wallet, notes…) in `grandforge.chars`. Switching swaps them and reloads, so the DM sees a separate player. Test: `tests/batchU3.js`.
