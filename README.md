@@ -1451,3 +1451,11 @@ The tier comes from the license key. With `LICENSE_PROVIDER` unset on the server
 ## Batch V2: five new forges
 
 `tools/newforges2.js` adds Vehicle, Golem Heart, Potion Still and Banner, plus Warforged Parts in the full forge only (`eb: true`, left out of the core forge data by `build.js`). Each has 30 materials, 4 steps of 12 techniques (normal skills only) and 12 events, built like the Jewelry forge. On top of the essence powers, `v2Extra()` gives each finished item its forge's rules: vehicle AC, hull points, speed and crew stations by rarity; the golem heart's construct bonus and a personality from its main essence; the still's Everflask (doses refill at dawn); the banner's ally radius; and warforged parts integrated (bound) into their bearer. `tools/itemart.js` draws each one: ship or airship, arm, heart, flask, banner. Test: `tests/batchV2.js`.
+
+## Batch V3: recovery codes, photo mode, video clips, DM page on a phone
+
+- **Recovery codes** (`src/player.html`, `v3Auto`): the player's cloud code is now presented as a recovery code. It also saves the journal, notes, characters and look (`PKEYS`), saves itself every 3 minutes when something changed, offers the code once on a fresh phone, and restores straight after it's entered.
+- **Photo mode** (`v3Photo`): from 📸 Photo on an item, the 3D item viewer or the TV corner. Looks (warm, cold, noir, old print, ember glow), frames (gold, parchment, runes, snapshot), backgrounds and a caption, drawn at 1080×1350 and saved as PNG or shared.
+- **Video clips** (`v3Rec`): MediaRecorder on the 3D canvas. A 6-second clip from the 3D item viewer, record or stop on the TV, and an *auto-clip* switch that saves every Awakening.
+- **DM page on a phone** (`v3Setup` in `src/app.html`): below 700 px the menus fold behind the bottom bar's ☰ Menus, menus open as full-width sheets, tables scroll sideways, and floating buttons move above the bar. 📱 Phone / desktop layout (Look menu) switches back.
+- Test: `tests/batchV3.js`.

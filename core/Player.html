@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "a2b2bd6b7a7e", api: null };
+  var S = { build: "3e2d362e7e6e", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -4280,7 +4280,7 @@ function itemsHtml(){
     var h='<details class="myi" data-id="'+esc(id)+'"'+(ids.length===1||PL.focusItem===id?' open':'')+'><summary><span style="display:flex;gap:10px;align-items:center">'+(it.c?sigil(it.c,40):'')+'<span><b>'+esc(it.nick||it.name)+'</b>'+(it.nick?'<br><small style="color:var(--muted)">'+esc(it.name)+'</small>':'')+'<br><small>'+esc(it.tier)+' · '+esc(it.forge)+' · '+esc(it.work)+' · level '+it.lv+'</small></span></span></summary>';
     h+='<div style="float:right;width:min(200px,38%);margin:4px 0 6px 10px">'+itArt(Object.assign({id:id},it))+'</div>'+itemBody(it);
     h+='<div class="fl">Your name for it, and notes</div><input type="text" id="nk_'+id+'" maxlength="40" placeholder="Give it a name" value="'+esc(it.nick||'')+'" onchange="plNick(\''+id+'\',this.value)" style="text-align:left"><textarea id="nt_'+id+'" rows="2" maxlength="400" placeholder="Notes: where you found it, what it did..." onchange="plNote(\''+id+'\',this.value)" style="width:100%;margin-top:6px;background:#0b0b0d;color:inherit;border:1px solid var(--bdr);border-radius:8px;padding:8px;font:inherit;font-size:.85rem">'+esc(it.note||'')+'</textarea>';
-    h+='<div class="callrow" style="margin:8px 0"><button class="b sm" onclick="plSaveCopy(\''+id+'\')">⤓ Save a copy</button><button class="b sm" onclick="plLS(\''+id+'\')">📦 LootStash JSON</button><button class="b sm" onclick="plCard(\''+id+'\')">🖼 Card picture</button><button class="b sm" onclick="plCopyItem(\''+id+'\')">Copy text</button><button class="b sm" onclick="plShare(\''+id+'\')">🔗 Share link</button></div>';
+    h+='<div class="callrow" style="margin:8px 0"><button class="b sm" onclick="plSaveCopy(\''+id+'\')">⤓ Save a copy</button><button class="b sm" onclick="v3Photo({it:Object.assign({id:\''+id+'\'},MYI[\''+id+'\'])})">📸 Photo</button><button class="b sm" onclick="plLS(\''+id+'\')">📦 LootStash JSON</button><button class="b sm" onclick="plCard(\''+id+'\')">🖼 Card picture</button><button class="b sm" onclick="plCopyItem(\''+id+'\')">Copy text</button><button class="b sm" onclick="plShare(\''+id+'\')">🔗 Share link</button></div>';
     h+=askRow(id,it);h+=aucRow(id);
     return h+'</details>'}).join('');
 }
@@ -5708,6 +5708,75 @@ function u4Tick(){try{if(!u4Tv())return;var st=f3St();if(!st)return;var U=st.u4|
  var key=[st.mat,st.step,st.kind,st.ro&&st.ro[1]].join('|');if(key!==U4.lastKey){U4.lastKey=key;U4.idle=Date.now()}u4Gal(st);
  var F=(U.w||U.s)?u4FxStart():U4.fx;if(F){F.w=U.w||'';F.s=U.s||''}}catch(e){}}
 setInterval(u4Tick,700);
+
+// ======== Batch V3 on phones and the TV: recovery code, photo mode, video clips ========
+(function(){['grandforge.jrn','grandforge.pnotes','grandforge.chars','grandforge.look','grandforge.pchar','grandforge.ddbxp','grandforge.feepaid','grandforge.pcharauto'].forEach(function(k){if(PKEYS.indexOf(k)<0)PKEYS.push(k)})})();
+// the cloud code is the player's recovery code: say so plainly
+(function(){var o=pcHtml;pcHtml=function(){var h=o.apply(this,arguments);return String(h).replace(/Create my cloud code/g,'Create my recovery code').replace(/I have a code/g,'I have a recovery code').replace(/Keeps your items safe, scrambled with a private code/g,'Your items, journal and notes come back on any phone with this code. No email, no password.')}})();
+(function(){var o=pcEnter;pcEnter=function(){var had=PCL.code;var r=o.apply(this,arguments);if(PCL.ready&&PCL.code&&PCL.code!==had)setTimeout(function(){try{pcLoad()}catch(e){}},300);return r}})();
+// quiet automatic save every 3 minutes while a recovery code is set and something changed
+var V3S={sig:''};
+function v3Sig(){var s='';PKEYS.forEach(function(k){var v=localStorage.getItem(k);s+=k+':'+(v?v.length+'/'+v.slice(-40):'-')+';'});return s}
+function v3Auto(){if(!PCL.ready||!PCL.site||!PCL.code)return;var sg=v3Sig();if(sg===V3S.sig)return;V3S.sig=sg;var CH=60000,idx={at:Date.now(),keys:{}},jobs=[];PKEYS.forEach(function(k){var v=localStorage.getItem(k);if(v==null)return;var n=Math.max(1,Math.ceil(v.length/CH)),id='pl_'+k;idx.keys[k]={n:n,id:id};for(var c=0;c<n;c++)jobs.push([id+'__'+c,{k:k,c:c,v:v.slice(c*CH,(c+1)*CH)}])});
+  var p=Promise.resolve();jobs.forEach(function(j){p=p.then(function(){return pcCol().doc(j[0]).set(j[1])})});p.then(function(){return pcCol().doc('pl_index').set(idx)}).then(function(){PCL.last=idx.at;try{localStorage.setItem('grandforge.pcloudAt',String(idx.at))}catch(e){}},function(){V3S.sig=''})}
+setInterval(function(){try{v3Auto()}catch(e){}},180000);
+// a new phone with nothing on it: offer the recovery code once
+setTimeout(function(){try{if(document.body.classList.contains('tv')||!PCL.site||PCL.code||localStorage.getItem('grandforge.v3asked'))return;if(Object.keys(MYI||{}).length)return;localStorage.setItem('grandforge.v3asked','1');var d=document.createElement('div');d.id='v3New';d.style.cssText='position:fixed;left:10px;right:10px;bottom:14px;z-index:400;background:#1c1917;border:1px solid #f59e0b;border-radius:14px;padding:12px;box-shadow:0 10px 30px #000a;color:#fde68a';d.innerHTML='<b>New phone?</b><div class="hint" style="margin:4px 0 8px">If you played before, enter your recovery code to bring back your items, journal and notes.</div><div class="row" style="gap:6px"><button class="nb" onclick="document.getElementById(\'v3New\').remove();pcEnter()">Enter recovery code</button><button class="nb" onclick="document.getElementById(\'v3New\').remove()">Not now</button></div>';document.body.appendChild(d)}catch(e){}},4000);
+
+// ---- Photo mode: frame an item or the 3D forge, pick a look, save a picture ----
+var V3P={flt:'none',frm:'gold',bg:'forge',cap:'',src:null,it:null,img:null};
+var V3FLT={none:'None',warm:'Warm',cold:'Cold',noir:'Noir',sepia:'Old print',ember:'Ember glow'};
+var V3FRM={none:'None',gold:'Gold',parch:'Parchment',rune:'Runes',polaroid:'Snapshot'};
+var V3BG={forge:'Forge',night:'Night sky',stone:'Stone',plain:'Plain'};
+function v3ItemImg(it){return new Promise(function(ok){try{var d=document.createElement('div');d.innerHTML=itArt(it,'800px');var sv=d.querySelector('svg');if(!sv)return ok(null);sv.setAttribute('width','800');sv.setAttribute('height','960');sv.removeAttribute('style');if(!sv.getAttribute('xmlns'))sv.setAttribute('xmlns','http://www.w3.org/2000/svg');var im=new Image();im.onload=function(){ok(im)};im.onerror=function(){ok(null)};im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(sv))}catch(e){ok(null)}})}
+function v3Photo(o){o=o||{};V3P.it=o.it||null;V3P.src=o.src||null;V3P.cap=o.cap!=null?o.cap:(V3P.it?String(V3P.it.nick||V3P.it.name||'').split(',')[0]:'The forge');V3P.img=null;
+  var x=document.getElementById('v3Ph');if(x)x.remove();x=document.createElement('div');x.id='v3Ph';x.style.cssText='position:fixed;inset:0;z-index:500;background:#000e;overflow:auto;padding:12px;color:#fde68a';document.body.appendChild(x);
+  var shot=V3P.src?Promise.resolve((function(){try{var c=document.createElement('canvas');c.width=V3P.src.width;c.height=V3P.src.height;c.getContext('2d').drawImage(V3P.src,0,0);return c}catch(e){return null}})()):v3ItemImg(V3P.it);
+  shot.then(function(im){V3P.img=im;v3PhUi()})}
+function v3Sel(id,M,cur){return'<select id="'+id+'" onchange="V3P.'+id.slice(3)+'=this.value;v3PhDraw()">'+Object.keys(M).map(function(k){return'<option value="'+k+'"'+(k===cur?' selected':'')+'>'+M[k]+'</option>'}).join('')+'</select>'}
+function v3PhUi(){var x=document.getElementById('v3Ph');if(!x)return;x.innerHTML='<div style="max-width:560px;margin:0 auto"><div style="display:flex;justify-content:space-between;align-items:center"><b>📸 Photo mode</b><button class="nb" onclick="document.getElementById(\'v3Ph\').remove()">Close</button></div><canvas id="v3Cv" width="1080" height="1350" style="width:100%;height:auto;border-radius:10px;margin:8px 0;background:#111"></canvas>'+
+  '<div class="row" style="gap:6px;flex-wrap:wrap;align-items:center"><label>Look '+v3Sel('v3_flt',V3FLT,V3P.flt)+'</label><label>Frame '+v3Sel('v3_frm',V3FRM,V3P.frm)+'</label><label>Background '+v3Sel('v3_bg',V3BG,V3P.bg)+'</label></div>'+
+  '<div class="row" style="gap:6px;margin-top:6px"><input id="v3Cap" maxlength="60" style="flex:1" value="'+esc(V3P.cap)+'" oninput="V3P.cap=this.value;v3PhDraw()" placeholder="Caption"></div>'+
+  '<div class="row" style="gap:6px;margin-top:8px"><button class="nb" onclick="v3PhSave()">⤓ Save picture</button>'+(navigator.share?'<button class="nb" onclick="v3PhShare()">Share</button>':'')+'</div></div>';
+  ['flt','frm','bg'].forEach(function(k){var s=document.getElementById('v3_'+k);if(s)s.onchange=function(){V3P[k]=this.value;v3PhDraw()}});v3PhDraw()}
+function v3PhDraw(){var cv=document.getElementById('v3Cv');if(!cv)return;var W=cv.width,H=cv.height,x=cv.getContext('2d'),it=V3P.it||{},col='#f59e0b';try{var c=it.c||{},dom=Object.keys(c).sort(function(a,b){return(c[b]||0)-(c[a]||0)})[0];if(dom&&ESS[dom])col=ESS[dom].c}catch(e){}
+  var g;if(V3P.bg==='night'){g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1024');g.addColorStop(1,'#1e1b4b')}else if(V3P.bg==='stone'){g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#44403c');g.addColorStop(1,'#1c1917')}else if(V3P.bg==='plain'){g='#f5f0e1'}else{g=x.createRadialGradient(W/2,H*.45,60,W/2,H/2,H*.75);g.addColorStop(0,'#3b2412');g.addColorStop(.6,'#160d07');g.addColorStop(1,'#050302')}
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  if(V3P.bg==='night'){var r=iartRand(42);for(var i=0;i<160;i++){x.fillStyle='rgba(255,255,255,'+(.3+r()*.7).toFixed(2)+')';x.fillRect(r()*W,r()*H*.8,2,2)}}
+  if(V3P.bg==='forge'){var gl=x.createRadialGradient(W/2,H*.48,10,W/2,H*.48,420);gl.addColorStop(0,col+'66');gl.addColorStop(1,col+'00');x.fillStyle=gl;x.fillRect(0,0,W,H)}
+  var im=V3P.img;if(im){var bw=W-180,bh=H-380,s=Math.min(bw/im.width,bh/im.height),w=im.width*s,h=im.height*s;x.drawImage(im,(W-w)/2,110+(bh-h)/2,w,h)}else{x.fillStyle='#fde68a';x.font='200px serif';x.textAlign='center';x.fillText('⚒',W/2,H/2)}
+  v3Filter(x,W,H,V3P.flt,col);
+  var f=V3P.frm;if(f==='gold'){x.strokeStyle='#d4a017';x.lineWidth=28;x.strokeRect(14,14,W-28,H-28);x.strokeStyle='#fde68a';x.lineWidth=4;x.strokeRect(44,44,W-88,H-88)}
+  else if(f==='parch'){x.strokeStyle='#e8d5a8';x.lineWidth=60;x.strokeRect(30,30,W-60,H-60);x.strokeStyle='#7c5a3a';x.lineWidth=3;x.strokeRect(62,62,W-124,H-124)}
+  else if(f==='rune'){x.strokeStyle=col;x.lineWidth=6;x.strokeRect(36,36,W-72,H-72);x.fillStyle=col;x.font='34px serif';x.textAlign='center';var RN='ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃ';for(var k=0;k<24;k++){var t=RN[k%RN.length];x.fillText(t,70+k*(W-140)/23,30);x.fillText(t,70+k*(W-140)/23,H-8)}}
+  else if(f==='polaroid'){x.fillStyle='#fafaf9';x.fillRect(0,0,W,50);x.fillRect(0,0,50,H);x.fillRect(W-50,0,50,H);x.fillRect(0,H-250,W,250)}
+  var dark=f==='polaroid'||V3P.bg==='plain';x.textAlign='center';x.fillStyle=dark?'#1c1917':'#fde68a';x.font='bold 64px Georgia, serif';if(!dark){x.shadowColor=col;x.shadowBlur=24}x.fillText(String(V3P.cap||'').slice(0,60),W/2,H-150);x.shadowBlur=0;
+  x.font='34px Georgia, serif';x.fillStyle=dark?'#57534e':'#d6d3d1';var sub=[it.owner,it.rar,it.forge].filter(Boolean).join(' · ');x.fillText(String(sub).slice(0,70),W/2,H-95)}
+function v3Filter(x,W,H,f,col){if(f==='none')return;if(f==='ember'){var g=x.createRadialGradient(W/2,H*.5,100,W/2,H*.5,H*.7);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(40,10,0,.75)');x.fillStyle=g;x.fillRect(0,0,W,H);x.globalCompositeOperation='lighter';x.fillStyle='rgba(255,120,30,.08)';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over';return}
+  var d=x.getImageData(0,0,W,H),p=d.data;for(var i=0;i<p.length;i+=4){var r=p[i],g2=p[i+1],b=p[i+2],l=.3*r+.59*g2+.11*b;if(f==='noir'){l=Math.min(255,Math.max(0,(l-128)*1.25+128));p[i]=p[i+1]=p[i+2]=l}else if(f==='sepia'){p[i]=Math.min(255,l*1.07+30);p[i+1]=Math.min(255,l*.9+14);p[i+2]=Math.min(255,l*.7)}else if(f==='warm'){p[i]=Math.min(255,r*1.1+12);p[i+2]=b*.85}else if(f==='cold'){p[i]=r*.86;p[i+2]=Math.min(255,b*1.12+14)}}x.putImageData(d,0,0)}
+function v3PhName(){return String(V3P.cap||'forge').replace(/[^\w -]/g,'').trim().replace(/\s+/g,'-').slice(0,40)||'forge'}
+function v3PhSave(){var cv=document.getElementById('v3Cv');if(!cv)return;cv.toBlob(function(b){if(!b)return;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=v3PhName()+'.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000);toast('📸 Picture saved')},'image/png')}
+function v3PhShare(){var cv=document.getElementById('v3Cv');if(!cv)return;cv.toBlob(function(b){try{var f=new File([b],v3PhName()+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:V3P.cap});else v3PhSave()}catch(e){v3PhSave()}},'image/png')}
+
+// ---- Video clips: record the 3D forge or a turning item to a video file ----
+var V3R={rec:null,parts:[],to:0};
+function v3Mime(){if(!window.MediaRecorder)return'';var L=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm','video/mp4'];for(var i=0;i<L.length;i++)try{if(MediaRecorder.isTypeSupported(L[i]))return L[i]}catch(e){}return''}
+function v3Rec(cv,secs,name,done){if(V3R.rec){v3RecStop();return}var m=v3Mime();if(!cv||!cv.captureStream||!m){toast('This device can\'t record video',true);return}var st=cv.captureStream(30),r;try{r=new MediaRecorder(st,{mimeType:m,videoBitsPerSecond:5e6})}catch(e){toast('This device can\'t record video',true);return}
+  V3R.rec=r;V3R.parts=[];V3R.name=name||'forge-clip';V3R.done=done;r.ondataavailable=function(e){if(e.data&&e.data.size)V3R.parts.push(e.data)};r.onstop=function(){var b=new Blob(V3R.parts,{type:m.split(';')[0]});V3R.rec=null;clearTimeout(V3R.to);V3R.last=b;var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=V3R.name+(/mp4/.test(m)?'.mp4':'.webm');document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},4000);toast('🎬 Video saved');v3RecBtn();if(V3R.done)V3R.done(b)};
+  r.start(500);v3RecBtn();if(secs)V3R.to=setTimeout(v3RecStop,secs*1000)}
+function v3RecStop(){try{if(V3R.rec&&V3R.rec.state!=='inactive')V3R.rec.stop()}catch(e){V3R.rec=null}}
+function v3RecBtn(){var b=document.getElementById('v3RecB');if(b)b.textContent=V3R.rec?'⏹ Stop recording':'⏺ Record';var c=document.getElementById('v3TvRec');if(c)c.textContent=V3R.rec?'⏹':'⏺'}
+// buttons in the 3D item viewer
+(function(){var o=g3View;g3View=function(id){var r=o.apply(this,arguments);try{var ov=document.getElementById('g3Ov'),it=MYI&&MYI[id];if(ov&&it){var cv=ov.querySelector('canvas'),bar=document.createElement('div');bar.className='row';bar.style.cssText='gap:6px;margin-top:8px;justify-content:center';bar.innerHTML='<button class="nb" id="v3G3P">📸 Photo</button><button class="nb" id="v3G3V">🎬 6-second clip</button>';ov.insertBefore(bar,ov.lastChild);bar.querySelector('#v3G3P').onclick=function(){v3Photo({src:cv,it:it})};bar.querySelector('#v3G3V').onclick=function(){v3Rec(cv,6,v3Slug(it.name))}}}catch(e){}return r}})();
+function v3Slug(t){return String(t||'item').split(',')[0].replace(/[^\w -]/g,'').trim().replace(/\s+/g,'-').slice(0,40)||'item'}
+// on the TV: a small corner control, plus an automatic clip of every Awakening if switched on
+function v3TvCtl(){if(!document.body.classList.contains('tv')||document.getElementById('v3TvC'))return;var d=document.createElement('div');d.id='v3TvC';d.style.cssText='position:fixed;right:10px;bottom:10px;z-index:90;display:flex;gap:6px;opacity:.25;transition:opacity .2s';d.onmouseenter=function(){d.style.opacity=1};d.onmouseleave=function(){d.style.opacity=.25};
+  d.innerHTML='<button class="nb" id="v3TvRec" title="Record the 3D forge">⏺</button><button class="nb" id="v3TvPh" title="Photo of the 3D forge">📸</button><label class="nb" title="Save a clip of every Awakening" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="v3TvAuto"'+(localStorage.getItem('grandforge.v3auto')==='1'?' checked':'')+'> auto-clip</label>';document.body.appendChild(d);
+  d.querySelector('#v3TvRec').onclick=function(){var V=window.G3TV&&G3TV.V;if(!V){toast('Turn on the 3D forge first',true);return}v3Rec(V.cv,0,'forge-'+new Date().toISOString().slice(0,10))};
+  d.querySelector('#v3TvPh').onclick=function(){var V=window.G3TV&&G3TV.V;if(!V){toast('Turn on the 3D forge first',true);return}v3Photo({src:V.cv,cap:'The forge'})};
+  d.querySelector('#v3TvAuto').onchange=function(){localStorage.setItem('grandforge.v3auto',this.checked?'1':'0')}}
+setInterval(function(){try{v3TvCtl()}catch(e){}},2000);
+(function(){if(typeof g3Play!=='function')return;var o=g3Play;g3Play=function(V,name,oc){var r=o.apply(this,arguments);try{if(localStorage.getItem('grandforge.v3auto')==='1'&&window.G3TV&&V===G3TV.V&&/awak|done|reveal/i.test(String(name))&&!V3R.rec)v3Rec(V.cv,9,'awakening-'+Date.now())}catch(e){}return r}})();
 
 // ======== Batch U3 on phones and the TV ========
 (function(){var pi=parseItem;parseItem=function(o,id){var it=pi.apply(this,arguments);try{if(it&&o){if(o.epi)it.epi=str(o.epi,60);if(o.wear)it.wear=num(o.wear,0,5);if(Array.isArray(o.cur))it.cur=[str(o.cur[0],60),str(o.cur[1],300)]}}catch(e){}return it}})();
