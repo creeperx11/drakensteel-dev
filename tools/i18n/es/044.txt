@@ -1,0 +1,400 @@
+1	Un desconocido descalzo cura las quemaduras de todos los herreros de la sala y pide quedarse a mirar.
+2	Una gota de sangre rueda hacia el metal incandescente.
+3	Una hoja que guarda la primera luz del mundo.
+4	Una tierra arrasada donde los Atados a la Ceniza y las Tribus de la Carroña vigilan las prisiones de los señores supremos.
+5	Un libro que se escribe solo, página a página, a medida que su lector se convierte en maestro.
+6	Un arma de aliento completa el arsenal dracónico.
+7	Un ángel en llamas atraviesa el tejado y te pide que forjes con su espada rota.
+8	Una herida ardiente en las Tierras Enlutadas donde quizá empezó el Luto.
+9	Un lago en calma en el corazón de Breland, donde pescan aldeas tocadas por los feéricos.
+10	Una noche tranquila y despejada.
+11	Una culata tallada con cuidado da la superficie perfecta para sellos de protección.
+12	Una caverna de piedra viva.
+13	Una ceremonia en la TV de todo lo ocurrido desde la última final: Objeto de la temporada, Herrero de la temporada, Momento de la temporada y El más maldito.
+14	Un niño trae una piedra extraña
+15	Una fiesta de la ciudad con puestos, un herrero invitado y un concurso
+16	Un lago claro en la frontera de Droaam donde se encuentran los peregrinos de la Llama de Plata y las arpías.
+17	Una brasa que arde desde que los planos eran jóvenes
+18	Una bobina del cañón del brazo de un titán
+19	Una voz fría ofrece ayuda.
+20	Un fracaso total de la atadura espiritual.
+21	Un aura constante de #d# de daño de fuego rodea siempre al lanzador, quemando todo lo que está al lado.
+22	Un aura constante de Estallido solar irradia de la hoja, dañando a los enemigos cada turno.
+23	Un plano coterminal añade +# de su esencia a cada forja, y +# más en sus zonas manifiestas.
+24	Una criatura por debajo de la mitad de sus PG a la que impactas pierde # pies de velocidad y no puede usar reacciones hasta tu siguiente turno.
+25	Una criatura que te agarra recibe #d# perforante al principio de cada uno de sus turnos.
+26	Una criatura que te impacta tiene desventaja en su siguiente tirada de salvación.
+27	Una criatura que te impacta cuerpo a cuerpo recibe #d# de daño perforante.
+28	Una criatura que te impacta con un mordisco o bebe tu sangre recibe #d# de veneno.
+29	Una criatura con # PG o menos a la que impactas hace una salvación de Con. CD # o cae a # PG.
+30	Una criatura a la que haces un crítico cae derribada y no puede levantarse hasta el final de su siguiente turno.
+31	Una criatura a la que haces daño de fuego queda marcada: sabes dónde está durante # hora.
+32	Una criatura a la que haces daño de relámpago tiene desventaja en su siguiente tirada de ataque.
+33	Una criatura que agarras no puede lanzar conjuros con componentes somáticos.
+34	Una criatura que agarras recibe #d# necrótico al principio de cada uno de sus turnos.
+35	Una criatura a la que impactas no puede alejarse más de # pies de ti hasta el principio de tu siguiente turno.
+36	Una criatura a la que impactas no puede recuperar PG hasta el principio de tu siguiente turno.
+37	Una criatura a la que impactas tiene sus beneficios mágicos suprimidos hasta el final de su siguiente turno (CD # Con. lo anula).
+38	Una criatura que matas con daño de fuego estalla: #d# de fuego a cada criatura a # pies o menos.
+39	Una criatura que envenenas no puede hablar ni lanzar conjuros verbales mientras esté envenenada.
+40	Una criatura que reduces a # PG no puede ser revivida por magia de nivel inferior a #.
+41	La fuerza del impacto de un crítico puede romper la ballesta.
+42	Un fantasma coronado entra, se sienta en la caja del carbón y da órdenes que nadie puede rechazar.
+43	Una forja ciclópea en las selvas de Xen'drik, construida por los gigantes antes de su caída.
+44	Un lago muerto en el borde de las Tierras Enlutadas, con el agua gris por la ceniza del Luto.
+45	Una baraja de cartas de tamaño póquer (# × # mm) con cada material y técnica de una forja, con las CD de tu etapa de campaña actual, para jugar en persona sin pantallas.
+46	Una bahía profunda frente a Darguun donde desaparecen barcos y yacen viejos pecios dhakaani.
+47	Una escena del Despertar distinta para cada nivel en la TV
+48	En la pared de la forja se abre la puerta de una prisión entre mundos.
+49	Una sala de forja enana inundada, cuyos fuegos siguen ardiendo bajo el agua.
+50	Un borracho cree que es una panadería.
+51	Un libro seco y preciso sobre medidas, tolerancias y disciplina.
+52	Un intento fallido de escultura en hueso.
+53	Una etapa fallida da la alarma; con tres alarmas el dragón despierta.
+54	Una técnica fallida no cuesta puntos, pero añade # más de Inestabilidad.
+55	Un fallo baja tu impulso un paso en lugar de dejarlo del todo en Frío.
+56	Un fallo deja una cicatriz inofensiva, y un # natural pierde la esencia.
+57	Un bardo famoso se desploma en tu puerta y toca una última canción mientras trabajas.
+58	Un bardo famoso mira y escribe una canción
+59	Un favor aún sin pagar en el Despertar cuesta −# en él.
+60	Un aura de miedo hace dudar a los enemigos.
+61	Un día de fiesta
+62	Una fiesta en la ciudad durante # días de mercado: un material mítico en un puesto cada día, un herrero invitado que da a cada jugador +# en una prueba, y un concurso al mejor objeto forjado durante la fiesta (# monedas y # de renombre).
+63	Una forja feérica a la que solo se llega por una zona manifiesta de Thelanis.
+64	Una figura con una capa mojada mira desde la puerta y luego deja caer una moneda deslustrada en tu cubo de temple. "Para la suerte", dice, y se va.
+65	Una primera y una última runa iguales (con otra distinta en medio) repiten la primera palabra.
+66	Un libro prohibido sobre pactos con el vacío.
+67	Una forja hecha para manos de treinta pies de alto, fría desde hace una era.
+68	Una forja construida dentro de la caja torácica de un dragón muerto.
+69	Una forja construida sobre el lomo de un demonio dormido.
+70	Una criatura de la forja que reacciona a las tiradas
+71	Un duelo de forja es al mejor de tres rondas.
+72	Una forja en un claro que solo existe de noche.
+73	Una forja abandonada en las Tierras Enlutadas, que aún arde con la bruma gris muerta.
+74	Una forja del antiguo imperio trasgo, donde los herreros daashor trabajaban el adamantino.
+75	Una forja sobre una nube de luz, vigilada por ángeles que juzgan cada golpe.
+76	Una forja sobre una roca flotante en un cielo sin fin.
+77	Una tirada de forja (d#
+78	Una forja bajo un lago; el fragmento está en la pila de temple.
+79	Una bahía inmunda frente a las Marcas Sombrías donde susurran los cultos daelkyr.
+80	Una acción gratuita
+81	Una forja nueva empieza en la forja de Armas.
+82	A un amigo se le puede pedir ayuda una vez por sesión para +# en una prueba.
+83	Una apuesta
+84	Un herrero gigante con brazos en llamas te pide prestado el martillo y te lo devuelve más caliente.
+85	La huella de un gigante llena la plaza.
+86	Un regalo del hermano Hollis, el Campanero.
+87	Un regalo de la Santa de las Brasas Calla.
+88	Un regalo de Gorran Hondocava, el Rey de la Montaña.
+89	Un regalo de Grizzla, la Cazadora Salvaje.
+90	Un regalo de la Casa Cannith, la Marca de la Creación.
+91	Un regalo de la Casa Deneith, la Marca del Centinela.
+92	Un regalo de la Casa Ghallanda, la Marca de la Hospitalidad.
+93	Un regalo de la Casa Jorasco, la Marca de la Curación.
+94	Un regalo de la Casa Kundarak, la Marca de la Protección.
+95	Un regalo de la Casa Lyrandar, la Marca de la Tormenta.
+96	Un regalo de la Casa Medani, la Marca de la Detección.
+97	Un regalo de la Casa Orien, la Marca del Tránsito.
+98	Un regalo de la Casa Phiarlan, la Marca de la Sombra.
+99	Un regalo de la Casa Sivis, la Marca de la Escritura.
+100	Un regalo de la Casa Tharashk, la Marca del Hallazgo.
+101	Un regalo de la Casa Thuranni, la Marca de la Sombra.
+102	Un regalo de la Casa Vadalis, la Marca del Trato.
+103	Un regalo de Kethra, la Devoradora de Estrellas.
+104	Un regalo de Marrow, el Jugador.
+105	Un regalo de la Madre Musgo.
+106	Un regalo de Nyx, la Ladrona de Terciopelo.
+107	Un regalo del viejo Tom Bellwether, Pastor de Chispas.
+108	Un regalo de Oona, la Llamamareas.
+109	Un regalo de Quill, el Archivero.
+110	Un regalo de Seraphel, la Guardiana del Alba.
+111	Un regalo de la hermana Thessaly, la Tejedora.
+112	Un regalo del Cartógrafo.
+113	Un regalo de la Reina del Eco.
+114	Un regalo del Coro Hueco.
+115	Un regalo del Banquero Pálido.
+116	Un regalo del Profeta del Óxido.
+117	Un regalo de Vulkar, el Herrero Ceniciento.
+118	Un regalo de Ysolde, la Viuda de Escarcha.
+119	La colección de experimentos fallidos de un gnomo, cada uno más gracioso que el anterior.
+120	Un dios se fija.
+121	Una ↑ dorada significa que desbloquearía un nivel de Resonancia.
+122	Una gran articulación que aún se mueve
+123	La lista sincera de un gran herrero de cada pieza estropeada y por qué.
+124	Una forma gris se inclina sobre tu hombro: el primer maestro de la forja.
+125	Un dueto de martillos necesita dos jugadores conectados Sugerencias desactivadas
+126	Un dueto de martillos necesita dos jugadores conectados Sugerencias desactivadas Materiales desconocidos desactivados
+127	Un martillo golpea en cada tirada y saltan chispas del color de la esencia: una lluvia de oro con un # natural, humo con un # natural.
+128	Un martillo que rompió tres veces las puertas de Thaliost, con el mango astillado
+129	Un heraldo pregunta de quién es el estandarte.
+130	Una forja de creación oculta de la Casa Cannith, sellada desde el Día del Luto.
+131	Un defecto oculto
+132	Una ciudad natal aparece en el mapa, y llegar allí da +# de reputación.
+133	Una figura encapuchada pregunta qué estás haciendo.
+134	Un desierto caliente y roto entre Valenar y las Llanuras de Talenta, cruzado por caravanas medianas.
+135	Un agente de una casa hace preguntas.
+136	Un material hecho por una casa.
+137	Un himnario
+138	Una vista grande de segunda pantalla para una tableta a tu lado
+139	Un ojo sin párpado del Reino de la Locura, que aún mira
+140	Un faro cuya llama encendió un herrero legendario.
+141	Un eslabón de la cadena que retiene a un dios.
+142	Un eslabón de las cadenas que atan a un señor supremo
+143	Un fondo vivo que brilla con la Inestabilidad, humo en los fallos, una sacudida con los # naturales, chispas de los colores de las esencias del objeto, y objetos que brillan según su nivel.
+144	Un menhir solitario en los Bosques Susurrantes que murmura con voces que nadie sabe identificar.
+145	Un descanso largo renueva las cargas en las páginas de los jugadores y deja crecer las maldiciones.
+146	Una técnica perdida para la forja de Canalizador arcano.
+147	Una técnica perdida para la forja de Armadura.
+148	Una técnica perdida para la forja A distancia.
+149	Una técnica perdida para la forja de Armas.
+150	Un golpe de maza hace el doble de daño y puede romper secciones enteras.
+151	Un jugador con marca obtiene la técnica de su casa en cada paso de técnica de su propia forja (o una que comparta como pareja de dúo), una vez por forja.
+152	Un maestro del acero que forja de noche y duerme a mediodía.
+153	Un resultado mediocre de una gema defectuosa.
+154	Un mercader se ofrece a comprar el objeto terminado antes de que esté hecho (el doble de su valor).
+155	El diario de un minero de los lugares profundos, sobre todo acerca de lo que no hay que excavar.
+156	Una clasificación mensual de forjas.
+157	Una montaña con forma de corona; el fragmento está en su cima.
+158	Un evento de varias sesiones
+159	Un comprador misterioso ofrece una enorme recompensa por un objeto oscuro.
+160	Un desconocido misterioso mira todo el día y se va sin decir palabra.
+161	En la TV se despliega un estandarte con el nombre cuando se nombra un objeto
+162	Una persona con nombre de la ciudad donde está la forja, con un plazo en días del mundo y +# de reputación en la ciudad al entregar.
+163	Un # natural también deja un Fragmento Estelar.
+164	Un # natural cuenta como un fallo normal, y los fallos solo cuestan -#.
+165	Un # natural en una prueba de técnica también da +# Puntos de Forja.
+166	Un # natural en una técnica arranca un Fragmento Estelar; un objeto hecho añicos deja tres.
+167	Un # natural en una técnica cuenta como un # natural.
+168	Un # natural con un objeto de forja en D&D Beyond añade una muesca de desgaste
+169	Un # natural con un objeto de forja en D&D Beyond añade una muesca de desgaste; los jugadores piden reparaciones desde su móvil (🔨 Reparaciones).
+170	Un # natural: se le escapa (+# de Inestabilidad).
+171	Una cantidad negativa quita monedas.
+172	Un nuevo menú de Colección
+173	Un nuevo herrero PNJ en un clic
+174	Se enciende un banco nuevo.
+175	Se saca uno nuevo cuando empiezas una sesión.
+176	Se elige uno nuevo cuando empiezas una sesión.
+177	Una ciudad nueva toma las esencias habituales de su nación y un camino a la ciudad más cercana, y funciona para los viajes, las existencias de la ciudad y todo lo demás.
+178	Un periódico escrito a partir de la semana pasada
+179	El criado de un noble encarga una copia del objeto.
+180	Una guía de una página que explica la forja a tus jugadores, con el código para unirse.
+181	Un bosque pálido y silencioso al norte de Thaliost, disputado por Aundair y Thrane.
+182	Un patrón exige un objeto con dos esencias en # sesiones.
+183	Un aura de miedo permanente de # pies rodea al portador, y los enemigos quedan asustados si fallan una tirada de salvación de Sabiduría.
+184	Un carterista entre la multitud
+185	Una guía sencilla para principiantes
+186	Una llanura de vidrio fundido por una estrella caída.
+187	Una tabla queda corta
+188	Una placa de un titán forjado caído
+189	Un jugador le jura lealtad y gana posición cada vez que forja (más si usa sus esencias).
+190	Los hallazgos de un jugador solo aparecen en sus propias forjas; tú siempre puedes usar cualquiera. 🎁 Repartir da cualquier material especial a la cámara o a un jugador.
+191	Un manual práctico de canalizadores arcanos
+192	Un sacerdote bendice la forja
+193	Una guía imprimible que explica la forja a tus jugadores
+194	Un folleto imprimible que explica la forja a tus jugadores (Aprender).
+195	Un libro impreso de los objetos
+196	Lo prometido es deuda.
+197	Una configuración rápida para una mesa nueva.
+198	Una interacción positiva poco común
+199	Una campaña lista sobre llevar una forja, para que la dirijas en la mesa.
+200	Las escamas de un dragón rojo harían al portador vulnerable al fuego.
+201	Las zonas de un plano remoto no dan nada.
+202	Un grupo de aventureros rival que compite por materiales y recompensas
+203	Una forja rival responde a los objetos Heroicos o mejores del grupo con un objeto de villano
+204	Un sanador rival husmea en tu puerta.
+205	Una incursión tipo roguelike en busca de materiales, mostrada en la TV.
+206	Una puntuación aproximada por jugador
+207	Un gobernante protege.
+208	Una salida de rescate cuesta # monedas: d# # problemas, #–# nada, #–# una pieza de titán, #–# una pieza de titán mítica.
+209	Una duna de arena sube por el camino, se detiene en tu puerta y habla.
+210	Una cinta de noticias en la parte inferior de la TV: existencias del mercado, noticias de rivales, titulares de la Gaceta, rachas, rivalidades, fiestas, caravanas y la historia más reciente.
+211	Una semilla que nunca plantaste abre el suelo y en una hora un retoño atraviesa el tejado.
+212	Una configuración es una lista con nombre de lo que esta forja tiene en existencias.
+213	Un mercado turbio que solo abre cuando tú lo dices.
+214	Una esquirla de la lluvia de vidrio del Día del Luto
+215	Un barco de niebla echa el ancla en el puerto y su tripulación muerta baja a tierra a comprar clavos.
+216	Una enfermedad recorre la ciudad.
+217	Una simulación de #,# forjas mostró dos cosas: los bonificadores más nuevos se acumulaban demasiado, y un herrero Novato podía despertar un objeto tan fuerte como uno Mítico.
+218	Una sola página hecha con la historia de la forja: los herreros (rango, especialización, historia, firma), cada objeto con sus poderes, leyendas retiradas, aleaciones descubiertas y la crónica completa.
+219	Un aspecto cambia toda la forja
+220	Una presentación de esta noche
+221	Una presentación de esta noche para la TV o Discord
+222	Una forja más pequeña oculta menús y desactiva las reglas extra; no se pierde nada.
+223	Una forja más pequeña oculta menús y desactiva las reglas extra; no se pierde nada de lo que hiciste y puedes cambiarlo cuando quieras.
+224	Una tienda de herrero para esta ciudad, en un clic
+225	Un herrero hace un voto.
+226	Un truco sónico que hace #d# de daño de trueno y ensordece al objetivo.
+227	Un nombre de conjuro con un número de usos ("Paso brumoso #/d") lanza ese conjuro desde el objeto sin espacio de conjuro, usando tu CD de salvación de conjuros y tu bonificador de ataque (CD # y +# si no tienes). "A voluntad" = sin límite. "Truco al azar": cada amanecer, tira un truco al azar que el objeto conoce ese día. "Recarga" = recupera el uso con una tirada de d# de #-# al principio de tu turno.
+228	Un conjuro demasiado fuerte por ahora indica el nivel en el que crece (cámbialo en ⚙ Todos los ajustes).
+229	Un espíritu vive en él y habla por él
+230	Un jugador suplente en esta pantalla.
+231	Una estrella cae en el barril de temple, todavía ardiendo.
+232	Un libro extraño y bello que afirma que los metales respiran y sueñan.
+233	Un gato callejero adopta la herrería
+234	Una tormenta repentina apaga la forja
+235	Un simbionte se une a un objeto y a su portador: poderes fuertes, un hambre y susurros desde abajo.
+236	Una sinergia es tan fuerte como su mitad más débil
+237	Una técnica añade # con un éxito Básico, # con uno Excelente, # con uno Legendario, # con un # natural; una fallida no añade nada.
+238	Una campana de templo en el fondo de una cueva marina.
+239	Un diminuto espíritu de fuego vive en el objeto.
+240	Una bandera rota de una vieja guerra
+241	Un guerrero enorme entra, deja un hacha y te reta a hacer algo mejor.
+242	Un chapucero ambulante vende una herramienta rara
+243	Un viajero abre un rollo de terciopelo
+244	Una guía de viajero de las forjas de otros planos.
+245	Un temblor agrieta el yunque
+246	Un trofeo añade +# a cada una de sus esencias además del # habitual (+# con la vitrina de trofeos), y se gasta.
+247	Un niño de la aldea se asoma por encima de la media puerta. "¿Mantendrá a la gente a salvo?
+248	Una aldea, un bosque o un valle desaparece del mundo.
+249	Un villano encarga en secreto un objeto a la forja del grupo a través de un comprador encapuchado.
+250	Una bruma verde visible se aferra a la hoja y se extiende # pies en todas direcciones.
+251	Un enlace solo para mirar, para amigos lejos de la mesa
+252	Un remolino de estrellas se abre sobre la chimenea y tira del humo hacia arriba para siempre.
+253	Una página escrita por cada objeto que forjó cada herrero, lista para imprimir
+254	Una culata de madera de tejo coincide a la perfección con la frecuencia de resonancia del arco de tejo, transmitiendo la máxima energía a la flecha y añadiendo fuerza perforante.
+255	Absorber # conjuro/día: el conjuro no tiene efecto.
+256	Absorbe un conjuro de nivel # una vez al día.
+257	Absorbe un conjuro de nivel # una vez al día.
+258	Polvo del abismo (◉※)
+259	Polvo del abismo (◉◎)
+260	Vidrio del abismo (◉)
+261	Hierro del abismo (⚒✠❥)
+262	Vidrio de caos abisal (※◉✤)
+263	Tinta de códice abisal (≈◈◎◉)
+264	Coral abisal (≈✿◆)
+265	Agarre abisal
+266	Núcleo de cieno abisal (❧ϡ※❥)
+267	Temple del acuerdo
+268	Inmunidad al ácido.
+269	El baño de ácido con calidad legendaria satura el arma de ácido sobrenatural.
+270	El temple en ácido disuelve en parte la superficie de la quitina, creando picaduras y debilidad estructural.
+271	El ácido resbala sin efecto sobre la superficie tratada con calor.
+272	Placas de adamantino trabajadas con atadura de hierro: su esencia compartida fluye fiel.
+273	El adamantino es el material más duro que se conoce.
+274	El adamantino es el material de forja más pesado.
+275	El entablillado de adamantino crea uniones y filos más duros que nada en el mundo mortal.
+276	Añade una ciudad de tu mapa (# añadidas)
+277	Añade uno arriba, o forja para cualquier enemigo de un valor de desafío.
+278	Añade cosas de tu propia campaña
+279	Además, #d# de cualquier daño recibido se refleja al atacante; las escamas literalmente devuelven la fuerza.
+280	Además, una vez por asalto como reacción, añade otro +# CA contra un solo ataque
+281	Se adhiere a cualquier superficie.
+282	Ventaja en las pruebas de Carisma (Engaño).
+283	Ventaja en las pruebas de Carisma (Persuasión) e Intimidación contra criaturas que puedan ver el objeto.
+284	Ventaja en las pruebas de Carisma.
+285	Ventaja en las salvaciones de Constitución.
+286	Ventaja en las pruebas de Destreza (Sigilo).
+287	Ventaja en las pruebas de Inteligencia (Historia e Investigación).
+288	Ventaja en las pruebas de Inteligencia.
+289	Ventaja en Percepción a larga distancia.
+290	Ventaja en las pruebas de Percepción basadas en el olfato; resistencia al frío.
+291	Ventaja en Percepción basada en la vista o el olfato.
+292	Ventaja en Percepción basada en el olfato o el oído.
+293	Ventaja en Interpretación y Persuasión.
+294	Ventaja en las pruebas de Interpretación.
+295	Ventaja en Interpretación; una vez al día, Squallbloom (nivel #).
+296	Ventaja en las pruebas de Persuasión con mercaderes, y se vende por el doble de su valor.
+297	Ventaja en las pruebas de Juego de Manos para colocar o verter algo.
+298	Ventaja en las pruebas de Juego de Manos.
+299	Ventaja en las pruebas de Sigilo mientras lo llevas encima, y no hace ningún ruido.
+300	Ventaja en las pruebas de Sigilo.
+301	Ventaja en Sigilo en luz tenue, y tu primer impacto desde escondido en cada combate hace +#d#.
+302	Ventaja en las pruebas y salvaciones de Fuerza.
+303	Ventaja en las pruebas de Fuerza para levantar, empujar o agarrar.
+304	Ventaja en las salvaciones de Fuerza.
+305	Ventaja en las pruebas de Sabiduría (Percepción) basadas en el oído.
+306	Ventaja en las salvaciones de Sabiduría.
+307	Ventaja en todas las pruebas de Carisma.
+308	Ventaja en los ataques contra una criatura que tenga a uno de tus aliados a # pies o menos.
+309	Ventaja en los ataques contra criaturas por debajo de la mitad de sus PG.
+310	Ventaja en los ataques contra criaturas que te han mentido hoy.
+311	Ventaja en los ataques cuando un aliado está a # pies o menos del objetivo.
+312	Ventaja en las pruebas para desarmar, empujar y resistirte a que te desarmen.
+313	Ventaja en las pruebas para oír cosas que se te acercan a escondidas.
+314	Ventaja en las pruebas para detectar mentiras una vez al día.
+315	Ventaja en las salvaciones de muerte, y los aliados a # pies o menos reciben +# a las suyas.
+316	Ventaja en las pruebas de juego, y siempre notas las trampas.
+317	Ventaja en las pruebas de agarre, y las criaturas que agarras no pueden teletransportarse.
+318	Ventaja en los agarres y para escapar de ellos, y tus agarres hacen #d# cortante al principio de cada uno de tus turnos.
+319	Ventaja en las salvaciones contra ser hechizado o asustado.
+320	Ventaja en las salvaciones contra ser hechizado o asustado mientras lo llevas.
+321	Ventaja en las salvaciones contra ser hechizado o asustado.
+322	Ventaja en las salvaciones contra ser hechizado.
+323	Ventaja en las salvaciones contra ser derribado o empujado.
+324	Ventaja en las salvaciones contra ser derribado o empujado.
+325	Ventaja en las salvaciones contra conjuros con componentes verbales.
+326	Ventaja en las salvaciones y pruebas contra ser derribado o movido contra tu voluntad.
+327	Ventaja en las salvaciones para no soltar el objeto
+328	Ventaja en las salvaciones contra el sueño y las ilusiones; +# CD de salvación de conjuros
+329	Ventaja en las salvaciones contra el sueño y las ilusiones; +#d# radiante contra infernales y muertos vivientes
+330	Ventaja en las salvaciones contra el sueño y las ilusiones; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+331	Ventaja en las salvaciones contra el sueño y las ilusiones; destierra a una criatura # asalto si falla la salvación, #/descanso
+332	Ventaja en las salvaciones contra el sueño y las ilusiones; inspirar: da a un aliado +#d# una vez por descanso corto
+333	Ventaja en las salvaciones contra el sueño y las ilusiones; Restablecimiento menor una vez por descanso largo
+334	Ventaja en las salvaciones contra el sueño y las ilusiones; Hablar con los muertos una vez por descanso largo
+335	Ventaja en las salvaciones contra el sueño y las ilusiones; velocidad nadando igual a la velocidad caminando
+336	Ventaja en las tiradas de salvación contra conjuros de nivel # o inferior.
+337	Voto de égida
+338	El Éter gana +# en cada éxito.
+339	Éter, ☀ Radiante
+340	Tras un combate, +# PX a los objetos que se usaron.
+341	Tras un combate, elige el monstruo y un jugador tira un d# más la mitad de su valor de desafío.
+342	Tras una forja, deja que los jugadores voten entre tres nombres en sus móviles.
+343	Tras morir un enemigo cerca de ti, +# CA # asaltos.
+344	Tras cada descanso largo sin haber derramado sangre con él, tienes desventaja en las salvaciones de Sabiduría hasta que lo hagas.
+345	Al resolverse, deshaz TODO el daño recibido durante esos turnos.
+346	Tras golpear, la flecha se teletransporta de vuelta al carcaj del portador.
+347	Después de lanzar un conjuro o usar este objeto, tu siguiente impacto hace +#d# de relámpago.
+348	Después de moverte al menos # pies en tu turno, tu siguiente daño de fuego hace +#d#.
+349	Después el objeto duerme hasta el amanecer y ganas un nivel de cansancio.
+350	Contra dragones en concreto, el +# CA viene de que las escamas reconocen los patrones de ataque dracónicos y guían las defensas del portador.
+351	Envejecido (-# a las tiradas de daño).
+352	Ah.
+353	Busca un valor de desafío de unos #-# para un combate difícil.
+354	El temple en plata alquímica sobrecarga las propiedades contra cambiaformas del material plateado.
+355	El remojo alquímico con calidad mítica crea una matriz alquímica perfecta que da inmunidad a la fuerza y la capacidad de lanzar Contraconjuro una vez al día.
+356	El remojo alquímico crea compuestos químicos volátiles que detonan al recibir los golpes del modelado con martillo.
+357	El remojo alquímico con calidad legendaria crea una matriz que absorbe la fuerza, capaz de neutralizar un conjuro de nivel bajo y convertirlo en energía cinética.
+358	El temple alquímico infunde a los glifos más poder reactivo.
+359	El arma pierde para siempre todo el daño de ácido.
+360	Todos los aliados a # pies o menos son inmunes a la condición asustado.
+361	Todas las criaturas de una esfera de # pies son arrastradas con violencia al punto central, derribadas y aplastadas por la fuerza de la gravedad.
+362	Todas las criaturas en la trayectoria del empuje caen derribadas.
+363	Todos los impactos críticos hacen el daño máximo.
+364	Todos los críticos hacen el máximo en los dados.
+365	Todo el daño ignora la resistencia, porque a la gravedad no le importa la resistencia elemental.
+366	Todo el daño ignora la resistencia, porque los ataques de la hoja no existen del todo en el plano material hasta que han atravesado las defensas del objetivo.
+367	Todos los hallazgos, cosechas y piezas usan ahora la redacción de las reglas de #.
+368	Todas las ilusiones a # pies o menos se rompen como espejos.
+369	Se pierden todas las propiedades mágicas.
+370	Se pierden para siempre todas las propiedades de daño necrótico.
+371	Se pierde para siempre todo el daño radiante.
+372	Todas las duraciones de conjuros de este entramado se duplican automáticamente.
+373	Aliados +# contra Willyoke (nivel #; nivel # a nivel #).
+374	Los aliados en tu luz recuperan # PG al principio de sus turnos.
+375	Los aliados cerca de él curan # PG extra de la curación
+376	Los aliados más pequeños que tú ganan +# a impactar mientras estén a # pies o menos de ti.
+377	Los aliados que no llevan nada del herrero quedan protegidos por él: +# CA a cada aliado a # pies o menos.
+378	Los aliados a # pies o menos suman # a sus tiradas de salvación.
+379	Los aliados a # pies o menos suman #d# a los ataques una vez por turno (Liderazgo).
+380	Los aliados a # pies o menos suman #d# a sus tiradas de salvación.
+381	Los aliados a # pies o menos suman +# a las tiradas de salvación de muerte.
+382	Los aliados a # pies o menos suman +# a las salvaciones contra el hechizo.
+383	Los aliados a # pies o menos suman +# a las salvaciones y no pueden quedar asustados.
+384	Los aliados a # pies o menos suman +#d# a las tiradas de ataque y las salvaciones mientras estés consciente.
+385	Los aliados a # pies o menos suman +#d# a las tiradas de ataque.
+386	Los aliados a # pies o menos pueden respirar bajo el agua y nadar a tu velocidad.
+387	Los aliados a # pies o menos no pueden quedar hechizados ni asustados.
+388	Los aliados a # pies o menos ganan +# CA y resistencia al daño necrótico.
+389	Los aliados a # pies o menos ganan +# a las tiradas de ataque mientras sujetas este arco.
+390	Los aliados a # pies o menos ganan +# a las tiradas de ataque.
+391	Los aliados a # pies o menos ganan +# a las salvaciones; +#d# a la curación que das
+392	Los aliados a # pies o menos ganan +# a las salvaciones; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+393	Los aliados a # pies o menos ganan +# a las salvaciones; ventaja en las salvaciones contra la confusión
+394	Los aliados a # pies o menos ganan +# a las salvaciones; Sueño una vez por descanso largo
+395	Los aliados a # pies o menos ganan +# a las salvaciones; Restablecimiento menor una vez por descanso largo
+396	Los aliados a # pies o menos ganan +# a las salvaciones; afortunado: # punto de suerte por descanso largo
+397	Los aliados a # pies o menos ganan +# a las salvaciones; Hablar con los muertos una vez por descanso largo
+398	Los aliados a # pies o menos ganan resistencia al frío, y los enemigos allí tienen terreno difícil.
+399	Los aliados a # pies o menos reciben +# a las salvaciones de muerte.
+400	Los aliados a # pies o menos tienen ventaja en las salvaciones contra el miedo.

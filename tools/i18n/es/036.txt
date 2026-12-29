@@ -1,0 +1,395 @@
+1	Cuéntale un secreto que nadie más sepa.
+3	Templado
+4	Ritmo templado
+5	Acero templado
+6	Tormenta templada
+7	Temple
+8	Evento de temple
+9	Métodos de temple
+10	Sal de temple
+11	Núcleo de tempestad
+12	Canalizador de tempestad.
+13	Corazón de tempestad
+14	Malla de tempestad.
+15	Perla de tempestad
+16	Piedra de tempestad
+17	Bendición del templo
+18	Oro del templo
+19	Rebobinado temporal
+20	Puntos de golpe temporales
+21	Plegado diez mil veces
+22	Atiende a los heridos durante toda una noche.
+23	Ajuste de tensión
+24	Aterrado
+26	Tess Marinera
+27	Atadura #/día
+28	Atadura #/día (el objetivo no puede alejarse)
+29	Atadura #/día.
+30	Cristal de atadura
+31	Flecha de atadura #/día
+32	Tamaño del texto, modo para daltónicos, visita guiada
+34	Thane Borri Puñopiedra
+35	Veta de fragmentos de dragón de Tharashk
+36	Taumaturgia
+37	Taumaturgia a voluntad.
+38	Se descongela (pierde # espacio)
+39	Se descongela.
+40	Piedra del deshielo
+41	La abadesa de la Campana Clara
+42	La Grieta Abisal
+43	El Voto de la Égida (técnica perdida)
+44	El Entramado del Éter
+45	El amuleto del tiempo prestado
+46	El antídoto
+47	La corona de astas
+48	La Gaceta del Yunque
+49	El Gremio del Yunque
+50	Las Llanuras del Yunque
+51	El Martillo-Yunque
+52	El martillo del aprendiz
+53	El Círculo Arcano
+54	La forja de canalizadores arcanos está encendida.
+55	El Arcano
+56	La tesis del archimago
+57	La etapa de armamento se asienta.
+58	La forja de armaduras está encendida.
+59	La armadura de la Legión del Trueno
+60	El arsenal
+61	El arsenal está vacío
+62	El arsenal está vacío.
+63	El Mercado de Ceniza
+64	La lluvia de ceniza
+65	El Mar Astral
+66	El Despertar y el tope
+67	El Despertar saca un # natural
+68	La forja de estandartes está encendida.
+69	La Sala de los Bardos
+70	La Bahía de la Locura
+71	La bestia interior
+72	El juramento vinculante
+73	La etapa de atadura se asienta.
+74	El Libro Negro
+75	La Ciénaga Negra
+76	El Sol Negro
+77	El eclipse del Sol Negro
+78	El Desierto de las Hojas
+79	La hoja que no puede mentir
+80	La hoja de los dioses dormidos
+81	La plaga
+82	El Páramo de la Plaga
+83	La enemistad de sangre
+84	La luna de sangre
+85	El diezmo de sangre
+86	El Jardín de Huesos
+87	Las botas de los inaudibles
+88	La etapa de embotellado se asienta.
+89	El arco de la luz de la mañana
+90	El arco del cazador celeste
+91	El hogar quemado
+92	El Cartógrafo
+93	Ficha del Cartógrafo
+94	La etapa de talla se asienta.
+95	La etapa de fundición se asienta.
+96	El Foso de las Cadenas
+97	La cadena del dios atado
+98	Las cadenas se rompen
+99	La etapa de recámara se asienta.
+100	La diadema de los mil sabios
+101	La capa entre mundos
+102	La capa de la reina araña
+103	El reloj se detiene
+104	Las ruinas de la torre del reloj
+105	La Ciudad Mecánica
+106	El Plano Mecánico
+107	El códice de la ley de hierro
+108	La moneda del dios jugador
+109	El cometa
+110	La caracola de la cantora de mareas
+111	La etapa de consagración se asienta.
+112	La Convergencia
+113	El Trono de Coral
+114	La etapa del núcleo se asienta.
+115	El Conde (robo de vida + crítico)
+116	Las Cortes de Latón
+117	Los Faroles Carmesí
+118	La Marisma Carmesí
+119	La corona
+120	La corona de la ciudad soñadora
+121	La corona de la corte de las sombras
+122	Las Cavernas de Cristal
+123	La copa de la misericordia
+124	Los Rompemaldiciones
+125	La etapa de corte se asienta.
+126	El Rey del Alba (luz)
+127	El Portador del Alba
+128	El temple inmortal
+129	El Profundo (el mar)
+130	La lámpara del explorador
+131	Los Páramos de los Demonios
+132	La etapa de diseño se asienta.
+133	El metal de guerra púrpura del Imperio Dhakaani
+134	La Forja Dhakaani
+135	La etapa de destilado se asienta.
+136	La Profecía Dracónica
+137	El Cementerio de Dragones
+138	La Forja de Hueso de Dragón
+139	La Orilla Soñadora
+140	El Yunque Ahogado
+141	La hoja invernal del duque
+142	El Mar de Dunas
+143	La duna que camina
+144	La etapa de teñido se asienta.
+145	La Reina del Eco
+146	Ficha de la Reina del Eco
+147	El Valle del Eco
+148	El eco de un rey muerto
+149	El rito del eclipse
+150	El filo de la nada
+151	La Vorágine Elemental
+152	Las Profundidades de Ascuas
+153	El manto del Rey de las Ascuas
+154	La etapa de bordado se asienta.
+155	La Selva Esmeralda
+156	La etapa de encantamiento se asienta.
+157	La aurora sin fin
+158	La duna sin fin
+159	El Pozo Sin Fin
+160	La etapa de grabado se asienta.
+161	El ojo en la oscuridad
+162	El precio del ojo
+163	La caída de un ángel
+164	La estrella fugaz
+165	El colmillo de la serpiente del mundo
+166	El Bosque de Colmillos
+167	Llega la corte feérica
+168	El Feywild
+169	La hora final
+170	El acabado (empuñadura)
+171	La etapa de acabado se asienta.
+172	La etapa de ajuste se asienta.
+173	La llama
+174	Los Jardines de Carne
+175	La canción del flechero
+176	La etapa de emplumado se asienta.
+177	El pliegue (mente)
+178	La etapa de pliegue se asienta.
+179	La palabra prohibida
+180	La forja flaquea
+181	Visita el dios de la forja
+182	El espíritu de la forja
+183	El espíritu de la forja está en calma (#)
+184	El estado de ánimo del espíritu de la forja
+185	La Forja de los Héroes
+186	El códice del maestro forjador
+187	El Templo Olvidado
+188	La etapa del armazón se asienta.
+189	Las Fauces Heladas
+190	El Manantial Helado
+191	Los Páramos Helados
+192	El Rompevendavales
+193	El filo del jugador
+194	La apuesta del jugador
+195	El voto del jardinero
+196	El guantelete del titán
+197	Los muelles del barco fantasma
+198	El fantasma del viejo herrero
+199	La Forja Gigante de Xen'drik
+200	El Hogar del Gigante
+201	Los Escalones del Gigante
+202	El grillete dorado
+203	La paciencia del glaciar
+204	El Desierto de Vidrio
+205	La Estepa de Vidrio
+206	El Pantano Reluciente
+207	El Abismo Brillante
+208	El Entramado de la Chispa Divina (técnica perdida)
+209	La forja de corazones de gólem está encendida.
+210	El Bosque Gris
+212	El gran diluvio
+213	La gran cacería
+214	El gran silencio
+215	El Cazador Verde (lo salvaje)
+216	Los Guardianes Verdes
+217	El Corazón Verde es el bosque salvaje de Lamannia que se abre paso
+218	El gremio
+219	El Gremio de la Mano Tejida
+220	La grieta finísima
+221	El salón está vacío.
+222	La Sala de las Runas
+223	El martillo
+224	El herrero ahorcado
+225	El arpa de los últimos sueños
+226	La misericordia del sanador
+227	El Descanso del Sanador
+228	La etapa de calentado se asienta.
+229	El yelmo del sol naciente
+230	Los Acaparadores
+231	El Coro Hueco
+232	Ficha del Coro Hueco
+233	La malla hueca
+234	El monje hueco
+235	La Necrópolis Hueca
+236	La estrella hueca
+237	El desconocido encapuchado
+238	La hora que se repite
+239	La tormenta de los cien años
+240	El tomo hambriento
+241	El Pacto del Cazador (técnica perdida)
+242	La creación imposible
+243	La Biblioteca Infinita
+244	La etapa de infusión se asienta.
+245	La etapa de infusión se asienta.
+246	La maldición heredada
+247	La etapa de tinta se asienta.
+248	Los Artesanos de la Tinta
+249	La etapa de inscripción se asienta.
+250	La forja de instrumentos está encendida.
+251	La Corona de Hierro
+252	La Mano de Hierro (guerra)
+253	Los Faroles de Hierro
+254	El juramento de hierro
+255	El Trono de Hierro
+256	Las Montañas Raízférrea
+257	El Bosque de Madera de Hierro
+258	El Pico de Jade
+259	La forja de joyería está encendida.
+260	La etapa de unión se asienta.
+261	La etapa de avivado se asienta.
+262	El kraken se alza
+263	La Feria de los Faroles
+264	El farol de las almas perdidas
+265	El último libro
+266	El último coro
+267	La última luz
+268	El último faro
+269	La última canción de una leyenda
+270	La etapa de entramado se asienta.
+271	El Yunque Risueño
+272	La Moneda Risueña (la suerte)
+273	El trato del liche
+274	La forja viviente
+275	El arma viviente
+276	El año de las langostas
+277	Llega el largo invierno
+278	El laúd de la primera canción del mundo
+279	El regalo del príncipe loco
+280	La malla de los juramentos enlazados
+281	El manto del señor salvaje
+282	La runa maestra
+283	Los errores del maestro
+284	La etapa del material se asienta.
+285	La Forja Mercante
+286	El Yunque del Mercader
+287	El Bazar de Medianoche
+288	El laberinto mental
+289	Las Profundidades Espejo
+290	El Lago Espejo
+291	El espejo se parte
+292	El espejo de la reina del invierno
+293	La atracción de la luna
+294	La Herrería a la Luz de la Luna
+295	El Valle a la Luz de la Luna
+296	El rito del enmohecimiento
+297	El Monte de los Reyes
+298	El escudo de la montaña
+299	La Forja del Luto
+301	El corte del nombre
+302	La etapa de bordado se asienta.
+303	La noche en que todos sueñan el mismo sueño
+304	La noche de las mil estrellas
+305	El velo de la noche
+306	Los Campos de Flor Nocturna
+307	El Guardajuramentos)
+308	El viejo campo de batalla
+309	Las últimas palabras del oráculo
+310	El orbe de las estrellas cambiantes
+311	El Banquero Pálido
+312	Ficha del Banquero Pálido
+313	La Madre Pálida (la luna)
+314	Los Pioneros
+315	El tratado de paz
+316	El filo perfecto.
+317	La campana de la plaga
+318	El herrero planar
+319	La etapa de pulido se asienta.
+320	La forja del alambique de pociones está encendida.
+321	El patio de prácticas
+322	Se abre el plano prisión
+323	La etapa de propulsión se asienta.
+324	La selva de Q'barra
+325	La canción de la cantera
+326	El temple (resistencia)
+327	El códice del temple
+328	La etapa de temple se asienta.
+329	El arco silencioso
+330	La mano silenciosa
+331	El herrero silencioso
+332	El Bosque Silencioso
+333	La forja a distancia está encendida.
+334	La plaga roja
+335	El descanso entre notas
+336	La Marca de la Grieta
+337	La etapa de aparejo se asienta.
+338	El anillo del gran rey
+339	La última apuesta del pícaro
+340	La podredumbre bajo la ciudad
+341	Los Engastadores de Runas
+342	La etapa de runas se asienta.
+343	El Profeta del Óxido
+344	Ficha del Profeta del Óxido
+345	El sabio
+346	La última luz del santo
+347	Las Salinas
+348	El Mercader de Escamas
+349	La guadaña de la última cosecha
+350	El mar se levanta
+351	La semilla de las segundas oportunidades
+352	El beso de la reina serpiente
+353	La etapa de engaste se asienta.
+354	El vínculo cortado
+355	Los Riscos de Sombra
+356	El filo del rey sombra
+357	El Reino de las Sombras
+358	El Páramo Sombrío
+359	La etapa de forma se asienta.
+360	La etapa de modelado se asienta.
+361	El patrón roto
+362	El escudo que canta
+363	El escudo de los siglos
+364	Los Cielos Resplandecientes
+365	El herrero silencioso
+366	El herrero silencioso (gran maestro)
+367	El Bosque Plateado
+368	El Arrecife Cantor
+369	El ancla celeste
+370	El Puerto Celeste
+371	Las Ruinas Celestes
+372	El cielo se vuelve del revés
+373	El herrero que era un dragón
+374	El Padre Herrero (la forja)
+375	Los herreros de leyenda
+376	El Gremio de Herreros
+377	Las Islas Humeantes
+378	El estornudo
+379	La canción de la creación
+380	El alma (corazón)
+381	El Lago de las Almas
+382	El temple del alma
+383	La etapa del alma se asienta.
+384	El rito de la jaula de almas
+385	La chispa
+386	La lanza del invierno sin fin
+387	La tarifa del espía.
+388	El bastón de ceniza ardiente
+389	El bastón del rey marchito
+390	El Altar Estelar
+391	El yunque caído de las estrellas
+392	El tratado del hierro estelar
+393	Los Picos Estelares
+394	La forja hambrienta
+395	La etapa de infusión se asienta.
+396	El reloj detenido
+397	La Compañía Legendaria
+398	La Costa de las Tormentas
+399	La Dama de la Tormenta (las tormentas)
+400	Llega la tormenta

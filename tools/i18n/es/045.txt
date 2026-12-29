@@ -1,0 +1,400 @@
+1	Los aliados a # pies o menos tienen ventaja en las salvaciones contra ser asustados.
+2	Los aliados a # pies o menos tienen ventaja en su siguiente ataque; los enemigos hacen una salvación de Sab. CD # o quedan asustados durante # asalto.
+3	Los aliados a # pies o menos de ti que estén junto a otro aliado reciben +# a las tiradas de ataque.
+4	Los aliados a # pies o menos recuperan # PG extra de cualquier curación.
+5	Los aliados a # pies o menos que puedan oírte suman #d# a las salvaciones.
+6	Los aliados a # pies o menos que puedan oírte ganan +# a las salvaciones contra ser asustados.
+7	Los aliados a # pies o menos que puedan oírte tienen ventaja en las salvaciones contra ser hechizados o asustados.
+8	Los aliados a # pies o menos son inmunes al miedo.
+9	También
+10	Borra también los objetos que posee (si no, los objetos se quedan en el arsenal sin dueño)
+11	Mostrar también los # botones que usé por última vez (🕘)
+12	Crítico siempre con #.
+13	Crece siempre.
+14	Siempre tiene ventaja en las tiradas de ataque.
+15	Siempre cálido al tacto; da luz tenue cuando estás enfadado.
+16	Ámbar trabajado con esfera de reloj
+17	La lanza de un mago de guerra aundairiano que cayó de una aeronave en llamas
+18	Un herrero PNJ forja en el yunque de al lado, en directo en la TV
+19	Un herrero PNJ iguala la apuesta y pone su propio premio.
+20	Una sierpe antigua aterriza fuera y respira sobre el yunque, curiosa por ver qué harás.
+21	Un yunque que cayó del cielo y suena cuando lo golpea la luz de las estrellas.
+22	Un herrero enemigo arma a tus villanos a medida que avanza la campaña.
+23	Un evento hace que se busquen algunos objetos durante # días de juego: las forjas de ese tipo ganan monedas y renombre extra.
+24	Un objeto en su nivel más alto puede afrontar tres pruebas seguidas (CD #, #, #; d#
+25	Un objeto despertado de una forja Crítica con una tirada baja (# natural o menos), o con una Paradoja, puede despertar maldito.
+26	Un objeto en la cámara está a salvo de ladrones y rumores, pero no se puede usar hasta que salga.
+27	Un objeto de la mitad superior de los niveles, sin riesgos de rotura.
+28	Un objeto cuyos ecos han despertado todos es
+29	Un objeto que forjas para un amigo puede compartir un poder con un objeto suyo
+30	La fama de un objeto crece con su rango, sus hazañas, profecías, técnicas legendarias y reparaciones.
+31	Un viejo campo de batalla donde enterraron a un rey herrero con sus herramientas.
+32	Un viejo encantador que lee las estrellas antes de cada corte.
+33	Un viejo gólem del rincón parece ayudar
+34	Un viejo maestro se detiene a dar consejos
+35	Un objeto más antiguo puede
+36	Una cinemática de apertura en la TV con los nombres de los jugadores (🎬 Intro de TV).
+37	Una oráculo termina la profecía de su vida sentada junto a tu barril de temple.
+38	Una imagen subida se queda en este navegador y en tu guardado en la nube.
+39	Puntas de flecha antiguas (⚒✠)
+40	Duramen antiguo
+41	Vitela antigua (◈◷)
+42	Antiguos lugares de forja para que el grupo los descubra.
+43	Los materiales antiguos son míticos.
+44	Las técnicas antiguas funcionan como técnicas perdidas (un pergamino añade una a los pasos de técnica de su forja durante una forja).
+45	La pluma de ángel con calidad legendaria da vuelo divino una vez al día y el poder curativo definitivo de Curar en masa una vez al mes.
+46	La pluma de ángel con calidad legendaria da vuelo angélico permanente.
+47	La pluma de ángel con calidad mítica crea un arco de puro poder divino.
+48	Las lágrimas de ángel con calidad legendaria canalizan puro poder curativo divino.
+49	La ira se derrite.
+50	Farol de luz de rape (≈☀✤)
+51	Otro +# en el Despertar, pero cada objeto que forjes gana una rareza oscura
+52	Otro grupo de aventureros trabaja en la misma ciudad.
+53	Un aura antimagia suprime la magia en la zona.
+54	Un cono antimagia suprime todos los conjuros en su zona.
+55	Mirada antimagia
+56	Silencio antimagia
+57	Corteza de yunque (⚒)
+58	Cualquier arma de aliento
+59	Los trucos que da la armadura se pueden lanzar sin límite.
+60	Cualquier criatura puede llevarla sea cual sea su puntuación de Fuerza
+61	Cualquier criatura impactada por la hoja queda paralizada sin tirada de salvación
+62	Cualquier criatura puede cruzar.
+63	Cualquier criatura que empiece su turno en el aura recibe #d# de daño de veneno.
+64	Cualquier criatura que toque la armadura con la piel desnuda debe hacer una tirada de salvación de Constitución o recibir #d# de daño de veneno y quedar envenenada durante # minuto.
+65	Cualquier impacto crítico puede hacer saltar remaches y reducir de golpe la CA, porque la integridad de la armadura falla en las líneas de remaches.
+66	Cualquier enemigo a # pies o menos queda ralentizado por el frío cortante que se le mete en los huesos.
+67	Cualquier fallo lo reinicia.
+68	Cualquier daño de fuego que reciba el portador se duplica, y la propia hoja puede prenderse si se expone a una llama abierta.
+69	Cualquier daño de fuego se duplica, y el -# CA refleja la estructura comprometida.
+70	Cualquier enemigo a # pies o menos de la hoja queda parcialmente cegado por la luz refractada.
+71	El arma pierde para siempre cualquier propiedad sagrada o radiante.
+72	Se pierde cualquier daño mágico que habrían dado las gemas.
+73	Cualquier cambiaformas golpeado por esta hoja debe salvarse o morir, porque la plata purifica de su cuerpo la impureza de su forma transformada.
+74	Cualquier impacto individual que haga menos de # de daño queda totalmente anulado
+75	Cualquier objeto individual
+76	Cualquier chispa provoca la ignición inmediata con vulnerabilidad al fuego.
+77	Cualquier conjuro que fuera a tener como objetivo al portador se refleja en su lugar al lanzador con todo su efecto.
+78	El portador puede lanzar a voluntad cualquier conjuro que conozca, sin límite, sin espacios de conjuro, sin restricción.
+79	Cualquier conjuro con objetivo tiene un #% de probabilidad de reflejarse al lanzador con todo su efecto.
+80	Cualquier conjuro con objetivo que impacte al portador rebota en la hoja y vuelve al lanzador con todo su efecto.
+81	Cualquiera con el código puede unirse, así que compártelo solo con tu mesa.
+82	Aplicados juntos, destrozan la armadura a nivel molecular.
+83	Se aplica a la siguiente prueba que tires.
+84	Aprueba una recompensa para mostrarla en todos los móviles; cuando alguien la complete, elige quién y gana # de renombre.
+85	Aprobar hace lo mismo que Hazlo en Peticiones.
+86	Las líneas aprobadas se convierten en hazañas del objeto, así que cuentan para sus títulos y Ecos.
+87	Aguamarina trabajada con cuna de marea
+88	Filo del árbitro / Línea verdadera / Égida de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley / Códice de la ley
+89	Retroalimentación arcana
+90	El flujo arcano con calidad legendaria crea un arma que dispara fuerza arcana pura.
+91	La energía salvaje del flujo arcano queda domada por las propiedades absorbentes de la nebulita, creando un escudo arcano estable alrededor del portador que desvía los ataques.
+92	La energía salvaje del flujo arcano, golpeada por el modelado con martillo, detona en una explosión mágica descontrolada que hace añicos el arma.
+93	Las placas arcanas canalizan la magia a través de su estructura.
+94	Las placas arcanas dan la estructura física para la defensa mágica, mientras el glifo místico crea la superficie reflectante.
+95	Arcanix flota sobre una zona de Thelanis, la Corte Feérica
+96	Arcchain (nivel #; nivel # a nivel #) con un crítico.
+97	Solo armaduras
+98	Las armaduras llegan a Raro, Muy raro y Legendario tan pronto como las demás forjas, con los bonificadores de armadura de D&D (+# Raro, +# Muy raro, +# Legendario).
+99	Una armadura de la que se dice que está tejida con el espacio entre las estrellas.
+100	Las flechas corrigen su trayectoria en pleno vuelo, ganando la propiedad Buscadora.
+101	Las flechas son etéreas en vuelo.
+102	Las flechas son etéreas.
+103	Las flechas son invisibles en vuelo.
+104	Las flechas se vuelven etéreas en vuelo.
+105	Las flechas se vuelven etéreas.
+106	Las flechas llevan fuego solar concentrado y el propio arco ilumina la zona.
+107	Las flechas llevan un frío sobrenatural que ralentiza a los objetivos al impactar.
+108	Las flechas corroen la armadura al impactar, pero el portador también se vuelve vulnerable al ácido.
+109	Las flechas se curvan de forma impredecible
+110	Las flechas disuelven armadura y carne al impactar, haciendo un daño de ácido devastador.
+111	Las flechas ganan la propiedad Buscadora.
+112	Las flechas atraviesan Rastro (cobertura).
+113	Las flechas se vuelven parcialmente etéreas en vuelo y atraviesan la cobertura.
+114	Las flechas se teletransportan al fallar para impactar.
+115	Las flechas se teletransportan para impactar al fallar.
+116	El temple articulado optimiza las juntas de la armadura para el máximo movimiento.
+117	Como Volátil, más una oleada al azar de ±#d# en el Despertar.
+118	Como acción, el portador puede Arrollar, moviéndose a través de los enemigos y haciendo daño contundente mientras los derriba.
+119	Como el conjuro Libertad de movimiento, siempre activo: el terreno difícil no te ralentiza, y la magia no puede reducir tu velocidad, paralizarte ni apresarte.
+120	Al enfriarse, el metal empieza a susurrar, en una lengua más antigua que la forja.
+121	Ceniza (-# a las tiradas de ataque).
+122	Ceniza de fénix trabajada con manga de llama
+123	Ceniza del Quinto Fénix (✹✿◷)
+124	Flor de lluvia de ceniza
+125	Esquirla de vidrio de ceniza (✹◆)
+126	Tormenta de ceniza
+127	Pregunta por cada material extraño.
+128	Hueso astral (❃✦)
+129	Metal a la deriva astral (✦◷◉)
+130	Plata lunar astral (☀◐)
+131	Ámbar gris de ballena astral (✦✚◐)
+132	La perfección cristalina del diamante astral, realzada por la precisión del corte láser, crea un canalizador que encuentra los momentos críticos del lanzamiento de conjuros.
+133	La seda astral con calidad legendaria da vuelo de corto alcance y hace que las flechas sean etéreas en vuelo, atravesando las barreras físicas.
+134	La seda astral con calidad mítica da vuelo permanente, flechas etéreas y la capacidad de teletransportarse # pies una vez al día a través del Plano Astral.
+135	El emplumado de seda astral en una cuerda de seda astral crea un atajo dimensional permanente.
+136	La seda astral es ingrávida y etérea.
+137	Las cuerdas astrales con calidad legendaria crean un puente etéreo permanente.
+138	Con # / # / # / # / # una esencia desbloquea el nivel I / II / III / IV / V.
+139	Con # llamas estás en
+140	Con # corazones su ayuda también añade # de su esencia.
+141	Con # sus productos son más baratos, con # te envían un regalo, con −# se niegan a tratar contigo.
+142	Con # ayudan dos veces por forja.
+143	Con #, #, # y # PX alcanzan los niveles # a #, y cada uno desbloquea un nuevo poder de la esencia dominante del objeto.
+144	Con +# pies de alcance, el portador puede golpear desde más allá del alcance cuerpo a cuerpo de la mayoría de criaturas.
+145	Con el rango # de la habilidad de Forja (Oficial), un jugador elige una especialización en su móvil (pestaña Renombre).
+146	Al despertar
+147	Al amanecer, una ciudad sumergida emerge de la bahía y sus campanas suenan por primera vez en mil años.
+148	Con hambre # se muere de hambre y se vuelve contra su portador.
+149	En el Despertar tiran un d# y suman sus puntos; si tu total es mayor, ganas +# de renombre y # monedas.
+150	Al final de la noche
+151	Al final de la sesión los jugadores votan en sus móviles; los ganadores aparecen en la TV.
+152	Al final, celebra el concurso final.
+153	En el paso de material, gasta # fragmentos para +# a una esencia (dos veces por forja) o # fragmento para un reactivo extra (una vez por forja).
+154	Al principio de un combate, los aliados a # pies o menos que puedan oírte ganan PG temporales iguales a tu nivel.
+155	Al principio de cada uno de tus turnos por debajo de la mitad de tus PG, recuperas # PG.
+156	Al principio de cada uno de tus turnos en combate, puedes teletransportarte # pies en una dirección al azar.
+157	Al principio de cada uno de tus turnos, ganas resistencia a un tipo de daño al azar hasta tu siguiente turno.
+158	Al principio de cada uno de tus turnos, tú y un aliado a # pies o menos recuperáis #d# PG.
+159	Al principio de cada sesión cada jugador conectado recibe un sueño en su móvil.
+160	A voluntad, puedes atascar o abrir una cerradura o mecanismo no mágico que toques (como una cerradura de CD #).
+161	Ataque de oportunidad contra cualquier criatura que se acerque a tu alcance.
+162	Los atacantes tienen desventaja en las salvaciones, #d# de represalia con # PG
+163	Los atacantes tienen desventaja en su primer ataque contra ti en cada combate.
+164	Los ataques no solo fallan
+165	Los ataques fallan con #+ #/descanso, repetir #/día
+166	Los ataques atraviesan la armadura.
+167	Los ataques que haces mientras estás escondido hacen +#d# necrótico.
+168	Atur, la Ciudad de la Noche, está sobre una zona de Mabar, la Noche Eterna
+169	Aura +# a las salvaciones, Orden imperiosa #/día, +# CA
+170	Aura +# a todas las salvaciones: todas las criaturas amigas dentro del aura (incluido el portador) ganan +# a todas las tiradas de salvación.
+171	Aura +# a todas las salvaciones.
+172	Vidrio de aurora (❄☀)
+173	Pulido de aurora
+174	Prisma de aurora (❄☀✦◐)
+175	Velo de aurora (✦☀♪)
+176	Iluminado por la aurora
+177	Crítico automático con #-#.
+178	Instantáneas automáticas de este navegador (se toma una nueva en cada Inicio rápido).
+179	Activa Renacer automáticamente al caer a # PG.
+180	Corazón de autómata (▣◈)
+181	Media de los últimos #
+182	Despierta un objeto en el tercio superior de sus niveles.
+183	Despertar +#
+184	Un # natural en el Despertar hace añicos el objeto; un # natural añade +#.
+185	Haz una copia de seguridad de vez en cuando.
+186	Haz copias desde el arsenal, guarda instantáneas automáticas y, en la página de Claude, usa ☁ Guardado en la nube para guardarlo en tu cuenta de Claude y restaurarlo en cualquier dispositivo.
+187	Las insignias bajo cada nombre muestran los vínculos que formaría.
+188	Mal, para ellos.
+189	Repaso de equilibrio
+190	Temple de balada
+191	El Bálsamo gana +# en cada éxito, y un fallo baja tu impulso un paso en lugar de dejarlo del todo.
+192	Madera de bálsamo trabajada con tambor de latido
+193	Corazón aún ardiente de balor (✹✠※)
+194	Eslabón del látigo de balor (✹∞ϟ※)
+195	Perdición, sin concentración, #/descanso; +#d# necrótico en tus conjuros
+196	Perdición, sin concentración, #/descanso; +#d# de trueno en tus conjuros
+197	Perdición, sin concentración, #/descanso; Inmovilizar persona una vez por descanso largo
+198	Perdición, sin concentración, #/descanso; inspirar: da a un aliado +#d# una vez por descanso corto
+199	Destierra a una criatura # asalto si falla la salvación, #/descanso
+200	Destierro una vez al día.
+201	Destierro #/día.
+202	Métodos prohibidos
+203	Peine de plata de banshee (❃♪✠)
+204	Hoja del bardo / Flecha cantora / Malla del coro / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa / Canalizador de la musa
+205	Negocia con un espíritu de esencia
+206	Pliegue del negociador
+207	Corteza de basalto (◆)
+208	Esquirla de basalto (◆✹)
+209	Bastionshell (nivel #; nivel # a nivel #) #/día.
+210	Bastionshell (nivel #; nivel # a nivel #) una vez por descanso largo; cuando tiras en una tabla de magia salvaje, tira dos veces y elige.
+211	Trapo de batalla trabajado con tejido de sarga
+212	Sé amable con los fantasmas.
+213	Ten paciencia.
+214	Recibe un rayo, natural o mágico, mientras sujetas el objeto.
+215	Vidrio de faro (☀ϟ)
+216	Los portadores cuentan como amigos de la Casa Cannith; +# a las pruebas con la casa.
+217	Los portadores cuentan como amigos de la Casa Deneith; +# a las pruebas con la casa.
+218	Los portadores cuentan como amigos de la Casa Ghallanda; +# a las pruebas con la casa.
+219	Los portadores cuentan como amigos de la Casa Jorasco; +# a las pruebas con la casa.
+220	Los portadores cuentan como amigos de la Casa Kundarak; +# a las pruebas con la casa.
+221	Los portadores cuentan como amigos de la Casa Lyrandar; +# a las pruebas con la casa.
+222	Los portadores cuentan como amigos de la Casa Medani; +# a las pruebas con la casa.
+223	Los portadores cuentan como amigos de la Casa Orien; +# a las pruebas con la casa.
+224	Los portadores cuentan como amigos de la Casa Phiarlan; +# a las pruebas con la casa.
+225	Los portadores cuentan como amigos de la Casa Sivis; +# a las pruebas con la casa.
+226	Los portadores cuentan como amigos de la Casa Tharashk; +# a las pruebas con la casa.
+227	Los portadores cuentan como amigos de la Casa Thuranni; +# a las pruebas con la casa.
+228	Los portadores cuentan como amigos de la Casa Vadalis; +# a las pruebas con la casa.
+229	Corazón de bestia trabajado con modelado de arcilla
+230	Bestia, ❥ Carne, ✿ Vida
+231	Las bestias y los celestiales son amistosos contigo a menos que les hagas daño.
+232	Las bestias son amistosas contigo.
+233	Las bestias aúllan y el hierro bebe la luz.
+234	Las bestias cuyo VD sea como mucho la mitad de tu nivel obedecen tus órdenes de una palabra.
+235	Vence a un rival para ganar +# de renombre y # monedas.
+236	Supera la CD para Básico, por # para Excelente, por # para Legendario.
+237	Supera el objetivo y todo el grupo recibe +# en su siguiente Despertar.
+238	Superar la CD por #: también +#.
+239	Vuélvete invisible y etéreo durante # minuto (termina antes si atacas).
+240	Esquirla del lecho de roca (◆♔)
+241	Esquirla del lecho de roca (◆⚒)
+242	Antes de una prueba difícil, el herrero puede negociar con uno: +# a la siguiente prueba ahora, y un favor pendiente.
+243	Antes de que un fragmento entre en la forja, el herrero estudia sus vetas: una prueba de Inteligencia (Investigación).
+244	Antes de la primera forja, haz estas preguntas a la mesa y acordad líneas y velos (temas que dejar fuera).
+245	Antes de la sesión, los jugadores eligen por turnos materiales de un fondo común de (# × jugadores
+246	Antes de empezar el trabajo, sella una predicción de lo que traerá el Despertar.
+247	Antes de empezar, jura lealtad a uno de los veinte espíritus de la forja (o a ninguno).
+248	Vista de principiante
+249	Vista de principiante, 🧭 asistente de configuración y 🧪 campaña de demostración.
+250	Al empezar la forja se lee el cielo (d#).
+251	Detrás de la forja, el viejo manantial se ha congelado durante la noche, transparente como el vidrio.
+252	Campana de las profundidades
+253	Campana del último rito (♪❃▣)
+254	Fundición de bronce de campana
+255	El aire del fuelle alimenta la tendencia del forro de madera a pudrirse.
+256	Los bancos te permiten forjar varios objetos a la vez; ▶ deja que el dueño del banco siga forjando por su cuenta.
+257	Doblado (-# a las tiradas de ataque).
+258	Lo mejor para una primera campaña o una sesión rápida.
+259	Mejor resultado
+260	Imponer maldición +# CD.
+261	Los objetos mejores admiten más piezas; cámbialas en los objetos terminados desde el móvil.
+262	Mejores resultados dan más.
+263	Los guardados grandes se comprimen cuando el almacenamiento del navegador se llena, y se guarda una segunda copia en el navegador (🩺 Revisión de salud puede restaurarla)
+264	Corteza de bilis (ϡ✥)
+265	Corteza de bilis (ϡ❧)
+266	Ata a una criatura con cadenas espectrales (apresada # min), #/descanso; +#d# de veneno en tus conjuros
+267	Ata a una criatura con cadenas espectrales (apresada # min), #/descanso; +#d# de trueno en tus conjuros
+268	Ata a una criatura con cadenas espectrales (apresada # min), #/descanso; ventaja en las salvaciones contra la confusión
+269	Ata a una criatura con cadenas espectrales (apresada # min), #/descanso; los enemigos a los que impactas reciben -# a su siguiente salvación
+270	Ata a una criatura con cadenas espectrales (apresada # min), #/descanso; resistencia a lo cortante
+271	Únete a un aliado
+272	Ata un espíritu
+273	Ata un espíritu al objeto
+274	Ata la magia a la materia
+275	Escama de dragón negro (❧ϡ♔☾)
+276	Perla negra trabajada con runas de maldición
+277	Riscos negros entre los Páramos y los Confines, llenos de atalayas en ruinas.
+278	Vetas negras se extienden por las piedras del sótano.
+279	Escama en blanco (◉✦▣)
+280	Hilo en blanco (◉※)
+281	Hilo en blanco (◉◎)
+282	Se decolora (-# a las tiradas de daño).
+283	Sangra por ello.
+284	Temple bendito
+285	Bendición
+286	Polvo de plaga (❧❥)
+287	Plaga una vez por descanso corto; destierra a una criatura # asalto si falla la salvación, #/descanso
+288	Plaga una vez por descanso corto; los enemigos a los que impactas reciben -# a su siguiente salvación
+289	Plaga una vez por descanso corto; regenera un dedo o un ojo perdidos en una semana
+290	Plaga una vez por descanso corto; Hablar con los muertos una vez por descanso largo
+291	Colmillo de plaga / Cuerda de plaga / Caparazón fúngico / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga / Grimorio de la plaga
+292	Perla del vidente ciego (◎∅◈)
+293	Ciega a una criatura con un impacto crítico hasta el final de su siguiente turno.
+294	Ciega a los enemigos a # pies o menos (desventaja en los ataques contra el portador).
+295	Vista ciega de # pies bajo el agua, y ventaja en los ataques contra criaturas que sangran.
+296	Parpadeo una vez por turno.
+297	Junco de sangre (❥✿)
+298	Esquirla de sangre (❥)
+299	Luna de sangre (+# Carne, +# Perdición)
+300	El temple en sangre con calidad mítica da todo el poder vampírico.
+301	El temple en sangre infunde a la armadura energía vital.
+302	La energía vampírica del temple en sangre mancha el vínculo divino.
+303	Rojo sangre, de la tierra: la magia de los seres vivos.
+304	Sangrador / Flechas de sangre / Caparazón vivo / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre / Canalizador de sangre
+305	Temple de luna de sangre
+306	Tierra empapada en sangre (❥✠)
+307	Escama florida (✿☀)
+308	El temple contundente lo agrava creando fracturas por tensión en toda la matriz del hueso.
+309	Directo y sincero.
+310	Corazón de ciénaga (≈❥)
+311	Hierro de ciénaga (❧⚒)
+312	Casco de hierro de ciénaga trabajado con montura de balista
+313	Perla de rayo (ϟ≈)
+314	Los vínculos son las sinergias y riesgos con nombre de los glosarios, más las notas breves "Condición: Efecto" de las tablas.
+315	Los vínculos se forman cuando dos partes de tu creación van juntas.
+316	Corteza de hueso (❥✠)
+317	Flauta de hueso trabajada con cuerpo de calavera
+318	Corazón de hueso trabajado con tallado de hueso
+319	Pértiga de hueso trabajada con calavera y huesos
+320	Reliquia del santo de los huesos (❃☀✿✠)
+321	Sal de hueso (✠✚)
+322	Astilla del trono de huesos (✠♔∞❃)
+323	La armadura de hueso es débil por naturaleza contra lo contundente.
+324	Hueso del volcán dormido (✹◆◷✠)
+325	La escultura en hueso con calidad básica canaliza energía de muerte.
+326	La escultura en hueso con calidad excelente canaliza energía de muerte al canalizador.
+327	La escultura en hueso con calidad legendaria canaliza energía de muerte al canalizador.
+328	La escultura en hueso con calidad mítica crea un toque de muerte que mata al instante si se falla una tirada de salvación de Constitución.
+329	Las aletas de hueso con calidad legendaria crean filos de hueso afilados como cuchillas que desgarran la carne de forma catastrófica.
+330	Las aletas de hueso con calidad mítica crean puntas de flecha de hueso tan afiladas que pueden decapitar con un impacto crítico de #-#.
+331	Las aletas de hueso en una honda de hueso crean una resonancia que amplifica la fuerza del impacto.
+332	Atadura de hueso, Temple de sangre, Espíritu de la cacería
+333	Flor de hueso (❧✿)
+334	Ataque adicional como acción adicional.
+335	Los bonificadores tienen un tope (+# por defecto; cámbialo en Herramientas del DM).
+336	Los bonificadores cuentan cuando son dueños del objeto que se forja.
+337	Seda de polilla de libros (◈∅)
+338	Segundo prestado
+339	Ambos se encuentran en expediciones (un # natural puede descubrirlos) o se reparten desde 🎁 Repartir.
+340	Ambos ataques pueden hacer críticos por separado.
+341	Las dos esencias de una fusión ganan +# en esta forja.
+342	Aliento de djinn embotellado (ϟ✦⁂)
+343	Risa feérica embotellada (♪※◐)
+344	Último aliento embotellado (❃◷✿)
+345	Atado (-# a las tiradas de ataque).
+346	Atado (-# a las tiradas de daño).
+347	Alma atada
+348	Unidos.
+349	Arcos encordados con sus propias tripas trenzadas.
+350	Campana de latón trabajada con cuerpo hueco
+351	Engranaje de latón (▣⚒)
+352	Vidrio de latón (▣◷)
+353	Corazón de latón trabajado con voluntad paciente
+354	Escarabajo de latón (⁂▣)
+355	Rompedor de cadenas
+356	Se rompe (-# a las tiradas de ataque).
+357	Arma de aliento #d# (#/descanso).
+358	Arma de aliento de #d# de daño elemental en un cono de # pies.
+359	Respira bajo el agua, nada # pies.
+360	Respira bajo el agua.
+361	Respira.
+362	Prepara un antídoto para un veneno que casi te mata.
+363	Prepara tú mismo pociones, aceites y flechas: juega a un juego de artesanía.
+364	Enredadera de zarza (✿ϡ)
+365	Luz brillante de # pies a voluntad.
+366	La luz brillante a # pies o menos de ti se atenúa a luz tenue.
+367	Brillante y vanidoso.
+368	Esquirla de azufre (✹✠)
+369	Filo de azufre
+370	Cristal de salmuera (≈✤)
+371	Polvo de salmuera (≈◐)
+372	Polvo de salmuera (≈♪)
+373	Quebradizo (se rompe con #)
+374	Chasquido quebradizo
+375	Roto.
+376	Revestimiento de bronce trabajado con montura de balista
+377	La madera de bronce es madera viva.
+378	La veta viva de la madera de bronce se funde con el núcleo del forro de madera para crear una armadura verdaderamente viva.
+379	La naturaleza orgánica de la madera de bronce interfiere con los toscos circuitos mágicos del grabado simple.
+380	Almacenamiento del navegador usado
+381	Propiedad Brutal.
+382	Bruto
+383	Construye un pequeño constructo para un jugador.
+384	Quema: #d# de daño de fuego por turno a los objetivos impactados.
+385	El temple ardiente lo alimenta y lo recarga.
+386	Quema #d#/turno al impactar.
+387	Quema (-# a las tiradas de daño).
+388	Velocidad excavando de # pies a través de la tierra (no la piedra).
+389	Pero la energía de muerte hace al portador vulnerable al daño radiante.
+390	Los compradores pagan más por los objetos con las esencias que les encantan.
+391	Por la mañana, tres pretendientes quieren tu hoja.
+392	MALDICIÓN
+393	Calculador y educado.
+394	Invocar relámpago, sin concentración, #/día; +# CA contra el primer impacto de cada asalto
+395	Invocar relámpago, sin concentración, #/día; +#d# de fuego en los conjuros; prende con un crítico
+396	Invocar relámpago, sin concentración, #/día; Controlar agua una vez por descanso largo
+397	Invocar relámpago, sin concentración, #/día; invisible durante # asalto después de recibir un impacto, #/descanso
+398	Invocar relámpago, sin concentración, #/día; afortunado: # puntos de suerte por descanso largo
+399	Invocar relámpago, sin concentración, #/día; maximiza un conjuro, #/descanso largo
+400	Invocar relámpago, sin concentración, #/día; Piel pétrea una vez por descanso largo

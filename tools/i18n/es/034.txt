@@ -1,0 +1,398 @@
+1	Devorador de almas.
+2	Motor de almas
+3	Pliegue del alma
+4	Corrupción demoníaca del pliegue del alma
+5	Gema de almas
+6	Vidrio de almas
+7	Vidrio de almas (❃✦)
+8	Placas de vidrio de almas
+9	Empuñadura de vidrio de almas
+10	Señor de las almas
+11	Sello del alma
+12	Telepatía del alma
+13	Alma enjaulada
+14	Gema devoraalmas
+15	Templado en almas
+16	Placas del sello del alma
+17	Ligado al alma
+18	Armadura ligada al alma
+19	Unión ligada al alma
+20	Malla ligada al alma
+21	Ligado al alma o mejor
+22	Temple del fuego del alma
+23	Cocido en fuego del alma
+24	Vidrio de almas
+25	Sonido
+26	Amortiguadores de sonido
+27	Efectos de sonido
+28	Sonido activado o desactivado (el ambiente de forja muestra ♫)
+29	Sonidos en este ordenador
+30	Paisaje sonoro
+31	Paisaje sonoro y cámara de la forja
+32	Paisaje sonoro desactivado (toca para activar)
+33	Paisajes sonoros
+34	Paisajes sonoros y cámara de la forja
+35	Banda sonora que crece con cada paso
+36	Nota agria.
+37	Se agria, sin efecto
+38	Cristal soberano
+39	Vidrio soberano
+40	Corazón soberano
+41	Mente soberana
+42	Mena soberana
+43	Espíritu soberano
+44	Payaso espacial
+45	Anguila espacial
+46	Gupi espacial
+47	Cerdo espacial
+48	Caminante espacial
+49	Se desconcha.
+50	Piezas de recambio
+51	Perdona a una bestia que intentó matarte.
+52	Estabilizar a distancia
+53	Quemadura de chispa
+54	Compartidor de chispas
+55	Chispa del yo
+56	Lente lectora de chispas
+57	Engendro de Kyuss
+58	Hablar con plantas
+59	Hablar con los animales
+60	Hablar con los animales (aves)
+61	Hablar con los animales a voluntad
+62	Hablar con los muertos #/día
+63	Hablar con los muertos #/día.
+64	Hablar con los muertos #/semana
+65	Hablar con los muertos #/semana.
+66	Hablar con los muertos una vez a la semana
+67	Hablar con los muertos una vez por descanso largo
+68	Hablar con las plantas
+69	Hablar con los animales una vez al día.
+70	Tubos acústicos
+71	Lanza
+72	Lanza (#d# perforante)
+73	Especialistas
+74	Especializaciones
+75	Especialidad
+76	Espectador
+77	Enlace de espectador
+78	Espectro
+79	Atadura espectral
+80	Legión espectral
+81	Necrosis espectral
+82	Guerrero espectral
+83	Velocidad
+84	Velocidad #
+85	Velocidad #, apresado, desventaja en salvaciones de Des.
+86	Velocidad +# pies cuando corres.
+87	Velocidad +# pies.
+88	Velocidad -#
+89	Velocidad -# pies.
+90	Velocidad -# pies
+91	Velocidad -# pies
+92	Velocidad -# pies, desventaja en Con., #d# necrótico/t
+93	Velocidad de la luz (iniciativa +#, # turnos R#)
+94	Fragilidad por velocidad
+95	Absorción de conjuros
+96	Comeconjuros
+97	Inmunidad a conjuros
+98	Inmunidad a conjuros #/t
+99	Maestría en conjuros
+100	Maestría en conjuros (#).
+101	Maestría en conjuros.
+102	Sumidero de conjuros
+103	Retorno de conjuros
+104	Retorno de conjuros.
+105	Crítico de conjuro con #-#
+106	Hoja de conjuros.
+107	Arco de conjuros
+108	Fuego de conjuros
+109	Guardia de conjuros.
+110	Mente de conjuros
+111	Vista de conjuros
+112	Canto de conjuros
+113	Protección de conjuros.
+114	Dedica una hora a afinarlo
+115	Gasta puntos de golpe a cambio de un bono
+116	Dedica tiempo a reengastarlo
+117	Garra de esfinge
+118	Placas del acertijo de la esfinge
+119	Piedra del acertijo de la esfinge
+120	Esfinge del saber
+121	Esfinge del valor
+122	Esfinge de las maravillas
+123	Piedra del acertijo de la esfinge
+124	Corazón del rugido de la esfinge
+125	Araña
+126	Trepar cual arácnido # min al día
+127	Trepar cual arácnido.
+128	Colmillo de araña
+129	Seda de araña
+130	Rollo de seda de araña
+131	Tinta de seda de araña
+132	Derramado (velocidad #)
+133	Aceite derramado
+134	Diablo espinoso
+135	Hilandero
+136	Pararrayos de la aguja
+137	Flechas espirituales
+138	Oso espiritual
+139	Abedul espiritual
+140	Jaula espiritual
+141	Filo espiritual
+142	Emplumado espiritual.
+143	Canalizador espiritual
+144	Injerto espiritual
+145	Posesión demoníaca del injerto espiritual
+146	Guardianes espirituales #/día
+147	Guardianes espirituales #/día, ventaja en salvaciones
+148	Guardianes espirituales +#d#
+149	Guardianes espirituales a nivel #
+150	Guardianes espirituales a nivel # #/día
+151	Guardianes espirituales una vez por descanso largo.
+152	Guardianes espirituales una vez por descanso largo; +# iniciativa
+153	Guardianes espirituales leve #/día
+154	Arpón espiritual
+155	Corazón espiritual
+156	Invisibilidad espiritual
+157	Horno espiritual
+158	Laca espiritual
+159	Entramado espiritual
+160	Naga espiritual
+161	Runa espiritual
+162	Vista espiritual.
+163	Alambique espiritual
+164	Puntada espiritual
+165	Cuerda espiritual
+166	Conflicto entre la cuerda espiritual y el grabado divino
+167	Trol espiritual
+168	Paseo espiritual
+169	Protección espiritual.
+170	Tallado espiritual
+171	Viento espiritual
+172	Palabras espirituales
+173	Flecha espiritual #/día
+174	Núcleo de espíritu
+175	Espíritu, ✠ Perdición
+176	Vitalidad anclada al espíritu
+177	Curación divina canalizada por el espíritu
+178	Atadura de hilo espiritual
+179	Con hilo espiritual
+180	Los espíritus se reúnen para escuchar
+181	Arma espiritual gratis #/día
+182	Temple en agua espiritual
+183	Miembro de madera espiritual
+184	Armadura de bandas (#)
+185	Astilla
+186	Astillas
+187	Se astilla.
+188	Entablillado
+189	Miembro partido
+190	Pudín dividido
+191	Costura abierta
+192	Repartir el trabajo
+193	Se parte con un # natural.
+194	Se parte.
+195	Repartir el trabajo
+196	Botín de guerra
+197	Presa asustada
+198	Sirviente de esporas
+199	Hoja de cálculo (CSV)
+200	Eladrin de primavera
+201	Temple de primavera
+202	Canción de primavera
+203	Acero de muelle
+204	Agua de manantial
+205	Manantial de la primera agua
+206	Solo en primavera
+207	Duende
+208	Corteza de brote
+209	Cristal de brote
+210	Vidrio de brote
+211	Hilo de brote
+212	Tapa de abeto
+213	Chisporroteo
+214	Espía
+215	Turbonada
+216	Perla de turbonada
+217	Squallbloom (nivel #) #/día.
+218	Squallbloom (nivel #) un objeto en el Despertar.
+219	Velas cuadras
+220	Tinta de calamar
+221	Estabilidad
+222	Te estabilizas al morir una vez al día
+223	Estable
+224	Etapa
+225	Miedo escénico
+226	Vidriera
+227	Aguante
+228	Estampida #/día.
+229	Guardia de estampida.
+230	Disparo de estampida.
+231	Aceite estándar
+232	Pruebas estándar
+233	Tamaño de forja estándar con los menús habituales.
+234	Estadísticas estándar.
+235	Arma estándar.
+236	Estándar.
+237	Estrella
+238	Alineación estelar
+239	Aleación estelar
+240	Quemadura estelar
+241	Carta estelar
+242	Trébol estelar
+243	Placas de trébol estelar
+244	Críticos estelares
+245	Talla estrella
+246	Forja estelar
+247	Pérdida de magia de la forja estelar
+248	Forja estelar
+249	Horno estelar
+250	Corazón estelar
+251	Cazador de estrellas
+252	Lancero estelar
+253	Baldosa del mapa estelar
+254	Metal estelar
+255	Metal estelar (✦)
+256	Alteración de la talla del metal estelar
+257	Pérdida de iniciación del metal estelar
+258	Oleada salvaje del metal estelar
+259	Polilla estelar
+260	Néctar estelar
+261	Aguja estelar
+262	Observatorio estelar
+263	Zafiro estrella
+264	Esquirlas de estrella
+265	Grue engendro estelar
+266	Mole engendro estelar
+267	Mago larva engendro estelar
+268	Destrozador engendro estelar
+269	Vidente engendro estelar
+270	Hilo estelar
+271	Tejido estelar
+272	Forjador de estrellas
+273	Forjador de estrellas.
+274	Martilleado por las estrellas
+275	Grabado del mapa estelar
+276	Cartografiado por las estrellas
+277	Tela estelar
+278	Esquirla de deriva estelar
+279	Lluvia de estrellas
+280	Carga de lluvia de estrellas
+281	Pliegue de lluvia de estrellas
+282	Fragmento de lluvia de estrellas
+283	Martilleo de lluvia de estrellas
+284	Nieve de lluvia de estrellas
+285	Temple de fuego estelar
+286	Ceniza de la forja estelar
+287	Martilleo de la forja estelar
+288	Forjado en las estrellas
+289	Malla forjada en las estrellas
+290	Plata forjada en las estrellas
+291	Plata forjada en las estrellas (✦ϡ)
+293	Starlantern (truco) da luz a voluntad; resistes el fuego.
+294	Starlantern (truco).
+295	Sin estrellas
+296	Adamante sin estrellas
+297	Mirada sin estrellas
+298	Martilleo sin estrellas
+299	Corazón sin estrellas
+300	Horno sin estrellas
+301	Luz de las estrellas
+302	Aparición de luz estelar
+303	Rocío de luz estelar
+304	Tinta de luz estelar
+305	Nova de luz estelar
+306	Chispa de luz estelar
+307	Huso de luz estelar
+308	Seda de polilla estrellada
+309	Costura estrellada
+310	Temple estrellado
+311	Pepita de metal estelar
+312	Mástiles de metal estelar
+313	Polvo de duendecillo estelar
+314	Limo estelar
+315	Canto estelar
+316	Pliegue partestrellas (técnica perdida)
+317	Caparazón de acero estelar
+318	Temple de acero estelar
+319	Empezar
+320	Empezar un draft
+321	Empezar un festival
+322	Empezar una sesión nueva
+323	Empezar una sesión
+324	Empieza cada forja con un reactivo más.
+325	Empezar a forjar
+326	Empezar con una plantilla de # actos
+327	Empezar a escuchar
+328	Empezar uno
+329	Empezar o terminar una noche de juego
+330	Empezar la forja en equipo
+331	Empezar la demo
+332	Empezar la noche
+333	Empezar la zona de pruebas
+334	Empezar la votación del objeto terminado
+335	Copias al empezar la sesión
+336	Ciudad inicial
+337	Sobresaltado
+338	Acero hambriento
+339	Madera estelar
+340	Estasis
+341	Estática
+342	Campo estático.
+343	Descarga estática
+344	Estadísticas
+345	Postura de estatua
+346	Se mantiene afinado con cualquier clima
+347	Se queda en silencio, sin efecto
+348	Firme
+349	Portador firme
+350	Respiración pausada
+351	Mano firme
+352	Aguja firme
+353	Postura firme
+354	Tejido firme
+355	Voluntad firme
+356	Hojas firmes y honestas.
+357	Robar.
+358	Sigilo
+359	Sigilo sin desventaja
+360	Vapor
+361	Curvado al vapor
+362	Vidrio de vapor
+363	Mefítico de vapor
+364	Fénix de vapor
+365	Tillering al vapor
+366	Alabeo por fuego del tillering al vapor
+367	Consistencia al vapor
+368	Acero
+369	Acero (ballesta)
+370	Acero (⚒)
+371	Precisión mecánica del acero
+372	Potencia compuesta del acero
+373	Defensor de acero
+374	Fragilidad delicada del acero
+375	Polvo de acero
+376	Fortificación de acero
+377	Lingote de acero
+378	Montura de acero
+379	Pomo de acero
+380	Depredador de acero
+381	Acero fundido al sol
+382	Temple de acero
+383	Punta de acero
+384	Rotura del vidrio de la punta de acero
+385	Infusión
+386	Evento de infusión
+387	Estegosaurio
+388	Rorcual estelar
+389	Vaca hedionda
+390	Paso # / #
+391	Talla escalonada
+392	Temporizador del paso
+394	Pegajoso.
+395	Rígido (-# pies de velocidad).
+396	Rígido (-# pies).
+397	Rígido.
+398	Corazón quieto
+399	Perla de agua quieta
+400	Aguas quietas

@@ -1,0 +1,394 @@
+1	El Mar de las Tormentas
+2	Las Agujas de la Tormenta
+3	La Orden del Llamatormentas
+4	La etapa de encordado se asienta.
+5	El halo partido
+6	El rito del corazón solar
+7	La campana hundida
+8	La ciudad hundida emerge
+9	La Sala Hundida
+10	El Arrecife Hundido
+11	El Alcance del Sol
+12	La espada de las mil dunas
+13	La mesa
+14	Las Llanuras de Talenta
+15	La forja de tatuajes está encendida.
+16	La etapa de temple se asienta.
+17	El Templo del Alba
+18	Los Diez Martillos
+19	Los diez mil pliegues
+20	La Herrería de Thelanis
+21	La bestia pensante
+22	Las mil voces
+23	El rito del trono
+24	El trono está vacío
+25	La Aguja del Trueno
+26	El pliegue del señor de las mareas
+27	Late el corazón del titán
+28	El Bosque Altísimo
+29	El tridente del trono profundo
+30	La cámara de trofeos
+31	La esquirla del espejo verdadero
+32	La etapa de afinación se asienta.
+33	La Arboleda del Crepúsculo
+34	La ley irrompible
+35	El ojo despejado
+36	Las Profundidades de la Infraoscuridad
+37	La puerta invisible
+38	El voto no pronunciado
+39	La hora que se desenrolla
+40	La línea no escrita
+41	La forja de vehículos está encendida.
+42	Las Fauces Verdes
+43	El verso del cielo sangrante
+44	El verso de la última forja
+45	El verso de la corona rota
+46	La forja sin voz
+47	La etapa de voz se asienta.
+48	El rito de la corona del vacío (técnica perdida)
+49	El vacío te devuelve la mirada (desventaja en salvaciones)
+50	El sueño despierto
+51	La protección
+52	La forja de piezas forjadas está encendida.
+53	La forja de armas está encendida.
+54	El Tejido
+55	La etapa de tejido se asienta.
+56	El Pozo de la Verdad
+57	El susurro
+58	La máscara susurrante
+59	Las Estanterías Susurrantes
+60	Pasa la Cacería Salvaje
+61	La marca de la Cacería Salvaje
+62	La etapa de voluntad se asienta.
+63	El Bosque de las Brujas
+64	La luna del lobo
+65	La Estepa de la Luna del Lobo
+66	El taller
+67	Florece el Árbol del Mundo
+68	El Anillo de la Serpiente del Mundo (técnica perdida)
+69	El bastón de la semilla del mundo
+70	La casa de subastas
+71	El estandarte puede volverse invisible
+72	El estandarte nunca se rasga
+73	El estandarte del primer galeón de guerra de Lyrandar, rasgado
+74	El portador se siente más él mismo
+75	El tablón está vacío.
+76	El cuerpo se parte
+77	La recámara se agrieta
+78	Los colores brillan
+79	La tripulación canta mientras trabaja
+80	Las casas con marca de dragón
+81	Quien lo bebe actúa primero en el siguiente combate
+82	Quien lo bebe se vuelve difícil de ver
+83	Quien lo bebe respira agua durante # minuto
+84	Quien lo bebe puede hablar con los muertos una vez
+85	Quien lo bebe no puede quedar asustado durante # hora
+86	Quien lo bebe no puede ser movido durante # minuto
+87	Quien lo bebe tiene sueños verdaderos
+88	Quien lo bebe flota durante # minuto
+89	Quien lo bebe gana #d# puntos de golpe temporales
+90	Quien lo bebe tiene ventaja en Trato con Animales
+91	Quien lo bebe tiene ventaja en Interpretación
+92	Quien lo bebe tiene ventaja en Persuasión
+93	Quien lo bebe no hace ningún ruido durante # hora
+94	Quien lo bebe no necesita agua durante un día
+95	Quien lo bebe lee los pensamientos superficiales una vez
+96	Quien lo bebe resiste el frío durante # hora
+97	Quien lo bebe ve a las criaturas invisibles durante # minuto
+98	El torneo del duque: el encargo vence
+99	El tinte se desvanece
+100	La primera Inestabilidad de cada forja se ignora.
+101	La forja tal como se diseñó.
+102	La forja no terminó de cargarse.
+103	La forja crece con el uso
+104	La forja está en
+105	La propia forja responde.
+106	La forja sonríe
+107	La forja espera.
+108	La reputación de la propia forja
+109	El alijo de la forja
+110	La gema brilla
+111	La gema se parte en dos
+112	El gran diluvio
+113	La gran cacería
+114	La gran obra
+115	El martillo recuerda las esencias favoritas de cada herrero
+116	La mano de un titán, encogida para que encaje.
+117	El corazón se enfría
+118	El corazón de una forja de creación perdida, agrietado
+119	El corazón dice una palabra
+120	El corazón tiembla y se te resiste
+121	El casco se lo bebe
+122	El museo de objetos
+123	El miembro da un latigazo
+124	El ciclo
+125	El material añade +# de su primera esencia.
+126	El metal se oscurece
+127	El metal canta
+128	El festival de pleno verano
+129	La excavación de la mina
+130	Las lunas
+131	El mercado nocturno
+132	El viejo arte de los tatuajes vivientes.
+133	La pieza zumba afinada
+134	El grupo
+135	La base del grupo
+136	El plan empezará en la siguiente sesión.
+137	El plano de la ley y el orden.
+138	Los planos
+139	El asta es un bastón que no se puede romper
+140	Brillan los trofeos más raros de la pared
+141	El libro de recetas
+142	Los muertos inquietos
+143	El grupo rival hace un movimiento
+144	El cifrado rúnico
+145	El montón de chatarra
+146	La escritura se come la luz
+147	La señal de un soberano de todos los reyes.
+148	Los espíritus de los aliados caídos marchan con él
+149	Las estrellas de dentro nunca se están quietas.
+150	El sujeto se desmaya
+151	El sujeto se estremece
+152	El sujeto tiene una visión
+153	La mesa le pone nombre
+154	El tatuaje se mueve sobre tu piel
+155	El fémur de un gigante de Xen'drik
+156	Las trece casas con marca de dragón
+157	Las doce lunas
+158	La tina explota
+159	La cámara (cualquiera puede usarla)
+160	La cámara está vacía.
+161	La guardia lleva
+162	El arma gana +# PG de regeneración por turno.
+163	Toda la mesa tira para levantar una maldición
+165	Rocío del alba de Thelanis
+166	Thelanis, la Corte Feérica
+168	Choque térmico
+169	Thessa Remachadora
+170	Están inactivos (toca para despertarlos)
+171	Escriben el nombre de su personaje.
+172	Un ladrón vigila
+173	Suerte del ladrón
+174	Ladrón.
+175	Ladrones
+176	Ladrones y coleccionistas
+177	Ladrones y coleccionistas tras objetos famosos (solo DM)
+178	Hoja pensante
+179	Corazón pensante
+180	Piedra pensante
+181	Tercer ojo
+182	La tabla d# de eventos de forja de esta ciudad
+183	Este ordenador
+184	Esta lista
+185	El Discord de este grupo
+186	Desafíos de los patrones de esta semana
+187	Flechas de espino.
+188	Garras de espino
+189	Incrustación de espinas
+190	Aguja de espino
+191	Escritura de espinas
+192	Astilla del trono de espinas
+193	Ribete de espinas
+194	Espina de la reina del verano
+195	Envoltura de corteza espinosa
+196	Con corteza espinosa
+197	Zarza espinosa
+198	Pliegue de zarza espinosa
+199	Corazón de espinas.
+200	Piel de espinas.
+201	Laberinto de espinas
+202	Espina de la reina de las espinas
+203	Espinas (#d#/turno)
+204	Espinoso
+205	Pensamiento
+206	Pliegue del pensamiento
+207	Infusión de pensamiento
+208	Entramado del pensamiento
+209	Runa del pensamiento
+210	Hilo del pensamiento
+211	Paletas del pensamiento
+212	Protección del pensamiento.
+213	Miembro doblado por el pensamiento
+214	Vidrio del pensamiento
+215	Vidrio del pensamiento (◈◉)
+216	Orbe de vidrio del pensamiento
+217	Placas de vidrio del pensamiento
+218	Buscapensamientos.
+219	Madera del pensamiento
+220	De mil voces
+221	Thrallhush (nivel #) #/día.
+223	Blasón de hilo
+224	Hilo del destino.
+225	Tres vínculos
+226	Tres más
+227	Tres por forja
+228	Misiones de tres pasos que despiertan la forma final de un objeto
+229	Thri-kreen
+230	Gladiador thri-kreen
+231	Enjambre de crías thri-kreen
+232	Merodeador thri-kreen
+233	Místico thri-kreen
+234	Corteza del trono
+235	Corazón del trono.
+236	Entramado del trono
+237	Esquirla del trono
+238	Alma del trono
+239	Trono de la ley
+240	Con rito del trono
+242	A través de paredes # pies
+243	Abre las contraventanas de golpe
+244	Alcance arrojadizo x#.
+245	Matón
+246	Trueno +#d#.
+247	Flecha de trueno.
+248	Truco de trueno
+249	Coro del trueno
+250	Palmada de trueno #/día.
+251	Palmada de trueno (aturdir)
+252	Cobre del trueno
+253	Bobina de cobre del trueno
+254	Cristal del trueno
+255	Filo del trueno
+256	Motor del trueno
+257	Grabado del trueno
+258	Vidrio del trueno
+259	Cuerno del trueno
+260	Cuerno del trueno (ϟ✥)
+261	Corazón del rey del trueno
+262	Roble del trueno
+263	Represalia del trueno.
+264	Redoble de trueno
+265	Escritura del trueno
+266	Piedra del trueno
+267	Ensordecimiento de la piedra del trueno
+268	Temple del trueno
+269	Protección del trueno.
+270	Coronado por el trueno
+271	Templado en el trueno
+272	Temple del baño de trueno
+273	Pluma de pájaro del trueno
+274	Emplumado de pájaro del trueno
+275	Corazón de pájaro del trueno
+276	Malla de pájaro del trueno
+277	Cálamo de pájaro del trueno
+278	Acero de pájaro del trueno
+279	Acero de pájaro del trueno (ϟ✚)
+280	Flor del trueno
+281	Nacido del trueno
+282	Trueno
+283	Trueno +#d#.
+284	Pliegue del trueno
+285	Botella de Thunderfield (nivel #; nivel # a nivel #)
+286	Fuego del trueno
+287	Halcón del trueno
+288	Cumulonimbo
+289	Coronación del cumulonimbo
+290	Piel del trueno
+291	Cuerno del trueno
+292	Fundición del himno del trueno
+293	Cicatriz de Thundernova (nivel #; nivel # a nivel #)
+294	Castigo atronador #/día
+295	Piedra del trueno
+296	Tormenta eléctrica
+297	Golpe del trueno.
+298	Onda atronadora #/día
+299	Onda atronadora (#/día)
+300	Onda atronadora +#d#.
+301	Recarga de Onda atronadora
+302	Vidrio nocturno de Thuranni
+305	Tiamat
+306	Tictac
+307	Polvo del tictac
+308	Teletipo activado (toca para desactivar)
+309	Hace tictac, sin efecto
+310	Flecha de marea.
+311	Martilleo de marea
+312	Sentido de las mareas
+313	Maremoto #/día
+314	Maremoto (#/semana)
+315	Atadura de marea
+316	Bendición de la marea
+317	Bendición de la marea, beso del jugador
+318	Latón de marea
+319	Fundición de marea
+320	Cuna de marea
+321	Corazón de marea
+322	Entramado de marea
+323	Aguja de marea
+324	Pulido de marea
+325	Ritmo de marea
+326	Runa de marea
+327	Runas de marea
+328	Chispa de marea
+329	Alambique de marea
+330	Tejido de marea
+331	Núcleo de marea
+332	Enfriado por la marea
+333	Señor de las mareas
+334	Sellos a prueba de mareas
+335	Llamado por la marea
+336	Coral llamamareas
+337	Canalizador llamamareas.
+338	Incrustación llamamareas
+339	Caparazón de espiral de marea
+340	Coral cortado por la marea
+341	Vidrio de marea
+342	Ritmo del vidrio de marea
+343	Escama de la madre de las mareas
+344	Plata de marea
+345	Vapor de madera de marea
+346	Forjado por la marea
+347	Pliegue forjado por la marea
+348	Temple forjado por la marea
+349	Ordenar los menús
+350	Tieflings de las Tierras Exteriores
+351	Nivel
+352	Tigre
+353	Ojo de tigre
+354	Atadura del tiempo
+355	Infusión de tiempo
+356	Desfase temporal.
+357	Eslabones del tiempo
+358	Bucle temporal
+359	Alma del señor del tiempo
+360	Arena del tiempo
+361	Salto temporal (pierde un turno)
+362	Detener el tiempo #/semana
+363	Detener el tiempo #/semana, +# CD de conjuros
+364	Detener el tiempo #/semana, Acelerar #/día
+365	Detener el tiempo (#/mes)
+366	Detener el tiempo.
+367	Tartamudeo temporal
+368	Truco temporal
+369	Truco temporal.
+370	Tejedor del tiempo (dos turnos)
+371	Núcleo de tiempo
+372	Hora del día
+373	El tiempo se ralentiza para los atacantes (desventaja #/turno)
+374	Tejido en el tiempo
+375	Hielo eterno
+376	Cronología
+377	Martilleo de placas del tiempo
+378	Flor del salto temporal
+379	Plegado de tejido temporal
+380	Hilo de tejido temporal
+381	Estaño
+382	Hormigueo
+383	Sanador incansable
+384	Bobina del cañón de arco del titán
+385	Placa de armadura de titán
+386	Rompetitanes
+387	Esquirla de mando de titán
+388	Núcleo del corazón de titán
+389	Servo de titán
+390	Matatitanes
+391	Ojo de puntería de titán
+392	Piezas de titán
+393	Restos de titanes en las Tierras del Luto
+394	Sangre de titán
+395	Tensión de titán
+396	Fémur de titán
+397	Agarre de titán
+398	Corazón de titán
+399	Golpe de titán
+400	Golpe de titán, chapado de escamas

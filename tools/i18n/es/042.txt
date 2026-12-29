@@ -1,0 +1,399 @@
+1	enseñado por un gremio de cazadores de monstruos
+2	enseñado por un peregrino del alba
+3	enseñado por una bruja del mar a cambio de una promesa
+4	enseñado por una reina serpiente a su campeón
+5	enseñado por un danzarín de sombras a cambio de un secreto
+6	enseñado por los herreros kobolds de un viejo dragón
+7	enseñado por una orden de guardianes del camino
+8	templado en un monasterio del silencio
+9	templado en las aguas de un manantial curativo
+10	templado dentro de un anillo de fuego sagrado
+11	templado a la perfección por un monje del orden
+12	templado hacia arriba
+13	templado mientras se cantaba una nana a un gigante
+14	jugador de prueba
+15	el
+16	el primer fragmento (el material)
+17	la forja gana # Fragmentos Estelares.
+18	el cuarto fragmento (las palabras)
+19	el verdadero nombre del objeto, pronunciado una vez
+20	el último fragmento (el precio)
+21	la última runa de un alfabeto olvidado
+22	el segundo fragmento (el fuego)
+23	los sueños del herrero se vierten en el metal
+24	el hogar del herrero es el combustible
+25	el tercer fragmento (el temple)
+26	luego viene un
+27	este objeto no puede hacerse añicos en el Despertar.
+28	funambulista tiefling
+29	sincronizado con la marea más alta del siglo
+30	para guardarlo como archivo.
+31	arrancado del contrato de un demonio
+32	intercambiado a un círculo druídico por un retoño
+33	intercambiado a los contrabandistas de las salinas
+34	prueba
+35	dos
+36	muerto viviente
+38	contra
+39	quiere un
+40	el arma se pega a la armadura
+41	lo que hace por sí mismo
+42	hacia qué esencias se inclina la forja
+43	con una maldición oculta
+44	ganado
+45	ganado dejando atrás a un ciervo legendario
+46	ganado en la mesa de juego de un slaad
+47	tejido con las luces sobre el hielo del norte
+48	escrito por los primeros jueces
+49	escrito con sangre en la forja abandonada de un liche
+50	quedas apresado # asalto
+51	no puedes mentir durante # hora
+52	tu siguiente tirada tiene desventaja
+53	− Descartar
+54	−# Inestabilidad en el Despertar.
+55	−# día
+56	# claro
+57	# turbio
+58	# impecable
+59	# objetivos.
+60	# PG recuperados al principio de cada turno sin necesidad de ninguna acción.
+61	# KB usados (cerca del #% del espacio del navegador)
+62	# KB usados, cerca del #% de lo que permite este navegador (unos # MB).
+63	# prismático.
+64	# utilidad (nivel #) #/día.
+65	# utilidad (nivel #) #/día.
+66	# métodos antiguos: técnicas perdidas que aparecen en un paso posterior en aproximadamente # forja de cada # (Esta forja → Métodos antiguos).
+67	# flechas a distintos objetivos a # pies o menos unos de otros.
+68	# instantáneas automáticas
+69	# libros.
+70	# capítulos con escenas para leer en voz alta (o mostrar en la TV), objetivos que la forja comprueba por sí misma y # finales.
+71	se te quitan # monedas en el siguiente descanso largo (endeudándote si no puedes pagar)
+72	# criaturas, #d# de relámpago cada una (CD # Des. mitad).
+73	quedan # días.
+74	# eventos.
+75	# reliquias de la forja, # técnicas legendarias, # recetas legendarias y # regiones de expedición.
+76	# libros de forja.
+77	# po por +# a una prueba.
+78	# objetos
+79	# objetos. "Mostrar en la TV" pone el museo en la pantalla de la mesa, un objeto cada vez.
+80	# eventos legendarios (# nuevos), y ahora pueden ocurrir por azar, en aproximadamente # forja de cada #.
+81	# técnicas legendarias: los secretos más profundos de la forja.
+82	# puntos de suerte por descanso largo; +# pies de velocidad
+83	# puntos de suerte por descanso largo; +# a la CD de salvación de conjuros
+84	# puntos de suerte por descanso largo; +#d# a la curación que das
+85	# puntos de suerte por descanso largo; ventaja en las pruebas de Carisma con nobles
+86	# puntos de suerte por descanso largo; inspirar: da a un aliado +#d# una vez por descanso corto
+87	# puntos de suerte por descanso largo; oleada salvaje con un crítico (puedes elegir conservarla)
+88	# técnicas maestras más (# en total); cada una da ahora +# en el Despertar, y las ocho primeras tienen poderes más fuertes.
+89	# más para Oficial
+90	# hallazgos míticos de expedición, el triple que antes.
+91	# muescas: desgastado, −# al ataque y al daño (o a la CA).
+92	# de # Fusiones y # de # Paradojas descubiertas.
+93	# de # materiales especiales encontrados.
+94	# o más (criaturas de VD # o más): un
+95	existen # piezas: # piezas de esencia en # huecos y # legendarias.
+96	# planos, cada uno con sus propias CD, peligros y poder planar.
+97	# punto por un éxito Básico en el yunque, # por Excelente, # por Legendario, # por un # natural.
+98	# de renombre, # Fragmentos Estelares.
+99	# fragmentos: +# a una esencia (quedan # en esta forja)
+100	#) materiales del mercado, en orden de serpiente (#-#-#-#-#-#).
+101	#, pero los # naturales salen con un # o un # y la forja empieza con # de Inestabilidad.
+102	#-# una pieza común (# esencias).
+103	#-# una pieza fina (# esencias).
+104	#-# problemas, #-# un fragmento, #-# dos fragmentos, #-# fragmentos y un material antiguo (un # puede traer una reliquia de la Última Guerra).
+105	#-#: unas pocas monedas.
+106	#-#: nada.
+107	#-#: uno de los cinco materiales de la región (#-#, #-#, #-#, #, #).
+108	#-#: problemas, y un perjuicio para la forja (monedas o un Fragmento Estelar perdidos, o un contratiempo en tu siguiente forja).
+109	Visión en la oscuridad de # pies que atraviesa incluso la oscuridad mágica.
+110	Aura de miedo de # pies.
+111	La telepatía de # pies permite comunicarse con cualquier criatura.
+112	#.# MB de unos # MB (los guardados van comprimidos: #.# MB sin comprimir)
+113	#/# secciones
+114	#/día: un crítico contra ti se convierte en un impacto normal.
+115	#/día: destello de luz, cegado # asaltos (CD #).
+116	#/descanso largo al impactar: el objetivo hace una salvación de Con. CD # o queda congelado en estasis durante # asalto (incapacitado, inmune a todo daño).
+117	#/descanso largo, tras ver una tirada de d# a # pies o menos: dale la vuelta, de modo que el resultado pasa a ser # menos la tirada.
+118	#/descanso largo, como reacción: un espíritu guardián te da +# CA contra un ataque.
+119	#/descanso largo, como reacción: lanza Silencio sobre una criatura que lance un conjuro; si el conjuro necesita voz, falla.
+120	#/descanso largo, lanza Localizar criatura sin componentes.
+121	#/descanso largo, durante # hora, una mutación al azar (d#): un brazo extra (ataque como acción adicional), branquias y aletas, piel acorazada (+# CA) o piernas de muelle (salto triple).
+122	#/descanso largo, durante # hora: te crece un rasgo de bestia al azar (alas con # pies de vuelo, branquias, cuernos por +#d# o garras por +#d#).
+123	#/descanso largo, durante # minuto: una tormenta de agua y arena de # pies; está muy oscurecida para los demás y los enemigos dentro reciben #d# contundente cada turno.
+124	#/descanso largo, durante # minuto: ventaja en las pruebas y salvaciones de Fuerza, Inteligencia y Sabiduría, y tus impactos hacen +#d# psíquico.
+125	#/descanso largo, durante # minuto: los aliados a # pies o menos tienen ventaja en las salvaciones contra el miedo y los efectos necróticos.
+126	#/descanso largo, durante # minuto: al principio de cada uno de tus turnos, elige una criatura que puedas ver: queda ralentizada (como Ralentizar) o tú quedas acelerado (sin letargo).
+127	#/descanso largo, durante # minuto: cada enemigo que empiece su turno a # pies o menos recibe #d# radiante y #d# necrótico.
+128	#/descanso largo, durante # minuto: resistencia al daño contundente, perforante y cortante, pero tu velocidad baja # pies.
+129	#/descanso largo, durante # minuto: puedes atravesar criaturas y objetos, tienes resistencia a todo daño salvo el de fuerza y el radiante, y tus impactos hacen +#d# necrótico.
+130	#/descanso largo, durante # minuto: tu velocidad se duplica, no te pueden derribar, y tus impactos empujan a los objetivos # pies y hacen +#d# de trueno.
+131	#/descanso largo, cuando una criatura te impacte, oblígala a repetir el ataque.
+132	#/descanso largo, cuando una criatura muere a # pies o menos (tú incluido), vuelve a la vida con # PG.
+133	#/descanso largo, cuando caes a # PG, sigues luchando como espíritu durante # minuto (inmune a todo daño salvo el radiante) y luego vuelves con la mitad de tus PG.
+134	#/descanso largo, cuando caes a # PG: estallas por #d# de fuego en # pies y vuelves con la mitad de tus PG máximos.
+135	#/descanso largo: una esfera de # pies de oscuridad aplastante; las criaturas dentro reciben #d# de fuerza (CD # Fue. mitad) y son atraídas a su centro.
+136	#/descanso largo: una esfera de # pies de aire quieto y helado durante # minuto; las criaturas dentro no pueden hablar y tienen media velocidad (CD # Con. lo anula).
+137	#/descanso largo: una criatura a la que impactas queda asustada de ti durante # minuto (CD # Sab. lo termina cada turno).
+138	#/descanso largo: una criatura a la que impactas queda atormentada durante # hora (desventaja en las salvaciones de Sabiduría, y no puede dormir).
+139	#/descanso largo: una criatura a la que impactas hace una salvación de Int. CD # o no puede tomarte como objetivo durante # minuto.
+140	#/descanso largo: una criatura a la que impactas hace una salvación de Sab. CD # o actúa al azar (como Confusión) durante # minuto.
+141	#/descanso largo: una criatura a la que impactas hace una salvación de Sab. CD # o queda aturdida hasta el final de su siguiente turno.
+142	#/descanso largo: una criatura que tocas se cura de todo veneno y enfermedad, o una criatura a la que impactas recibe #d# de veneno.
+143	#/descanso largo: un impacto crítico contra ti se convierte en un impacto normal.
+144	#/descanso largo: una corona de llamas durante # minuto; los enemigos que empiecen su turno a # pies o menos reciben #d# de fuego.
+145	#/descanso largo: un impacto lanza Visión verdadera sobre ti.
+146	#/descanso largo: un impacto envenena al objetivo durante # hora (CD # Con.).
+147	#/descanso largo: un compañero bestia espectral (lobo o halcón) acude durante # hora y actúa en tu iniciativa.
+148	#/descanso largo: una oleada de marea, línea de # pies, #d# contundente (CD # Fue. mitad).
+149	#/descanso largo: una ola derriba a todas las criaturas a # pies o menos (CD # Fue.).
+150	#/descanso largo: tras un impacto, haz otro turno completo inmediatamente (sin reacción hasta que acabe).
+151	#/descanso largo: tras fallar una tirada, rebobina y vuelve a tirarla con ventaja.
+152	#/descanso largo: los aliados a # pies o menos recuperan #d# PG y terminan una condición.
+153	#/descanso largo: una flecha estalla como Onda atronadora de nivel # al impactar.
+154	#/descanso largo: un enemigo al que impactas debe obedecer una orden de una palabra (CD # Sab.).
+155	#/descanso largo: haz al DM una pregunta de sí o no sobre una decisión que estás a punto de tomar.
+156	#/descanso largo: conviértete en una bestia de VD hasta la mitad de tu nivel durante # hora, manteniendo la concentración en tus conjuros.
+157	#/descanso largo: conviértete en un infierno viviente durante # minuto (los aliados a # pies o menos ganan inmunidad al fuego).
+158	#/descanso largo: conviértete en una sombra viviente durante # minuto: resistencia a todo daño salvo el radiante, atraviesas criaturas y objetos, y te teletransportas # pies entre sombras como acción adicional.
+159	#/descanso largo: vuélvete totalmente indetectable al sonido, al olor y a la adivinación durante # hora.
+160	#/descanso largo: conviértete en llama viviente durante # minuto: vuela # pies, y cada criatura que empiece su turno a # pies o menos recibe #d# de fuego.
+161	#/descanso largo: antes de tirar un d#, decide que sale #.
+162	#/descanso largo: ata a una criatura a # pies o menos con cadenas planares durante # hora: no puede teletransportarse, cambiar de forma ni salir del plano, y queda apresada (CD # Car. lo anula; repite la salvación cada # minutos).
+163	#/descanso largo: escupe fuego en un cono de # pies (#d#, CD # Des. mitad).
+164	#/descanso largo: estallido de fuego solar, radio de # pies, #d# de fuego
+165	#/descanso largo: llama a una manada de lobos espectrales (tres lobos) durante # minuto.
+166	#/descanso largo: haz caer una estrella fugaz a # pies o menos.
+167	#/descanso largo: lanza Destierro (CD #) a través del objeto.
+168	#/descanso largo: lanza Destierro (CD +#) sin espacio.
+169	#/descanso largo: lanza Imponer maldición (CD #) sin concentración.
+170	#/descanso largo: lanza Imponer maldición a nivel #, sin concentración.
+171	#/descanso largo: lanza Bendecir sobre ti y dos aliados, sin concentración, durante # minuto.
+172	#/descanso largo: lanza Plaga (CD #) a través del objeto.
+173	#/descanso largo: lanza Plaga a nivel # sin espacio.
+174	#/descanso largo: lanza Invocar relámpago (CD #) sin concentración durante # minuto.
+175	#/descanso largo: lanza Calmar emociones (CD #).
+176	#/descanso largo: lanza Relámpago en cadena (CD #).
+177	#/descanso largo: lanza Hechizar monstruo (CD #) sobre una criatura que pueda oírte.
+178	#/descanso largo: lanza Círculo de muerte (CD #) a través del objeto.
+179	#/descanso largo: lanza Círculo de muerte sin espacio.
+180	#/descanso largo: lanza Nube aniquiladora (CD #) sin concentración.
+181	#/descanso largo: lanza Nube aniquiladora a nivel # sin espacio.
+182	#/descanso largo: lanza Orden imperiosa (nivel #, CD #) a través del objeto.
+183	#/descanso largo: lanza Orden imperiosa (nivel #) sobre todos los enemigos a # pies o menos que puedan verte.
+184	#/descanso largo: lanza Orden imperiosa a nivel # sobre hasta tres criaturas.
+185	#/descanso largo: lanza Comunión o Guardián de la fe a través del objeto.
+186	#/descanso largo: lanza Cono de frío (CD #) a través del objeto.
+187	#/descanso largo: lanza Conjurar animales sin espacio.
+188	#/descanso largo: lanza Contagio (CD #) a través del objeto.
+189	#/descanso largo: lanza Controlar agua o Esfera acuosa (CD #) a través del objeto.
+190	#/descanso largo: lanza Contraconjuro sin espacio.
+191	#/descanso largo: lanza Amanecer (CD #) o Luz del día a través del objeto, sin concentración.
+192	#/descanso largo: lanza Amanecer sin espacio.
+193	#/descanso largo: lanza Luz del día centrada en la hoja.
+194	#/descanso largo: lanza Puerta dimensional a través del objeto, llevando a un aliado voluntario.
+195	#/descanso largo: lanza una atadura como Ancla dimensional: una criatura a la que impactas no puede teletransportarse ni cambiar de plano durante # hora.
+196	#/descanso largo: lanza Disipar magia a nivel #.
+197	#/descanso largo: lanza Dominar monstruo (CD #) a través del objeto.
+198	#/descanso largo: lanza Dominar monstruo sin espacio.
+199	#/descanso largo: lanza Dominar persona (CD #) sin concentración durante # minuto.
+200	#/descanso largo: lanza Dominar persona (CD #); una criatura que supera la salvación queda apresada hasta el final de su siguiente turno en su lugar.
+201	#/descanso largo: lanza Dominar persona sin espacio.
+202	#/descanso largo: lanza Sueño o Despiste a través del objeto.
+203	#/descanso largo: lanza Sueño a través del objeto sin componentes.
+204	#/descanso largo: lanza Terremoto centrado en un punto a # pies o menos; tú eliges a qué criaturas afecta.
+205	#/descanso largo: lanza Excursión etérea, o llama a # espíritus durante # minuto que atacan una vez por asalto cada uno (+#, #d# radiante o necrótico).
+206	#/descanso largo: lanza Encontrar familiar a través del objeto; tu familiar puede transmitir conjuros de toque desde # pies.
+207	#/descanso largo: lanza Bola de fuego a nivel # sin espacio.
+208	#/descanso largo: lanza Jaula de fuerza sin espacio ni componentes.
+209	#/descanso largo: lanza Globo de invulnerabilidad sin espacio.
+210	#/descanso largo: lanza Invisibilidad mejorada sobre ti sin concentración durante # minuto.
+211	#/descanso largo: lanza Acelerar sobre ti sin concentración durante # minuto (sin letargo después).
+212	#/descanso largo: lanza Acelerar o Ralentizar a nivel # sin espacio.
+213	#/descanso largo: lanza Curar o Dañar (CD #) a través del objeto.
+214	#/descanso largo: lanza Inmovilizar monstruo (CD #) a través del objeto sin concentración.
+215	#/descanso largo: lanza Inmovilizar monstruo (CD #) a través del objeto.
+216	#/descanso largo: lanza Patrón hipnótico (CD #) a través del objeto.
+217	#/descanso largo: lanza Conocimiento de leyendas o Adivinación a través del objeto.
+218	#/descanso largo: lanza Restablecimiento menor o Plegaria de curación a través del objeto.
+219	#/descanso largo: lanza Curar heridas en masa a través del objeto.
+220	#/descanso largo: lanza Curar heridas en masa sin espacio.
+221	#/descanso largo: lanza Curar en masa a través del objeto, o Revivir sobre cualquier número de criaturas a # pies o menos que hayan muerto en el último minuto.
+222	#/descanso largo: lanza Palabra curativa en masa a nivel # sin espacio.
+223	#/descanso largo: lanza Palabra curativa en masa o Patrón hipnótico (CD #) a través del objeto.
+224	#/descanso largo: lanza Sugestión en masa (CD #) a través del objeto.
+225	#/descanso largo: lanza Espejismo arcano; ves a través de toda ilusión mientras dura.
+226	#/descanso largo: lanza Despiste o Asesino fantasmal sin espacio.
+227	#/descanso largo: lanza Asesino fantasmal (CD #); daña incluso a las criaturas que ven a través de las ilusiones.
+228	#/descanso largo: lanza Asesino fantasmal o Imagen mayor (CD #) sin concentración durante # minuto.
+229	#/descanso largo: lanza Crecimiento vegetal o Bayas buenas a través del objeto.
+230	#/descanso largo: lanza Polimorfar sobre una criatura voluntaria (sin concentración, # minutos).
+231	#/descanso largo: lanza Polimorfar sobre ti sin concentración durante # hora (solo formas de bestia).
+232	#/descanso largo: lanza Rociada prismática (CD #) a través del objeto.
+233	#/descanso largo: lanza Revivir a los muertos sin componentes materiales, o Curar a través del objeto.
+234	#/descanso largo: lanza Escudriñar a través del objeto sin componentes.
+235	#/descanso largo: lanza Sombra de Moil sin espacio.
+236	#/descanso largo: lanza Hacer añicos a nivel # a través de la hoja.
+237	#/descanso largo: lanza Silencio a voluntad durante # minuto y elige quién puede seguir hablando dentro.
+238	#/descanso largo: lanza Silencio a través del objeto sin espacio de conjuro.
+239	#/descanso largo: lanza Silencio; nada puede teletransportarse dentro ni fuera de él.
+240	#/descanso largo: lanza Dormir a nivel # a través del objeto.
+241	#/descanso largo: lanza Ralentizar o Acelerar (un objetivo, sin concentración) durante # minuto.
+242	#/descanso largo: lanza Hablar con los muertos y Guardianes espirituales (a nivel #) sin espacios.
+243	#/descanso largo: lanza Hablar con los muertos o Guardianes espirituales (CD #) a través del objeto.
+244	#/descanso largo: lanza Piel pétrea sobre ti sin concentración durante # hora.
+245	#/descanso largo: lanza Esfera de tormenta o Relámpago en cadena (CD #) a través del objeto.
+246	#/descanso largo: lanza Esfera de tormenta sin espacio.
+247	#/descanso largo: lanza Sugestión (CD #) a través del objeto; el objetivo nunca sabe que fue hechizado.
+248	#/descanso largo: lanza Estática sináptica (CD #), y las criaturas que fallen quedan además aturdidas hasta el final de su siguiente turno.
+249	#/descanso largo: lanza Teletransporte para ti y hasta dos aliados a un lugar que hayas visto.
+250	#/descanso largo: lanza Maremoto o Controlar agua sin espacio.
+251	#/descanso largo: lanza Detener el tiempo a través del objeto, o rebobina # segundos: una criatura a # pies o menos repite una tirada que acaba de hacer y tú eliges el resultado.
+252	#/descanso largo: lanza Detener el tiempo.
+253	#/descanso largo: lanza Visión verdadera y Conocimiento de leyendas sin espacios.
+254	#/descanso largo: lanza Visión verdadera sobre ti a través del objeto.
+255	#/descanso largo: lanza Tsunami (CD #) a través del objeto, terminándolo cuando quieras.
+256	#/descanso largo: lanza Muro de fuego (CD #) a través del objeto sin concentración durante # minuto.
+257	#/descanso largo: lanza Muro de hielo sin espacio.
+258	#/descanso largo: lanza Muro de arena o Tierra en erupción sin espacio.
+259	#/descanso largo: lanza Muro de piedra sin espacio.
+260	#/descanso largo: lanza Muro de piedra.
+261	#/descanso largo: lanza Zona de verdad (CD #).
+262	#/descanso largo: lanza Zona de verdad (CD #); sabes quién superó o falló la salvación.
+263	#/descanso largo: lanza Zona de verdad sin salvación en un radio de # pies durante # minutos.
+264	#/descanso largo: lanza un conjuro conocido de nivel # o inferior sin espacio.
+265	#/descanso largo: lanza un conjuro al azar de nivel # o inferior a elección del DM.
+266	#/descanso largo: lanza cualquier conjuro de nivel # o inferior que conozcas o tengas preparado sin gastar un espacio de conjuro.
+267	#/descanso largo: crea una tormenta de arena de # pies durante # minuto: muy oscurecida, #d# cortante a los enemigos dentro (CD # Con. mitad).
+268	#/descanso largo: crea una esfera de eclipse de # pies durante # minuto.
+269	#/descanso largo: declara culpable a una criatura; tus impactos le hacen +#d# durante # minuto.
+270	#/descanso largo: declara que una tirada de d# hecha a # pies o menos (tuya o de otra criatura) es un # natural o un # natural, antes o después de tirarla.
+271	#/descanso largo: declara el resultado de un d# tirado a # pies o menos antes de que se tire.
+272	#/descanso largo: haz brotar una columna de magma de # pies (#d# de fuego, CD # Des. mitad).
+273	#/descanso largo: toda criatura hostil a # pies o menos que pueda oír hace una salvación de Con. CD # o queda aturdida durante # asalto.
+274	#/descanso largo: todos a # pies o menos excepto tú y tus aliados quedan ralentizados durante # asalto (sin salvación).
+275	#/descanso largo: todo a # pies o menos queda en silencio durante un asalto, y luego un trueno hace #d# de trueno a tus enemigos allí (CD # Con. mitad).
+276	#/descanso largo: durante # minuto, una esfera de # pies a tu alrededor se convierte en una zona de ley: los enemigos dentro no pueden teletransportarse y tienen desventaja en las salvaciones de concentración.
+277	#/descanso largo: durante # minuto, ganas +# CA y sentido de la vibración de # pies, y el suelo a # pies o menos de ti es terreno difícil para los enemigos.
+278	#/descanso largo: durante # minuto, no puedes bajar de # PG por ataques con arma.
+279	#/descanso largo: durante un asalto, tú y cada aliado a # pies o menos tratáis cada tirada de d# como un #.
+280	#/descanso largo: congela una esfera de # pies durante # minuto: terreno difícil, y los enemigos dentro reciben #d# de frío al principio de sus turnos (CD # Con. mitad).
+281	#/descanso largo: congela el tiempo alrededor de una criatura que tocas; queda incapacitada e inmune al daño durante # asalto (CD # Con. lo anula).
+282	#/descanso largo: te crecen alas espectrales durante # minuto (velocidad volando # pies).
+283	#/descanso largo: aúlla.
+284	#/descanso largo: enciende la hoja durante # minuto (+#d# de fuego, luz brillante # pies).
+285	#/descanso largo: inscribe un conjuro de nivel # o inferior en una flecha.
+286	#/descanso largo: dispara una flecha de relámpago (Relámpago, #d#, CD #).
+287	#/descanso largo: dispara una andanada que impacta hasta a cinco objetivos antes de que nadie más actúe.
+288	#/descanso largo: marca para la perdición a una criatura a # pies o menos durante # minuto: no puede recuperar PG, y cuando baje de la mitad de sus PG debe hacer una salvación de Con. CD # o caer a # PG.
+289	#/descanso largo: marca a una criatura.
+290	#/descanso largo: nombra a una criatura que haya dañado a un inocente ante tus ojos; tu siguiente impacto contra ella hace +#d# radiante.
+291	#/descanso largo: nombra a una criatura que puedas ver.
+292	#/descanso largo: nombra a una criatura; averiguas su mayor miedo y su siguiente acción prevista.
+293	#/descanso largo: abre una grieta en un punto a # pies o menos durante # minuto: las criaturas a # pies o menos de ella son atraídas # pies hacia ella al principio de sus turnos y reciben #d# de fuerza (CD # Fue. mitad, sin atracción).
+294	#/descanso largo: brotan plantas del suelo en un radio de # pies (terreno difícil para los enemigos) y recuperas #d# PG.
+295	#/descanso largo: alza una ventisca de # pies a tu alrededor durante # minuto.
+296	#/descanso largo: alza una cortina de luz resplandeciente de # pies.
+297	#/descanso largo: levanta los huesos de los muertos del desierto como # esqueletos que te obedecen durante # hora.
+298	#/descanso largo: refleja un conjuro que solo te tiene a ti como objetivo de vuelta a su lanzador.
+299	#/descanso largo: recupera un espacio de conjuro gastado de nivel # o inferior.
+300	#/descanso largo: repite una tirada de ataque, prueba o salvación y quédate con cualquiera de los resultados (sustituye al #/descanso largo).
+301	#/descanso largo: repite una tirada de ataque, prueba o salvación y quédate con cualquiera de los resultados.
+302	#/descanso largo: vuelve a tirar el mundo entero por un momento: elige una criatura a # pies o menos; tira dos veces en la tabla de oleadas de magia salvaje y tú eliges qué resultado le ocurre.
+303	#/descanso largo: tira en la tabla de oleadas de magia salvaje, o lanza un conjuro al azar de nivel # a elección del DM.
+304	#/descanso largo: ve y oye lo que ocurrió aquí hasta hace un día, durante # minuto.
+305	#/descanso largo: canta durante # minuto: los aliados que te oigan tienen ventaja en las tiradas de ataque y las salvaciones, y los enemigos a # pies o menos tienen desventaja en las salvaciones de concentración.
+306	#/descanso largo: habla con la voz de un soberano durante # minuto: hasta # criaturas a # pies o menos deben obedecer una orden cada asalto (CD # Sab., repitiendo la salvación cada turno).
+307	#/descanso largo: gasta # PG por nivel de conjuro en lugar de un espacio de conjuro (hasta nivel #).
+308	#/descanso largo: entra en la nada.
+309	#/descanso largo: invoca una tormenta de lluvia de # pies durante # minuto; los conjuros de fuego dentro hacen la mitad de daño y los aliados tienen ventaja en Percepción.
+310	#/descanso largo: invoca un oso, un águila o un lobo espectral durante # hora (como Invocar bestia a nivel #).
+311	#/descanso largo: recibe #d# de daño para recuperar un espacio de conjuro de nivel # o inferior.
+312	#/descanso largo: haz una acción extra en tu turno.
+313	#/descanso largo: teletranspórtate # pies cuando te impacten.
+314	#/descanso largo: el suelo en un radio de # pies se convierte en arenas movedizas durante # minuto; los enemigos allí quedan apresados (CD # Fue. lo termina).
+315	#/descanso largo: transfórmate durante # hora en una bestia de VD # o inferior, manteniendo tus puntuaciones mentales y el objeto.
+316	#/descanso largo: convierte en arena a una criatura a # pies o menos: #d# necrótico (CD # Con. mitad); una criatura reducida a # PG se desmorona en polvo.
+317	#/descanso largo: convierte una tirada de ataque, prueba o salvación fallida en un éxito.
+318	#/descanso largo: convierte un fallo en un impacto.
+319	#/descanso largo: cuando una criatura supera una salvación contra tu conjuro, la falla en su lugar.
+320	#/descanso largo: cuando un enemigo a # pies o menos lance un conjuro, impón desventaja a su tirada de ataque o da a tus aliados ventaja en la salvación.
+321	#/descanso largo: al recibir un impacto, el atacante hace una salvación de Int. CD # o recibe #d# psíquico.
+322	#/descanso largo: cuando caes a # PG, el atacante recibe #d# necrótico.
+323	#/descanso largo: cuando terminas un descanso corto, recupera un espacio de conjuro de nivel # o inferior.
+324	#/descanso largo: cuando te fueran a impactar, rebobina # segundos; el ataque falla y te mueves # pies.
+325	#/descanso largo: cuando fueras a caer a # PG, en su lugar estalla en luz: cae a # PG y cada enemigo a # pies o menos recibe #d# radiante (CD # Con. mitad).
+326	#/descanso largo: tu siguiente impacto hace +#d# de veneno (CD # Con. mitad) y el objetivo queda envenenado durante # hora.
+327	#/descanso largo: tu siguiente impacto es un impacto crítico.
+328	#/descanso largo: tu canción hiela una zona de # pies; los enemigos dentro tienen media velocidad durante # minuto (CD # Con. lo anula).
+329	#/descanso largo: tu espíritu deja tu cuerpo durante # minutos y viaja invisible hasta # milla.
+330	#/descanso corto después de hacer daño de fuego: atrae # pies hacia ti a cada criatura a # pies o menos mientras el calor se colapsa.
+331	#/descanso corto, como acción adicional: Correr y Destrabarse, y ganas #d# PG temporales.
+332	#/descanso corto, como acción adicional: te vuelves invisible mientras estés en luz tenue u oscuridad hasta que ataques o entres en luz brillante.
+333	#/descanso corto, como acción adicional: durante # minuto tus golpes sin armas hacen #d# cortante y tienes ventaja en las pruebas de Fuerza.
+334	#/descanso corto, como acción adicional: teletranspórtate hasta # pies a un espacio que puedas ver.
+335	#/descanso corto, como reacción: sal parcialmente de la realidad y haz que un ataque falle contra ti.
+336	#/descanso corto, cuando una criatura muere a # pies o menos, recupera un espacio de conjuro de nivel #.
+337	#/descanso corto, cuando una criatura te fuera a impactar, teletranspórtate # pies a un espacio que puedas ver y el ataque falla.
+338	#/descanso corto, cuando un aliado a # pies o menos recibe un impacto: recibe tú el daño en su lugar, con resistencia.
+339	#/descanso corto, cuando te impacta un ataque, tira un d#: con # o más, falla en su lugar.
+340	#/descanso corto: un torbellino de arenilla de # pies se mueve contigo durante # minuto; los ataques a distancia contra ti tienen desventaja.
+341	#/descanso corto: una criatura a la que impactas hace una salvación de Fue. CD # o queda apresada hasta el final de su siguiente turno.
+342	#/descanso corto: una criatura a la que impactas ve cosas durante # asalto y ataca a una criatura al azar (CD # Sab. lo anula).
+343	#/descanso corto: una criatura que envenenas actúa al azar en su siguiente turno (CD # Con. lo anula).
+344	#/descanso corto: una ráfaga de arenilla ciega a una criatura a # pies o menos hasta el final de su siguiente turno (CD # Con. lo anula).
+345	#/descanso corto: un disparo lanza también Fuerza fantasmal (CD #).
+346	#/descanso corto: una ola rompe desde el objeto, cono de # pies, #d# contundente y empujado # pies (CD # Fue. mitad, sin empuje).
+347	#/descanso corto: una nota salvaje; las criaturas a # pies o menos hacen una salvación de Sab. CD # o usan su reacción para moverse # pies en una dirección al azar.
+348	#/descanso corto: los aliados a # pies o menos que te oigan recuperan #d# PG.
+349	#/descanso corto: como acción adicional, recupera #d#
+350	#/descanso corto: conviértete en una sombra viviente durante # minuto (resistencia a todo daño no mágico).
+351	#/descanso corto: vuélvete etéreo hasta el final de tu siguiente turno.
+352	#/descanso corto: vuélvete invisible hasta el final de tu siguiente turno después de impactar.
+353	#/descanso corto: lanza Perdición (CD #) a través del objeto durante # minuto, sin concentración.
+354	#/descanso corto: lanza Palabra curativa u Onda atronadora (CD #) a través del objeto.
+355	#/descanso corto: lanza Imagen múltiple o Dormir (nivel #) a través del objeto.
+356	#/descanso corto: lanza Imagen múltiple sin espacio.
+357	#/descanso corto: conjura un doble de sombra; hasta tu siguiente turno, los ataques contra ti tienen un #% de probabilidad de impactarle a él en su lugar.
+358	#/descanso corto: retrasa tu turno a cualquier momento del asalto sin perder acciones.
+359	#/descanso corto: disuélvete en arena al recibir un impacto, recibiendo la mitad del daño y moviéndote # pies.
+360	#/descanso corto: dispara a un cubo de # pies.
+361	#/descanso corto: lanza una moneda.
+362	#/descanso corto: arroja un objeto suelto a # pies o menos contra una criatura por #d# contundente (CD # Des. mitad).
+363	#/descanso corto: dispara un tiro que estalla en una esfera de arena de # pies; las criaturas dentro quedan cegadas hasta el final de su siguiente turno (CD # Con. lo anula).
+364	#/descanso corto: dispara un tiro que se divide en #d#
+365	#/descanso corto: al impactar, cadenas espectrales apresan al objetivo hasta el final de su siguiente turno (CD # Fue. lo anula).
+366	#/descanso corto: abre un pozo de gravedad de # pies durante # asalto.
+367	#/descanso corto: recupera #d#
+368	#/descanso corto: suelta una bola de relámpago que rebota entre #d#
+369	#/descanso corto: cadenas sombrías apresan a una criatura a # pies o menos hasta el final de su siguiente turno (CD # Fue. lo anula).
+370	#/descanso corto: habla telepáticamente con una criatura a # pies o menos durante # minutos.
+371	#/descanso corto: el suelo a # pies o menos de ti se levanta; las criaturas allí hacen una salvación de Des. CD # o caen derribadas.
+372	#/descanso corto: tres volutas flotan a tu alrededor durante # minutos; como acción adicional, una hace #d# de fuego a una criatura que elijas y desaparece.
+373	#/descanso corto: convierte un impacto crítico contra ti en un impacto normal.
+374	#/descanso corto: cuando un aliado a # pies o menos falle un ataque, grítale una corrección; lo repite.
+375	#/descanso corto: cuando falles una salvación de Fuerza o Constitución, usa tu Inteligencia en su lugar.
+376	#/descanso corto: silba una melodía; un aliado a # pies o menos puede repetir una tirada fallida.
+377	#/descanso corto: envuélvete en llamas durante # minuto (las criaturas que te impacten cuerpo a cuerpo reciben #d# de fuego).
+378	#/descanso corto: tu siguiente impacto hace +#d# necrótico, y recuperas PG iguales a ese daño.
+379	#/descanso corto: tu siguiente impacto envenena al objetivo durante # minuto (CD # Con. lo termina al final de cada turno).
+380	#: +# a las pruebas.
+381	#: roto, sus poderes fallan hasta que se repare.
+382	#: el siguiente éxito sube un nivel.
+383	Forja #D en la TV (una herrería #D donde el objeto toma forma, en lugar del yunque plano; arrastra para girarla)
+384	Forja #D en la TV: una herrería #D donde el objeto toma forma sobre el yunque, con martillazos y chispas en cada tirada.
+385	#d# de frío/turno, velocidad # (congelado) # asaltos, luego ralentizado
+386	#d# de daño de fuego en los ataques
+387	#d# de daño de fuego por turno al portador.
+388	#d# de fuego, quemado, aceitoso (vulnerabilidad al fuego)
+389	#d# de fuego/turno, desventaja en salvaciones de Con., vulnerable al frío
+390	#d# de daño de fuerza por cada # pies movidos, desventaja en iniciativa
+391	#d# de fuerza, -# PG máx. para siempre hasta Restablecimiento mayor
+392	#d# de fuerza, desventaja en las tiradas de ataque de conjuro, -# CA
+393	#d# de fuerza/turno, desventaja en salvaciones contra magia, no puede lanzar conjuros
+394	#d# de fuerza/turno, no puede lanzar conjuros de concentración, desventaja en Int.
+395	#d# de relámpago al tensar
+396	#d# de daño necrótico por turno, cegado.
+397	#d# de daño necrótico por turno.
+398	#d# necrótico a ti, asustado # h
+399	#d# necrótico/turno, desventaja en las tiradas de ataque, las cadenas se vuelven polvo si se golpean
+400	#d# de sangrado perforante/turno, vulnerabilidad a lo perforante, -# CA

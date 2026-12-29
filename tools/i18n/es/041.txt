@@ -1,0 +1,377 @@
+1	Acercar
+2	Alejar
+3	Zuggtmoy
+4	un fallo añade # de Inestabilidad.
+5	un regalo
+6	una cicatriz
+7	una apuesta sobre la siguiente prueba
+8	un metal líquido que se esconde de la luz
+9	un perfeccionista que desecha la mitad de su trabajo.
+10	una chispa robada de la forja de un dios
+11	una técnica que nadie puede decir en voz alta
+12	una técnica que borra lo que toca
+13	una veta que se movía mientras los mineros dormían
+14	un vagabundo que no habla
+15	un arma que corta recuerdos
+16	aberración
+17	actúa el último en la siguiente iniciativa
+18	aeronave
+19	todo el daño pasa a ser solo necrótico.
+20	se pierden todas las propiedades mágicas.
+21	se pierden todas las propiedades del material.
+22	aliados +# CA
+23	aliados +# CA a # pies o menos
+24	aliados +# a las tiradas de ataque
+25	aliados +# contra el miedo
+26	aliados +# contra el miedo.
+27	aliados a # pies o menos +# CA
+28	cualquier grabado de Éter
+29	cualquier calentado de Éter
+30	cualquier calentado de Llama
+31	cualquier temple de Llama
+32	cualquier calentado de Escarcha
+33	cualquier forma de Escarcha
+34	cualquier modelado de Escarcha
+35	cualquier infusión Excelente o mejor
+36	cualquier entramado o infusión Excelente o mejor
+37	cualquier forma Excelente o mejor
+38	cualquier núcleo de Hierro
+39	cualquier unión de Hierro
+40	cualquier modelado de Hierro
+41	cualquier temple de Hierro
+42	cualquier material de Vida
+43	cualquier grabado Radiante
+44	cualquier emplumado Radiante
+45	cualquier emplumado de Sombra
+46	cualquier temple de Sombra
+47	cualquier unión de Piedra
+48	cualquier modelado de Piedra
+49	cualquier temple de Piedra
+50	cualquier modelado de Tormenta
+51	cualquier temple de Vacío
+52	cualquier esencia
+53	en cualquier sitio
+55	las flechas encuentran a los enemigos ocultos
+56	de las flechas brota Enmarañar
+57	tal como está impreso
+58	tan fuerte como un material mítico.
+59	en
+60	en la forja
+61	los atacantes sufren Perdición #/día
+62	los atacantes reciben #d# necrótico
+63	auto
+64	copia, resumen, siguiente sesión
+65	bestia
+66	cuidador del fuelle durante cuarenta inviernos
+67	atado con la sangre de un rey lobo
+68	atado con los tendones de un gigante
+69	arma de aliento desactivada.
+70	bronce que respira como un animal dormido
+71	hecho con hilos de magia pura
+72	grabado a fuego en un acantilado por los primeros herreros del fuego
+73	grabado a fuego en el herrero por el maestro de caza feérico
+74	quemaduras, heridas, una herrería en llamas
+75	por el embajador Veyne
+76	por Anónimo
+77	por el archivero Pell
+78	por el astrónomo Quell
+79	por todo gran herrero
+80	por el gran maestro Vel
+81	por la maestra del gremio Coyle
+82	por Hesk el Lento
+83	por la cazadora Kael
+84	por el lapidario Sorn
+85	por el legislador Mareth
+86	por el magíster Dov
+87	por la maestra Orla Brack
+88	por la madre Teshra
+89	por la vieja Mag de las Profundidades
+90	por la hermana Ilvane
+91	por el Coro de Ceniza
+92	por el Herrero Dormido
+93	por los Doce de Saltmere
+94	por Tobbin Silbaengranajes
+95	por Desconocido
+96	por Desconocido, muy antiguo
+97	por Wren del Bosque Largo
+98	no puede lanzar conjuros verbales durante # asalto
+99	no sabe leer y lo oculta.
+100	no puede usar reacciones el siguiente asalto
+101	sacado de una ciudad mientras caía
+102	tallado en la columna de un titán caído
+103	lanzado mientras un himno sacudía el templo
+104	lanzar siempre sin palabras
+106	celestial
+107	desafíos: ellos ganaron #, tú ganaste #
+108	alegre y entrometido.
+109	ciudades, viajes y el mercado
+110	código: # KB
+111	monedas
+112	conectando
+113	constructo
+114	copiado del plano de una máquina de guerra enana
+115	copiado del diario de un herrero del hierro de meteoro
+116	copiado de las cartas perdidas de un astrónomo
+117	copiado de las runas del interior de una cueva de glaciar
+118	cobre que se arrastra hacia el relámpago
+119	crítico con #-#; +#d# cortante; irrompible.
+120	coronado por el relámpago de un gigante de las tormentas
+121	curioso
+122	d# (en blanco = tirar)
+123	días
+124	muy supersticioso.
+125	dragón
+126	vidriero dracónido
+127	soñado por un herrero que nunca despertó
+128	dragado de la fosa más profunda
+129	suelta el arma
+130	ilusionista mediano somnoliento
+131	afilador enano
+132	maestro herrero enano
+133	elemental
+134	bardo elfo
+135	flechero elfo
+136	enclaves: Fairhaven, Thaliost
+137	enclaves: Gatherhold
+138	enclaves: Karrlakton, Korth
+139	enclaves: Korranberg
+140	enclaves: Korunda Gate
+141	enclaves: Passage
+142	enclaves: Regalport
+143	enclaves: Sharn, Korth, Fairhaven
+144	enclaves: Stormhome, Sharn
+145	enclaves: Varna
+146	enclaves: Vathirond
+147	enclaves: Wroat
+148	enclaves: Zarash'ak, Graywall
+149	evento
+150	cada objeto encaja en su etapa de campaña.
+151	truco extra cada turno
+152	disparo extra #/turno
+153	disparo extra cada turno
+154	feérico
+155	infernal
+157	efectos de fuego suprimidos.
+158	plegado en la ceniza que dejó un fénix
+159	plegado para que el metal sea siempre un poco distinto
+160	plegado con una manecilla del reloj del mundo
+161	plegado con sangre dada libremente
+162	por ejemplo
+163	forja
+164	forja un objeto consciente.
+165	gaceta de la forja
+166	objeto de forja
+167	grupo de forja
+168	tirada de forja
+169	estado de la forja
+186	forjado en la raíz de una montaña
+187	forjado por un carcelero de dioses
+188	forjado solo cuando la luna se vuelve roja
+189	forjado para que dos destinos queden unidos
+190	forjado al son de una campana fúnebre
+191	forjado mientras el tiempo estaba detenido
+192	forjado con un fuego que quema a los mentirosos
+193	suministros de forja
+194	forja: # KB
+195	forjas anotadas
+196	encontrado tallado en el muro de una arena en ruinas
+197	encontrado en un libro que no debería existir
+198	encontrado en un pergamino de una torre alcanzada por un rayo
+199	de una banshee, a la que se dio descanso
+200	de la guarida de un basilisco
+201	de un contemplador
+202	de un demonio del Abismo
+203	de un gólem de hierro destruido
+204	de un liche destruido
+205	de una bestia trasplazante
+206	del pecho de un dragón
+207	de una salamandra de fuego
+208	de un gigante de escarcha
+209	de un cráter de meteorito
+210	de un azotamentes
+211	de un pegaso, dado libremente
+212	del nido de un fénix
+213	de un roc de tormenta
+214	de un unicornio, dado libremente
+215	de un guiverno
+216	de un yeti
+217	de un ent anciano
+218	de un oso lechuza
+219	de la mismísima Tarasca
+220	del mar profundo
+221	completo
+222	gana # reactivos.
+223	gigante
+224	dorado con oro del anillo de un rey coronado
+225	regalado por una aldea cuya forja salvaste
+226	alquimista gnomo
+227	relojero gnomo
+228	taumaturgo gnomo
+229	chapucero gnomo
+230	espumador de escoria trasgo
+231	po
+232	injertado de una raíz que se comió un bosque
+233	sepulturero y ensalmador
+234	sombrío
+235	molido en una tormenta de arena de vidrio
+236	molido con noche en polvo
+237	crecido de un esqueje del primer árbol
+238	crecido de la propia carne del herrero
+239	médium semielfo
+240	semiorco
+241	arquero semiorco
+242	aprendiz mediano
+243	reduce tu Inestabilidad a la mitad (redondeando hacia abajo).
+244	martilleado en la oscuridad entre las estrellas
+245	martilleado sobre una nube, por el propio cielo
+246	sano (versión de guardado #)
+247	oye susurros, desventaja en Percepción
+248	ayuda en cualquier sitio
+250	marinero humano
+251	humanoide
+252	ignora toda cobertura
+253	en uso
+254	con incrustaciones de metal de la quilla de un barco celeste
+255	hierro crecido dentro de un árbol antiguo
+256	le chantajea un noble.
+257	busca a un aprendiz perdido.
+258	objetos forjados
+259	jovial
+260	amable
+261	sabes la hora exacta
+262	más tarde #
+263	más tarde #★ #
+264	aprendido de un bardo que forjaba instrumentos
+265	aprendido de un coro de sacerdotes herreros
+266	aprendido de un herrero carcelero
+267	aprendido de un artesano de una sala de espejos
+268	aprendido de una sanadora que salvó una ciudad
+269	aprendido de un heraldo del fin
+270	aprendido de un farero
+271	aprendido de un médium que habla con los antepasados
+272	aprendido del joyero de un príncipe mercader
+273	aprendido de un sabio de la biblioteca nocturna
+274	aprendido del herrero de tormentas de un barco celeste
+275	aprendido de un herrero que enloqueció
+276	aprendido del herrero de la corte de un gigante de las tormentas
+277	aprendido de un guardavotos que nunca rompió ninguno
+278	aprendido de un oráculo que no podía mentir
+279	aprendido de nómadas del desierto que nunca se pierden
+280	aprendido de exploradores que cazan en manada
+281	aprendido de marineros celestes que sobrevivieron a la gran tormenta
+282	aprendido en un momento que nunca ocurrió
+283	dejado en un salón del trono vacío
+284	nivel #
+285	raíl del relámpago
+286	enlace, código QR y pasos
+287	pierde #d# de Inteligencia para siempre.
+288	pierde #d# puntos de golpe
+289	pierde un turno
+290	pierde tu espacio de conjuro más bajo
+291	pierde tu siguiente turno
+292	perdido
+293	PG máx. -# hasta un descanso largo
+294	metal templado con los años de vida del propio herrero
+295	metal que crece de los huesos de un dios muerto
+296	método, efecto, esencia...
+297	mín.
+299	el impulso se reinicia
+300	monstruosidad
+301	muévete a través de los aliados.
+302	miconido anciano
+303	nombre, material, método, efecto...
+304	# naturales
+305	nunca se parte.
+306	sin cuenta
+307	sin beneficio en tu siguiente descanso corto
+308	aún no hay objetos
+309	ningún otro cambio.
+310	aún no hay ventaja
+311	nadie
+312	ninguno
+313	aún no hay datos suficientes
+314	no anotado
+315	no fijado (abre una ciudad en el mapa)
+316	no empezado
+317	sin lugar fijado
+320	del Yunque Negro
+321	de la Herrería Sin Luna
+322	de la Puerta de la Montaña
+323	de la Forja Blanca
+324	desactivado (toca para activar)
+325	golpeador ogro
+326	activado
+327	de viaje
+328	se le entrega un ojo a la forja
+329	solo mientras sea primavera
+330	cieno
+331	o
+332	con dueño
+333	pagado con sangre en cada martillazo
+334	grupos: # KB
+335	realizado en la tumba de un rey de la plaga
+336	realizado sobre un trono vacío
+337	realizado solo durante un eclipse
+338	elige fuerza en su lugar
+339	planta
+340	lista de precios
+341	precios ×#
+342	pieza selecta
+343	orgulloso
+344	templado en un lago que nunca se deshiela
+345	templado en un remolino
+346	templado en néctar de loto negro
+347	templado en la sangre de un titán abatido
+348	templado en el fuego de los espíritus
+349	sube el límite de rareza en
+350	al azar
+351	condición al azar # asaltos.
+352	el límite de rareza sube uno
+353	recupera # PG cada turno.
+354	vuelve a crecer si se rompe
+355	quita # de Inestabilidad.
+356	renombre
+357	renombre: # KB
+358	repite # dado
+359	resiste el frío
+360	resiste el fuego
+361	armero real retirado
+362	vuelve a la mano.
+363	camino
+364	tirada y el d#
+365	tíralo tú mismo
+366	tira en la tabla de oleadas
+367	salas, trabajadores, mantenimiento
+368	plantilla, generador, herreros contratados y aprendices
+369	tallador de runas de la lengua antigua
+370	carroñero con buen ojo
+371	sesión: # KB
+372	fija la fuerza y la escala
+373	hecho añicos
+374	barco
+375	monje silencioso
+376	plata que crece y mengua con la luna
+377	especialista: fuelle
+378	especialista: muela
+379	especialista: pulido
+380	gasta Fragmentos Estelares en efectos raros
+381	gasta monedas en mejoras de la forja
+382	primavera, despejado
+383	acero templado con una mente soñadora
+384	paso #
+385	paso # de #
+386	robado del cuaderno de un nigromante
+387	robado del maestro forjador de un gremio de ladrones
+388	terco
+389	las bestias invocadas tienen +# a las tiradas de ataque
+390	cantado por un coro mientras caía su ciudad
+391	cantado por enanos que abrían una montaña
+392	jurado ante un consejo de reyes antiguos
+393	jurado ante cada antepasado del herrero
+394	jurado bajo el árbol más viejo del mundo
+395	objetivo asustado (CD #).
+396	objetivo apresado # asaltos.
+397	objetivo ralentizado # asaltos.
+398	enseñado por un coro de sabios muertos
+399	enseñado por una bruja de los setos a cambio de un favor
+400	enseñado por un monasterio de herreros silenciosos

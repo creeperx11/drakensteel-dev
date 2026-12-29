@@ -1,0 +1,397 @@
+1	Las aldeas vigilan
+2	Forja del villano
+3	Objetos del villano que siguen por ahí
+4	Villanos
+5	Hongo violeta
+6	Víbora
+7	Arco de víbora.
+8	Colmillo de víbora
+9	Corazón de víbora
+10	Incrustación de víbora
+11	Miembro de víbora
+12	Visión
+13	Perla de la visión
+14	Visita el Plano Etéreo o el Páramo Sombrío.
+15	Vladimir Horngaard
+16	Órdenes por voz
+17	Forjado con la voz
+18	Voces
+19	Voces.
+20	Voz
+21	Evento de voz
+22	Pérdida de lo sagrado del ángel del vacío
+23	Destierro al vacío
+24	Tela negra del vacío
+25	Tiza del vacío
+26	Corrupción del vacío
+27	Tos del vacío
+28	Cristal del vacío
+29	Visión en la oscuridad del vacío
+30	Alteración del vacío
+31	Energía del vacío
+32	Canalizador del vacío
+33	Flechas de fuerza del vacío
+34	Núcleo de fuerza del vacío
+35	Vulnerabilidad a la fuerza del vacío
+36	Fortaleza del vacío
+37	Congelación del vacío
+38	Embudo del vacío
+39	Horno del vacío
+40	Glifo del vacío
+41	Corazón del vacío
+42	Implosión del vacío
+43	Tinta del vacío
+44	Invisibilidad del vacío
+45	Hierro del vacío
+46	Horno del vacío
+47	Levitación del vacío
+48	Robo de vida del vacío
+49	Sensibilidad a la luz del vacío
+50	Eslabones del vacío
+51	Malla del vacío
+52	Metal del vacío
+53	Metal del vacío (◉)
+54	Aceite del vacío
+55	Perla del vacío
+56	Temple del vacío
+57	Resistencia del vacío
+58	Resonador del vacío
+59	Runa del vacío
+60	Carroñero del vacío
+61	Caparazón del vacío
+62	Piedra del vacío
+63	Templado en el vacío
+64	Madera del vacío
+65	Tocado por el vacío (vulnerabilidad a lo necro.)
+66	Caminante del vacío
+67	Protección del vacío
+68	Vacío y Suerte ganan +# en cada éxito.
+69	Núcleo de vacío
+70	Molido en el vacío
+71	Vidrio del vacío
+72	Vidrio del vacío (◉⁂)
+73	Pulido de vidrio del vacío
+74	Lente de vidrio del vacío
+75	Placas de vidrio del vacío
+76	Deshacer del corazón del vacío
+77	Corazón de vacío
+78	Junco del vacío
+79	Alma del vacío
+80	Piedra del vacío
+81	Temple en agua del vacío
+82	Volátil
+83	Rarezas volátiles (d#)
+84	Lastre de basalto volcánico
+85	Lengua del volcán
+86	Volenta Popofsky
+87	Volumen
+88	Volumen, ambiente y la fanfarria del Despertar
+89	Vorpal #-#.
+90	Vorpal #.
+91	Vorpal (decapita con #).
+92	Hueso vorpal
+93	Talla vorpal
+94	Filo vorpal
+95	Culata vorpal
+96	Fuego rápido vorpal
+97	Acero vorpal
+98	Vorpal.
+99	Voto de calma
+100	Voto de silencio
+101	Silencioso por voto
+102	Guardavotos
+104	Vrock
+105	Vulkar
+106	Ficha de Vulkar
+107	Vulkar, el Herrero Ceniciento
+108	Vulnerabilidad a
+109	Vulnerabilidad al ácido
+110	Vulnerabilidad al ácido.
+111	Vulnerabilidad a lo cont. y roto.
+112	Vulnerabilidad a lo cont. y desventaja en Con.
+113	Vulnerabilidad al daño contundente.
+114	Vulnerabilidad al frío.
+115	Vulnerabilidad a los críticos.
+116	Vulnerabilidad al fuego
+117	Vulnerabilidad al fuego y -# CA.
+118	Vulnerabilidad al fuego y quemado
+119	Vulnerabilidad al fuego y quemado.
+120	Vulnerabilidad al fuego y podredumbre
+121	Vulnerabilidad al fuego.
+122	Vulnerabilidad a la fuerza
+123	Vulnerabilidad a la fuerza y desventaja en Fue.
+124	Vulnerabilidad a la fuerza.
+125	Vulnerabilidad a lo necro.
+126	Vulnerabilidad a lo necrótico
+127	Vulnerabilidad a lo perf.
+128	Vulnerabilidad a lo perf. y quebradizo
+129	Vulnerabilidad a lo rad.
+130	Vulnerabilidad a lo rad. y quemado
+131	Vulnerabilidad a lo rad.
+132	Vulnerabilidad a lo radiante.
+133	Vulnerabilidad a lo cort.
+134	Vulnerabilidad al trueno
+135	Vulnerabilidad al trueno y tembloroso
+136	Vulnerabilidad al trueno.
+137	Vulnerabilidad a ese tipo de daño.
+138	Vulnerabilidad a ese elemento.
+139	Vulnerabilidad al tipo elemental del dragón.
+140	Vulnerable a lo contundente.
+141	Vulnerable al fuego
+142	Vulnerable al trueno y ensordecido.
+143	Vulnerable a lo contundente, desventaja en las tiradas de salvación de Constitución.
+144	Vulnerable a lo contundente, la armadura puede romperse.
+145	Vulnerable a lo contundente.
+146	Vulnerable al daño de fuego.
+147	Vulnerable al fuego, -# CA.
+148	Vulnerable al fuego, quemado.
+149	Vulnerable al fuego, pudriéndose.
+150	Vulnerable al daño de fuerza, desventaja en las pruebas de Fuerza.
+151	Vulnerable al daño de fuerza.
+152	Vulnerable a lo perforante, quebradizo.
+153	Vulnerable a lo radiante, quemado.
+154	Vulnerable al daño de trueno, ensordecido.
+155	Vulnerable a un tipo de daño al azar.
+157	Buitre
+159	Lamento #/día.
+160	Flecha del lamento #/día.
+161	Espera un día entero sin moverte ni hablar.
+162	Despierta por ti mismo de un sueño mágico.
+163	Despierta (desventaja en concentración)
+164	Despierta.
+165	Sueño despierto
+166	Camina por paredes y techos.
+167	Muro de fuego #/día.
+168	Muro de fuerza #/día
+169	Muro de piedra #/día
+170	Muro de agua #/día
+171	Se busca hoy (×#)
+172	Cadencia de guerra
+173	Tótem de sangre del jefe de guerra
+174	Grito de guerra
+175	Tambor de guerra
+176	Pico de guerra
+177	Pico de guerra (#d# perforante)
+178	Sacerdote de guerra
+179	Sellos de guerra
+180	Guerra en el norte
+181	Corazón de tambor de guerra
+182	Protección
+183	Miembro de protección
+184	Runas de protección
+185	Canalizador protegido.
+186	Falange protegida
+187	Culata protegida
+188	Cámara protegida.
+189	Horno del guardián
+190	Caparazón del guardián
+191	Espíritu guardián
+192	Calma del guardián
+193	Forja de anillos del guardián
+194	Con anillo del guardián
+195	Bloque de protección
+196	Vínculo protector #/día
+197	Vínculo protector #/día, +# CA
+198	Clavo de protección
+199	Escudos de protección
+200	Sello de protección
+201	Daño del martillo al sello de protección
+202	Coloso forjado
+203	Piezas forjadas
+204	Piezas forjadas (#)
+205	Forja de piezas forjadas
+206	Soldado forjado
+207	Titán forjado
+208	Componente forjado (integrado en un cuerpo forjado)
+209	Componentes forjados por portador
+210	Fichas de forjados
+211	Martillo de guerra
+212	Martillo de guerra (#d# contundente)
+213	Caballo de guerra
+214	Esqueleto de caballo de guerra
+215	Brujo del Archihada
+216	Brujo del Infernal
+217	Brujo del Gran Antiguo
+218	Filo del señor de la guerra
+219	Corona de hierro del señor de la guerra
+220	Máscara de hierro del señor de la guerra
+221	Con filo de señor de la guerra
+222	Cálido
+223	Brillo cálido
+224	Calienta antes el agua
+225	Cálido al tacto
+226	Avisar tras
+227	Avisa cuando una forja se alarga
+228	Brújula de distorsión
+229	Hierro de distorsión
+230	Hierro de distorsión (※◎)
+231	Placas de distorsión
+232	Alabeado (alcance -#).
+233	Madera alabeada
+234	Alabeado.
+235	Se alabea.
+236	Madera de distorsión
+237	Infantería guerrera
+238	Emplumado de avispa
+239	Wastrilith
+240	Mira cómo se vacía un reloj de arena sin moverte.
+241	Vigía
+242	Ojo vigía
+243	Alma vigía
+244	Ojo vigilante
+245	Voluntad vigilante
+246	Mirando (#)
+247	Mirando ahora
+248	Atalaya
+249	Agua
+250	Equilibrio del agua
+251	Respirar bajo el agua
+252	Respirar bajo el agua #/día.
+253	Respirar bajo el agua, velocidad nadando, Tsunami #/semana
+254	Elemental de agua
+255	Núcleo de elemental de agua
+256	Gota de elemental de agua
+257	Mirmidón elemental de agua
+258	Esencia de agua
+259	Fortaleza de agua
+260	Resistente al agua
+261	Infusión en agua
+262	Asfixia en el agua
+263	Supresión del agua
+264	Pila de agua
+265	Caminar sobre el agua
+266	Agua extraña
+267	Bruja del agua
+268	Respira bajo el agua.
+269	Agua del Lago de Sangre
+270	Agua del Mar de los Sueños
+271	Agua del Lago de las Sombras
+272	Duramen nutrido por el agua
+273	Aguada de acuarela
+274	Empapado (alcance /#).
+275	Empapado (pierde # espacio)
+276	Empapado.
+277	Impermeable
+278	Impermeable; ignora las aguas bravas
+279	Estanco
+280	Esfera acuosa #/día
+281	Cresta de ola
+282	Lingote de ola
+283	Líneas de ola
+284	Caparazón de ola.
+285	Hilo de ola
+286	Olas y barcos
+287	Sello de cera
+288	Creciente o menguante
+289	Débil
+290	Débil (-# Fue.)
+291	Débil (Fue. -#)
+292	Débil.
+293	Arma (#)
+294	Salón de armas
+295	El arma se rompe.
+296	Solo armas
+297	El arma se hace añicos por completo.
+298	El arma se hace añicos.
+299	Armeros y forjadores de armaduras.
+300	Forjador de armas
+301	Forjador de armas, herrero de runas, herrero alquimista o artífice
+302	Desgaste y tiempo libre
+303	Desgaste, reparación y tiempo libre
+304	Comadreja
+305	Clima
+306	Clima y hora del día en la TV
+307	Clima en la TV
+308	Colapso del Tejido
+309	Tejido
+310	Evento de tejido
+311	Semana de las voces
+312	Desafío semanal
+313	Llanto (cegado)
+314	Sauce llorón
+315	Llora (desventaja en Sigilo).
+316	Llora.
+317	Lastrado
+318	Pesa la mitad
+319	No pesa nada
+320	No pesa nada; sin penalización de sintonización
+321	Ingrávido (+# velocidad).
+322	Vuelo ingrávido
+323	Extraño #/semana, +# CD de conjuros
+324	Bien cuidado
+325	Perdición de licántropos y fantasmas.
+326	Hombre oso
+327	Hombre jabalí
+328	Hombre rata
+329	Hombre cuervo
+330	Hombre tigre
+331	Hombre lobo
+332	Pelaje de hombre lobo
+333	Plumas mojadas
+334	Tronco mojado
+335	¿Qué estamos haciendo?
+336	Qué cambió en las últimas versiones
+337	Para qué (opcional)
+338	Qué pasó en esta sesión
+339	¿Qué es esto?
+340	Lo que puede dar el d#
+341	Lo que dice el mundo de los objetos famosos
+342	Novedades
+343	Zona de pruebas "¿y si...?"
+344	Cuándo
+345	Cuando matas a una criatura, recuperas #d# PG.
+346	Cuando tiras daño de fuego, repite los #.
+347	Dónde se forjó cada objeto
+348	Dónde se forjó
+349	Dónde se forjaron los objetos
+350	Dónde trabaja la forja y su reputación allí
+351	Dónde estás
+352	Dónde se forjaron tus objetos
+353	Guía de acero de afilar
+354	Whetta Piedragrís
+355	¿Qué esencia llama a tu personaje, y por qué?
+356	Látigo
+357	Látigo (#d# cortante)
+358	Corazón del remolino
+359	Susurro
+360	Flecha susurrante.
+361	Ceniza susurrante
+362	Hueso susurrante
+363	Hueso susurrante (∅∞)
+364	Flauta de hueso susurrante
+365	Malla de hueso susurrante
+366	Grabado susurrante
+367	Pliegue susurrante
+368	Malla susurrante.
+369	Roca susurrante
+370	Susurro en la oscuridad
+371	Grabado con susurros
+372	Susurro.
+373	Libertad susurrada
+374	Técnica susurrada
+375	Locura susurrante
+376	Mena susurrante
+377	Susurra en una lengua muerta a medianoche.
+378	Susurros de la primera forja
+379	Cuerda susurrante.
+380	Madera susurrante
+381	Tono de madera susurrante
+382	Whisperyoke (nivel #) #/día.
+383	Flechas silbantes
+384	Disparos silbantes
+385	Abishai blanco
+386	Garra de dragón blanco
+387	Corazón de dragón blanco
+388	Escama de dragón blanco
+389	Dragón blanco recién nacido
+390	Cristal de sal blanca
+391	Saco de aliento de la sierpe blanca
+392	Quién está sintonizado con qué
+393	Quién lo quiere (en blanco: al azar)
+394	Mapa completo
+395	Extensas praderas donde los clanes medianos montan dinosaurios.
+396	Tumulario
+397	Anillo de tumulario
+398	Esquirla de alma de tumulario
+399	Salvaje
+400	Fuelle salvaje

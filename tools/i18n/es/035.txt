@@ -1,0 +1,392 @@
+1	Punto quieto
+2	Mena del aguijón
+3	Estirge
+4	Talla de la culata
+5	Lentitud del acero de la talla de la culata
+6	Aviva la forja (+# de calor)
+7	Fragmentos robados
+8	Herramientas robadas
+9	Voz robada
+10	Maldito por la piedra
+11	Gigante de piedra
+12	Caminasueños gigante de piedra
+13	Hablarrocas gigante de piedra
+14	Gigante de piedra de la tierra maligna
+15	Gólem de piedra
+16	Corazón de gólem de piedra
+17	Corazón de piedra
+18	Infusión de piedra
+19	Runa de piedra
+20	Centinela de piedra
+21	Piedra y Hierro ganan +# en cada éxito.
+22	Núcleo de piedra
+23	Agarre de piedra nativa
+24	Carne de piedra
+25	Fundepiedras
+26	Piel de piedra #/día
+27	Piel de piedra #/día.
+28	Piel de piedra una vez por descanso largo.
+29	Raíz de lengua de piedra
+30	Detener
+31	Almacenamiento
+32	Guarda # pergamino
+33	Guarda un truco
+34	Guarda el alma de una criatura moribunda (Hablar con los muertos).
+35	Filo con historia
+36	Bambú de tormenta
+37	Atadura de tormenta
+38	Saeta de tormenta
+39	Nacido de la tormenta
+40	Acorde de tormenta
+41	Nubes de tormenta
+42	Cobre de tormenta
+43	Cobre de tormenta (ϟ❧)
+44	Placas de cobre de tormenta
+45	Varita de cobre de tormenta
+46	Núcleo de tormenta
+47	Daño de tormenta
+48	Penacho de águila de tormenta
+49	Filo de tormenta
+50	Grabado de tormenta
+51	Acabado de tormenta
+52	Arco de vuelo de tormenta
+53	Canalizador de tormenta
+54	Frente de tormenta
+55	Gigante de las tormentas
+56	Pelo de gigante de las tormentas
+57	Quintaesencia de gigante de las tormentas
+58	Llamatempestades gigante de las tormentas
+59	Polvo de vidrio de tormenta
+60	Gris tormenta
+61	Pluma de gaviota de tormenta
+62	Descarga de la tripa de tormenta
+63	Corazón de tormenta
+64	Heraldo de la tormenta
+65	Miel de tormenta
+66	Rey de la tormenta (Controlar el clima)
+67	Ojo del rey de la tormenta
+68	Beso de tormenta
+69	Punta del tridente del señor de la tormenta
+70	Malla de tormenta
+71	Mezcla de tormenta
+72	Aguja de tormenta
+73	Banderín de tormenta
+74	Placas de tormenta
+75	Pulido de tormenta
+76	Alzamiento de la tormenta
+77	Rito de tormenta
+78	Remaches de tormenta
+79	Garra de roc de tormenta
+80	Runa de tormenta
+81	Partir la tormenta
+82	Tinta de calamar de tormenta
+83	Infusión de tormenta
+84	Corona del titán de la tormenta
+85	Protección de tormenta.
+86	Tejido de tormenta
+87	Alambre de tormenta
+88	Tormenta y Marea ganan +# en cada éxito.
+89	Núcleo de tormenta
+90	Tormenta en un frasco
+91	Tormenta, ※ Caos
+92	Arrasado por la tormenta
+93	Coral de la temporada de tormentas
+94	Atado a la tormenta
+95	Perla llamatormentas
+96	Llamatormentas.
+97	Cobre de tormenta
+98	Temple de corona de tormenta
+99	Coronado de tormenta
+100	Faroles de vidrio de tormenta
+102	Martilleo de placas de tormenta
+103	Acero de tormenta
+104	Historia
+105	Momentos de historia con decisiones para aprendices
+106	Ganchos de historia
+107	Narrador
+108	Fue. (Atletismo)
+109	Requiere Fue. #
+110	Requiere Fue. +# y cansancio.
+111	Zombi de Strahd
+112	Strahd von Zarovich
+113	Visitante extraño
+114	La magia más extraña
+115	Estrangulado (velocidad #)
+116	Estrangulamiento
+117	Fuerza
+118	Se necesita Fuerza # para empuñarlo.
+119	Requisito de Fuerza #.
+120	El requisito de Fuerza sube +# y causa cansancio.
+121	Toque que drena la fuerza
+122	Piel estirada
+123	Zancada # pies.
+124	Golpe #d#.
+125	Manual de golpes
+126	Golpe.
+127	La cuerda no se puede partir
+128	La cuerda canta
+129	Encordado
+130	Evento de encordado
+131	Afinación de cuerdas
+132	Profesor de Strixhaven
+133	Gran nadador
+134	Esencia más fuerte
+135	Fortaleza
+136	Daño estructural por puntos de choque concentrados.
+137	Encordado con pelo de un dios dormido.
+138	¿Atascado?
+139	Armadura de cuero tachonado (#
+140	Aturdir #/día (CD #)
+141	Aturdir #/día (CD #).
+142	Aturdir #/t.
+143	Flecha aturdidora #/día
+144	Flecha aturdidora #/día.
+145	Crítico aturdidor
+146	Aturdir CD #
+147	Aturdir CD #.
+148	Bloqueo aturdidor.
+149	Represalia aturdidora #/día.
+150	Picado
+151	Aturdido # asaltos, #d# psíquico
+152	Aturdido # asaltos, envenenado, #d# ácido/turno
+153	Aturdido # t.
+154	Flechas psíquicas aturdidoras
+155	Su-monstruo
+156	Sutil #/día
+157	Lanzamiento sutil #/día
+158	Conjuro sutil #/día
+159	Súcubo
+160	Asfixia
+161	Sugerir un momento ahora
+162	Sugestión #/día
+163	Sugestión (#/día)
+164	Flecha de Sugestión #/día
+165	Sugerencias cada asalto
+166	Sugerencias sí/no
+167	Quemadura de azufre
+168	Cristal de azufre
+169	Glándula de azufre
+170	Huraño
+171	Eladrin de verano
+172	Solo en verano
+173	Invoca un lobo terrible #/día
+174	Invoca un lobo terrible #/día, tácticas de manada
+175	Invoca un lobo terrible #/turno.
+176	Corteza solar
+177	Latón solar
+178	Bronce solar
+179	Bronce solar (☀❧)
+180	Placas de bronce solar
+181	Disco solar
+182	Polvo solar
+183	Corazón solar
+184	Entramado solar
+185	Miembro solar
+186	Metal solar.
+187	Máscara del faraón solar
+188	Placas solares
+189	Rito solar
+190	Hilo solar
+191	Amarillo sol
+192	Bruñido al sol
+193	Fundido al sol
+194	Sello solar.
+195	Rayo de sol
+196	Rayo de sol #/día
+197	Rayo de sol (#/día)
+198	Rayo de sol o Hambre de Hadar #/día
+199	Rayo de sol.
+200	Marca solar
+201	Resplandor solar #/día, +# CD de conjuros
+202	Resplandor solar #/día.
+203	Resplandor solar #/mes, inmune a lo rad./necro.
+204	Resplandor solar #/semana
+205	Resplandor solar (#/mes)
+206	Flechas de resplandor solar
+207	Partido.
+208	Filo de llama partidora.
+209	Corazón de fuego solar
+210	Ámbar de la forja solar
+211	Lingote de la forja solar
+212	Vidrio solar
+213	Horno de vidrio solar
+214	Corazón de sol
+215	Guardián del hogar del sol
+216	Luz del sol
+217	Arma de luz solar
+218	Ciego a la luz del sol
+219	Temple soleado
+220	Verdad soleada
+221	Martilleo de placas solares
+222	Lona de vela solar
+223	Disparo solar.
+224	Acero solar
+225	Piedra solar
+226	Líneas de piedra solar
+227	Golpe solar
+228	Bruñido del pozo solar
+229	Horno del pozo solar
+230	Madera solar
+231	Resplandor angélico de la madera solar
+232	Corazón de madera solar
+233	Corrupción necrótica de la madera solar
+234	Llamarada solar de la madera solar
+235	Vista solar de la madera solar
+236	Pliegue tejido al sol
+237	Súper
+238	Supernova
+239	Suministro
+240	Polvo de oleaje
+241	Mena de oleaje
+242	Canal de oleada
+243	Jinete de la oleada
+244	Oleada a voluntad
+245	Oleada a voluntad, Rociada prismática #/día
+246	Oleada con un crítico
+247	Oleada con un crítico (elige)
+248	Oleada con un crítico (a tu elección)
+249	Oleada con un crítico.
+250	Nudo de garrote sorpresa
+251	Sobrevive a un veneno mortal sin ayuda.
+252	Sobrevive a una herida mortal sin curación mágica.
+253	Sobrevive a una plaga o a una enfermedad mortal.
+254	Sobrevive a una tormenta de arena a la intemperie.
+255	Sobrevive a un naufragio o a una tormenta en el mar.
+256	Sobrevive a una oleada de magia salvaje.
+257	Svirfneblin
+258	Se traga a sí mismo, sin efecto
+259	Se traga el sonido a # pies
+260	Enjambre
+261	Enjambre de murciélagos
+262	Enjambre de escarabajos
+263	Enjambre de ciempiés
+264	Enjambre de ratas craneales
+265	Enjambre de garras reptantes
+266	Enjambre de gremishkas
+267	Enjambre de escarabajos del tesoro
+268	Enjambre de insectos
+269	Enjambre de serpientes venenosas
+270	Enjambre de quippers
+271	Enjambre de ratas
+272	Enjambre de cuervos
+273	Enjambre de avispas
+274	Espadachín
+275	Jurar
+276	Jurar un juramento
+277	Jura que nunca se venderá
+278	Suda.
+279	Olor dulce
+280	Tono dulce
+281	Veloz
+282	Ruta rápida.
+283	Velocidad nadando
+284	Velocidad nadando.
+285	Velocidad nadando # pies
+286	Velocidad nadando # pies.
+287	Velocidad nadando # pies; ventaja en Sigilo bajo el agua.
+288	Velocidad nadando igual a la mitad de tu velocidad.
+289	Velocidad nadando igual a la velocidad caminando
+290	Velocidad nadando igual a tu velocidad caminando
+291	Velocidad nadando mientras lo sostienes.
+292	Velocidad nadando.
+293	Actívalos
+294	Espectro de espada
+295	Comandante espectro de espada
+296	Guerrero espectro de espada
+298	Simbiontes
+299	Estática sináptica #/día
+300	Las sinergias crecen con el oficio.
+301	Sinergia
+302	Sinergia (opcional)
+305	Seda celeste de Syrania
+306	LA GACETA DEL YUNQUE
+307	TV
+308	TV y pantallas
+309	Introducción de la TV
+310	Paquete de música de la TV
+311	La TV lee las revelaciones
+312	Clima en la TV
+313	Clima y hora en la TV
+314	Aspectos del clima en la TV
+315	Música de la mesa
+316	La mesa le pone nombre
+317	Mesa iniciada, aún conectando
+318	Mesas
+319	Táctico
+322	Racimo de púas de cola
+323	Contaminado (pierde # espacio)
+324	Contaminado.
+325	Recibe #d# de daño de relámpago cada vez que lo tensas.
+326	Deshacer el último paso de forja (ya está ahí)
+327	Deshacer el último paso (Ctrl+Z)
+328	Aceptar
+329	Tomar un aprendiz
+330	Realiza una acción extra, #/descanso largo.
+331	Realiza una acción extra, #/descanso largo; resiste lo contundente
+332	Realiza una acción extra, #/descanso largo; resiste lo cortante
+333	Aceptar la apuesta
+334	Aceptar el trabajo
+335	Deshacer una decisión
+337	Tanarukk
+338	Tanazir Quandrix
+339	Enredar.
+340	Enredado (apresado)
+341	Telar enredado
+342	Enredado.
+344	Tapiz
+345	Pino negro alquitrán
+346	Objetivo -# CA # asaltos
+347	Objetivo -# en su siguiente salvación
+348	El objetivo tiene -# en su siguiente salvación al ser impactado.
+349	Apresar al objetivo.
+350	Ralentizar al objetivo.
+351	El objetivo no puede lanzar conjuros verbales # asaltos
+352	El objetivo no puede curarse # asaltos
+353	Deslustre
+354	Deslustrado
+355	Deslustrado (-# CA).
+356	Suerte deslustrada.
+357	Gloria deslustrada, sin efecto
+358	Deslustrado.
+359	Se deslustra, sin efecto
+360	Tarasca
+361	Escama de tarasca
+362	Tejido de borlas
+363	Tatuaje (#)
+364	Forja de tatuajes
+365	Tatuadores y escribas.
+366	Taberna
+367	Habitación de la taberna
+368	Enseñar
+369	Enséñale al objeto algo que nadie más sepa.
+370	Enseña el secreto del objeto a un aprendiz.
+371	Enséñales con paciencia
+372	Enseñar al grupo
+373	Enseña
+374	Forja en equipo
+375	Talla en lágrima
+376	Adelanto
+377	Técnica
+378	Plano de la técnica
+379	Técnicas que los jugadores han hecho suyas
+380	Poder tectónico
+381	Tempestad tectónica
+382	Telet. #
+383	Telet. #.
+384	Telequinesis (#/día)
+385	Telequinesis.
+386	Vínculo telequinético
+387	Vínculo telepático
+388	Vínculo telepático espiritual
+389	Telepatía # pies.
+390	Telepatía # pies.
+391	Telepatía (# pies), no se puede quitar
+392	Telepatía.
+393	Teletransporte # pies #/día.
+394	Teletransporte # pies tras matar.
+395	Teletransporte # pies al ser impactado #/día
+396	Teletransporte # pies.
+397	Teletransporte (a voluntad)
+398	Teletransporte.
+399	Flechas teletransportadoras
+400	Di una verdad que te cueste caro.

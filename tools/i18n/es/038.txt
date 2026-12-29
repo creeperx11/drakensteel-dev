@@ -1,0 +1,391 @@
+1	Golpe de titán
+2	Con sangre de titán
+3	Tejido de escamas de titán
+4	Tejido de escamas de titán (técnica antigua)
+5	Temple en sangre de titán
+6	Titanoterio
+7	Titivilus
+8	Títulos que gana todo el grupo
+9	Tlincalli
+10	A la cámara
+11	Piedra de sapo
+12	El mercado de hoy
+13	Juntos
+14	Lápida
+15	Peso de lápida
+16	Tenazas de la paciencia
+17	Esta noche
+18	Esta noche en la Gran Forja
+19	Demasiado suave
+20	Demasiado pesado (-# pies).
+21	Demasiado pesado.
+22	Herramientas
+23	Cuerpo superior
+24	Barra superior
+25	Topacio
+26	Dragón de topacio
+27	Dragón de topacio recién nacido
+28	Engaste de torques
+29	Estandarte de guerra rasgado
+30	Rasgado.
+31	Tortle
+32	Druida tortle
+33	Total por debajo de la CD
+34	Talla de tótem
+35	Piel de tótem
+36	Espíritu tótem
+37	Duro
+38	Duro (+#)
+39	Duro como el acero
+40	Visita a mi edición
+41	Semana del torneo
+42	Ciudad
+43	Nombre de la ciudad
+44	Nombres de ciudades
+45	Reacciones de la ciudad
+46	Ciudad, objetos viajeros, clientes, decisiones, cámara del legado
+47	Los vecinos reaccionan a los objetos más nuevos del grupo
+48	Flecha tóxica.
+49	Sangre tóxica
+50	Códice tóxico.
+51	Malla tóxica.
+52	Polvo de toxina
+53	Marca de rastreo
+54	Cambia un reactivo por la escama
+55	Caravanas comerciales
+56	Tradiciones
+58	Bestia adiestrada
+59	Poste de entrenamiento
+60	Pisotear (derribado).
+61	Guardia contra pisotones.
+62	Disparo pisoteador.
+63	Membrana translúcida
+64	Translúcido.
+65	Transmutación
+66	Transmutador
+67	Trampero
+68	Objetos viajeros
+69	Ent
+70	Bellota de ent
+71	Corteza de ent
+72	Placas de corteza de ent
+73	Rama de ent
+74	Duramen de ent
+75	Duramen de ent (✿❃)
+76	Tesoro
+77	Plaga arbórea
+78	Zancada arbórea #/día
+79	Temblor
+80	Sentir vibraciones # pies mientras tocas el suelo.
+81	Sentir vibraciones # pies.
+82	Sentir vibraciones # pies.
+83	Tressym
+84	Fronda de trifolia
+85	Prueba
+86	Bandas tribales
+87	Triceratops
+88	Moneda del rey embaucador
+89	Espíritu embaucador
+90	Sombra del embaucador
+91	Madera del embaucador
+92	Tridente
+93	Tridente (#d# perforante)
+94	Tridrón
+95	Escudos de ribete
+96	Afinación del ribete
+97	Tejido de ribete
+98	Triple destilado
+99	Troglodita
+101	Trol
+102	Amalgama de trol
+103	Sangre de trol
+104	Garra de trol
+105	Cuerda de tripa de trol
+106	Corazón de trol
+107	Agarre de piel de trol
+108	Agarre de piel de trol (❥ϡ)
+109	Placas de piel de trol
+110	Miembro de trol
+111	Tromokratis
+112	Trofeos
+113	Trofeos y rivales
+114	Vitrina de trofeos
+115	Salón de trofeos
+116	Toma de trofeo.
+117	Materiales de trofeo
+118	Pared de trofeos en la TV
+119	Verdadero
+120	Verdadero #
+121	Verdadero #.
+122	Vuelo certero.
+123	Línea certera.
+124	Precisión verdadera
+125	Visión verdadera #/día
+126	Visión verdadera #/día, ignora las ilusiones
+127	Visión verdadera (a voluntad)
+128	Mira de visión verdadera
+129	Visión verdadera a voluntad
+130	Visión verdadera
+131	Glifo de visión verdadera
+132	Ceguera ante sombras de la visión verdadera
+133	Visión verdadera.
+134	Golpe certero
+135	Inscripción del nombre verdadero
+136	Con nombre verdadero
+137	Verdadero.
+138	Visión verdadera # pies de noche
+139	Visión verdadera # pies, telepatía
+140	Visión verdadera # pies, telepatía # pies
+141	Visión verdadera # pies.
+142	Visión verdadera (# pies)
+143	Visión verdadera.
+144	Confianza
+145	Corteza de la verdad
+146	Vínculo de la verdad
+147	Núcleo de la verdad
+148	Emplumado de la verdad
+149	Canalizador de la verdad
+150	Corazón de la verdad
+151	Infusión de verdad
+152	Horno de la verdad
+153	Tono de la verdad
+154	Protección de la verdad.
+155	Alambre de la verdad
+156	Núcleo de verdad
+157	Ojos de la verdad
+158	Ojo de vidrio de la verdad
+159	Lente de vidrio de la verdad
+160	Placas de la verdad
+161	Emplumado de pluma de la verdad
+162	Buscador de la verdad.
+163	Pliegue de acero de la verdad
+164	Cuerda de la verdad
+165	Lengua de la verdad
+166	Agua de la verdad
+167	Aguja de agua de la verdad
+168	Talla de madera de la verdad
+169	Probar
+170	Probar todos los minijuegos de artesanía
+171	Quori tsucora
+172	Tsunami #/semana
+173	Tsunami #/semana, +# CD de conjuros
+174	mar, # dic
+175	Tierra que rueda
+176	Lobo de la tundra
+177	Corteza afinada
+178	Cristal afinado
+179	Afinación
+180	Evento de afinación
+181	Diapasón
+182	Diapasón de la armonía
+183	Diente de gusano de túnel
+184	Expulsar muertos vivientes #/día
+185	Expulsar muertos vivientes.
+186	Cambiar las tornas.
+187	Activa o desactiva los efectos visuales
+188	Temporizador de turno
+189	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso.
+190	Expulsado
+191	Turquesa
+192	Fundición de turquesa
+193	Caparazón del dios tortuga
+194	Placas de caparazón de tortuga
+195	Paso del tutorial hecho (#)
+196	Vibra (desventaja en Sigilo).
+197	Crepúsculo
+198	Tejido de sarga
+199	Amuletos de yunques gemelos
+200	Casco doble
+201	Guijarro gemelo
+202	Soles gemelos
+203	Forja gemela
+204	Miembro retorcido
+205	Espasmo
+206	Se estremece, sin efecto
+207	Dos a la vez
+208	Dos objetos se baten en duelo en la TV
+209	Dos jugadores compiten durante la sesión
+210	Casquete de dos cabezas
+211	Tifón
+212	Bono típico
+213	Tiranosaurio rex
+215	Feo
+216	Ulitharid
+217	Mole sombría
+218	Lingote de umbra
+219	Martilleo umbrío
+220	Corazón umbrío
+221	Sal umbría
+222	Desequilibrado
+223	Sin deudas
+224	Sin deudas.
+225	Inflexible
+226	Palabra inflexible
+227	Forja irrompible
+228	Irrompible.
+229	Intacto
+230	Calma inquebrantable
+231	Gema de almas sin reclamar
+232	Poco común.
+233	Inconsciente # asaltos, #d# psíquico
+234	No muerto
+235	Desventaja contra no muertos y asustado.
+236	Espíritu no muerto
+237	Los no muertos no pueden abordarlo
+238	Los no muertos no pueden asustarte.
+239	A los no muertos no les gusta acercarse
+240	Los no muertos lo temen
+241	Los no muertos te sienten como uno de ellos
+242	Medusa de los bajos fondos
+243	Cristal del vacío de la Infraoscuridad
+244	Puerta de la forja subterránea
+245	Resaca (#d# a ti, derribado)
+246	Arco de la resaca.
+247	Cerbero del inframundo
+248	Combinación sin descubrir
+249	Deshacer acciones del DM
+250	Deshacer acciones del DM y copias nocturnas en la nube.
+251	Deshaz una salvación fallida #/descanso.
+252	Deshace todo el daño recibido.
+253	Deshacer el último cambio del arsenal
+254	Deshacer el último cambio del arsenal
+255	Deshacer hasta aquí
+256	Hueso imperecedero
+257	Consejero imperecedero
+258	Ascua imperecedera
+259	Soldado imperecedero
+260	Calor desigual
+261	Sin espíritus
+262	Paso inaudible
+263	Los disparos inaudibles siguen ocultos
+264	Inaudible.
+265	Impío
+266	Unicornio
+267	Pezuña de unicornio
+268	Cuerno de unicornio
+269	Crin de unicornio
+270	Une a dos grupos que se odiaban.
+271	Materiales desconocidos
+272	Método desconocido
+273	Desbloquear
+274	Gafado (# natural con #-#)
+275	Gafado.
+276	Protección contra el deshacer
+277	Deshacer un lugar
+278	Desenmascara a un impostor.
+279	Desenmascarador
+280	Sin dueño
+281	Se deshilacha (pierde # espacio)
+282	Se deshilacha.
+283	Cielo sin leer
+284	Sin comentarios
+285	Rebelde (desventaja en concentración)
+286	Rebelde (desventaja en la iniciativa).
+287	Rebelde.
+288	Mano invisible
+289	Imperturbable
+290	Horror indescriptible
+291	Reactivos sin gastar
+292	Inestable (desventaja en salvaciones).
+293	Inestable.
+294	Desenredar el telar
+295	Hasta la próxima
+296	No escrito
+297	Subir mi propia imagen de mapa
+299	Usar otra imagen de mapa
+300	Usa el favor de un patrón.
+301	Usar las condiciones de la forja
+302	Usar esto
+303	Usar este tamaño
+304	Usado
+305	Inútil.
+306	Usando
+307	Usurpado
+308	Maldición del usurpador
+309	Maldición del usurpador (desventaja en Car. # semana)
+310	Chamán uthgardt
+311	Desactivación por vacío
+312	Congelación por vacío
+313	Alteración del alma por vacío
+314	Debilitamiento por vacío
+315	Cuerno criado con magia de Vadalis
+317	Halcón valenar
+318	Sabueso valenar
+319	Corcel valenar
+320	Valor
+322	Vampirata
+323	Capitán vampirata
+324	Mago vampirata
+325	Vampiro
+326	Ala de murciélago vampiro
+327	Familiar vampírico
+328	Colmillo de vampiro
+329	Acero de colmillo de vampiro
+330	Acero de colmillo de vampiro (❥☾)
+331	Cuero de vampiro
+332	Señor vampiro
+333	Corazón del señor vampiro
+334	Tendón de vampiro
+335	Engendro vampírico
+336	Señor umbrío vampiro
+337	Broche de la capa del vampiro
+338	Vampírico
+339	Ixitxachitl vampírico
+340	Niebla vampírica
+341	Toque vampírico
+342	Toque vampírico #/día
+343	Toque vampírico #/día sin espacio.
+344	Toque vampírico (#/día)
+345	Flecha vampírica #/día
+346	Vampirismo
+347	Vargouille
+350	Cámara
+351	Cámara #
+352	Cámara y seguro
+353	La cámara no cobra cuotas
+355	Vegepigmeo
+356	Jefe vegepigmeo
+357	Vehículo
+358	Vehículo (#)
+359	Forja de vehículos
+360	Objeto vehículo, Raro o mejor
+361	Velo
+362	Vista del velo
+363	Veilveil (nivel #) #/día.
+364	Velociraptor
+365	Velomachus Lorehold
+366	Talla del veneno
+367	Baño de veneno
+368	Goteo de veneno
+369	Conductos de veneno
+370	Filtro de veneno
+371	Recolector de veneno
+372	Corazón de veneno
+373	Infusión de veneno
+374	Mezcla de veneno
+375	Rito del veneno
+376	Runa del veneno
+377	Escritura del veneno
+378	Trol venenoso
+379	Trol venenoso de Xhorhas
+380	Núcleo de veneno
+381	Besado por el veneno
+382	Colmillo venenoso
+383	Filo del beso venenoso
+384	Martilleo de placas venenosas
+385	Floración verde
+386	Conducto verde.
+387	Filo verde
+388	Horno verde
+389	Veredicto
+390	Vidrio de la veracidad
+391	Versátil (d#).
+392	Muy raro.
+393	Veterano
+394	De veterano
+395	De veterano o mejor
+396	Obra de veterano
+397	Escama de Vexarith
+398	Burla dañina
+399	Burla dañina +#d#
+400	Vigilia

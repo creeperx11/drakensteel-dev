@@ -1,0 +1,395 @@
+1	Agarre electrizante
+2	Agarre electrizante #/día
+3	Agarre electrizante +#d#.
+4	Agarre electrizante como reacción #/día
+5	Shoosuva
+6	Descanso corto
+7	Cartas de reglas breves para mostrar en la TV
+8	Corto.
+9	Arco corto (#d# perforante)
+10	Atajos
+11	Cortocircuito (sin magia)
+12	Espada corta
+13	Espada corta (#d# perforante)
+14	Los disparos pueden curar a un aliado #d# #/día
+15	Empuja # pies al impactar
+16	Empuja # pies al impactar #/turno
+17	Empujar # pies.
+18	Empuja a los atacantes # pies
+19	Mostrar todo
+20	Mostrar en la TV
+21	Mostrar en la TV
+22	Mostrar en la TV y los teléfonos
+23	Mostrar u ocultar herramientas
+24	Mostrar la vitrina en la TV
+25	Mostrar la escena en la TV
+26	Muestra el futuro en la escarcha.
+27	Número estrella
+28	Chillón
+29	Corazón de chillón
+30	Llama chillona
+31	Chilla (sordo # asaltos)
+32	Cabina santuario
+33	Corazón santuario de un dios perdido
+34	Manto sudario
+35	Símbolo sudario
+36	Sudario.
+37	Pliegue amortajado
+38	Malla sudario.
+39	Fragmento de Siberys
+40	Fragmento de dragón de Siberys ×#
+41	Fragmento de Siberys
+42	Sibriex
+43	Niño enfermo
+44	Asqueado
+45	Hoz
+46	Hoz (#d# cortante)
+47	Enfermizo
+48	Enfermizo.
+49	Rompeasedios
+50	Tensión de asedio.
+51	Laminados de asedio
+52	Monstruo de asedio (x# a objetos)
+53	Monstruo de asedio (x# a objetos).
+54	Monstruo de asedio.
+55	Vorpal de asedio
+56	Grabado de sellos
+57	Imprimación de sellos
+58	Sellos
+60	Pieza de firma
+61	Movimientos de firma
+62	Técnicas de firma
+63	Firmas
+64	Conectado ahora
+65	Silencio #/día
+66	Silencio #/día sin espacio.
+67	Silencio #/día, +#d# desde escondido
+68	Silencio #/día, invisible mientras estás quieto
+69	Silencio #/día, invisible mientras estás quieto
+70	Silencio #/día.
+71	Silencio # pies # asaltos.
+72	Silencio de # pies alrededor del objetivo # asaltos.
+73	Talla del silencio
+74	Infusión de silencio
+75	Lirio del silencio
+76	Mezcla de silencio
+77	Runa del silencio
+78	Escritura del silencio
+79	Acalla a una multitud hostil con una sola canción.
+80	Flecha de Silencio #/día
+81	Núcleo de silencio
+82	Silencio una vez por descanso corto
+83	Silencio.
+84	Campana silenciosa
+85	Lanzamiento silencioso
+86	Muerte silenciosa
+87	Vuelo silencioso
+88	Engranajes silenciosos
+89	Guardia silenciosa.
+90	Corazón silencioso
+91	Núcleo de corazón silencioso
+92	Muerte silenciosa (+#d# escondido).
+93	Muerte silenciosa.
+94	Fantasma silencioso
+95	Tono silencioso
+96	Estanque silencioso
+97	Rito silencioso
+98	Runas silenciosas
+99	Escritura silenciosa
+100	Escritura silenciosa.
+101	Cristal de nevada silenciosa
+102	Barniz silencioso
+103	Voto silencioso
+104	Tejido silencioso
+105	Envoltura silenciosa
+106	Lanzamiento silencioso #/día
+107	Tensión silenciosa
+108	Pasos silenciosos.
+109	Casco silencioso
+110	Disparos silenciosos
+111	Disparos silenciosos.
+112	Silencioso.
+113	Seda
+114	Tela de seda
+115	Tejido de seda
+116	Seda del silencio
+117	Seda de la reina araña
+118	Cristal de limo
+119	Enlodado (desventaja en concentración)
+120	Enlodado.
+121	Plata
+122	Banda de plata
+123	Abedul plateado
+124	Astilla de hoja de plata
+125	Fragmento del cordón de plata
+126	Escama pluma de dragón de plata
+127	Corazón de dragón de plata
+128	Escama de dragón de plata
+129	Dragón de plata recién nacido
+130	Corazón de plata
+131	Tinta de plata
+132	Juicio de plata
+133	Lago de plata
+134	Embudo de maná de plata
+135	Espejo de plata
+136	Aguja de plata
+137	Purificación de plata
+138	Cuerdas de plata
+139	Estilete de plata
+140	Hilo de plata
+141	Vacío plateado, dioses muertos a la deriva, pensamiento hecho sólido.
+142	Colmillo con cicatriz de plata
+143	Plateado
+144	Plateado (☀)
+145	Tintero de Silverquill
+146	Sencillo
+147	Grabado sencillo
+148	Ensordecimiento del grabado sencillo
+149	Supresión del vacío del grabado sencillo
+150	Defensa de aceite del grabado sencillo
+151	Núcleo prismático del grabado sencillo
+152	Defensa sencilla de gemas
+153	Modo sencillo
+154	Mira sencilla
+155	Reflejo del vidrio de la mira sencilla
+156	Forja sencilla
+157	El modo sencillo oculta los sistemas avanzados
+158	Polvo de simulacro
+159	Pecado (desventaja en Car.)
+160	Tendón
+161	Brigantina de tendón
+162	Haz de tendones
+163	Pliegue de tendón
+164	Costuras de tendón
+165	Tendón y acero
+166	Atadura de tendón
+167	Atado con tendón
+168	Tripa de arco de tendón
+169	Haz que un amigo moribundo se ponga en pie cantando.
+170	Canta en una boda o en un funeral.
+171	Flecha cantora.
+172	Cuarzo cantor
+173	Aguja única
+174	Singularidad
+175	Hoja de singularidad
+176	Corazón de singularidad
+177	Singularidad.
+178	Llamada de la sirena
+179	Caracola de sirena
+180	Coral de sirena
+181	Concha de sirena
+182	Pensamiento de sirena
+183	Última nota de la sirena
+184	Laringe de sirena
+185	Escama de sirena
+186	Escama de sirena (♪❄)
+187	Malla de escama de sirena
+188	Hermana Hilde
+189	Hermana Thessaly
+190	Ficha de la hermana Thessaly
+191	Hermana Thessaly, la Tejedora
+192	Hermana Vess
+193	Tinta parlante de Sivis
+197	Esqueleto
+198	Árbol de habilidades
+199	Saltar
+200	Saltar la configuración
+201	Saltar el objetivo
+202	Horda correteante
+204	Merodeador
+205	Cuerpo de calavera
+206	Talla de calavera
+207	Señor de las calaveras
+208	Calavera y huesos
+209	Respuesta del cielo
+210	Hierro del cielo
+211	Hierro del cielo (ϟ◉)
+212	Escama de hierro del cielo
+213	Hilo del cielo
+214	Ámbar gris de ballena celeste
+215	Piedra del canto de ballena celeste
+216	Forjado en el cielo
+217	Filo de hierro del cielo
+218	Quilla celeste
+219	Hueso de ballena celeste
+220	Martilleo de la forja celeste
+221	Estrella guía de la forja celeste
+222	Panel de vidrio celeste
+223	Roc de Skyjek
+224	Tensión perforacielos (técnica perdida)
+225	Junco celeste
+226	Hacia el cielo
+227	Incrustación celeste
+228	Tejecielos
+229	Hueso de slaad
+230	Hueso de slaad (※◎)
+231	Piel de slaad
+232	Tendón de slaad
+233	Piedra de slaad
+234	Renacuajo de slaad
+235	Cuerda floja.
+236	Escama de sierpe de escoria
+237	Escorificado.
+238	Dormir #/día
+239	Dormir #/día.
+240	Sueño (inconsciente)
+241	Dormir +#d#
+242	Dormir +#d# PG.
+243	Flecha de sueño #/día.
+244	Flecha de sueño.
+245	Flecha de sueño #/día
+246	Duerme una noche en un círculo feérico.
+247	Solo necesitas # h de sueño.
+248	Sueño con un crítico
+249	Esquirla de aguanieve
+250	Juego de manos
+251	Tajado (sangrando)
+252	Honda (#d# contundente)
+253	Se libra de las redes.
+254	Estela
+255	Rastreador reptante
+256	Devuelve el espacio con # (d#) #/día
+257	Lentitud
+258	Lentitud #/día
+259	Lentitud (doble)
+260	Lentitud +# objetivo
+261	Lentitud -# pies.
+262	Goteo lento
+263	Temple lento
+264	Ralentiza a los atacantes #/día
+265	Tensión lenta
+266	Lentitud con un crítico.
+267	Horno de combustión lenta
+268	Lento.
+269	Runa ralentizadora
+270	Disparo ralentizador.
+271	Aletargado.
+272	Mena del letargo
+273	Voluntad astuta
+274	Los objetos metálicos pequeños y sueltos se desplazan hacia él.
+275	Lo que se le debe al fundidor
+276	Castigo
+277	Castigo #/día.
+278	Castigo (daño rad.)
+279	Castigo.
+280	Renombre del herrero
+281	Caras de los herreros
+282	Las caras de los herreros reaccionan a la forja
+283	Generador de herreros
+284	Atuendos de herrero que crecen con la habilidad de forja
+285	Perfiles de herreros
+286	Plantilla de herreros
+287	Tienda del herrero
+288	Árbol de habilidades del herrero
+289	Especializaciones de herrero
+290	Ábaco del herrero
+291	Ojo del herrero.
+292	Carta estelar del herrero
+293	Diarios del herrero
+294	Juramentos del herrero
+295	Gremios de herreros con rangos, cuotas y noticias
+296	Herreros
+297	Herreros de alquiler
+298	Los herreros hacen votos a cambio de un bono
+299	Diarios de los herreros
+300	Herrería
+301	Mefítico de humo
+302	Corazón de serpiente de humo
+303	Vidrio ahumado
+304	Ahumado.
+305	Madera lisa
+306	Ahógalo en sal
+307	Carbón sofocado
+308	Arde sin llama (vulnerabilidad al fuego).
+309	Arde sin llama, sin efecto
+310	Arde sin llama.
+311	Mancha
+312	Manchado
+313	Bodega del contrabandista
+314	Se engancha
+315	Partido
+316	Resorte partido
+317	Cuerda partida
+318	Se parte (pierde # espacio)
+319	Rebota
+320	Se parte con un # natural.
+321	Se parte, sin efecto
+322	Se parte.
+323	Francotirador
+324	Mira del dios francotirador
+325	Nieve
+326	Emplumado de búho nival
+327	Perla de nieve
+328	Encaje de copos de nieve
+329	Oso lechuza nival
+330	Apagado (sin resistencia).
+331	Apagado del todo
+332	Apagado.
+333	Herrajes de madera planeadora
+334	Junta de rótula
+335	Junta de rótula, contrapeso
+336	Blando (-# al daño).
+337	Brillo suave
+338	Filo suavizado
+339	Solar
+340	Rayo solar
+341	Corona solar
+342	Dragón solar
+343	Pluma solar
+344	Llamarada solar
+345	Resplandor solar
+346	Quemadura solar de sombras
+347	Terror solar para los no muertos
+348	Corazón de solar
+349	Esquirla de la espada del solar
+350	De soldado
+351	Equipo de soldado
+352	Saludo de los soldados
+353	Los soldados saludan al estandarte
+354	Sólido
+355	Solidificado
+356	Se solidifica (sin bono).
+357	Se solidifica.
+358	Alguien que no quiere dar su nombre
+359	Algo se agita bajo la vieja fundición
+360	Atadura de canción
+361	Núcleo de canción
+362	Esencia de Canción
+363	Canalizador de canción
+364	Corazón de canción
+365	Infusión de canción
+366	Tinta de canción
+367	Mezcla de canción
+368	Rito de canción
+369	Rito de canción, rito del jugador
+370	Runa de canción
+371	Seda de canción
+372	Chispa de canción
+373	Infusión de canción
+374	Tejido de canción
+375	Núcleo de canción
+376	Canción de los héroes
+377	Canción de la creación
+378	Garganta de latón cantor
+379	Plegado en canción
+380	Emplumado de pájaro cantor
+381	Martilleo de placas cantoras
+382	Canciones de la creación
+383	Cadena de acero cantor
+384	Plegado de acero cantor
+385	Temple en agua cantora
+386	Sónico
+387	Afinación sónica
+388	Ojos de hollín
+389	Tinta de hollín
+390	Templado con calma
+391	Canción calmante
+392	Temple calmante
+393	Tiznado.
+394	Mal perdedor
+395	Alma
+396	Armadura del alma
+397	Puntada de saco de almas
+398	Arco del alma
+399	Vela del alma
+400	Carbón del alma

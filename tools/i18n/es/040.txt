@@ -1,0 +1,389 @@
+1	Arco salvaje
+2	Canalizador salvaje
+3	Canalizador salvaje.
+4	Pliegue salvaje
+5	Fortuna salvaje
+6	Martilleo salvaje
+7	Corazón salvaje
+8	Zumbido salvaje
+9	Cacería Salvaje
+10	Asta de la Cacería Salvaje
+11	Llamada de la Cacería Salvaje
+12	Entramado salvaje
+13	Magia salvaje +#.
+14	Núcleo de magia salvaje
+15	Perla de magia salvaje
+16	Oleada de magia salvaje, inestable.
+17	Pulido salvaje
+18	Forma salvaje #/día
+19	Forma salvaje (VD #) una vez por descanso largo.
+20	Tótem de forma salvaje
+21	Tótem de forma salvaje.
+22	La armadura se funde con la forma salvaje, +# pies de velocidad
+23	La forma salvaje conserva la armadura
+24	Oleada salvaje e inestable
+25	Oleada salvaje a voluntad #/día
+26	Oleada salvaje con un crítico (a tu elección)
+27	Oleada salvaje con un crítico.
+28	Oleada salvaje sobre ti
+29	Oleada salvaje sobre ti, #d# a ti
+30	Oleada salvaje.
+31	Afinación salvaje
+32	Tallado salvaje
+33	Voluntad salvaje
+34	Deseo salvaje
+35	Lugar salvaje
+36	Oleada salvaje
+37	Salvaje.
+38	Filo salvaje.
+39	Fuego descontrolado
+40	Laca de fuego descontrolado
+41	Espíritu del fuego descontrolado
+42	Turbonada de fuego descontrolado
+43	Paso del fuego descontrolado
+44	Vidrio salvaje
+45	Vidrio salvaje (※✦)
+46	Piel salvaje.
+47	Escama salvaje
+48	Enredadera salvaje
+49	Voluntad
+50	Evento de voluntad
+51	Fuego fatuo
+52	Vidrio de farol de fuego fatuo
+53	Se marchita, sin efecto
+54	Gana una batalla librada bajo la lluvia o la tormenta.
+55	Gana una prueba de fuerza o de resistencia.
+56	Gana un duelo de honor con el objeto.
+57	Gana un combate después de que todo saliera mal.
+58	Gana un juego de azar contra un tramposo.
+59	Evento de ráfaga de viento
+60	El viento lo levanta
+61	Flechas que cabalgan el viento
+62	Disparo de viento.
+63	Caminante del viento
+64	Lentitud del acero del caminante del viento
+65	Guiverno del viento
+66	Vidrio nacido del viento
+67	Calma del maestro del viento.
+68	Kobold alado
+69	Thrull alado
+70	Eladrin de invierno
+71	Acabado invernal
+72	Canalizador invernal
+73	Corazón invernal
+74	Miembro invernal
+75	Esquirla de luna invernal
+76	Paciencia invernal
+77	Placas invernales
+78	Runa invernal
+79	Solsticio de invierno
+80	Espíritu invernal
+81	Protección invernal.
+82	Lobo invernal
+83	Colmillo de lobo invernal
+84	Pelaje de lobo invernal
+85	Aliento helado del lobo invernal
+86	Solo en invierno
+87	Mordisco del invierno.
+88	Aliento del invierno.
+89	Corazón del invierno
+90	Escritura del invierno.
+91	Temple del corazón invernal
+92	Corazón invernal
+93	Alma invernal
+94	Astilla invernal
+95	Cuerpo de alambre
+96	Nudos de alambre
+97	Alambre de hierro
+98	Sab. (Trato con Animales)
+99	Sab. (Perspicacia)
+100	Sab. (Medicina)
+101	Sab. (Percepción)
+102	Sab. (Supervivencia)
+103	Sabiduría
+104	Deseo #/año
+105	Deseo #/año.
+106	Deseo (#/mes).
+107	Guardapelo de espoleta
+108	Esquirla de estrella de los deseos
+109	Corteza de voluta
+110	Vidrio de voluta
+111	Brillo de voluta
+112	Corazón de voluta
+113	Chispa de voluta
+114	Hilo de voluta
+115	Saeta de bruja +#d#.
+116	Ramita de la escoba de la reina bruja
+117	Marchitar
+118	Bruja de Witherbloom
+119	Muerte marchita
+120	Polvo de Withermark (nivel #; nivel # a nivel #)
+121	Se marchita (desventaja en concentración)
+122	Se marchita (pierde # espacio)
+123	Se marchita, sin efecto
+124	Se marchita.
+125	Testigo
+126	Llama testigo
+127	Luz testigo
+128	Perla testigo
+129	Runa testigo
+130	Protección del testigo.
+131	Presencia un conjuro de nivel # o superior.
+132	Presencia la destrucción de algo muy antiguo.
+133	Glasto
+134	Azul glasto
+135	Empuñadura floja
+136	Caminante de la desgracia
+137	Lobo
+138	Acabado de lobo
+139	Luna del lobo
+140	Manada de lobos
+141	Ribete de piel de lobo
+142	Tótem de calavera de lobo
+143	Espíritu de lobo
+144	Hueso de lobo
+145	Empuñadura de hueso de lobo
+146	Piel de lobo
+147	Temple de la manada
+148	Acónito
+149	Canción del lobo
+150	Acero de lobo
+151	Acero de lobo (✥⚒)
+152	Colmillo del invierno del lobo
+153	Madera
+154	Modelado de madera
+155	Glasto de madera
+156	Núcleo de madera
+157	Corazón de madera
+158	Forro de madera
+159	Culata de madera
+160	Carbonización de la culata de madera por el fuego
+161	Tela de lana
+162	Las palabras gastan aliento.
+163	Huargo
+164	Trabajo
+165	Trabaja solo a la luz de la luna
+166	Trabajar las técnicas
+167	Evento de rotura del banco de trabajo
+168	Trabajadores
+169	Mundo
+170	Rompemundos o mejor
+171	Canalizador del mundo
+172	Escudo del mundo
+173	Alma del mundo
+174	Árbol del Mundo
+175	Corazón de la enredadera del mundo
+176	Eventos del mundo
+177	Eventos del mundo que hacen que se busquen algunos objetos
+178	Mundo → Aventura
+179	Mundo → Mercados
+180	Mundo → Dónde estás
+181	Inmunidad del mundo
+182	Devorado por el mundo
+183	Forja de hueso del mundo
+184	Con hueso del mundo
+185	Raíz del mundo
+186	Vulnerabilidad al fuego de la raíz del mundo
+187	Savia del mundo
+188	Muerte por fuego de la savia del mundo
+189	Alma del mundo
+190	Injerto del Árbol del Mundo
+191	Miembro del Árbol del Mundo
+192	Injertado del Árbol del Mundo
+193	Piel de gusano
+194	Lo llevaba una legión que cabalgaba las tormentas.
+195	Lo llevaba el general que nunca conoció la derrota.
+196	Lo llevaban los gigantes que gobernaban las tormentas.
+197	Lo llevaba el rey de las bestias.
+198	Lo llevaba la reina de la corte de las sombras.
+199	Tejido por una reina de las arañas.
+200	Espectro
+201	Esencia de espectro
+202	Hierro de espectro
+203	Hierro de espectro (❃☾)
+204	Malla de hierro de espectro
+205	Señor espectro
+206	Corona del señor espectro
+207	Sudario de espectro
+208	Sauce de espectro
+209	Cerrar la noche
+210	Empuñadura envuelta.
+211	Ira
+212	Hierro de naufragio
+213	Wren Plumalínea
+214	Wren Plumalínea (oficial)
+215	Cristal del edicto
+216	Lingote del edicto
+217	Bloqueo del escritor
+219	Erróneo (objetivo al azar)
+220	Color equivocado
+221	Hierba equivocada
+222	Medida equivocada
+223	Tamaño equivocado
+224	Palabra equivocada
+225	Ceniza de sierpe
+226	Varita de colmillo de sierpe
+227	Emplumado de sierpe
+228	Escama de sierpe
+229	Diente de sierpe
+230	Diente de sierpe (✹✥)
+231	Con escamas de sierpe
+232	Tensión del fuego de sierpe
+233	Escama de sierpe
+234	Emplumado de escama de sierpe
+235	Capas de escama de sierpe
+236	Hablante de las sierpes
+237	Guiverno
+238	Saco de veneno de la reina guiverno
+239	Cuerda de tendón de guiverno
+240	Aguijón de guiverno
+241	Veneno de guiverno
+242	Membrana del ala de guiverno
+246	Runa de titán de Xen'drik
+247	Runa de titán de Xen'drik (técnica antigua)
+249	Xorn
+250	Corazón de xorn
+251	Anillo de las fauces de xorn
+252	Placas de xorn
+253	Xvart
+254	Brujo xvart de Raxivort
+255	Yagnoloth
+256	Cuerpo de yak
+257	Sacerdote hombre yak
+258	Guerrero hombre yak
+259	Yan-C-Bin
+261	Milenrama
+262	Yawna Pieligero
+263	Templado por los años
+264	Acero de los años
+265	Yeenoghu
+266	Enredadera de almizcle amarillo
+267	Zombi de almizcle amarillo
+268	Amarillea.
+269	Sabueso yeth
+270	Yeti
+271	Pellejo de yeti anciano
+272	Colmillo de yeti
+273	Corazón de yeti
+274	Alabeo por calor de forja del tejo
+275	Iniciativa del tejo
+276	Culata perforante de tejo
+277	Madera de tejo
+278	Miembro de Yggdrasil
+279	Raíz de Yggdrasil
+280	Yochlol
+281	No respondes ante nadie
+282	Puedes ver a las criaturas invisibles a # pies o menos.
+283	Puedes sentir el agua a # pies o menos.
+284	Puedes hablar con las bestias a voluntad.
+285	No te pueden hechizar para que rompas una promesa.
+286	No te pueden desarmar.
+287	No te pueden sorprender mientras estás despierto.
+288	No necesitas comer durante una semana.
+289	No necesitas dormir, solo descansar.
+290	Sueñas por primera vez
+291	Sientes cada latido.
+292	Tienes ventaja en las salvaciones contra enfermedades.
+293	Oyes un latido
+294	No necesitas dormir, solo descansar
+295	Solo necesitas # horas de sueño.
+296	Nunca olvidas a una criatura a la que has impactado.
+297	Nunca necesitas dormir con armadura.
+298	Rescatas una pieza que vale # po.
+299	Ves a través de la invisibilidad a # pies o menos.
+300	Vendes los objetos un #% más caros
+301	Sientes la magia a # pies o menos a voluntad.
+302	Hueles el hierro y el acero a # pies o menos.
+303	Recibes la mitad del daño por caída.
+304	No recibes daño por caída.
+305	Entiendes cualquier idioma que se cante.
+306	Dragón de amatista joven
+307	Dragón negro joven
+308	Dragón azul joven
+309	Dragón de latón joven
+310	Dragón de bronce joven
+311	Dragón de cobre joven
+312	Dragón de cristal joven
+313	Dragón profundo joven
+314	Dragón esmeralda joven
+315	Dragón de oro joven
+316	Dragón verde joven
+317	Kruthik joven
+318	Dragón de piedra lunar joven
+319	Dragón rojo joven
+320	Dragón rojo joven)
+321	Remorhaz joven
+322	Dragón de zafiro joven
+323	Dragón de plata joven
+324	Dragón de topacio joven
+325	Dragón blanco joven
+326	Tus pruebas de Medicina para estabilizar siempre tienen éxito.
+327	Tus conjuros de frío ralentizan # pies más.
+328	Tus constructos conjurados tienen +# CA.
+329	Tu daño de fuego también hace # necrótico.
+330	Tu daño de fuego también envenena con un crítico.
+331	Tu daño de fuego ignora la resistencia una vez por turno.
+332	Tus pasos no hacen ruido
+333	Tus pasos no hacen ruido.
+334	Tus agarres hacen #d# contundente cada turno.
+335	Tus agarres hacen #d# de fuego cada turno.
+336	Tu curación también cura enfermedades.
+337	Tus impactos hacen +#d# de fuego.
+338	Tus impactos agarran a criaturas medianas (CD #).
+339	Tus impactos sobre criaturas hechizadas hacen +#d# de veneno.
+340	Tus impactos sobre infernales hacen +#d# radiante.
+341	Tus impactos sobre criaturas voladoras hacen +#d#.
+342	Tus impactos empujan # pies a las criaturas medianas.
+343	Tus objetos empiezan con +# de vínculo
+344	Tus saltos se duplican.
+345	Tus PG máximos aumentan en tu nivel.
+346	Tus PG máximos aumentan en tu bonificador por competencia.
+347	Tus conjuros necróticos ensordecen si se falla la salvación.
+348	Tus jugadores escriben
+349	Tu historial
+350	Tu reflejo te avisa
+351	Tu herrería
+352	Tus conjuros no hacen ruido
+353	Tus conjuros también empujan a las criaturas grandes.
+354	Tus pasos no hacen ruido
+355	Tu velocidad nadando aumenta # pies.
+356	El código de tu mesa
+357	No se pueden leer tus pensamientos sin tu permiso.
+358	Tus dardos arrojados hacen +#d# perforante.
+359	Tus objetos arrojados hacen +#d#.
+360	Tus golpes sin armas pueden envenenar (CD #)
+361	Tu voz llega a una milla
+362	Tu velocidad caminando aumenta # pies.
+363	Tus ataques con arma hacen +#d# de fuego.
+364	Tu arma se pone al rojo vivo
+365	No te pueden desarmar el arma.
+367	Ysolde
+368	Ficha de Ysolde
+369	Ysolde, la Viuda de Escarcha
+370	Abominación yuan-ti
+371	Anatema yuan-ti
+372	Guardián de la camada yuan-ti
+373	Malison yuan-ti
+374	Susurramentes yuan-ti
+375	Hablante de pesadillas yuan-ti
+376	Amo del foso yuan-ti
+377	Sangrepura yuan-ti
+378	Esquirla de la estrella de Yule
+379	Rakshasa zakya
+382	Zaratán
+383	Zariel
+384	Corteza de céfiro
+385	Polvo de céfiro
+386	Cefirina
+388	Zodar
+390	Zombi
+391	Coágulo de zombi
+392	Cerebro del señor zombi
+393	Propagador de la plaga zombi
+394	Diente de zombi
+395	Zona de verdad #/día
+396	Zona de verdad #/día.
+397	Zona de verdad +# CD
+398	Zona de verdad +# CD.
+399	Zona de verdad una vez por descanso largo
+400	Zona de verdad.

@@ -1,0 +1,400 @@
+1	#d# perforante al portador, aturdido # asaltos, -# CA
+2	#d# perforante/turno, vulnerabilidad a lo contundente, -# velocidad
+3	#d# psíquico, asustado # h
+4	#d# radiante a ti, cegado # asaltos
+5	#d# radiante a ti, aturdido # asaltos
+6	#d# al principio del siguiente turno del objetivo.
+7	#d# contundente, #/descanso; +#d# radiante contra infernales y muertos vivientes
+8	#d# contundente, #/descanso; +#d# de trueno en tus conjuros
+9	#d# de frío y tiene velocidad # durante # asalto (CD # Des. mitad, sin ralentizar).
+10	#d# de fuego a cada criatura a # pies o menos del objetivo.
+11	#d# radiante
+12	#d# radiante (CD # Des. mitad).
+13	#d# a ti, apresado # asaltos
+14	#d# a ti, no puedes respirar # asaltos
+15	#–# elige una fila, D tira el paso, E el evento, W el Despertar.
+16	#–#: Legendario.
+17	#–#: Raro
+18	#–#: Muy raro
+19	(# pt): +# Punto de Forja al principio de cada objeto
+20	(# pt): +# Punto de Forja en cada resultado Excelente o mejor
+21	(# pt): +# Punto de Forja en cada # natural en el yunque
+22	(# pt): +# Punto de Forja cada vez que falla una de tus pruebas
+23	(# pt): +# Puntos de Forja al principio de cada objeto y +# al Despertar
+24	(# pt): +# a las pruebas de cualquier técnica que hayas usado al menos # veces
+25	(# pt): +# a las pruebas de técnicas que llevan dos o más esencias
+26	(# pt): +# a las pruebas de cada herrero mientras estés conectado
+27	(# pt): +# a cada prueba de técnica y +# al Despertar
+28	(# pt): +# a cada prueba de técnica en una forja donde hayas terminado # o más objetos
+29	(# pt): +# al Despertar por cada Éxito excelente o mejor en el objeto (hasta +#)
+30	(# pt): +# al Despertar de cada objeto mientras estés conectado
+31	(# pt): +# al Despertar de tus objetos y +# de renombre por cada objeto que termines
+32	(# pt): +# al Despertar, y +# más si el objeto no tiene Inestabilidad
+33	(# pt): +# a la primera prueba de técnica de cada objeto
+34	(# pt): +# a tus pruebas mientras la Inestabilidad sea # o menos
+35	(# pt): +# a tus pruebas mientras la Inestabilidad sea # o más
+36	(# pt): +# a tus tiradas cuando la mesa tira a la vez (desastres, rituales)
+37	(# pt): Tras un Éxito excelente o mejor, +# a tu siguiente prueba de técnica
+38	(# pt): Tras fallar una prueba de técnica, +# a la siguiente
+39	(# pt): Cada prueba de técnica fallida aún da al objeto # de esencia de un tipo al azar
+40	(# pt): Cada objeto que empiezas gana # de esencia de un tipo al azar
+41	(# pt): Cada objeto que empiezas gana # de esencia más
+42	(# pt): Cada objeto que empiezas gana # esencias más de tipos al azar
+43	(# pt): Cada #º objeto que terminas devuelve un Fragmento Estelar
+44	(# pt): Cada Éxito excelente o mejor quita # de Inestabilidad
+45	(# pt): Cada objeto empezado en la mesa recibe +# Punto de Forja mientras estés conectado
+46	(# pt): Cada uno de los demás herreros recibe +# a las pruebas mientras estés conectado
+47	(# pt): Las subidas de Inestabilidad de # o más en tus objetos se reducen a la mitad
+48	(# pt): Una vez por objeto, un Éxito básico se convierte en Éxito excelente
+49	(# pt): Una vez por objeto, una prueba fallida se convierte en Éxito básico
+50	(# pt): Una vez por objeto, una prueba de técnica fallida se convierte en Éxito básico
+51	(# pt): Una vez por objeto, un # natural en una prueba de técnica es solo un fallo
+52	(# pt): Una vez por objeto, un # natural en tu prueba es solo un fallo
+53	(# pt): Una vez por objeto, una tirada de técnica por debajo de # se repite (quédate con la más alta)
+54	(# pt): Las tiradas de toda la mesa (desastres, rituales) necesitan un éxito menos
+55	(# pt): Se ignoran los primeros # de Inestabilidad que gana cada objeto
+56	(# pt): Se ignora la primera Inestabilidad que gana cada objeto
+57	(# pt): Se ignoran los siguientes # de Inestabilidad que gana cada objeto
+58	(# pt): Cuando terminas un objeto, cada jugador conectado gana # PX de la habilidad de Forja
+59	(# pt): Mientras estés conectado, cada uno de los demás herreros recibe +# Punto de Forja con un # natural
+60	(# pt): Mientras estés conectado, cada herrero (tú también) recibe +# a las pruebas de técnica y al Despertar
+61	(# pt): Mientras estés conectado, una vez por objeto el # natural de otro herrero es solo un fallo
+62	(# pt): Mientras estés conectado, se ignora la primera Inestabilidad que gana el objeto de cada uno de los demás herreros
+63	(# pt): Tu habilidad de Forja cuenta # rango más alto
+64	(# pt): Tu habilidad de Forja cuenta # rango más alto
+65	(#+): −# a cada prueba, los minijuegos son un paso más difíciles y rápidos, y el trabajo se lleva una cicatriz permanente por el camino.
+66	(#–#): Sin penalización a las pruebas.
+67	(+#): Forja serena +#
+68	(Una campana que dobla antes de los desastres) +# a cada Despertar; cada prueba de técnica es # más difícil; cada forja empieza con +# de Perdición.
+69	(Una tormenta embotellada que aún retumba) +# a cada Despertar; cada forja empieza con +# de Inestabilidad.
+70	(Un ladrillo del primer horno) +# a cada Despertar; cada forja empieza con +# de Llama.
+71	(Una carta de estrellas de la suerte para forjar) Cada forja empieza con +# de Éter; +# a la primera prueba de técnica de cada forja.
+72	(Una diadema de los reyes de la forja) +# a cada Despertar.
+73	(Un paño que apaga chispas y sonidos) Se ignoran los primeros # de Inestabilidad de cada forja.
+74	(Un engranaje de una torre que detuvo el tiempo) +# Punto de Forja al principio de cada forja; cada forja empieza con +# de Tiempo.
+75	(Una brújula que señala el golpe perfecto) Cada prueba de técnica es # más fácil; −# Punto de Forja al principio de cada forja.
+76	(Un dado tallado en un diente de la suerte) Cada forja empieza con +# de Suerte.
+77	(Un dado con un número distinto de caras en cada tirada) +# a cada Despertar; cada forja empieza con +# de Inestabilidad; cada forja empieza con +# de Caos.
+78	(Un colmillo que gotea para siempre) Cada forja empieza con +# de Veneno.
+79	(Una lima bendecida por un santo herrero) Cada prueba de técnica es # más fácil.
+80	(Un frasco que nunca se vacía) Cada forja empieza con +# de Vida.
+81	(Un diapasón que suena en la tonalidad de la forja) Cada forja empieza con +# de Canción.
+82	(Un fragmento del motor de un barco celeste) +# a cada Despertar; cada forja empieza con +# de Éter.
+83	(Un vaso lleno de arena que canta) Cada forja empieza con +# de Arena.
+84	(Un martillo cubierto de pan de oro) +# a cada Despertar; +# Punto de Forja al principio de cada forja.
+85	(Un cuerno que endereza el martillo) +# a la primera prueba de técnica de cada forja.
+86	(El mazo de un juez fundido en bronce) Cada prueba de técnica es # más fácil; cada forja empieza con +# de Orden.
+87	(Un nudillo de piedra de un gigante de las montañas) Cada forja empieza con +# de Piedra.
+88	(Una lámpara que muestra las cosas como son) Cada forja empieza con +# de Verdad.
+89	(Una lámpara cuya llama es un espíritu) Cada forja empieza con +# de Espíritu.
+90	(Una pesa de plomo de la suerte) +# Punto de Forja al principio de cada forja; +# a la primera prueba de técnica de cada forja.
+91	(Un gancho de carnicero convertido en herramienta de herrero) Cada forja empieza con +# de Inestabilidad; cada forja empieza con +# de Carne.
+92	(Un espejo que muestra los defectos del metal) Cada prueba de técnica es # más fácil; cada forja empieza con +# de Verdad.
+93	(Un clavo de la puerta de un templo) −# a cada Despertar; cada prueba de técnica es # más fácil; se ignoran los primeros # de Inestabilidad de cada forja.
+94	(Una red que atrapa malos sueños y chispas sueltas) Se ignoran los primeros # de Inestabilidad de cada forja; cada forja empieza con +# Mistsight (nivel #; nivel # a nivel #).
+95	(Una placa pulida que atrapa la luz del alba) Cada forja empieza con +# de Radiante.
+96	(Una pluma que dibuja lo que soñaste) Cada forja empieza con +# Mistsight (nivel #; nivel # a nivel #).
+97	(Un anillo sobre el que juró un gremio de armeros) +# Punto de Forja al principio de cada forja; se ignoran los primeros # de Inestabilidad de cada forja.
+98	(Una moneda real usada como pesa) Cada forja empieza con +# de Corona.
+99	(Un ungüento que alivia al metal y al herrero por igual) Se ignoran los primeros # de Inestabilidad de cada forja; cada forja empieza con +# de Bálsamo.
+100	(Una vaina que guarda la oscuridad) Cada forja empieza con +# de Sombra.
+101	(Una concha que guarda la atracción del océano) Cada forja empieza con +# de Marea.
+102	(Una piedra lisa sujeta en la mano torpe) −# a cada Despertar; se ignoran los primeros # de Inestabilidad de cada forja.
+103	(Una piedra que zumba con el pensamiento) Cada forja empieza con +# de Mente.
+104	(Un tornillo de banco que nunca suelta) −# a cada Despertar; se ignoran los primeros # de Inestabilidad de cada forja; +# a la primera prueba de técnica de cada forja.
+105	(Una piedra de afilar que bebe una gota de sangre) +# a cada Despertar; cada forja empieza con +# de Inestabilidad; cada forja empieza con +# de Carne.
+106	(Un yunque que no hace ruido) Cada forja empieza con +# Veilveil (nivel #).
+107	(Un reloj de arena que corre más despacio cerca de la forja) +# Puntos de Forja al principio de cada forja.
+108	(Un fuelle que sopla aire frío) Se ignoran los primeros # de Inestabilidad de cada forja; cada forja empieza con +# de Escarcha.
+109	(Un fuelle que ruge como un vendaval) +# a cada Despertar; cada prueba de técnica es # más difícil.
+110	(Tiza que dibuja líneas de nada) Cada forja empieza con +# de Vacío.
+111	(Polvo barrido del camino de un cometa) +# a cada Despertar; cada prueba de técnica es # más difícil; +# Punto de Forja al principio de cada forja.
+112	(Brasas que nunca se apagan) Cada forja empieza con +# de Inestabilidad; cada forja empieza con +# de Llama.
+113	(Notas al margen de un maestro muerto) Cada prueba de técnica es # más fácil; −# Punto de Forja al principio de cada forja; se ignoran los primeros # de Inestabilidad de cada forja.
+114	(Esporas que comen óxido) Cada forja empieza con +# de Podredumbre.
+115	(El primer eslabón de una cadena legendaria) Se ignoran los primeros # de Inestabilidad de cada forja; cada forja empieza con +# de Cadena.
+116	(El diente de un gran lobo) Cada forja empieza con +# de Bestia.
+117	(El botón ↶ Deshacer de la cabecera sigue deshaciendo la última elección de la forja.)
+118	(Unas tenazas que antaño sacaban clavos de ataúdes) +# a cada Despertar; cada prueba de técnica es # más difícil.
+119	(Dos yunques diminutos en una cadena) +# Punto de Forja al principio de cada forja; +# a la primera prueba de técnica de cada forja.
+120	(Llevado por un herrero que nunca falló) Cada prueba de técnica es # más fácil; +# a la primera prueba de técnica de cada forja.
+121	(una capa de acero se desliza adelante y atrás sobre la pila)
+122	(una placa se desliza adelante y atrás sobre su contorno)
+123	(una semana y #-# po en materiales) tira d#
+124	(añade antes un webhook en Forja → 📣 Discord)
+125	(mezcla esencia roja, verde y azul (cada control está rotulado) hasta que tu vial sea igual al del borde dorado, y luego fíjalo)
+126	(ambos golpean al mismo objetivo en un asalto): cada uno añade +#d# de daño de su propio tipo.
+127	(copia la runa de la izquierda en la cuadrícula de la derecha como su reflejo, y luego pulsa listo)
+128	(traza un trazo rápido y firme a lo largo del borde curvo, del punto dorado al gris, sin volver atrás)
+129	(dibuja el glifo de un solo trazo, desde su punto dorado, sin alejarte de su línea).
+130	(cada abolladura necesita tantos golpes como puntos tiene)
+131	(de los personajes enlazados, o de la etapa de la campaña).
+132	(oro que paga el jugador para que le forjen el objeto)
+133	(mantén para tensar; la tensión sube cada vez más rápido)
+134	(mantén el filo sobre la marca dorada mientras recorre la rueda)
+135	(# natural en ambos, +#).
+136	(un portador ataca al otro, o discuten): ambos ataques tienen desventaja, y cada objeto susurra a su portador.
+137	(pon pesas en el platillo derecho hasta que pese exactamente lo mismo que el izquierdo, y luego pulsa listo)
+138	(repite un evento o el Caos).
+139	(frota adelante y atrás sobre la superficie mate hasta que brille, antes de que se acabe el tiempo)
+140	(fija el ángulo y la potencia, y luego dispara por encima del muro hacia el blanco, en cinco segundos)
+141	(desliza el punto de apoyo bajo la hoja hasta que quede nivelada, y luego pulsa fijar)
+142	(acércate solo mientras el ciervo pasta (verde: muévete))
+143	(golpea cinco veces cuando la chispa cruce la franja dorada)
+144	(toca las placas para girarlas hasta que todas las flechas apunten arriba)
+145	(toca los remaches en orden, del # al último, antes de que se acabe el tiempo)
+146	(toca las piezas para girarlas hasta que una línea de poder vaya del glifo de la izquierda al de la derecha)
+147	(las letras de una palabra de poder están desordenadas)
+148	(el blanco se mueve y tu flecha tarda en volar)
+149	(da la vuelta a dos hebillas cada vez y encuentra todas las parejas en el menor número de intentos)
+150	(gira la tensión hasta que tu cuerda vibre como la onda dorada, y luego fíjala)
+151	(dos rondas: mira cómo se iluminan las runas y luego tócalas en el mismo orden)
+152	(espera a ¡dispara! y luego toca tan rápido como puedas)
+153	(mira cómo disparan los arqueros con un ritmo y luego repite ese ritmo tocando)
+154	(calcula cuánto metal necesita la receta y elige la respuesta antes de que se enfríen las brasas)
+155	+# CA (sustituye al +#).
+156	+# CA después de que un aliado caiga a # PG.
+157	+# CA contra el primer impacto de cada asalto; +# pies de velocidad
+158	+# CA contra el primer impacto de cada asalto; +# a la iniciativa
+159	+# CA contra el primer impacto de cada asalto; +#d# de trueno en tus conjuros
+160	+# CA contra el primer impacto de cada asalto; ventaja en las pruebas de Carisma con nobles
+161	+# CA contra el primer impacto de cada asalto; ventaja en las salvaciones contra la confusión
+162	+# CA contra el primer impacto de cada asalto; los enemigos a los que impactas reciben -# a su siguiente salvación
+163	+# CA contra el primer impacto de cada asalto; Inmovilizar persona una vez por descanso largo
+164	+# CA contra el primer impacto de cada asalto; resistencia a lo contundente
+165	+# CA contra el primer impacto de cada asalto; Silencio una vez por descanso corto
+166	+# CA contra el primer impacto de cada asalto; Zona de verdad una vez por descanso largo
+167	+# CA y +# a las tiradas de ataque.
+168	+# CA y Evasión: además, el portador gana Evasión
+169	+# CA y Resistencia mágica: además, el portador gana Resistencia mágica (ventaja en las salvaciones contra conjuros y otros efectos mágicos).
+170	+# CA y Curar en masa por encuentro gracias a la energía divina.
+171	+# CA y Consciente: la armadura gana consciencia con Inteligencia # y puede comunicarse telepáticamente con su portador.
+172	+# CA y Maremoto una vez al día.
+173	+# CA y la capacidad de volverse inmune a un conjuro por turno hacen al portador casi intocable.
+174	+# CA durante # min, #/descanso; +# a la iniciativa
+175	+# CA durante # min, #/descanso; +#d# de trueno en tus conjuros
+176	+# CA durante # min, #/descanso; ventaja en las salvaciones contra la confusión
+177	+# CA durante # min, #/descanso; destierra a una criatura # asalto si falla la salvación, #/descanso
+178	+# CA durante # min, #/descanso; Restablecimiento menor una vez por descanso largo
+179	+# CA durante # min, #/descanso; resistencia a lo contundente
+180	+# CA durante # min, #/descanso; resistencia a lo cortante
+181	+# CA durante # min, #/descanso; Silencio una vez por descanso corto
+182	+# CA durante # min, #/descanso; velocidad nadando igual a la velocidad caminando
+183	+# CA durante # minuto
+184	+# CA por cada # PG que te falten (máx. +#).
+185	+# CA por protección divina.
+186	+# CA por una fabricación impecable.
+187	+# CA por el escudo caótico.
+188	+# CA por la respuesta del arma, inmunidad total al daño de ácido, y el metal no se oxida
+189	+# CA en luz tenue u oscuridad.
+190	+# CA de forma pasiva por campos de protección constantes.
+191	+# CA representa una capacidad defensiva casi perfecta.
+192	+# CA mientras no te hayas movido este turno.
+193	+# CA mientras lo sujetes con las dos manos.
+194	+# CA mientras estés de pie en el suelo.
+195	+# CA, aura de +# a las salvaciones, Llama sagrada
+196	+# CA, inmune al fuego, arma de aliento #/día
+197	+# CA, inmune a lo necro. y lo rad., Curar en masa.
+198	+# CA, Maremoto #/día, respirar bajo el agua
+199	+# CA, y una vez por descanso largo lanza Gleamfield (nivel #; nivel # a nivel #)
+200	+# CA, y el objeto ignora el primer impacto crítico de cada día.
+201	+# CA, inmunidad a ser derribado, asustado o hechizado, y los conjuros que solo te tienen a ti como objetivo se reflejan al lanzador con #-# en un d#.
+202	+# CA; inmunidad al trueno y al relámpago.
+203	+# CA; una vez por descanso largo Bulwarkrally (nivel #; nivel # a nivel #).
+204	+# CA; resistencia a lo contundente y lo perforante mientras estés quieto.
+205	+# CA; resistencia al daño de armas; aliados a # pies o menos +# CA.
+206	+# de esencia de Llama, y las forjas empiezan # de Inestabilidad más calientes.
+207	+# Punto de Forja y +# en el Despertar.
+208	+# Punto de Forja al principio de cada forja.
+209	+# Punto de Forja en cada resultado Excelente o mejor.
+210	+# Punto de Forja, +# en el Despertar, y puede enfriar el metal (−# Inestabilidad) entre pasos.
+211	+# de Inestabilidad al principio de cada forja, cada CD +#, y puede atacar (+# Inestabilidad) entre pasos.
+212	+# de Inestabilidad al principio de cada forja.
+213	+# de Suerte a la siguiente tirada.
+214	+# de esencia Radiante y +# de Éter.
+215	+# alcance, ver lo invisible a # pies y visión verdadera completa que atraviesa todas las ilusiones.
+216	+# de esencia de Podredumbre y +# de Perdición, y cada CD de prueba −# para los desesperados.
+217	+# de Sombra
+218	+# de esencia de Sombra y +# en el Despertar.
+219	+# CD de conjuros, absorbe conjuros de nivel #, y Contraconjuro a voluntad.
+220	+# Fuerza (si es placas pesadas), ventaja en las pruebas de Fuerza/Atletismo.
+221	+# Fuerza (hasta un máximo de #).
+222	+# Fuerza al lanzador (máx. #).
+223	+# de esencia de Marea y un reactivo más.
+224	+# en #
+225	+# en el Despertar si sale bien.
+226	el +# en el Despertar lo compensa.
+227	+# en el Despertar de tu siguiente objeto
+228	+# en el Despertar además, y su dueño gana una acción legendaria por asalto (un ataque).
+229	+# en el Despertar al forjar este tipo de objeto.
+230	+# en el Despertar, un límite de rareza mayor y un gran poder, a un precio
+231	+# en el Despertar, y la forja se enfría # de Inestabilidad al colocarse.
+232	+# en el Despertar, y el objeto gana un poder de marca de dragón (la marca del propio portador, o una al azar).
+233	+# en el Despertar, y la marca del herrero: los objetos que forja muestran su nombre.
+234	+# en el Despertar, el objeto gana el poder del objeto antiguo, y la forja recibe +# de Inestabilidad.
+235	+# en el Despertar, el límite de rareza sube uno y el objeto gana un gran poder, a un precio (Inestabilidad, pruebas más difíciles, un material mítico o una desventaja).
+236	+# pies de velocidad (sustituye al +#).
+237	+# pies de velocidad y Correr como acción adicional.
+238	+# pies de velocidad y velocidad trepando igual a tu velocidad.
+239	+# pies de velocidad de noche.
+240	+# pies de velocidad, y ventaja en las pruebas de Sabiduría (Percepción) basadas en el olfato.
+241	+# pies de velocidad; ventaja en las pruebas para no perder el equilibrio.
+242	+# pies a tu alcance o distancia.
+243	+# po al fondo del grupo por descanso largo
+244	+# PG máximos por nivel.
+245	+# ahora, un favor pendiente
+246	+# en la siguiente prueba.
+247	+# CD de salvación de conjuros (se acumula).
+248	+# CD de salvación de conjuros y tiradas de ataque de conjuro.
+249	+# CD de salvación de conjuros.
+250	+# a todo el daño.
+251	+# al ataque y al daño (o a la CA) y el mayor poder de su esencia una vez por descanso largo.
+252	+# al ataque y al daño, y tu palabra jurada se vuelve mágicamente vinculante para los demás.
+253	+# al ataque y al daño; una vez al día, ignora la resistencia de una criatura.
+254	+# a las tiradas de ataque y las CD de salvación de conjuros, y una vez por descanso largo actúa por sí mismo: un ataque o conjuro extra en el turno de su dueño.
+255	+# a las tiradas de ataque y las CD de salvación de conjuros.
+256	+# a las tiradas de ataque bajo el cielo nocturno abierto.
+257	+# a las tiradas de ataque contra una criatura a la que fallaste el turno pasado.
+258	+# a las tiradas de ataque contra cobertura.
+259	+# a las tiradas de ataque cuando un aliado está a # pies o menos de tu objetivo.
+260	+# a las salvaciones de concentración.
+261	+# a las tiradas de daño después de que un aliado caiga a # PG.
+262	+# a las tiradas de daño contra una criatura cuando ninguna otra criatura está a # pies o menos de ninguno de los dos.
+263	+# a las tiradas de daño contra una criatura que tenga un aliado al lado.
+264	+# a las tiradas de daño, -# a tus tiradas de salvación de Sabiduría.
+265	+# a las tiradas de daño, pero -# a tus tiradas de salvación de Sabiduría.
+266	+# a cada una de tus dos esencias más fuertes.
+267	+# a cada prueba cuando el objeto tiene Sueño
+268	+# a cada prueba cuando el objeto tiene Llama
+269	+# a cada tirada, pero sus fallos cuestan más.
+270	+# a impactar contra el enemigo más fuerte que puedas ver.
+271	+# a la iniciativa (sustituye al +#).
+272	+# a la iniciativa, y no te pueden sorprender mientras estés consciente.
+273	+# a las tiradas de ataque a distancia con esta arma.
+274	+# a los ataques a distancia y sin desventaja a distancia larga.
+275	+# a las salvaciones contra Willyoke (nivel #; nivel # a nivel #).
+276	+# a las tiradas de salvación contra infernales y aberraciones mientras lo lleves.
+277	+# a las CD de conjuros; inmunidad a los conjuros de nivel # o inferior.
+278	+# a las CD de conjuros; una vez por descanso largo Whisperhush (nivel #; nivel # a nivel #).
+279	+# a las tiradas de ataque de conjuro y las CD de salvación.
+280	+# a los ataques de conjuro y las CD; una vez por descanso largo, lanza un conjuro de nivel # o inferior sin espacio.
+281	+# a la CD de salvación de conjuros y los ataques de conjuro (o +# a la CD de salvación de los efectos de este objeto).
+282	+# a la CD de salvación de conjuros y los ataques de conjuro (sustituye al +#).
+283	+# a las CD de salvación de conjuros.
+284	+# al total del Despertar y un Eco extra.
+285	+# al Despertar, y +# a tus pruebas en las forjas de Canalizador arcano, Joyería y Tatuaje
+286	+# a la primera prueba de técnica de cada objeto.
+287	+# a tus pruebas en las forjas de Armadura e Instrumento, y +# Punto de Forja al principio de cada objeto
+288	+# a tus pruebas en las forjas de Armas y A distancia, y tus armas ganan +# a las tiradas de daño
+289	+# a tu CD de salvación de conjuros.
+290	+# cuando se tira un paso en # segundos o menos
+291	+#; una vez por descanso largo lanza un conjuro de nivel # o inferior sin espacio.
+292	+#d# de daño de fuego en cada ataque.
+293	+#d# de daño de fuego en cada impacto, y los objetivos empiezan a arder por #d# de fuego por turno.
+294	+#d# de daño de fuego, resistencia al fuego, pero la hoja brilla y crepita con llamas visibles, lo que hace imposible el sigilo mientras está desenvainada.
+295	+#d# de fuego, los enemigos no pueden curarse # asaltos
+296	+#d# de fuego, los enemigos impactados no pueden esconderse en el humo
+297	+#d# de fuerza, las flechas atraviesan muros #/día
+298	+#d# de fuerza, más alcance, y Asesino de gargantuescos.
+299	+#d# de relámpago, salta a un #º objetivo
+300	+#d# necrótico, flecha de Palabra de poder: matar #/año
+301	+#d# necrótico, un aura de miedo que aterroriza a los enemigos, e inmunidad total al fuego.
+302	+#d# necrótico, el objetivo no puede curarse # asaltos
+303	+#d# de daño perforante y Vorpal con #-# hacen que incluso los roces puedan ser letales.
+304	+#d# de veneno, el veneno se extiende a un #º objetivo
+305	+#d# de daño radiante en cada impacto, y un aura de # pies rodea la hoja en la que los muertos vivientes reciben #d# de daño radiante por turno solo por estar cerca.
+306	+#d# radiante contra feéricos.
+307	+#d# de trueno, aliados +# a las tiradas de ataque
+308	+#d# de ácido al impactar; las armas no mágicas que te impactan se corroen.
+309	+#d# contra criaturas marcadas, y una vez por descanso largo lanza Encontrar el camino
+310	+#d# contundente al impactar.
+311	+#d# contundente; daño doble a objetos y estructuras; Terremoto una vez por descanso largo.
+312	+#d# contundente; daño doble a objetos y estructuras; Stonebloom (nivel #; nivel # a nivel #) una vez por descanso largo.
+313	+#d# contundente; el portador cuenta como una categoría de tamaño mayor para cargar y agarrar.
+314	+#d# de daño de frío una vez por turno; el objetivo pierde # pies de velocidad hasta tu siguiente turno.
+315	+#d# de frío; un impacto reduce la velocidad del objetivo en # pies.
+316	+#d# de daño a objetivos marcados, visión verdadera a # pies y flechas buscadoras que no pueden fallar.
+317	+#d# de daño extra contra criaturas grandes.
+318	+#d# de fuego y +#d# de frío al impactar.
+319	+#d# de fuego y +#d# necrótico al impactar.
+320	+#d# de daño de fuego una vez por turno con un impacto o un conjuro de daño.
+321	+#d# de fuego en los conjuros; prende con un crítico; +# pies de velocidad
+322	+#d# de fuego en los conjuros; prende con un crítico; +#d# de veneno en tus conjuros
+323	+#d# de fuego en los conjuros; prende con un crítico; +#d# de trueno en tus conjuros
+324	+#d# de fuego en los conjuros; prende con un crítico; +#d# a la curación que das
+325	+#d# de fuego en los conjuros; prende con un crítico; ventaja en las pruebas de Carisma con nobles
+326	+#d# de fuego en los conjuros; prende con un crítico; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+327	+#d# de fuego en los conjuros; prende con un crítico; regenera un dedo o un ojo perdidos en una semana
+328	+#d# de fuego en los conjuros; prende con un crítico; resistencia a lo cortante
+329	+#d# de fuego en los conjuros; prende con un crítico; Hablar con los muertos una vez por descanso largo
+330	+#d# de fuego en los conjuros; prende con un crítico; oleada salvaje con un crítico (puedes elegir conservarla)
+331	+#d# de fuego o necrótico en tus impactos.
+332	+#d# de fuego; una vez por descanso largo una línea de fuego de dragón de # pies (#d#).
+333	+#d# de fuego; resistencia al fuego; una vez por descanso largo un cono de fuego de # pies (#d#).
+334	+#d# de daño de fuerza una vez por turno con un impacto o un conjuro de daño.
+335	+#d# de fuerza, y una vez por descanso largo lanza Motemaking (nivel #; nivel # a nivel #) a través de él
+336	+#d# de fuerza; los infernales y muertos vivientes no pueden teletransportarse a # pies o menos de ti.
+337	+#d# de fuerza; vuela # pies al cargar; Relámpago en cadena una vez por descanso largo.
+338	+#d# de fuerza; vuela # pies al cargar; Sparklash (nivel #; nivel # a nivel #) una vez por descanso largo.
+339	+#d# de relámpago, vuela # pies, y una vez por descanso largo invoca Tidefield (nivel #; nivel # a nivel #)
+340	+#d# necrótico en los impactos, y lanza Plaga (o Perdición) el número de veces indicado.
+341	+#d# necrótico en los impactos, pero tienes desventaja en las salvaciones contra el miedo.
+342	+#d# necrótico, y una vez por descanso largo conviértete en una sombra viviente durante # minuto (resistencia a todo daño, Esconderse como acción gratuita)
+343	+#d# necrótico, y una vez por descanso largo lanza Rotwane (nivel #; nivel # a nivel #)
+344	+#d# necrótico; una vez por descanso largo, una nube de bruma gris muerta de # pies (#d# necrótico, CD # Con.).
+345	+#d# necrótico; una vez por descanso largo Atadura planar sobre un infernal.
+346	+#d# de ese elemento.
+347	+#d# en el primer impacto contra una criatura sorprendida.
+348	+#d# perforante al impactar.
+349	+#d# perforante al impactar; puedes cargar con una criatura grande mientras vuelas.
+350	+#d# perforante cuando impactas tras moverte # pies en línea recta.
+351	+#d# perforante; una vez por descanso largo el espíritu del antepasado hace un turno propio (ataque +#, #d#).
+352	+#d# de daño de veneno una vez por turno con un impacto.
+353	+#d# de daño psíquico una vez por turno con un impacto o un conjuro de daño.
+354	+#d# psíquico al impactar.
+355	+#d# psíquico; una vez por descanso largo lanza Mistsight (nivel #; nivel # a nivel #) o Whispersnare (nivel #; nivel # a nivel #).
+356	+#d# psíquico; ver lo invisible; una vez por descanso largo un disparo de pesadilla aturdidor.
+357	+#d# psíquico; visión verdadera # pies; una vez por descanso largo, Reveriesnare (nivel #, CD #; nivel # a nivel #).
+358	+#d# radiante contra infernales y muertos vivientes; Guardianes espirituales una vez por descanso largo.
+359	+#d# radiante contra infernales y muertos vivientes; Starfield (nivel #; nivel # a nivel #) una vez por descanso largo.
+360	+#d# radiante contra infernales.
+361	+#d# radiante.
+362	+#d# radiante; Car. +# (máx. #); una vez por descanso largo, cualquier gobernante de las Cinco Naciones oye tus palabras como la voz de Galifar.
+363	+#d# radiante; los aliados a # pies o menos no pueden quedar asustados; una vez por descanso largo, una cúpula de luz que bloquea las brumas del Luto durante # hora.
+364	+#d# radiante; una vez por descanso largo golpea a todas las criaturas que puedas ver.
+365	+#d# de elemento al azar, oleada salvaje a voluntad
+366	+#d# cortante y +#d# de relámpago; los constructos obedecen una palabra de mando una vez al día.
+367	+#d# cortante cuando atacas tras moverte # pies.
+368	+#d# cortante; al matar, un aliado muerto viviente se alza para servirte durante # hora; una vez por descanso largo, Miedo (CD #).
+369	+#d# cortante; al matar, un aliado muerto viviente se alza para servirte durante # hora; una vez por descanso largo, Willyoke (nivel #, CD #; nivel # a nivel #).
+370	+#d# cortante; tus críticos hacen un dado de daño extra por cada dado.
+371	+#d# de trueno; los aliados que oyen su tañido reciben +# a las salvaciones.
+372	+#d# de trueno; una vez por descanso largo, Orden imperiosa sobre cualquier número de soldados que puedan oírte (CD #).
+373	+#d# de trueno; una vez por descanso largo, Reveriechain (nivel #) sobre cualquier número de soldados que puedan oírte (CD #).
+374	+#d# de trueno; una vez por descanso largo crece a tamaño grande con los dados de daño duplicados.
+375	+#d# al daño sin armas.
+376	+#d# contra muertos vivientes, los fantasmas no pueden tocarte
+377	+#d# contra celestiales e infernales, que no pueden teletransportarse
+378	+#d# contra voladores, nunca desventaja a distancia
+379	+#d# contra armaduras de metal, desarma con un crítico
+380	+#d# contra perjuros, Zona de verdad #/día
+381	+#d# cuando impactas tras moverte # pies en línea recta (una vez por turno).
+382	+#d#, Jaula de fuerza #/semana, los enemigos no pueden teletransportarse para huir
+383	-# Con. hasta un descanso largo.
+384	-# a la CA del objetivo.
+385	-# en el Despertar de los siguientes # objetos.
+386	-# pies de velocidad al impactar
+387	-# a todas las tiradas durante # hora
+388	-# a la tirada, -# de Inestabilidad.
+389	Un aura de # pies da a todos los aliados +# a todas las tiradas de salvación.
+390	Un aura de # pies de gas venenoso rodea siempre al portador, haciendo #d# de daño de veneno por turno a los enemigos.
+391	Una temporada de forja de # meses.
+392	Un #–# trae un perjuicio para su siguiente forja.
+393	Un fragmento defectuoso añade # de Inestabilidad.
+394	Una Fusión solo necesita # en una esencia y # en la otra.
+395	Una pieza legendaria, y tu nombre queda escrito en la última página
+396	Un Perfecto hace dos; un fallo estropea la tanda.
+397	Una macro de script que crea un diario con una página por objeto: descripción, poderes, defectos y lore, lista para enseñar a los jugadores.
+398	La espada de un templario de Thrane, templada en la Llama de Plata y hecha añicos en Breland
+399	Un arco valenar que lleva el espíritu de un antepasado elfo, con la cuerda quemada
+400	Una barra de luz de luna plateada cae sobre el yunque, y el metal la bebe.
