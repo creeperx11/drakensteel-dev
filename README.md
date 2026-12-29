@@ -1459,3 +1459,12 @@ The tier comes from the license key. With `LICENSE_PROVIDER` unset on the server
 - **Video clips** (`v3Rec`): MediaRecorder on the 3D canvas. A 6-second clip from the 3D item viewer, record or stop on the TV, and an *auto-clip* switch that saves every Awakening.
 - **DM page on a phone** (`v3Setup` in `src/app.html`): below 700 px the menus fold behind the bottom bar's ☰ Menus, menus open as full-width sheets, tables scroll sideways, and floating buttons move above the bar. 📱 Phone / desktop layout (Look menu) switches back.
 - Test: `tests/batchV3.js`.
+
+## Batch V4: Discord bot, linked tables, forge league
+
+All three need the forge website (the Cloudflare Worker); from a file they say so. The Worker has a new Durable Object, `Board` (migration `v2` in both wrangler files).
+
+- **Discord bot** (🤖 Discord bot, Groups and sharing): `/api/discord` is the Interactions Endpoint. It checks Discord's Ed25519 signature with the secret `DISCORD_PUBLIC_KEY`. *Register the /forge command* calls `/api/discord/register` (DM password, `DISCORD_APP_ID`, secret `DISCORD_BOT_TOKEN`). The DM page publishes a snapshot to `/api/bot/<id>` every minute while something changes, containing only what the DM ticks (anvil, items and powers, news). A one-time 15-minute code links a channel (`/forge link`, needs Manage Channels). Commands: `status`, `party`, `item`, `gazette`, `roll`, `link`, `unlink`.
+- **Linked tables** (🔗): both DMs enter the same link code. Posts go to `/api/link/<room>`, sealed with AES-GCM from the code, so the server can't read them. Each table can show an item, send an item (it leaves the sender's armory; the receiver can take it once), and chat. Polled every 25 s. Up to 5 links.
+- **Forge league** (🏆): opt-in. A table sends its forge name and this month's numbers to `/api/league`, which keeps a secret-checked id per table. Points: 1 per item, 25 per Legendary, 10 per Very Rare, 2 per natural 20, 5 per rarity step of the best item. Sent again after each armory save.
+- Test: `tests/batchV4.js`. From a file it checks the panels; with `V4URL=http://localhost:8799 V4KEY=key.json` against `wrangler dev` it runs everything end to end, including signed Discord requests.

@@ -5,7 +5,9 @@
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-06-01",
   "assets": { "directory": "core", "binding": "ASSETS", "run_worker_first": ["/api/*", "/mqtt/*", "/GrandForge*", "/grandforge*"] },
-  "durable_objects": { "bindings": [{ "name": "RELAY", "class_name": "Relay" }, { "name": "VAULT", "class_name": "Vault" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Relay", "Vault"] }],
+  "durable_objects": { "bindings": [{ "name": "RELAY", "class_name": "Relay" }, { "name": "VAULT", "class_name": "Vault" },
+      { "name": "BOARD", "class_name": "Board" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Relay", "Vault"] },
+    { "tag": "v2", "new_sqlite_classes": ["Board"] }],
   "observability": { "enabled": true }
 }

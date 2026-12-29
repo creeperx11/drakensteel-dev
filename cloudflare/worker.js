@@ -17,6 +17,11 @@
  *   /api/license         license keys for the sellable edition: POST {key} is checked with the store
  *                        (LICENSE_PROVIDER = gumroad or lemonsqueezy, LICENSE_PRODUCT = the store's
  *                        product id). Off until LICENSE_PROVIDER is set.
+ *   /api/league          the forge league: monthly scores from tables that opt in (GET top 50, POST a score)
+ *   /api/link/<room>     linked tables: a small feed of posts sealed with the shared link code
+ *   /api/bot/<id>        the Discord bot: the DM page publishes what the bot may show (PUT) and makes link codes
+ *   /api/discord         Discord interactions endpoint (needs the secret DISCORD_PUBLIC_KEY; to register the
+ *                        /forge command also DISCORD_APP_ID and the secret DISCORD_BOT_TOKEN)
  *   /GrandForge.html     optional DM password: set a secret DM_PASSWORD (and optionally
  *                        a variable DM_USER, default "dm") on this Worker in Cloudflare.
  */
@@ -71,7 +76,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -108,7 +113,14 @@ export default {
       return new Response('google-site-verification: google5438a2f6a18b5e85.html', { headers: { 'Content-Type': 'text/html; charset=utf-8', ...SEC_HEADERS } });
     }
 
-/*}@EB*/    if (p === '/api/report') return handleReport(request, env, url);
+/*}@EB*/    if (p === '/api/league') return handleLeague(request, env, url);
+    m = p.match(/^\/api\/link\/([0-9a-f]{32})$/);
+    if (m) return handleLink(request, env, m[1], url);
+    m = p.match(/^\/api\/bot\/([0-9a-f]{32})(?:\/(code))?$/);
+    if (m) return handleBot(request, env, m[1], m[2]);
+    if (p === '/api/discord') return handleDiscord(request, env);
+    if (p === '/api/discord/register') return handleDiscordRegister(request, env);
+    if (p === '/api/report') return handleReport(request, env, url);
     if (p === '/api/license') return handleLicense(request, env, url);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
@@ -342,4 +354,207 @@ export class Vault {
     await this.ctx.storage.put({ [key]: body, meta: { n, bytes, at: Date.now() } });
     return json({ ok: 1 });
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Board: the forge league, linked tables and the Discord bot          */
+/* ------------------------------------------------------------------ */
+const LINK_RE = /^[0-9a-f]{32}$/;
+const SEASON_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
+async function sha(t) { const b = new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(t))); return Array.from(b).map(x => (x < 16 ? '0' : '') + x.toString(16)).join(''); }
+function board(env, name, op, args) { return env.BOARD.get(env.BOARD.idFromName(name)).fetch(new Request('https://board/' + op, { method: 'POST', body: JSON.stringify(args || {}) })).then(r => r.json()); }
+function cleanName(t, n) { return String(t || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/https?:\/\/\S+/gi, '').replace(/\s+/g, ' ').trim().slice(0, n || 32); }
+function nInt(v, max) { v = Math.floor(+v || 0); return v < 0 ? 0 : v > max ? max : v; }
+
+async function handleLeague(request, env, url) {
+  if (request.method === 'GET') {
+    const s = url.searchParams.get('s') || new Date().toISOString().slice(0, 7);
+    if (!SEASON_RE.test(s)) return json({ error: 'bad season' }, 400);
+    return json(await board(env, 'league:' + s, 'top', {}));
+  }
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad json' }, 400); }
+  const s = new Date().toISOString().slice(0, 7);
+  if (!LINK_RE.test(String(b.tid || '')) || String(b.tsec || '').length < 20) return json({ error: 'bad table' }, 400);
+  const st = b.stats || {};
+  const stats = { items: nInt(st.items, 9999), legend: nInt(st.legend, 999), master: nInt(st.master, 999), nat20: nInt(st.nat20, 9999), best: nInt(st.best, 6) };
+  const name = cleanName(b.name) || 'A nameless forge';
+  return json(await board(env, 'league:' + s, 'score', { tid: b.tid, th: await sha('league|' + b.tsec), name, stats }));
+}
+
+async function handleLink(request, env, room, url) {
+  if (request.method === 'GET') return json(await board(env, 'link:' + room, 'read', { since: +url.searchParams.get('since') || 0 }));
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  const t = await request.text();
+  if (t.length > 16000 || !/^[A-Za-z0-9_-]+$/.test(t)) return json({ error: 'bad post' }, 400);
+  return json(await board(env, 'link:' + room, 'post', { b: t }));
+}
+
+async function handleBot(request, env, lid, sub) {
+  const h = request.headers.get('Authorization') || '';
+  const key = h.startsWith('Bearer ') ? h.slice(7).trim() : '';
+  if (key.length < 20 || (await sha('bot|' + key)).slice(0, 32) !== lid) return json({ error: 'bad key' }, 403);
+  const kh = await sha('botkey|' + key);
+  if (sub === 'code' && request.method === 'POST') return json(await board(env, 'bot', 'code', { lid, kh }));
+  if (!sub && request.method === 'PUT') {
+    const t = await request.text();
+    if (t.length > 60000) return json({ error: 'too big' }, 413);
+    try { JSON.parse(t); } catch (e) { return json({ error: 'bad json' }, 400); }
+    return json(await board(env, 'bot', 'snap', { lid, kh, snap: t }));
+  }
+  return json({ error: 'method' }, 405);
+}
+
+/* Discord: the interactions endpoint (set it in the Discord developer portal) */
+function hexBytes(h) { const o = new Uint8Array(h.length / 2); for (let i = 0; i < o.length; i++) o[i] = parseInt(h.substr(i * 2, 2), 16); return o; }
+async function discordVerify(request, env, body) {
+  const sig = request.headers.get('X-Signature-Ed25519') || '', ts = request.headers.get('X-Signature-Timestamp') || '';
+  if (!/^[0-9a-f]{128}$/i.test(sig) || !ts || !/^[0-9a-f]{64}$/i.test(env.DISCORD_PUBLIC_KEY || '')) return false;
+  try {
+    const k = await crypto.subtle.importKey('raw', hexBytes(env.DISCORD_PUBLIC_KEY), { name: 'Ed25519' }, false, ['verify']);
+    return await crypto.subtle.verify('Ed25519', k, hexBytes(sig), enc.encode(ts + body));
+  } catch (e) { return false; }
+}
+const DISCORD_COMMANDS = [{
+  name: 'forge', description: 'The Grand Forge at your table', type: 1, options: [
+    { type: 1, name: 'status', description: 'What is on the anvil right now' },
+    { type: 1, name: 'party', description: 'The party\'s forged items' },
+    { type: 1, name: 'item', description: 'One forged item in full', options: [{ type: 3, name: 'name', description: 'Part of the item\'s name', required: true }] },
+    { type: 1, name: 'gazette', description: 'The latest news from the forge' },
+    { type: 1, name: 'roll', description: 'Roll a d20', options: [{ type: 4, name: 'mod', description: 'Modifier' }, { type: 4, name: 'dc', description: 'Difficulty' }] },
+    { type: 1, name: 'link', description: 'Link this channel to a forge (DM only)', options: [{ type: 3, name: 'code', description: 'The code from the DM page', required: true }] },
+    { type: 1, name: 'unlink', description: 'Unlink this channel' }
+  ]
+}];
+const RCOL = { Common: 0x9ca3af, Uncommon: 0x22c55e, Rare: 0x3b82f6, 'Very Rare': 0xa855f7, Legendary: 0xf59e0b, Artifact: 0xef4444 };
+function dReply(content, embeds, eph) { return json({ type: 4, data: { content: content || '', embeds: embeds || [], flags: eph ? 64 : 0, allowed_mentions: { parse: [] } } }); }
+async function handleDiscord(request, env) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  if (!env.DISCORD_PUBLIC_KEY) return json({ error: 'bot off' }, 404);
+  const body = await request.text();
+  if (!(await discordVerify(request, env, body))) return new Response('bad signature', { status: 401 });
+  let i; try { i = JSON.parse(body); } catch (e) { return new Response('bad json', { status: 400 }); }
+  if (i.type === 1) return json({ type: 1 });
+  if (i.type !== 2 || !i.data || i.data.name !== 'forge') return dReply('Unknown command.', [], true);
+  const sub = (i.data.options || [])[0] || {}, opt = {};
+  (sub.options || []).forEach(o => { opt[o.name] = o.value; });
+  const ch = String(i.channel_id || '');
+  const perms = BigInt((i.member && i.member.permissions) || '0');
+  const canManage = !i.guild_id || (perms & 0x20n) === 0x20n || (perms & 0x8n) === 0x8n;
+  if (sub.name === 'roll') {
+    const d = 1 + (crypto.getRandomValues(new Uint32Array(1))[0] % 20), mod = Math.max(-20, Math.min(30, +opt.mod || 0)), tot = d + mod;
+    const dc = opt.dc != null ? Math.max(1, Math.min(40, +opt.dc)) : null;
+    const word = d === 20 ? ' — **natural 20!**' : d === 1 ? ' — natural 1' : '';
+    return dReply('🎲 d20' + (mod ? (mod > 0 ? ' + ' : ' − ') + Math.abs(mod) : '') + ' = **' + tot + '** (rolled ' + d + ')' + word + (dc ? (tot >= dc ? ' ✅ beats DC ' : ' ❌ misses DC ') + dc : ''));
+  }
+  if (sub.name === 'link') {
+    if (!canManage) return dReply('Only someone who can manage this channel can link it.', [], true);
+    const r = await board(env, 'bot', 'link', { code: String(opt.code || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 12), ch });
+    return dReply(r.ok ? '⚒ This channel is now linked to the forge. Try `/forge status`.' : 'That code is wrong or has expired. Make a new one on the DM page.', [], true);
+  }
+  if (sub.name === 'unlink') {
+    if (!canManage) return dReply('Only someone who can manage this channel can unlink it.', [], true);
+    await board(env, 'bot', 'unlink', { ch });
+    return dReply('This channel is no longer linked to a forge.', [], true);
+  }
+  const r = await board(env, 'bot', 'get', { ch });
+  if (!r.snap) return dReply('This channel isn\'t linked to a forge yet. The DM can link it from **🤖 Discord bot** on the DM page.', [], true);
+  let S; try { S = JSON.parse(r.snap); } catch (e) { S = {}; }
+  const ago = r.at ? ' · updated <t:' + Math.floor(r.at / 1000) + ':R>' : '';
+  const title = cleanName(S.t, 60) || 'The Grand Forge';
+  if (sub.name === 'status') {
+    const f = S.f;
+    if (!f) return dReply('', [{ title: '⚒ ' + title, description: 'The anvil is quiet. No forging in progress.' + ago, color: 0x78716c }]);
+    return dReply('', [{ title: '🔥 ' + cleanName(f.item, 80), description: [cleanName(f.forge, 30) + ' forge' + (f.who ? ' · forging for ' + cleanName(f.who, 40) : ''), 'Step ' + nInt(f.n, 99) + ' of ' + nInt(f.of, 99) + ': **' + cleanName(f.step, 40) + '**', 'Forge Mastery **' + nInt(f.fm, 999) + '** · Instability **' + nInt(f.inst, 999) + '**'].join('\n') + ago, color: 0xf97316 }]);
+  }
+  const items = Array.isArray(S.items) ? S.items : [];
+  if (sub.name === 'party') {
+    if (!items.length) return dReply('', [{ title: '🎒 ' + title, description: 'No forged items yet.' + ago }]);
+    const lines = items.slice(0, 25).map(x => '**' + cleanName(x.n, 60) + '** — ' + cleanName(x.r, 16) + (x.o ? ' · ' + cleanName(x.o, 30) : ''));
+    return dReply('', [{ title: '🎒 ' + title + ': the party\'s items', description: lines.join('\n').slice(0, 3900) + (items.length > 25 ? '\n…and ' + (items.length - 25) + ' more' : '') + ago, color: 0xd4a017 }]);
+  }
+  if (sub.name === 'item') {
+    const q = String(opt.name || '').toLowerCase().slice(0, 60);
+    const x = items.find(y => String(y.n || '').toLowerCase() === q) || items.find(y => String(y.n || '').toLowerCase().includes(q));
+    if (!x) return dReply('No item matching “' + cleanName(opt.name, 40) + '”.', [], true);
+    const pw = (Array.isArray(x.p) ? x.p : []).slice(0, 8).map(t => '• ' + cleanName(t, 200)).join('\n');
+    return dReply('', [{ title: '⚔ ' + cleanName(x.n, 100), description: [cleanName(x.r, 16) + ' ' + cleanName(x.f, 30) + (x.o ? ' · ' + cleanName(x.o, 30) : ''), pw].filter(Boolean).join('\n\n').slice(0, 3900), color: RCOL[x.r] || 0x78716c }]);
+  }
+  if (sub.name === 'gazette') {
+    const g = (Array.isArray(S.g) ? S.g : []).slice(0, 8).map(t => '• ' + cleanName(t, 200));
+    return dReply('', [{ title: '📰 The Anvil Gazette', description: (g.join('\n') || 'No news yet.') + ago, color: 0x92400e }]);
+  }
+  return dReply('Unknown command.', [], true);
+}
+async function handleDiscordRegister(request, env) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  if (!dmAllowed(request, env)) return json({ error: 'dm only' }, 401);
+  if (!env.DISCORD_APP_ID || !env.DISCORD_BOT_TOKEN) return json({ error: 'not set up' }, 400);
+  const r = await fetch('https://discord.com/api/v10/applications/' + env.DISCORD_APP_ID + '/commands', { method: 'PUT', headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(DISCORD_COMMANDS) });
+  return json({ ok: r.ok, status: r.status, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=applications.commands' });
+}
+
+const LEAGUE_KEEP = 500;
+export class Board {
+  constructor(ctx) { this.ctx = ctx; }
+  async fetch(request) {
+    const op = new URL(request.url).pathname.slice(1), a = await request.json(), st = this.ctx.storage, now = Date.now();
+    if (op === 'top') {
+      const L = (await st.get('league')) || {};
+      const rows = Object.keys(L).map(k => L[k]).sort((x, y) => y.score - x.score);
+      return json({ n: rows.length, top: rows.slice(0, 50).map(r => ({ name: r.name, score: r.score, stats: r.stats, at: r.at })) });
+    }
+    if (op === 'score') {
+      const L = (await st.get('league')) || {}, o = L[a.tid];
+      if (o && o.th !== a.th) return json({ error: 'not your table' }, 403);
+      if (o && now - o.at < 60000) return json({ ok: 1, wait: 1, score: o.score });
+      const s = a.stats, score = s.items + s.legend * 25 + s.master * 10 + s.nat20 * 2 + s.best * 5;
+      L[a.tid] = { name: a.name, stats: s, score, th: a.th, at: now };
+      const ks = Object.keys(L);
+      if (ks.length > LEAGUE_KEEP) ks.sort((x, y) => L[x].score - L[y].score).slice(0, ks.length - LEAGUE_KEEP).forEach(k => delete L[k]);
+      await st.put('league', L);
+      const rank = Object.keys(L).map(k => L[k].score).filter(v => v > score).length + 1;
+      return json({ ok: 1, score, rank, n: Object.keys(L).length });
+    }
+    if (op === 'post') {
+      const P = (await st.get('posts')) || [], recent = P.filter(p => now - p.at < 60000).length;
+      if (recent >= 30) return json({ error: 'slow down' }, 429);
+      const at = Math.max(now, P.length ? P[P.length - 1].at + 1 : 0);
+      P.push({ at, b: a.b });
+      while (P.length > 200) P.shift();
+      await st.put('posts', P);
+      await st.setAlarm(now + 30 * 864e5);
+      return json({ ok: 1, at });
+    }
+    if (op === 'read') {
+      const P = (await st.get('posts')) || [];
+      return json({ posts: P.filter(p => p.at > a.since).slice(-100), now });
+    }
+    if (op === 'snap' || op === 'code') {
+      const k = await st.get('k:' + a.lid);
+      if (k && k !== a.kh) return json({ error: 'bad key' }, 403);
+      if (!k) await st.put('k:' + a.lid, a.kh);
+      if (op === 'snap') { await st.put('s:' + a.lid, { snap: a.snap, at: now }); return json({ ok: 1 }); }
+      const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = crypto.getRandomValues(new Uint8Array(8));
+      const code = Array.from(r).map(x => A[x % A.length]).join('');
+      await st.put('c:' + code, { lid: a.lid, exp: now + 15 * 60000 });
+      return json({ ok: 1, code });
+    }
+    if (op === 'link') {
+      const c = a.code && (await st.get('c:' + a.code));
+      if (!c || c.exp < now) return json({ ok: 0 });
+      await st.delete('c:' + a.code);
+      await st.put('ch:' + a.ch, c.lid);
+      return json({ ok: 1 });
+    }
+    if (op === 'unlink') { await st.delete('ch:' + a.ch); return json({ ok: 1 }); }
+    if (op === 'get') {
+      const lid = await st.get('ch:' + a.ch);
+      if (!lid) return json({});
+      const s = await st.get('s:' + lid);
+      return json(s || {});
+    }
+    return json({ error: 'op' }, 400);
+  }
+  async alarm() { await this.ctx.storage.deleteAll(); }
 }
