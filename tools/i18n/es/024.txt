@@ -1,0 +1,363 @@
+1	Objetos que intentan cambiar de forma
+2	Objetos que despiertan en combate
+3	Los objetos despiertan en combate
+4	Los objetos despiertan en combate (sugerencias cada asalto)
+5	Objetos que pidieron tus jugadores
+6	Objetos → Objetos terminados
+7	Objetos → Dar e intercambiar
+8	Objetos → Crecer y cambiar
+9	Objetos → El mundo de los objetos
+10	Su hoja está hecha de arena cantora.
+11	Su tipo de daño cambia cada amanecer.
+12	Su motor nunca se cansa
+13	Su primer impacto de cada combate asusta
+14	Su primera nota hizo fluir los ríos.
+15	Sus puños arden
+16	Su forro es otro mundo.
+17	Sus golpes pueden envenenar (CD #)
+18	Su cuerda es un relámpago capturado.
+23	Chacal
+24	Señor chacal
+26	Jade
+27	Duramen de jade
+28	Jade de los antiguos reinos de Sarlona
+29	Dentado
+30	Garra de jaguar
+32	Atasco.
+33	Atascado (pierde un turno)
+34	Atascado.
+35	Sanguijuela atascadora
+36	Se atasca con #-#.
+37	Se atasca con #.
+38	Se atasca con un #-# natural.
+39	Se atasca con un # natural.
+40	Se atasca.
+41	Corazón helado del jarl
+42	Jabalina
+43	Jabalina (#d# perforante)
+44	Azabache
+45	Engaste de azabache
+46	Joyería (#)
+47	Forja de joyería
+49	Gafe (desventaja en la #.ª salvación)
+50	Gafado (desventaja en la #.ª salvación)
+51	Gafado.
+52	Trabajos que los jugadores se encargan entre sí
+53	Unión
+54	Evento de unión
+55	Métodos de unión
+56	Atadura de ensamblaje
+57	Plata balsámica de Jorasco
+58	Diarios
+59	Oficial
+60	Tatuador oficial
+61	Obra de oficial
+62	Alegre
+63	Pájaro jubjub
+64	Espíritu juez
+65	Mazo del juez
+66	Hierro del juez
+67	Hierro del juez (▣◐)
+68	Malla del juez
+69	Saeta del juicio
+70	El día del juicio
+71	Madera del juez
+72	Coloso imparable
+74	Salto #/día.
+75	Saltar entre la mesa y el panel de la forja
+76	Saltos duplicados.
+77	Justo a punto (+#)
+84	Soldado no muerto de Karrnath
+86	Casco de quilla
+87	Afilado #.
+88	Afilado (crítico #-#).
+89	Conservar
+90	Guarda # materiales a la vez en la cámara.
+91	Cumple una promesa que te cueste caro.
+92	Guarda un secreto bajo tortura o magia.
+93	Guarda un secreto que prometiste guardar.
+94	Dejarlo como herramienta
+95	Guardarlo en el arsenal
+96	Protege los objetos de los ladrones, o asegúralos
+97	Conservar solo la copia automática más reciente (# ahora)
+98	Dejar las monedas en la obra
+99	Guardián de los nombres
+100	Guardián de las verdades
+101	Guardianes de la Llama
+102	Lecho de algas
+103	Fibra de algas
+104	Kenku
+106	Kesh de las Dunas
+109	Kethra, la Devoradora de Estrellas
+110	Llave de la Puerta del Cielo
+111	Atajos de teclado
+112	Atajos de teclado (?)
+113	Cuerpo de teclas
+114	Configuraciones de ciudades de Khorvaire
+115	Piedra corazón de Khyber
+116	Fragmento de Khyber
+117	Fragmento de dragón de Khyber ×#
+118	Fragmento de Khyber
+119	Simbiontes de Khyber
+120	Ki-rin
+121	Gracia del ki-rin
+122	Orca
+123	Escarcha mortal
+124	Polvo de horno
+125	Vidrio de horno
+126	Mena de horno
+127	Espíritu del horno en un frasco
+128	Horno del primer amanecer
+129	Ladrillo del corazón del horno
+130	Pariente de lo salvaje
+131	Artífice amable
+132	Avivar
+133	Avivado
+134	Corazón avivado
+135	Leña (vulnerabilidad al fuego).
+136	Evento de avivado
+138	Presencia regia
+139	Musgo luminoso del reino
+140	Hecho por reyes
+141	Dorado del hacedor de reyes
+142	Hoja del rey
+143	Matarreyes.
+144	Forja de juramentos de acero real
+145	Miembro de madera real
+146	Lingote del toque de difuntos
+147	Caballero
+148	Retroceso # pies.
+149	Saber mentiras #/día
+150	Conoce todas las estadísticas.
+151	Sabe si un objetivo miente #/día
+152	Sabe si una nota escrita es una falsificación
+153	Sabes siempre la hora y tu orientación.
+154	Sabes cuándo miente una criatura #/día.
+155	Sabes cuándo alguien miente (una vez al día)
+156	Sabes cuándo alguien miente, una vez al día
+157	Sabes cuándo te mienten #/día
+158	Conocido
+159	Palabras conocidas
+160	Trucha cabezahueca
+161	Kobold
+162	Escudo de dragón kobold
+163	Inventor kobold
+164	Hechicero de escamas kobold
+170	Kraken
+171	Bahía del kraken
+172	Hueso de kraken
+173	Hueso de kraken (❄✥)
+174	Corazón de kraken
+175	Tinta de kraken
+176	Pluma de tinta de kraken
+177	Saco de tinta de kraken
+178	Cuero de kraken
+179	Sacerdote del kraken
+180	Espíritu del kraken
+181	Ventosa de kraken
+182	Perla de la corona del kraken
+183	Sacerdote de la muerte kraul
+184	Guerrero kraul
+185	Kruthik adulto
+186	Señor de la colmena kruthik
+187	Hierro de cámara de Kundarak
+188	Kuo-toa
+189	Archisacerdote kuo-toa
+190	Látigo kuo-toa
+192	Piel del laberinto
+193	Lady Corvane, cabeza de una vieja familia
+196	La Señora del Dolor
+197	Retraso
+201	Vidrio de lago
+204	Hilo de vellón de cordero
+205	Lamento del invierno
+206	Lamia
+207	Laminado
+208	Separación del laminado por el agua
+209	Lámpara de la verdad
+211	Lanza de caballería
+212	Lanza de caballería (#d# perforante)
+213	Asesta un golpe mortal con daño de fuego.
+214	Lugares emblemáticos
+215	Lugares emblemáticos de Khorvaire
+216	Cae del lado que necesite su dueño.
+217	Corazón de tiburón de tierra
+218	Fuego fatuo farol
+219	Farol de las almas perdidas
+220	Casco de tingladillo
+221	Lapislázuli
+222	Láser
+223	Corte láser
+224	Espina de látigo
+225	Últimos ritos
+226	Último segundo
+227	Última sombra
+228	Última resistencia
+229	Restos de la Última Guerra
+230	Archivo de la Última Guerra
+231	Reliquias de la Última Guerra
+232	Última copia
+233	Último encendido
+234	Última resistencia
+235	Temple de la última resistencia
+236	Dura
+237	Aparejo latino
+239	Entramado
+240	Evento de entramado
+241	Métodos de entramado
+242	Entramado de los siglos
+243	Lanzar multitud
+244	Perla de lava
+245	Ley
+246	Corazón de la ley
+247	Entramado de la ley
+248	Miembro de la ley
+249	Malla de la ley
+250	Mena de la ley
+251	Temple de la ley
+252	Runa de la ley
+253	Esquirla de la ley
+254	Caparazón de la ley
+255	Atado por la ley
+256	Atador de leyes
+257	Costuras legales
+258	Legislador
+259	Leyes escritas en páginas de metal.
+260	Acero de la ley
+261	Piedra de la ley
+262	Piedra de la ley (▣◷)
+263	Cetro de piedra de la ley
+264	Temple de agua de la ley
+265	Madera de la ley
+266	Da descanso con él a un espíritu inquieto.
+267	Da descanso a un espíritu inquieto.
+268	Medidor de capas
+269	Capas
+270	Engaste de lapislázuli
+271	Plomo
+272	Frasco de plomo
+273	Corazón de plomo
+274	Lleva a otros a una batalla y gánala.
+275	Mira de anticipación
+276	Fuga
+277	Con fugas (vulnerabilidad al ácido)
+278	Aprende del fracaso
+279	Aprender la forja
+280	Aprende las viejas runas para despertar poderes ocultos
+281	Secretos aprendidos
+282	Atado.
+283	Cuero
+284	Armadura de cuero (#
+285	Almohadilla de cuero
+286	Gafe sombrío del cuero
+287	Correa de cuero
+288	Envoltura de cuero
+289	Vidrio sanguijuela
+290	Piedra sanguijuela
+291	Cámara del legado
+292	Leyenda
+293	Leyenda del yunque
+294	Anfitrión de la leyenda
+295	Obra de leyenda
+296	Herrero legendario
+297	Eventos legendarios y métodos antiguos aparecen por azar
+298	Eventos de forja legendarios
+299	Legendario o mejor
+300	Misiones legendarias
+301	Búsquedas de recetas legendarias
+302	Rito legendario (paso de misión #)
+303	Técnicas legendarias
+304	Trofeos legendarios (#)
+305	Legendario.
+306	Leyendas
+307	Leyendas e historia
+308	Leyendas por aprobar
+309	Leyendas que contaron tus jugadores sobre sus objetos
+310	Insignia de la legión
+311	Lemure
+312	Restablecimiento menor #/día
+313	Flecha de Restablecimiento menor #/día
+314	Restablecimiento menor una vez por descanso largo
+315	Emisario menor engendro estelar
+316	Deja elegir a un jugador
+317	Deja tirar a un jugador
+318	Déjalo gotear en el metal
+319	Déjalo reposar un rato
+320	Que decidan los dados
+321	Déjales elegir el material
+322	Déjales elegir la técnica
+323	Déjales elegir qué hacemos
+324	Precisión letal
+325	Leucrota
+326	Nivel #: +# en cada Despertar
+327	Nivel #: una forja nueva
+328	Nivel #: ponle nombre a tu forja
+329	Drenaje de nivel.
+330	Niveles
+331	Niveles #–#
+332	Leviatán
+333	Ojo de leviatán
+334	Corazón de leviatán
+335	Piedra corazón de leviatán
+336	Escama de leviatán
+337	Armadura de escamas de leviatán
+338	Alma de leviatán
+339	Ojo del leviatán
+340	Levitar # pies
+341	Levitar # pies.
+342	Levitar (#/día)
+343	Beso ley
+344	Mapa ley
+345	Oleada de líneas ley
+348	Campana del bibliotecario
+349	Biblioteca
+350	Liche
+351	Hueso del dedo de un liche
+352	Fragmento de filacteria de liche
+353	Jirón de túnica de liche
+354	Filacteria rota del liche
+355	Filacteria del liche
+356	Esquirla de filacteria del liche
+358	Dominio de la vida
+359	Drenaje de vida #/día.
+360	Drenaje de vida #d#, resiste lo necrótico
+361	Drenaje de vida (#/día)
+362	Canalizador de vida
+363	Runa de vida
+364	Escritura de vida
+365	Caparazón de vida
+366	Robo de vida #d#
+367	Robo de vida #d# con crítico
+368	Robo de vida #d#.
+369	Vida y Bálsamo ganan +# en cada éxito.
+370	Vida y Tormenta ganan +# en cada éxito.
+371	Núcleo de vida
+372	Hueso drenavidas
+373	Plegado en sangre vital
+374	Plegado en sangre vital
+375	Botes salvavidas
+376	Vínculo vital
+377	Socorrista
+378	Sin vida
+379	Acabado salvavidas
+380	Incrustación salvavidas
+381	Robo de vida # PG al impactar
+382	Robo de vida # PG al impactar.
+383	Robo de vida # cuando impactas cuerpo a cuerpo.
+384	Robo de vida #d#
+385	Robo de vida #d#, +#d# necrótico
+386	Robo de vida #d#, regeneración #/turno
+387	Robo de vida #d#.
+388	Robo de vida +#d#.
+389	Protección de la vida
+390	Levanta # maldiciones.
+391	Luz #
+392	Luz # pies.
+393	Luz (# pies).
+394	Truco Luz
+395	Truco Luz (sin espacio)
+396	Color de la luz
+397	Ballesta ligera (#d# perforante)
+398	Exposición a la luz
+399	Martillo ligero
+400	Martillo ligero (#d# contundente)

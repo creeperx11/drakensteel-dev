@@ -1,0 +1,396 @@
+1	Bastón (#d# contundente)
+2	Cuarzo
+3	Cristal de cuarzo
+4	Quasit
+5	Ala de quasit
+6	Hilo lunar de la reina
+7	Temple
+8	Cubo de temple de las profundidades
+9	Evento de temple
+10	Pila de temple
+11	Inundación de temple
+12	Témplalo en un manantial sagrado.
+13	Apaga las brasas (−# de calor)
+14	Templado.
+15	Preguntas
+16	Preguntas, líneas y velos antes de la primera forja
+17	Quetzalcoatlus
+18	Cola (#)
+19	Ponérsela rápido
+20	Aprende rápido
+21	Plata rápida
+22	Tirada rápida
+23	Inicio rápido
+24	Cierre de suelta rápida
+25	Fugaz
+26	Lingote de metal rápido
+27	Marea de arenas movedizas
+28	Mercurio
+29	Mente de mercurio
+30	Pensamiento rápido
+31	Yunque silencioso
+32	Núcleo silencioso
+33	Muertos tranquilos
+34	Vidrio silencioso
+35	Zumbido suave
+36	Escama silenciosa
+37	Temporada tranquila
+38	Pluma
+39	Quill Lee-estrellas
+40	Quill Lee-estrellas (gran maestro)
+41	Ficha de Quill
+42	Quill, el Archivero
+43	Quipper
+44	Vista de vidrio onírico quori
+45	Vista de vidrio onírico quori (técnica antigua)
+46	Esquirla de espíritu quori
+47	Corona de pensamiento quori
+48	Corona de pensamiento quori (técnica antigua)
+49	Amuleto de pata de conejo
+50	Hierro de pata de conejo
+51	Hierro de pata de conejo (✤♔)
+52	Malla de pata de conejo
+53	Culata de pata de conejo
+54	Radiante +#d#
+55	Llamarada radiante
+56	Ídolo radiante
+57	Flechas de luz radiante
+58	Pulido radiante
+59	Runa radiante
+60	Costuras radiantes
+61	Bastón radiante
+62	Núcleo radiante
+63	Radiante, ✚ Bálsamo
+64	Tejido de trapo
+65	Furia.
+66	Andrajoso
+68	Lluvia
+69	Lluvia de renovación
+70	Esquirla del puente arcoíris
+71	Luz de arcoíris.
+72	Plata de agua de lluvia
+73	Sube un objeto al nivel #.
+74	Satírico rakdos
+75	Artista rakdos
+76	Rakshasa
+77	Garra de rakshasa
+78	Corazón de rakshasa
+79	Rajá rakshasa
+80	Sello del rajá rakshasa
+81	Sello del rajá rakshasa (técnica antigua)
+82	Reagrupar
+83	Espolón de ariete
+84	Telet. aleat.
+85	Al azar
+86	Espacio de nivel # al azar.
+87	Truco al azar.
+88	Teletransporte al azar al ser impactado, incorpóreo
+89	Encargo al azar
+90	Los desastres al azar están activados (toca para desactivar)
+91	Evento al azar
+92	Alcance #/#
+93	Alcance #/#.
+94	Alcance +#
+95	Alcance +# pies.
+96	Alcance +#.
+97	Alcance +# pies
+98	Alcance -#
+99	Alcance -# pies.
+100	Alcance -# pies
+101	Alcance -# pies.
+102	Tabla de alcances
+103	Alcance x#.
+104	Alcance x#.#
+105	Alcance x#.#.
+106	A distancia (#)
+107	Los ataques a distancia contra ti tienen desventaja.
+108	Arma a distancia
+109	Ventajas de rango (se acumulan)
+110	Rangos
+111	Fuego rápido
+112	Repetidor rápido
+113	Disparo rápido.
+114	Estoque
+115	Estoque (#d# perforante)
+116	Disparo de rapaz.
+117	Catástrofes raras que toda la mesa debe detener
+118	Recetas raras que garantizan parte de una forja
+119	Raro.
+120	Rareza
+121	Marcos de rareza en los dibujos de objetos
+122	Imprudente
+123	Rata
+124	Hebillas de trinquete
+125	Traqueteo
+126	Caja de traqueteo
+127	Traquetea (desventaja en Sigilo).
+128	Traquetea.
+129	Traqueteante
+130	Cuervo
+131	Emplumado de cuervo
+132	Cálamo de cuervo
+133	Rayo de escarcha
+134	Rayo de escarcha +#d#.
+135	Rayo nauseabundo #/día
+136	Flecha de Rayo nauseabundo #/día
+137	Rayo nauseabundo como reacción #/día
+138	Razerblast
+139	Volver a encolar la junta
+140	Alcance # pies (cadenas)
+141	Alcance +# pies; tus impactos atraen # pies.
+142	Alcance +# pies
+143	Alcance +# pies una vez por turno.
+144	Alcance +# pies.
+145	Llega al nivel III en una esencia.
+146	Alcance.
+147	Conectando con el servicio de conexión
+148	Reacción
+149	Reacción +# CA #/día
+150	Ataque de reacción #/día
+151	Leer en voz alta
+152	Leer el metal
+153	Leer el resumen
+154	Leer pensamientos.
+155	Lector de cielos
+156	Los disparos preparados obtienen +#d#
+157	Listo para empezar
+158	Estante de reactivos
+159	Reactivos
+160	Reactivos (quedan #)
+161	Clima real
+162	Tejedor de la realidad
+163	Hueso de segador
+164	Hueso de segador (✠∞)
+165	Miembro de hueso de segador
+166	Placas de hueso de segador
+167	Calavera de segador
+168	Esquirla del filo del segador
+169	Hueso del dedo del segador
+170	Sombra del segador
+171	Siega lo que el mundo ya ha terminado de usar.
+172	Renacer #/semana.
+173	Flecha del renacer.
+174	Renacer.
+175	Retorno.
+176	Resumen
+177	Resúmenes
+178	Resúmenes, destacados y premios
+179	Recapturado
+180	Forjas recientes
+181	Recarga las capacidades de fuego.
+182	Libro de recetas
+183	Búsquedas de recetas
+184	El trabajo imprudente solo añade +# de Inestabilidad.
+185	Retroceso
+186	Retrocede.
+187	Se anota a partir de ahora.
+188	Abishai rojo
+189	Color rojo
+190	Colmillo de dragón rojo
+191	Corazón de dragón rojo
+192	Escama de dragón rojo
+193	Dragón rojo recién nacido
+194	Musgo rojo
+195	Slaad rojo
+196	Viento rojo
+197	Gorro rojo
+198	Redibuja el cielo.
+199	Flauta de caña
+200	Tiburón de arrecife
+201	Refleja #d# de magia.
+202	Reflejado
+203	Escama de reflejo
+204	Caparazón reflectante
+205	Reflejos (Esquiva asombrosa)
+206	Reforja una reliquia familiar en un objeto nuevo.
+207	Reforjar a partir de piezas
+208	Recargar las cargas de los objetos en las páginas de los jugadores
+209	Recarga las cargas de los objetos de cada jugador.
+210	Rechaza un trono o una gran recompensa.
+211	Recupera # PG cada turno mientras te concentras.
+212	Recupera # PG/turno por debajo de la mitad
+213	Recupera # PG/turno por debajo de la mitad de PG.
+214	Recupera # espacio/descanso corto.
+215	Recupera #d# PG en un descanso corto
+216	Recupera #d# en un descanso corto
+217	Recupera #d# al matar
+218	Recupera un espacio de nivel #/descanso corto
+219	Recupera un espacio de conjuro de nivel # por descanso corto.
+220	Recupera un espacio de nivel #, #/descanso largo.
+221	Recupera un espacio con #
+222	Recupera un espacio con d#=#
+223	Regio
+224	Corteza regia
+225	Pliegue regio
+226	Lingote regio
+227	Escama regia
+228	Cetro regio.
+230	Regen. #
+231	Regen. # PG/t.
+232	Regen. #/turno
+233	Regen. #/turno, Zancada arbórea
+234	Regen. #/t
+235	Regen. #/t, inmune al veneno y las enfermedades
+236	Regen. #/t.
+237	Regen. #/turno por debajo de la mitad
+238	Regen. #/turno por debajo de la mitad de PG
+239	Regen. #/turno mientras se empuña
+240	Regen. #/turno, +# CA
+241	Regen. #/turno, +#d#
+242	Regen. #/turno.
+243	Regen. +#.
+244	Cuerda regenerativa.
+245	Regen.
+246	Regenera #/semana
+247	Se regenera al cortarlo
+248	Piel regenerativa
+249	Cuerda que se regenera.
+250	Regeneración #/turno
+251	Regeneración #/impacto.
+252	Vuelve a crecer (reparación #/día).
+253	Le vuelven a crecer las mellas.
+254	La cuerda vuelve a crecer #/descanso
+255	Rebrote.
+257	Reforzado
+258	Rechazado
+259	Rechazado (desventaja en Sab.).
+260	Rechazado (pierde # espacio)
+261	Rechazado.
+262	Rechazo (desventaja en Sab.)
+263	Rechaza los vínculos.
+264	Te rechaza.
+265	Se reaviva #/semana.
+266	Se reaviva con # PG #/semana.
+268	Relajado
+269	Retransmisión
+270	Coloso implacable
+271	Destripador implacable
+272	Fiable
+273	Reliquias (#)
+274	Religión
+275	Recargar como AA.
+276	Escama remedio
+277	Esquirla remedio
+278	Recuerda una vieja batalla
+279	Recordatorio para armar a un villano
+280	Remorhaz
+281	Corazón horno de remorhaz
+282	Placas de remorhaz
+283	Quitar
+284	Quitar # de Inestabilidad
+285	Borra todo lo que esta forja guarda de un jugador
+286	Renombrar
+287	Renombrado
+288	Reparar
+289	Peticiones de reparación de los teléfonos y objetos desgastados
+290	Reparaciones
+291	Repara #d# del casco al amanecer
+292	Repetidor
+293	Engranaje repetidor
+294	Rotura de la madera del engranaje repetidor
+295	Armazón de repetición
+296	Sustituir un frasco
+297	Informar de un problema
+298	Informar de un problema.
+299	Reputación
+300	Bloqueos de reputación
+301	Bloqueos de reputación activados
+302	Peticiones
+303	Peticiones de la gente del mundo
+304	Peticiones en espera
+305	Réquiem
+306	Ébano de réquiem
+307	Hierro de réquiem
+308	Hierro de réquiem (♪✠)
+309	Placas de réquiem
+310	Partitura de réquiem
+311	Repite # tirada de ataque al día
+312	Repite # salvación/día
+313	Repite # ataque de conjuro/día
+314	Repite # dado de daño de conjuro
+315	Repetir #/día
+316	Repetir #/día.
+317	Repite los #.
+318	Repetir +#/día.
+319	Repite un # en Interpretación
+320	Repite un # una vez al día
+321	Repite una salvación fallida #/día.
+322	Repite un # natural #/día.
+323	Repite un # natural en los ataques #/día.
+324	Repite un # natural una vez al día
+325	Repite una salvación #/día
+326	Repite la iniciativa una vez al día
+327	Repite un ataque al día.
+328	Repite un dado de daño por turno.
+329	Repite una salvación fallida, #/descanso.
+330	Repite una salvación fallida, #/descanso; +# iniciativa
+331	Repite una salvación fallida, #/descanso; resiste lo contundente
+332	Repite una salvación fallida, #/descanso; resiste lo cortante
+333	Repite una salvación al día.
+334	Repite un ataque de conjuro o una salvación al día.
+335	Repite un ataque de conjuro al día.
+336	Repetir la siguiente prueba
+337	Reiniciar
+338	Reiniciar la forja en curso
+339	Resistente
+340	Resiste # elem.
+341	Resiste # elemento
+342	Resiste # elemento.
+343	Resiste conjuros de nivel #
+344	Resiste # al azar
+345	Resiste # al azar, Parpadeo #/día
+346	Resiste el ácido
+347	Resiste el ácido y el fuego
+348	Resiste ácido/fuego
+349	Resiste todo el daño
+350	Resiste todo, Santuario #/día
+351	Resiste lo cont.
+352	Resiste lo contundente.
+353	Resiste el frío
+354	Resiste el frío y el relámpago
+355	Resiste el frío.
+356	Resiste elem.
+357	Resiste el fuego
+358	Resiste el fuego.
+359	Resiste la fuerza
+360	Resiste la fuerza y lo radiante
+361	Resiste la fuerza.
+362	Resiste el relámpago
+363	Resiste el relámpago.
+364	Resiste lo necrótico
+365	Resiste lo necrótico y lo psíquico, desfase #/día
+366	Resiste lo necrótico contra infernales.
+367	Resiste lo necrótico, Guardianes espirituales #/día
+368	Resiste lo necrótico.
+369	Resiste daño físico no mágico.
+370	Resiste un elemento
+371	Resiste lo perf.
+372	Resiste el veneno
+373	Resiste el veneno.
+374	Resiste lo psíquico
+375	Resiste lo psíquico.
+376	Resiste lo radiante
+377	Resiste lo radiante.
+378	Resiste el trueno
+379	Resiste el trueno.
+380	Resiste el tipo.
+381	Resiste un elemento al azar cada amanecer.
+382	Resiste un elemento al azar cada día
+383	Resiste todo el daño de los arietes
+384	Resiste lo contundente
+385	Resiste el frío
+386	Resiste el daño por caída una vez al día
+387	Resiste el fuego
+388	Resiste el fuego para el casco
+389	Resiste la fuerza
+390	Resiste el calor
+391	Resiste el relámpago
+392	Resiste el relámpago # impacto al día
+393	Resiste lo necrótico
+394	Resiste un tipo de daño
+395	Resiste un tipo de daño del dragón
+396	Resiste un tipo de daño, elegido al amanecer
+397	Resiste el elemento de un dragón.
+398	Resiste el veneno
+399	Resiste el veneno y las enfermedades; +# pies de velocidad
+400	Resiste un elemento al azar

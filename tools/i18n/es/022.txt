@@ -1,0 +1,358 @@
+1	Vial del corazón
+2	Voluntad del corazón
+3	Corazón del invierno
+4	Corazón de una isla flotante
+5	Corazón del pico ardiente
+6	Corazón de la Noche Sin Fin
+7	Corazón del bosque
+8	Corazón de la reina helada
+9	Corazón del dragón de gemas
+10	Corazón de la reina del hielo
+11	Corazón de la gema de la montaña
+12	Corazón del rey de la montaña
+13	Corazón del océano
+14	Corazón del sol
+15	Tambor de latidos
+16	Chispa del latido
+17	Canción del hogar
+18	Bendecido por el hogar
+19	Quemado por el hogar
+20	Bendición del fuego del hogar
+21	Forro de piedra del hogar
+22	Ámbar de savia del corazón
+23	Piedra corazón
+24	Piedra corazón (❥◈)
+25	Colgante de piedra corazón
+26	Placas de piedra corazón
+27	Cuerda del corazón
+28	Recurvo de duramen
+29	Tendón de duramen
+30	Tendón de duramen (❥✚)
+31	Acero de duramen
+32	Duramen del mundo
+33	Calor
+34	Tabla de colores del calor
+35	Esquirla de espejismo del calor
+36	Calentar el acero
+37	Respiraderos de calor
+38	Soldadura en caliente
+39	Enfermo de calor
+40	Espina de remorhaz caliente
+41	Espina de cola caliente
+42	Calentado
+43	Evento de calentado
+44	Fuego de calentado
+45	Métodos de calentado
+46	Vapor de calentado
+47	Agua de calentado
+48	Ola de calor
+49	Pesado y cansancio.
+50	Pesado (desventaja en Sigilo)
+51	Pesado (alcance -#).
+52	Pesado (requiere Fue. #).
+53	Golpe pesado
+54	Ballesta pesada (#d# perforante)
+55	Tensión pesada
+56	Rotura de la seda por tensión pesada
+57	Laminado pesado
+58	Placas pesadas
+59	Cansancio de las placas pesadas
+60	Remache pesado
+61	Carga del remache pesado
+62	Runa pesada
+63	Lentitud de la runa pesada en madera oscura
+64	Culata pesada
+65	Tensión pesada
+66	Propiedad Pesada
+67	Pesado.
+68	Reliquia para la casa
+69	Reliquias.
+70	Aliento contenido
+71	Sabueso infernal
+72	Colmillo de sabueso infernal
+73	Corazón de ascuas del sabueso infernal
+74	Marca infernal
+75	Fuego infernal (+#d#).
+76	Flecha de fuego infernal.
+77	Aura de fuego infernal.
+78	Incensario de fuego infernal
+79	Motor de fuego infernal
+80	Horno de fuego infernal
+81	Horno de la forja infernal
+82	Latón forjado en el infierno
+83	Latón forjado en el infierno (✹≈)
+84	Hierro forjado en el infierno
+85	Placas forjadas en el infierno
+86	Cuerno infernal
+87	Sabueso infernal
+88	Contraataque infernal
+89	Reprensión infernal
+90	Reprensión infernal #/día
+91	Reprensión infernal (#/día)
+92	Reprensión infernal +#d#.
+93	Avispa infernal
+94	Enjambre de avispas infernales
+95	Horror con yelmo
+96	Ayuda
+97	Ayuda → Primeros pasos
+98	Ayuda → Aprender
+99	Servicial
+100	Hematites
+101	Henna
+102	Henna en la cara
+103	Heraldo
+104	Flecha del heraldo.
+105	Cuerno del heraldo
+106	La pregunta del heraldo
+107	Jardín de hierbas
+108	Infusión de hierbas
+109	Herbolario
+110	Arco largo del héroe
+111	Placas del héroe
+112	Heroico
+113	Heroico o mejor
+114	Heroísmo #/día
+115	Motor de maleficios
+116	Maleficio una vez por descanso largo
+117	Madera de maleficio
+119	Alojamiento de hoja oculta
+120	Troneras ocultas
+121	Escritura oculta
+122	Sello oculto
+123	Poderes ocultos
+124	Esconder
+125	Armadura de pieles (#
+126	Cordaje de piel
+127	Perla de piel
+128	Costura de piel
+129	Hilo de piel
+130	Esconderlo y seguir
+131	Ocultar los # que nunca se usan
+132	Oculta los botones del menú que nunca usas
+133	Oculta las herramientas que nunca usas
+134	Sumo sacerdote Oren del Alba
+135	Vientos fuertes
+136	CD más alta
+137	Nivel más alto en la etapa de Aprendiz
+138	Nivel más alto por etapa de campaña (esta forja: Arma)
+139	Lo más destacado
+140	Gigante de las colinas
+141	Avalanchero gigante de las colinas
+142	Hebilla del cinturón del gigante de las colinas
+143	Gigante de las colinas de la tierra maligna
+144	Corazón de roca del gigante de las colinas
+145	Piedra rúnica de la colina
+146	Hipocampo
+147	Hipogrifo
+148	Contratar
+149	Mano contratada
+150	Herreros contratados
+151	Historia
+152	Impacto con un d# de #: ataque extra.
+153	Los impactos cuentan como mágicos contra aberraciones
+154	Los impactos hacen +#d# de fuerza.
+155	Impacta a criaturas etéreas.
+156	Emplumado de colmena
+157	Pensamiento de colmena
+158	Fragmento de mente colmena
+159	Infusión de mente colmena
+160	Escama de escarcha
+161	Tesoro
+162	Oro del tesoro
+163	Mímico del tesoro
+164	Escarabajo del tesoro
+165	Martilleo de escarcha
+166	Andanada de escarcha.
+167	Hobgoblin
+168	Capitán hobgoblin
+169	Devastador hobgoblin
+170	Sombra de hierro hobgoblin
+171	Señor de la guerra hobgoblin
+172	Inmovilizar +# CD
+173	Inmovilizar monstruo #/día
+174	Flecha de Inmovilizar monstruo #/día
+175	Inmovilizar persona #/día
+176	Inmovilizar persona #/día, ventaja contra mentirosos
+177	Inmovilizar persona +# CD
+178	Inmovilizar persona +# CD.
+179	Flecha de Inmovilizar persona #/día
+180	Inmovilizar persona una vez por descanso largo
+181	Retén a un monstruo hasta que llegue ayuda.
+182	Aguanta la respiración # minutos.
+183	Muérdete la lengua cuando te cueste.
+184	Mantiene inmóvil un barco volador.
+185	Guarda una hora robada.
+186	Guarda los recuerdos de mil eruditos.
+187	Decoraciones festivas
+188	Hueco
+189	Hueco (pierde # espacio)
+190	Hoja hueca
+191	Cuerpo hueco
+192	Ánima hueca
+193	Cámaras huecas
+194	Núcleo hueco
+195	Dragón hueco
+196	Espíritu del rey hueco
+197	Mente hueca (pierde # espacio)
+198	Pétalo de luna hueca
+199	Nombre hueco
+200	Roble hueco
+201	Espíritu hueco
+202	Hueco.
+203	Ahuecado.
+204	Holifante
+205	Sagrado
+206	Amplificación sagrada
+207	Aura sagrada # pies.
+208	Aura sagrada (# pies)
+209	Placas de avatar sagrado
+210	Sangre sagrada
+211	Corrupción sagrada
+212	Perdición feérica sagrada
+213	Fuego sagrado
+214	Infusión sagrada
+215	Quemadura de luz sagrada
+216	Exposición a la luz sagrada
+217	Disparo sagrado #/día.
+218	Símbolo sagrado
+219	Agua bendita
+220	Neutralización del agua bendita
+221	Palabra sagrada
+222	Mejoras del hogar
+223	Hogar y seguridad
+224	Contenido casero
+225	Runas de seguimiento
+226	Teledirigido.
+227	Homúnculo
+228	Homúnculo sirviente
+229	Alma honesta
+230	Veredicto honesto
+231	Infusión de miel
+232	Infusión en miel
+233	Honra a un antepasado ante su tumba.
+234	Horror ganchudo
+235	Gancho del herrero carnicero
+236	Esquirla de cuerno
+237	Cuerno de toro
+238	Llamador del cuerno
+239	Diablo astado
+240	Acero de herradura
+241	Caliente
+242	Infusión en caliente
+243	Racha caliente
+244	Sabueso de mal agüero
+245	Hilo de la hora
+246	Plegado en horas
+247	Reloj de arena
+248	Arco de reloj de arena.
+249	Canon del reloj de arena
+250	Canalizador de reloj de arena.
+251	Colgante de reloj de arena
+252	Temple del reloj de arena
+253	Rito del reloj de arena
+254	Arena de reloj
+255	Arenas del reloj
+256	Giro del reloj de arena
+257	Alambre del reloj de arena
+258	Reloj de arena de la hora lenta
+259	Plegado de la manecilla
+260	Agente de la casa
+264	Blasón de la casa
+265	Blasón de la casa, notas musicales, cresta de ola
+290	Placas del sello de la casa
+303	Materiales de las casas
+304	Casa de sanación.
+305	Casas
+306	Cómo funciona todo
+307	Qué opinan las facciones de los objetos del grupo
+308	Cómo funciona
+309	Cuánto almacenamiento del navegador usa la forja
+310	Cómo lo ganan los jugadores
+311	Cómo tallar, engastar y calmar una gema.
+312	Aullador
+313	Iniciado del Odio Aullante
+314	Sacerdote del Odio Aullante
+315	Montura del casco
+316	Zumbido
+317	Humanoide
+318	Corona humilde
+319	Zumbando
+320	Zumba (desventaja en Sigilo)
+321	Zumba (sin bono a Sigilo).
+322	Zumba (sin Sigilo).
+323	Zumba audiblemente a # pies o menos de magia activa.
+324	Zumba.
+325	Corazonada
+326	El de las Cien Manos
+327	Hambre de Hadar #/día
+328	Endurecido por el hambre
+329	Oscuridad hambrienta
+330	Fauces hambrientas
+331	Hambriento
+332	Fantasma hambriento
+333	Marcado para la caza
+334	Marcado por la caza
+335	Cazado.
+336	Tiburón cazador
+337	Fuego del cazador
+338	Aullido del cazador.
+339	Pariente del cazador.
+340	Marca del cazador
+341	Marca del cazador #/día
+342	Miedo demoníaco de la marca del cazador
+343	Marca del cazador gratis, +#d# contra los marcados
+344	Vista del cazador.
+345	Muescas de la marca de caza
+346	Huracán
+347	Daña a los licántropos que lo oyen
+348	Flecha del silencio.
+349	Hoja silenciosa
+350	Tela silenciosa
+351	Núcleo silencioso
+352	Acabado silencioso
+353	Canalizador silencioso
+354	Corazón silencioso
+355	Cuero silencioso
+356	Miembro silencioso
+357	Runa silenciosa
+358	Escama silenciosa
+359	Esquirla silenciosa
+360	Caparazón silencioso
+361	Temple silencioso
+362	Protección silenciosa
+363	Sauce silencioso
+364	Bastón de sauce silencioso
+365	Silencia la sala
+366	Silencio.
+367	Curva silenciosa
+368	Canalizador silenciado
+369	Envoltura silenciosa
+370	Malla susurrante
+371	Malla susurrante.
+372	Temple de acero silencioso
+373	Acero silenciado
+374	Madera silenciosa
+375	Madera silenciosa (∅✿)
+377	Hidra
+378	Corazón de la madre hidra
+379	Escama de hidra
+380	Hidrolotl
+381	Hiena
+382	Himno
+383	Mena del himno
+384	Perla del himno
+385	Temple del himno
+386	Escritura del himno
+387	Protección del himno.
+388	Lanzado con himnos
+389	Patrón hipnótico #/día
+390	Patrón hipnótico +# CD
+392	II (#+)
+393	III (#+)
+394	IV (#+)
+395	Hielo
+396	Balada de hielo
+397	Corazón del oso de hielo
+398	Hendidura de hielo
+399	Diablo de hielo
+400	Corona del emperador del hielo

@@ -1,0 +1,387 @@
+1	No trabaja para ti ningún herrero.
+2	Aún no hay instantáneas.
+3	Sin sonido.
+4	La cuerda no se regenera.
+5	Aún no hay simbiontes unidos.
+6	Sin técnica
+7	Sin tema
+8	Aún no hay ladrones.
+9	Sin sed
+10	Sin sed.
+11	No hay objetos sin reclamar en el arsenal.
+12	Sin componentes verbales
+13	Sin componentes verbales, Silencio a voluntad
+14	Aún no hay objetos del villano.
+15	Ningún arma para los malvados
+16	Noble
+17	Nadie ha forjado aún.
+18	Nadie lo ha cogido
+19	Cristal de Nod
+20	Polvo de Nod
+21	No mágico y desventaja en Conocimiento Arcano.
+22	No mágico y desventaja en Int.
+23	No mágico y succión del vacío
+24	No mágico.
+25	Ninguno
+26	Aún ninguno en esta sesión.
+27	Aún ninguno.
+28	Ninguno.
+29	Esquirla de la estrella polar
+30	Nosferatu
+31	Sanador entrometido
+32	Sin elegir
+33	Aún no encontrado
+34	Ahora no
+35	Muescas, reparaciones y mejoras de tiempo libre
+36	Nota (opcional)
+37	Nótico
+38	Aún no se ha descubierto nada.
+39	Aún no hay nada casero.
+40	No hay nada en subasta.
+41	No hay nada esperando.
+42	Nada necesita tu atención.
+43	Nada planeado.
+44	Aún no se ha anotado nada esta noche.
+45	Nada que deshacer
+46	Nada esperando.
+47	Obra de novato
+48	Ahora
+49	Engaste de pepita
+51	Nulo
+52	Ancla nula
+53	Glifo nulo
+54	Perla nula
+55	Runa nula
+56	Escritura nula
+57	Caparazón nulo
+58	Zona nula
+59	Entumecido (-# a la iniciativa).
+60	Entumecido.
+61	Nupperibo
+64	Ficha de Nyx
+65	Nyx, la Ladrona de Terciopelo
+66	Carnero de vellón de Nyx
+67	Roble
+68	Bastón de roble
+69	Vapor de roble
+70	Remos y tambor
+71	Corazón del oasis
+72	Ceniza del juramento
+73	Atadura del juramento
+74	Espíritu de la cadena del juramento
+75	Placas del juramento
+76	Temple del juramento
+77	Estuche del pergamino del juramento
+78	Palabras del juramento
+79	Encadenado por juramento
+80	Cocido en juramento
+81	Atado por juramento
+82	Rompejuramentos
+83	Guantelete del rompejuramentos
+84	Los rompejuramentos no pueden empuñarlo.
+85	Forja del fuego del juramento
+86	Luz del juramento
+87	Martilleo de placas del juramento
+88	Juramentos
+89	Plata del juramento
+90	Plata del juramento (▣☀)
+91	Inmunidad del objeto.
+92	Engendro de oblex
+93	Filo del olvido
+94	Con filo del olvido
+95	Obsidiana
+96	Obsidiana (◆✹)
+97	Filo de obsidiana
+98	Vidrio de obsidiana
+99	Corazón de obsidiana del pico
+100	Esquirla de obsidiana
+101	Canalizador del océano
+102	Entramado del océano
+103	Miembro del océano
+104	Protección del océano.
+105	Jalea ocre
+106	Líneas ocres
+107	Pulpo
+109	Desafinado, sin efecto
+110	Ogro
+111	Ariete de ogro
+112	Lanzavirotes de ogro
+113	Bruto de cadenas ogro
+114	Piedra de tripa de ogro
+115	Castillo de ogro
+116	Taba de ogro
+117	Cuerno de ogro mago
+118	Ogro zombi
+120	Aceite
+121	Escorificación en aceite
+122	Drenaje mágico de la escorificación en aceite
+123	Escorificación en aceite, pila de agua
+124	Aceite de los siglos
+125	Gracia etérea engrasada
+126	Superficie aceitosa
+127	Oinoloth
+130	Viejo amigo
+131	Gólem viejo
+132	Manos veteranas
+133	Viejo herbolario
+134	El viejo Ketter
+135	Notas del viejo maestro
+136	Viejo recuerdo
+137	El viejo Pell, el relojero
+138	Viejo portaestandarte
+139	El viejo Tavish
+140	El viejo Tavish (oficial)
+141	El viejo Tom Bellwether
+142	Ficha del viejo Tom Bellwether
+143	El viejo Tom Bellwether, Pastor de Chispas
+144	Lengua antigua
+146	Augurio
+147	Augurio de la primera forja
+148	Augurios (d#, se leen al empezar a forjar)
+149	Augurios.
+150	Omnisciencia
+151	Omnisciente
+152	Omnisciente o mejor
+153	Activado (toca para desactivar)
+154	En una misión
+155	Activado al empezar la sesión (toca para desactivar)
+156	Al impactar, #d# de un elemento al azar.
+157	Al matar, recupera todos los PG.
+158	Sobre la respiración de los metales
+159	De viaje
+160	De viaje (sin ciudad)
+161	Una vez
+162	Una vez al día repite un d#
+163	Una vez por descanso largo, Loreomen (nivel #).
+164	Una vez por descanso largo, repite un # natural.
+165	Una vez al día suma # a cualquier tirada
+166	Una vez al día, +#d# a una tirada de daño.
+167	Una vez al día, Aegisguard (nivel #).
+168	Una vez al día, Bastionmask (nivel #).
+169	Una vez al día, Bonewane (nivel #, CD #).
+170	Una vez al día, Duskbane (nivel #).
+171	Una vez al día, Gatestep (nivel #) sobre ti mismo.
+172	Una vez al día, Kindlebalm (nivel #).
+173	Una vez al día, Loreomen (nivel #).
+174	Una vez al día, Lullsnare (nivel #).
+175	Una vez al día, Mossmask (nivel #).
+176	Una vez al día, Murkshroud (nivel #).
+177	Una vez al día, Pasar sin dejar rastro.
+178	Una vez al día, Reveriechain (nivel #, CD #).
+179	Una vez al día, Runereading (nivel #).
+180	Una vez al día, Salvesong (nivel #).
+181	Una vez al día, Seerglimpse (nivel #).
+182	Una vez al día, Sparkburst (nivel #).
+183	Una vez al día, Stoneshell (nivel #).
+184	Una vez al día, Thrallhush (nivel #).
+185	Una vez al día, Veilveil (nivel #).
+186	Una vez al día, Vitalmend (nivel #).
+187	Una vez al día, Wardshell (nivel #).
+188	Una vez al día, Whisperyoke (nivel #).
+189	Una vez al día, suma #d# a una salvación.
+190	Una vez al día, lanza Sigildart (nivel #).
+191	Una vez al día, gana #d# PG temporales.
+192	Una vez al día, recupera un espacio de conjuro de nivel #.
+193	Una vez al día, repite una tirada de salvación de Constitución.
+194	Una vez al día, repite una tirada de salvación de Fuerza.
+195	Una vez al día, repite un dado de daño.
+196	Una vez por objeto, ignora una ganancia de Inestabilidad.
+197	Una vez, en el Despertar: +# al total.
+198	Una vez, antes del Despertar: todo riesgo roto pasa a estar contenido.
+199	Una vez, antes de una prueba: +# a esa tirada.
+200	Una gota brilla
+201	Una acción de tripulación gratis por asalto
+202	Solo una mano
+203	Llega a la taberna un ayudante de forja más.
+204	Una página con toda la historia de tu forja
+205	Marca de guerra del Tuerto
+206	Escalofrío del Tuerto
+207	Daño continuo por turno.
+208	Daño necrótico continuo, maldito.
+209	Daño necrótico continuo, azotado.
+210	Oni
+211	Solo en Sharn, Korranberg y Q'barra
+212	Solo lo oye el oyente elegido
+213	Ónice
+215	Ficha de Oona
+216	Oona, la Llamadora de Mareas
+217	Cieno
+218	Forma de cieno (inmune al ácido, escurrirse)
+219	Ópalo
+220	Recompensas abiertas
+221	Encargos abiertos
+222	Abierto ahora
+223	Abrir o cerrar el mercado nocturno
+224	Abrir el arsenal
+225	Abrir el Altar Estelar
+226	Abrir la TV en una pestaña nueva
+227	Abrir el mercado nocturno
+228	Abrir la votación
+229	Abierto.
+230	Se opone a
+231	Evento de fallo óptico
+232	Opcional
+233	Canalizador del oráculo.
+234	Oráculo de Strixhaven
+235	Orbe del tormento
+236	Orco
+237	Hoja de Ilneval orca
+238	Garra de Luthic orca
+239	Ojo de Gruumsh orco
+240	Mano de Yurtrus orca
+241	Criado de Yurtrus orco
+242	Colmillo rojo de Shargaas orco
+243	Chamán orco
+244	Colmillo de orco
+245	Jefe de guerra orco
+246	Vidrio de orquídea
+247	Infusión de orquídea
+248	Orcus
+249	Esencia de Orden
+250	Pulido del orden
+251	Núcleo de orden
+252	Orden en todas las cosas
+253	Orden, ♔ Corona
+254	Escasez de mena
+255	Piedra del camino de Orien
+256	Orog
+258	Orthon
+260	Otros trabajos
+261	Otros lugares donde se usan los fragmentos
+262	Otras reacciones
+263	Danza irresistible de Otto #/semana
+264	Otyugh
+265	Mordisco de otyugh
+266	Corazón de otyugh
+267	Tentáculo de otyugh
+268	Uróboros
+269	Desafinado
+270	Fuera
+271	Sobrecurado
+272	Sobremedido
+273	Forzado
+274	Supera la resistencia.
+275	Pasado de cocción
+276	Crecimiento excesivo (-# pies de velocidad)
+277	Crecimiento excesivo.
+278	Sobrecarga
+279	Eslabón del señor supremo
+280	Sobreprotector
+281	Resumen
+282	Abrumado
+283	Búho
+284	Capa de plumas de búho
+285	Núcleo de pluma de búho
+286	Núcleo de pluma de búho (∅ϟ)
+287	Cálamo de búho
+288	Varita de cálamo de búho
+289	Espíritu de búho
+290	Grabado de ojo de búho
+291	Con ojos de búho
+292	Oso lechuza
+293	Pico de oso lechuza
+294	Garra de oso lechuza
+295	Garra de oso lechuza (✥✿)
+296	Cría de oso lechuza
+297	Pluma de oso lechuza
+298	Varita de pluma de oso lechuza
+299	Cuerno de oso lechuza
+300	Corazón de la madre oso lechuza
+301	Almizcle de oso lechuza
+302	Pellejo de oso lechuza
+303	Malla de pellejo de oso lechuza
+304	Pigmento de oso lechuza
+305	Dueño
+306	Código PACK-XXXX-… o texto del paquete
+307	Ritmo
+308	Nota de ritmo cuando una forja se alarga
+309	Colmillo de la manada.
+310	Cazador de la manada.
+311	Corredor de la manada
+312	Disparo de la manada.
+313	Tácticas de manada.
+314	Nombre del paquete
+315	El texto del paquete aparece aquí
+316	Atadura del señor de la manada
+317	Señor de la manada
+318	Templado por la manada
+319	Pacto de las mil espinas
+320	Armadura acolchada (#
+321	Pagado
+322	Glifo del dolor
+323	Quemadura de madera solar del glifo del dolor
+324	Trance del dolor
+325	Pintado (normal)
+326	Objetos emparejados
+327	Juramento del paladín
+328	Pálido.
+329	Paleodraco
+330	Panel
+331	Pantera
+332	Paso de pantera
+333	Paradoja
+334	Caminante de la paradoja
+335	Las Paradojas y la Discordia no añaden Inestabilidad.
+336	Parangón
+337	Compuesto del parangón
+338	Canalizador del parangón
+339	Placas del parangón
+340	Acero del parangón
+341	Acero del parangón (⚒▣)
+342	Temple del parangón
+343	Clavo paralizante
+344	Paraliza al impactar.
+345	Paralizado # min
+346	Parada +# CA.
+347	Reacción de parada, +# CA
+348	Grupos
+349	Grupo
+350	Grupo #
+351	Desafío del grupo
+352	Desafío de forja del grupo
+353	Nivel del grupo
+354	Resumen del grupo (objetos y monedas)
+355	Sinergias del grupo
+356	Títulos del grupo
+357	Rastro del grupo
+358	Grupo → Grupos y compartir
+359	Grupo → Hogar y seguridad
+360	Grupo → TV y pantallas
+361	Grupo → El grupo
+362	Atravesar paredes.
+363	Pasa junto a un dragón dormido sin despertarlo.
+364	Atravesar paredes
+366	Atraviesa la niebla y los fantasmas sin daño
+367	Pasiva
+368	Piedra de la paciencia
+369	Paciencia de la descomposición
+370	Paciencia de la arena
+371	Voluntad paciente
+372	Patinado
+374	Patrón
+375	Desafíos de los patrones
+376	Regalos de los patrones
+377	Fichas de patrón (#)
+378	Patrones
+379	Patrones y augurios
+380	Patrones.
+381	Patrón hecho añicos
+382	Campo pavé
+383	Portador de paz
+384	Mediador de paz
+385	Pacificador
+386	Perla
+387	Nácar
+388	Runas de perla
+389	Perla de la reina ahogada
+390	Descascarillado
+391	Pegaso
+392	Pluma de pegaso
+393	Corazón de pegaso
+394	Penacho de pegaso
+395	Hueso del ala de pegaso
+396	Montura de colgante
+397	Tejido del banderín
+398	Pentadrón
+399	Percepción
+400	Percepción, salvación de Des.

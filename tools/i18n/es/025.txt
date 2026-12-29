@@ -1,0 +1,384 @@
+1	Armazón de esquife ligero
+2	Luz a voluntad.
+3	Los trucos de luz iluminan el doble de radio.
+4	Enciende las lámparas
+5	Ligera, Estándar o Profunda
+6	Ligero.
+7	Sin luz (pierde # espacio)
+8	Hierro sin luz
+9	Flecha de relámpago #/día
+10	Flecha de relámpago #/semana.
+11	Relámpago una vez por descanso corto.
+12	Relámpago una vez por descanso corto; resiste lo contundente
+13	Relámpago una vez por descanso corto; resiste lo cortante
+14	Botella de relámpagos
+15	Vuelo del relámpago
+16	Vidrio de relámpago
+17	Vidrio de relámpago (ϟ⁂)
+18	Malla de vidrio de relámpago
+19	Mole del relámpago
+20	Inmunidad al relámpago
+21	Horno del relámpago
+22	Lanza del relámpago
+23	Bucle de relámpago (lanzamiento gratis)
+24	Señuelo de relámpago (a voluntad)
+25	Alcance del relámpago
+26	Junco del relámpago
+27	Reflejos de relámpago
+28	Pararrayos
+29	Vidrio de arena de relámpago
+30	Chispa de relámpago
+31	El rayo cae dos veces
+32	Flecha de relámpago #/día
+33	El relámpago lo cura en vez de dañarlo
+34	Raíl del relámpago
+35	El relámpago recarga su motor
+36	Musgo alimentado por relámpagos
+37	Ilumina la cubierta; ve a través de la niebla
+38	Le gustan Éter, Mente, Tiempo, Verdad; no le gusta Silencio
+39	Le gustan Hierro, Piedra, Orden, Corona; no le gusta Caos
+40	Le gustan Vacío, Perdición, Sueño, Espíritu; no le gustan Radiante, Vida
+41	Corazón del Limbo
+42	Malla del Limbo
+43	Prisma del Limbo
+44	Junco del Limbo
+45	Esquirla del Limbo
+46	Esquirla del Limbo (※◉)
+47	Telepatía limitada # pies.
+48	Linaje
+49	Tela de lino
+50	Líneas y velos
+51	Vincular
+52	Perla de vínculo
+53	Vincular jugadores
+54	Vincula a tus jugadores
+55	Vincula a tus jugadores a esta forja
+56	Forja del destino unido
+57	Mesas vinculadas
+58	León
+59	Mechón de melena de león
+60	Rugido de león
+61	Dragón león
+62	Núcleo líquido
+63	Lirien Gargantaplata
+64	Escucha con atención
+65	Los oyentes no pueden mentir durante un minuto, #/día
+66	Iluminado (desventaja en Sigilo)
+67	Iluminado.
+68	Dragoncito
+69	Pequeños extras
+70	Teletipo en directo
+71	Viviente
+72	Flecha viviente.
+73	Estallido de ceniza viviente (nivel #)
+74	Hoja viviente
+75	Hoja viviente del desastre
+76	Azufre viviente
+77	Manos ardientes vivientes
+78	Caparazón viviente.
+79	Cadenas vivientes
+80	Nube aniquiladora viviente
+81	Constelación viviente
+82	Constructo viviente
+83	Coral vivo
+84	Coral vivo (✿≈)
+85	Placas de coral vivo
+86	Núcleo viviente
+87	Injertos vivos de los daelkyr que se unen a los objetos
+88	Vivir peligrosamente
+89	Sutileza viviente
+90	Llama viviente
+91	Fantasma viviente
+92	Calabaza viviente
+93	Injerto vivo
+94	Corazón viviente
+95	Infierno viviente
+96	Tinta viviente
+97	Leyenda viviente.
+98	Relámpago viviente
+99	Miembro vivo
+100	Metal vivo
+101	Perforación viviente
+102	Temple viviente
+103	Regeneración viviente
+104	Caparazón viviente
+105	Vínculo de espíritu viviente
+106	Acero vivo
+107	Regeneración del acero vivo
+108	Piedra viva
+109	Núcleo de piedra viva
+110	Nova atronadora viviente (nivel #; nivel # a nivel #)
+111	Enredaderas vivas
+112	Agua viva
+113	Viento vivo
+114	Madera viva
+115	Madera viva (✿✚)
+116	Armazón crecido de madera viva
+117	Fondo vivo de la forja
+118	Mundo vivo
+119	Lagarto
+120	Rey lagarto
+121	Hombre lagarto
+122	Chamán hombre lagarto
+123	Carga gratis.
+124	Dado trucado.
+125	Cargar pasa a ser acción adicional.
+126	Cerradura de los siglos
+127	Mente cerrada
+128	Blasón de guardapelo
+129	Se bloquea, sin efecto
+130	Cuerno de yunque de piedra imán
+131	Amuleto de piedra imán
+132	Pliegue de piedra imán
+133	Solitario.
+134	Eclipse largo
+135	Mira larga
+136	Temblor brusco de la mira larga
+137	Tiro largo.
+138	Espumadera larga de escoria
+139	El alcance largo no tiene desventaja
+140	Alcance largo sin desventaja
+141	Descanso largo
+142	Arco largo (#d# perforante)
+143	Obsidiana de la larga noche
+144	Espada larga (#d# cortante)
+145	Aspecto
+146	Aspecto y efectos
+147	Aspecto y sensación
+148	Plumas sueltas
+149	Agarre flojo
+150	Tornillo suelto
+151	Piedra suelta
+152	Correas sueltas
+153	Hilo suelto
+154	Suelto.
+155	Botín
+156	Generador de botín
+157	Votación de botín
+158	Botín, tesoros y votaciones de botín
+159	Señor del polvo
+160	Señor de las sombras (invis. #/día, VO #)
+161	Espíritu de Lorehold
+162	Pierde # PG
+163	Pierde # PG: +#
+164	Pierdes # PG máximos para siempre.
+165	Pierde #d# PG/t.
+166	Pierde #d# Int.
+167	Pierde #d# horas de memoria.
+168	Pierde CA
+169	Pierde por completo el bono a la CA.
+170	Pierde lo sagrado
+171	Pierde magia #d#
+172	Pierde resistencias y queda asustado.
+173	Pierde la CD de conjuros y desventaja en concentración.
+174	Pierde el bono a la CD de conjuros, desventaja en concentración.
+175	Pierde toda la magia.
+176	Pierde toda la magia.
+177	Pierde todas las propiedades mágicas.
+178	Pierde todas las resistencias, asustado.
+179	Pierde un conjuro preparado hasta el siguiente descanso largo.
+180	Pierde todas sus propiedades sagradas.
+181	Pierde todas sus propiedades mágicas.
+182	Pierde su suerte, sin efecto
+183	Perdido (sin teletransporte)
+184	Púa perdida
+185	Forjas perdidas
+186	Perdido en la sombra (cegado # asaltos)
+187	Perdido en las sombras (ciego)
+188	Perdido en las historias
+189	Recetas perdidas rotas en cinco fragmentos
+190	Técnicas perdidas (pergaminos) (#)
+191	Fundición a la cera perdida
+192	Templado en loto
+193	Ruidoso.
+194	Loup garou
+195	CD más baja
+196	Leal
+197	Voluntad leal
+198	Voluntad leal, Voluntad gentil, Voluntad firme
+199	Lúcido
+200	Talla de la suerte
+201	Corazón de la suerte
+202	Infusión de suerte
+203	Nudo de la suerte
+204	Nudos de la suerte
+205	Escritura de la suerte
+206	Chispa de la suerte
+207	Núcleo de suerte
+208	Dote Afortunado #/día
+209	Suerte, ◎ Verdad
+210	Madera de la suerte
+211	Miembro de madera de la suerte
+212	Afinación de madera de la suerte
+213	Afortunado #/día
+214	Afortunado #/día.
+215	Salmuera de la suerte
+216	Acorde de la suerte
+217	Zumo de trébol de la suerte
+218	Moneda de la suerte
+219	Corriente de la suerte
+220	Escapada afortunada
+221	Hallazgo afortunado
+222	Emplumado de la suerte
+223	Acierto afortunado
+224	Pelo de la suerte
+225	Martilleo afortunado
+226	Corazón afortunado
+227	Nudo de la suerte
+228	Nudos de la suerte
+229	Lazada de la suerte
+230	Malla de la suerte.
+231	Aguja de la suerte
+232	Muesca de la suerte
+233	Muesca de la suerte, pulido con arena
+234	Tiro afortunado.
+235	Silencio afortunado
+236	Hollín de la suerte
+237	Chispa afortunada
+238	Esquirla de estrella de la suerte
+239	Esquirla de estrella de la suerte (✤✦)
+240	Borla de la suerte
+241	Melodía de la suerte
+243	Lingote de calma
+244	Esquirla de calma
+245	Duerme a un oyente una vez al día
+246	Arrullado
+247	Nana
+248	Barras de nana
+249	Modo nana
+250	Pulido de nana
+251	Temple de nana
+252	Nana de los siglos
+253	Dragón lunar
+254	Filo lunar
+255	Velo lunar (invis. de noche)
+256	Corazón de lobo lunar
+257	Estocada
+258	Lustre
+259	Abeto de laúd
+260	Lauderos e intérpretes.
+261	Conjuro de nivel # #/día.
+262	Drenaje de nivel
+263	Lona de tormenta de Lyrandar
+264	Proyectil mágico (#d#) #/día
+266	Mabar, la Noche Sin Fin
+267	Sombra eterna de Mabar
+268	Maza
+269	Maza (#d# contundente)
+270	Trago de locura
+271	Madam Eva
+272	Rojo granza
+273	Lente de la locura
+274	Locura.
+275	Maegera, la Titán del Alba
+276	Temple del remolino
+277	Templado en el remolino
+278	Mago
+279	Armadura de mago (a ti mismo)
+280	Mano de mago (a voluntad)
+281	Cazamagos
+282	Vigor criado con magia.
+283	Caballo de guerra criado con magia
+284	Magia
+285	Pegamento mágico
+286	Proyectil mágico
+287	Proyectil mágico #/día
+288	Flecha de Proyectil mágico #/día
+289	Protección de resistencia mágica
+290	Resistencia mágica.
+291	Tablillas debilitadas por la magia
+292	Corazón de magma
+293	Mefítico de magma
+294	Acero de magma
+295	Lente de vidrio de magma
+296	Magmin
+297	Pulso magnético
+298	Magnetismo
+299	Magnetizado
+300	Mags la Chatarrera
+301	Telar de malla
+302	Cuida el objeto cada día durante un mes.
+303	Tonalidad mayor
+304	Crear un código de nube
+305	Crear un código de co-DM
+306	Crear una configuración con nombre a partir de esta
+307	Crear una tienda
+308	No prometer nada
+309	Crear las configuraciones de ciudad
+310	Ensancha o estrecha el panel
+311	No hace ruido al moverte
+312	No hace ningún ruido.
+314	Mamut
+315	Cuerda de pelo de mamut
+316	Piel de mamut
+317	Miembro de cuerno de mamut
+318	Marfil de mamut
+319	Marfil de mamut (✥ϡ)
+320	Varita de marfil de mamut
+321	Colmillo del rey mamut
+322	Colmillo del rey mamut
+323	Cristal de maná
+324	Fuente de maná
+325	Fuga de maná.
+326	Quemadura de maná
+327	Raíz de mandrágora
+328	Corteza de melena
+329	Vidrio de melena
+330	Manes
+331	Zonas de manifestación
+332	Mantícora
+333	Púa de mantícora
+334	Melena de mantícora
+335	Atrapahombres
+336	Muchas manos
+337	Muchos maestros
+338	Mapa (ciudad)
+339	Cuerpo de arce
+340	Canción de marcha
+341	Marilith
+342	Marcar presa.
+343	Marcar como encontrado
+344	Marcar como encontrado (+# fragmento)
+345	Marcar como hecho
+346	Marca de la muerte
+359	Marcado por el destino
+360	Informe del mercado
+361	Tendencias del mercado
+363	Mercados
+364	Tuétano
+365	Perla de tuétano
+366	Hilo de tuétano
+367	Ficha de Marrow
+368	El tahúr favorito de Marrow
+369	Marrow, el Jugador
+370	Adepto de las artes marciales
+371	Ciervo mascota
+372	Curar heridas en masa #/día
+373	Curar heridas en masa +#d#
+374	Curación en masa #/semana
+375	Curación en masa #/mes
+376	Curación en masa #/semana
+377	Curación en masa #/semana, aliados inmunes al miedo
+378	Curación en masa (#/semana)
+379	Palabra curativa en masa #/día
+380	Flecha de Palabra curativa en masa #/día
+381	Palabra curativa en masa a nivel #
+382	Palabra curativa en masa por flecha #/día
+383	Inspiración en masa #/día, inmunidad al miedo
+384	Inspiración en masa, inmune a ensordecido y hechizado
+385	Sugestión en masa #/día
+386	Sugestión en masa (#/semana)
+387	Maestro
+388	Resorte del reloj maestro
+389	Maestro artesano
+390	Maestro Oddvar
+391	Mira maestra
+392	Maestro carpintero de ribera
+393	Maestro herrero
+394	Maestro ladrón
+395	Maestro del acero
+396	Maestro del gremio
+397	Técnicas maestras
+398	Yunque del maestro
+399	Perspicacia del maestro
+400	Toque del maestro.

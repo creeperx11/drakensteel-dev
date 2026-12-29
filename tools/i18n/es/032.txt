@@ -1,0 +1,392 @@
+1	Tirada de salvación
+2	Vapor abrasador
+3	Quemadura de escamas
+4	Cota de escamas (#
+5	Chapado de escamas
+6	Escamoso
+7	Cicatriz -# Car.
+8	Piel con cicatrices
+9	Cicatrices
+10	Disparo disperso #/día
+11	Disparo disperso #/día.
+12	Dispersar.
+13	Saeta dispersa.
+14	Se dispersa, sin efecto
+15	Carroñero
+16	Erudito
+17	Cimitarra
+18	Cimitarra (#d# cortante)
+19	La mira se hace añicos.
+20	Chamuscar
+21	Cristal chamuscado
+22	Esquirla chamuscada
+23	Chamuscado
+24	Chamuscado (-# a las tiradas de daño)
+25	Chamuscado (sin regeneración).
+26	Chamuscado.
+27	Puntuación
+28	Placas de caparazón de escorpión
+29	Quitina de escorpión
+30	Pinza de escorpión
+31	Aguijón de la reina escorpión
+32	Explorador
+33	Chatarra
+34	Chatarra o mejor
+35	Arañado
+36	Grito
+37	Gritos
+38	Chillido.
+39	Forja con guion
+40	Cabeza de voluta
+41	Raspado
+42	Mar
+43	Mar (ondulante y modal)
+44	Bendición del mar
+45	Lona de mar
+46	Diente de draco marino
+47	Vidrio de mar
+48	Saga marina
+49	Caballito de mar
+50	Alga marina
+51	Piernas de marinero
+52	León marino
+53	Sal marina
+54	Serpiente marina
+55	Saloma marinera
+56	Engendro marino
+57	Seda de espuma de mar
+58	Polvo de sello
+59	Perla de foca
+60	Sellar la profecía
+61	Objetos sellados
+62	Profecía sellada
+63	Efectos de sellado
+64	Atadura de sellos
+65	Sesión espiritista
+66	Buscar vínculos
+67	Buscar en todas las forjas
+68	Buscar en todas las herramientas (Ctrl+K)
+69	Buscar en todo
+70	Buscar nombres y poderes
+71	Busca herramientas, materiales, monstruos, piezas, libros y reglas
+72	Busca herramientas, materiales, monstruos, piezas, libros, reglas
+73	Flecha abrasadora #/día.
+74	Castigo abrasador #/día
+75	Caracola
+76	Vial de concha
+77	Temporada
+78	Temporada y clima
+79	Final de temporada
+80	Gala de premios del final de temporada
+81	Pase de temporada
+82	Materiales de temporada
+83	Aspectos de temporada
+84	Quilla de roble curado
+85	Temporadas, clima y eventos de forja
+86	Segunda floración
+87	Segunda oportunidad
+88	Segundo corazón
+89	Segunda piel
+90	Segundo golpe
+91	Segundo golpe.
+92	Tomar aliento
+93	Tomar aliento #/día
+94	Tomar aliento.
+95	Secreto
+96	Policía secreta
+97	Comprador secreto (villano)
+98	Encargo secreto
+99	Pasos secretos ocultos en algunas técnicas
+100	Secretos aprendidos al deshacer objetos
+101	Ves # pies dentro del Plano Etéreo.
+102	Ve lo etéreo a # pies
+103	Ve lo invis. #
+104	Ve lo invis. #.
+105	Ve lo invis. a # pies
+106	Ver lo invisible
+107	Ver lo invisible #/día
+108	Ver lo invisible (# m)
+109	Ver lo invisible.
+110	Ve lo invisible #
+111	Ve lo invisible a # pies.
+112	Ve lo invisible a # metros.
+113	Ve lo invisible a # pies
+114	Ve lo invisible.
+115	Ve lo invisible a # pies.
+116	Ve a las criaturas invisibles en el agua.
+117	Ve a las criaturas invisibles a # pies o menos
+118	Ve a las criaturas invisibles a # pies o menos.
+119	Ve a los espíritus invisibles a # pies o menos
+120	Ve a los espíritus a # pies o menos
+121	Ver antes el resumen completo
+122	Ve a través de una ilusión que engañó a tus amigos.
+123	Ve a través de las ilusiones a # pies o menos.
+124	Ve a través de las ilusiones a # pies o menos; +# iniciativa
+125	Ve a través de las ilusiones a # pies o menos; resiste lo cortante
+126	Ve a través de la oscuridad mágica a # pies.
+127	Grieta del buscador.
+128	Buscador
+129	Flecha buscadora.
+130	Flechas buscadoras.
+131	Seergaze (nivel #; nivel # a nivel #) #/semana.
+132	Ve
+133	Ve lo invis.
+134	Ve con luz tenue como si fuera brillante
+135	Agarrotado (apresado # asaltos)
+136	Junta agarrotada
+137	Sela de la Mano Cenicienta
+138	Sela de la Mano Cenicienta (maestra)
+139	Selecciona todo y copia.
+140	Dolor propio.
+141	Duda de sí mismo (desventaja en Perspicacia)
+142	Autojuzgado (desventaja en salvaciones)
+143	Autoenvenenado (envenenado # h)
+144	Autorreparación.
+145	Se autorrepara.
+146	Vender desde la cámara
+147	Vende partes de monstruo; recolección diaria
+148	Vende los objetos que no quieras a compradores PNJ
+149	Vende Placas de esquema de Cannith
+150	Vende Acero baluarte de Deneith
+151	Vende Piedra del hogar de Ghallanda
+152	Vende Plata balsámica de Jorasco
+153	Vende Hierro de cámara de Kundarak
+154	Vende Lona de tormenta de Lyrandar
+155	Vende Lente de verdad de Medani
+156	Vende Piedra del camino de Orien
+157	Vende Seda sombría de Phiarlan
+158	Vende Tinta parlante de Sivis
+159	Vende Veta de fragmentos de dragón de Tharashk
+160	Vende Vidrio nocturno de Thuranni
+161	Vende Cuerno criado con magia de Vadalis
+162	Enviar sueños ahora
+163	Envía al grupo a por materiales raros
+164	Mándalos a por más carbón
+165	Enviar a
+166	Enviar a los teléfonos
+167	Sentir vida # pies.
+168	Sientes a las criaturas a # pies o menos por su latido.
+169	Sentir vida # pies.
+170	Frase
+171	Arco consciente
+172	Ojo consciente
+173	Consciente.
+174	Pluma de serafín
+175	Pluma de escribir de serafín
+176	Malla de serafín
+178	Ficha de Seraphel
+179	Seraphel, la Guardiana del Alba
+180	Serafines
+181	Arco de los serafines
+182	Sereno
+183	Serpiente
+184	Anillo de serpiente
+185	Acabado de serpiente
+186	Canalizador de serpiente
+187	Pliegue de serpiente
+188	Mechón de pelo de serpiente
+189	Corazón de serpiente.
+190	Corona del rey serpiente
+191	Beso de serpiente.
+192	Placas de serpiente
+193	Piel de serpiente
+195	Alambre de serpiente
+196	Besado por la serpiente
+197	Miembro serpentino
+198	Servicios
+199	Thrull sirviente
+200	Sesión
+201	Modo sesión
+202	Ritmo de la sesión
+203	Preparación de la sesión
+204	Cronología de la sesión
+205	Sesión cero
+206	Sesión → Después de la noche
+207	Sesión → En la mesa
+208	Sesión → Antes de la noche
+209	Sesión → Pequeños extras
+210	Sesión → Planificar
+211	Conjunto
+212	Fijar un movimiento para un jugador
+213	Fijar fecha
+214	Engastar en esta forja
+215	Fijar la temporada
+216	Configurar
+217	Configura tu forja
+218	Engaste
+219	Dial de engaste
+220	Evento de engaste
+221	Ajustes
+222	Ajustes → Aspecto
+223	Ajustes → Guardado
+224	Ajustes → Ajustes
+225	Ajustes → Herramientas
+226	Asistente de configuración
+227	Configuraciones
+228	Cabeza de hidra cortada
+229	Cordón de plata cortado
+230	Acabado de grillete
+231	Eslabón de grillete
+232	Engrilletado (desventaja en concentración)
+233	Engrilletado.
+234	Tejedor de penumbra shadar-kai
+235	Bailarín de las sombras shadar-kai
+236	Mercader de almas shadar-kai
+237	Corteza de sombra
+238	Filo de sombra
+239	Corazón de sombra
+240	Manto de sombra.
+241	Mena de sombra
+242	Escama de sombra
+243	Mordido por la sombra
+244	Atadura de sombra
+245	Hoja de sombra #/día
+246	Quemadura de sombra
+247	Cadenas de sombra
+248	Tela de sombra
+249	Corte de sombra
+250	Visión en la oscuridad de sombra
+251	Demonio de las sombras
+252	Dragón de las sombras
+253	Plum. de sombra
+254	Plumas de sombra
+255	Quemadura de madera solar de las plumas de sombra
+256	Poder feérico de las sombras
+257	Plegado en sombra
+258	Corazón de sombra
+259	Horror de sombra
+260	Infusión de sombra
+261	Invisibilidad de sombra
+262	Broche del manto del rey sombra
+263	Laca de sombra
+264	Entramado de sombra
+265	Miembro de sombra
+267	Mastín de las sombras
+268	Mastín alfa de las sombras
+269	Aguja de sombra
+270	Red de sombras.
+271	Aceite de sombra
+272	Anulación de madera solar del aceite de sombra
+273	Pacto de sombra
+274	Canal de dolor de sombra
+275	Runa de sombra
+276	Velas de sombra
+277	Escritura de sombra
+278	Grilletes de sombra
+279	Vaina de sombra
+280	Seda de sombra
+281	Canción de sombra
+282	Chispa de sombra
+283	Espíritu de sombra
+284	Infusión de sombra
+285	Paso de sombra
+286	Costura de sombra
+287	Giro de sombra
+288	Caminar por las sombras #/día
+289	Caminar por las sombras (a voluntad)
+290	Tejido de sombra
+291	Tejido de sombra (☾)
+292	Tejido de sombras
+293	Voluta de sombra
+294	Sombra y Silencio ganan +# en cada éxito.
+295	Sombra y Vacío ganan +# en cada éxito.
+296	Núcleo de sombra
+297	Sombra, ◉ Vacío
+298	Comprado a la sombra
+299	Coronado de sombra
+300	Venta a la sombra
+301	Piedra oscura del Páramo Sombrío
+302	Madera del Páramo Sombrío
+303	Espina de sombra
+304	Exposición a la luz de la espina de sombra
+305	Shadrix Plumaplata
+308	Tiembla
+309	Tiembla.
+310	Corazón de montículo
+311	Montículo errante
+312	Forma
+313	Evento de forma
+314	Moldear el agua
+315	Moldear el agua a voluntad.
+316	Cambiar de forma #/día, adaptación
+317	Cambiar de forma #/año, +# CD de conjuros
+318	Cambiar de forma (#/día)
+319	Los cambiaformas superan una salvación CD # o mueren.
+320	Amorfo
+321	Moldeador
+322	Modelado
+323	Evento de modelado
+324	Pliegue de modelado
+325	Martillo de modelado
+326	Métodos de modelado
+327	Percances de modelado
+328	Modelado tosco
+330	Atadura de fragmentos
+331	Ahorrador de fragmentos
+332	Esquirla de un dios muerto
+333	Esquirla de la estrella polar
+334	Fusionado con fragmentos
+335	Compartir contenido casero
+336	Comparte contenido casero con otro DM mediante un código
+337	Repartir el trabajo
+338	Fuego compartido
+339	Mandíbula del rey tiburón
+340	Sentido de tiburón
+341	Piel de tiburón
+342	Diente de tiburón
+344	Afilado
+345	Ingenio agudo
+346	Hacer añicos
+347	Hacer añicos #/día.
+348	Hacer añicos +#d#.
+349	Represalia de Hacer añicos #/día.
+350	Haz añicos un objeto en el Despertar.
+351	Hacer añicos.
+352	Hecho añicos (sin magia)
+353	Hecho añicos (pierde # espacio)
+354	Gema rota
+355	Lente rota
+356	Cielo roto
+357	Estrella rota.
+358	Hecho añicos.
+359	Escarcha quebradiza
+360	Rompe el vidrio a voluntad
+361	Se hace añicos con #.
+362	Se hace añicos con un crítico
+363	Se hace añicos con un # natural.
+364	Se hace añicos al impactar.
+365	Se hace añicos.
+367	Hierro de guerra de Shavarath
+368	Da luz a # pies a voluntad
+369	Da luz a # pies
+370	Da luz a voluntad
+371	Da luz de luna a # pies
+372	Da luz brillante a # pies cuando se le ordena.
+373	Da luz tenue.
+374	Da luz a # pies
+375	Da luz a # pies.
+376	Da luz a voluntad; resistencia al relámpago.
+377	Da luz.
+378	Chis.
+379	Escudo
+380	Escudo #/día
+381	Escudo (+#)
+382	Guardián escudo
+383	Escudar a otro.
+384	Escudo de fe #/día.
+385	Escudo de estrellas #/día (+# CA)
+386	Perla del cambio
+387	Mayús+?
+388	Placas cambiantes
+389	Placas cambiantes.
+390	Resistencia cambiante.
+391	Reluce para mostrar la magia cercana
+392	Brilla cerca de los no muertos
+393	Brillante
+394	Barcos
+395	Hierro de naufragio
+396	Descarga
+397	Amortiguadores
+398	Saeta de descarga #/día.
+399	Agarre electrizante
+400	Electrocutado (#d# a ti)

@@ -1,0 +1,395 @@
+1	Emplumado de hielo
+2	Destrucción del emplumado de hielo por el fuego
+3	Témpano
+4	Vidrio de hielo
+5	Cuchillo de hielo #/día
+6	Cuchillo de hielo +#d#.
+7	Flecha de Cuchillo de hielo #/día
+8	Mefítico de hielo
+9	Runa de hielo
+10	Esquirlas de hielo
+11	Ogro de la aguja de hielo
+12	Tormenta de hielo leve #/día
+13	Hielo que guarda un momento
+14	Sapo de hielo
+15	Trol de hielo
+16	Lobo de hielo
+17	Hielo en las venas
+18	Huesos de icor
+19	Identificar a voluntad
+20	Inactivo
+21	Si # PG, curación completa
+22	Si el material es Adamantina
+23	Si el material es Acero de ángel
+24	Si el material es Hierro de sangre
+25	Si el material es Mar profundo
+26	Si el material es Escama de dragón
+27	Si el material es Nebulita
+28	Si el material es Plateado
+29	Si el material es Metal estelar
+30	Si el material es Metal del vacío
+31	Si ambas mitades tuvieron éxito, el riesgo es
+32	Si se atasca
+34	Piedra de ignición
+35	Enciende pequeñas llamas a voluntad
+36	Ignora la cobertura
+37	Ignora la desventaja por ceguera #/día.
+38	Ignora la inmunidad.
+39	Ignora la resistencia
+40	Ignora la resistencia a la fuerza
+41	Ignora la resistencia.
+42	Ignora el requisito de Fue.
+43	Ignora el requisito de Fuerza de la armadura.
+44	Ignora todas las resistencias.
+45	Ignora la ceguera #/día
+46	Ignora la cobertura.
+47	Ignora cobertura/CA.
+48	Ignora el calor y la sed del desierto
+49	Ignora la arena difícil
+50	Ignora el terreno difícil de arena y tierra suelta.
+51	Ignora la cobertura media
+52	Ignora el calor y la sed
+53	Ignora la inmunidad.
+54	Ignora la resistencia
+55	Ignorarlos
+56	Ignora +# CA de los escudos.
+57	Mal agüero
+58	Ilegible.
+59	Ilusionista
+60	Las ilusiones a # pies o menos parpadean visiblemente.
+62	Ilse Vane (Maestra)
+63	Imbuido
+65	Inmolación
+66	Inamovible.
+67	Inmune al ácido.
+68	Inmune al ácido y al fuego, andar sobre lava
+69	Inmune a la ceguera.
+70	Inmune a lo cont.
+71	Inmune a lo contundente.
+72	Inmune al aliento.
+73	Inmune a hechizos
+74	Inmune a hechizos #/día
+75	Inmune a hechizos y miedo, telepatía # pies
+76	Inmune a hechizos mientras estás quieto
+77	Inmune a hechizos, represalia #d# psíquica
+78	Inmune a hechizos/miedo/posesión, telepatía
+79	Inmune al frío
+80	Inmune al frío, Armadura de Agathys #/día
+81	Inmune al frío.
+82	Inmune al aliento de dragón.
+83	Inmune al aliento elemental
+84	Inmune al miedo mientras estás quieto
+85	Inmune al miedo.
+86	Inmune al fuego
+87	Inmune al fuego.
+88	Inmune al fuego, al veneno y al ácido.
+89	Inmune al relámpago
+90	Inmune al relámpago, Invocar relámpagos #/día
+91	Inmune a la magia.
+92	Inmune a lo necro.
+93	Inmune a lo necro. y al veneno.
+94	Inmune a lo no mágico
+95	Inmune al veneno
+96	Inmune al veneno, los atacantes quedan envenenados
+97	Inmune al veneno y a las enfermedades
+98	Inmune al veneno y a las enfermedades, habla con plantas y animales
+99	Inmune al veneno y a las enfermedades.
+100	Inmune a envenenado
+101	Inmune a lo psíquico
+102	Inmune a lo rad.
+103	Inmune a lo radiante
+104	Inmune a lo radiante, Luz del día #/día
+105	Inmune a sueño y hechizos
+106	Inmune al tipo +# CD.
+107	Inmune al tipo.
+108	Inmune a condiciones.
+109	Inmune al daño físico #/turno.
+110	Inmune al ácido y al fuego, andar sobre lava.
+111	Inmune al miedo mientras te concentras.
+112	Inmune al miedo.
+113	Inmune al daño de fuego.
+114	Inmune al daño de relámpago.
+115	Inmune al sueño y a los hechizos.
+116	Inmune a todas las armas de aliento.
+117	Inmune a ser derribado.
+118	Inmune a ser movido contra tu voluntad.
+119	Inmune a hechizos mientras lo llevas
+120	Inmune al cansancio por calor.
+121	Inmune a que te lean los pensamientos.
+122	Inmune al aliento elemental del dragón.
+123	Inmune a la locura de la niebla
+124	Inmunidad # escuela.
+125	Inmunidad # conjuro
+126	Inmunidad a hechizos/miedo
+127	Inmunidad al fuego
+128	Inmunidad a un elemento
+129	Inmunidad al daño contundente.
+130	Inmunidad a hechizos y miedo
+131	Inmunidad al daño de frío.
+132	Inmunidad al fuego
+133	Inmunidad al daño de fuego.
+134	Inmunidad al fuego.
+135	Inmunidad a la fuerza.
+136	Inmunidad a lo necrótico
+137	Inmunidad a lo necrótico/rad.
+138	Inmunidad al veneno y a las enfermedades.
+139	Inmunidad a las enfermedades.
+140	Inmunidad al elemento del arma de aliento del dragón.
+141	Inmunidad al daño de trueno.
+142	Diablillo
+143	Cuerno de diablillo
+144	Aguijón de diablillo
+145	Contrato del diablillo
+146	Impenetrable (umbral de daño #)
+147	Implosionado (daño de fuerza)
+148	Importar un objeto de D&D Beyond
+149	Improvisador
+150	En
+151	En Discord
+152	Concentrado
+153	En la cámara de la forja
+154	En preparación
+155	Incorp.
+156	Incorpóreo.
+157	Íncubo
+158	Indestruct.
+159	Miembros indestructibles
+160	Indestructible.
+161	Núcleo de inevitable
+162	Infección
+163	Infernal
+164	Infernal (áspero y grave)
+165	Contrafuego infernal
+166	Hierro infernal
+167	Hierro infernal (✹)
+168	Majestad infernal
+169	Moneda de alma infernal
+170	Foso infernal
+171	Infierno (inmunidad al fuego)
+172	Infierno (resiste fuego/necro.)
+173	Alcance infinito (línea)
+174	Infinito.
+175	Infligir heridas +#d#
+176	Infligir heridas +#d#.
+177	Infundir
+178	Evento de infusión
+179	Infusión
+180	Evento de infusión
+181	Iniciativa +#
+182	Tinta
+183	Bandas de tinta
+184	Negro tinta
+185	Carta de tinta
+186	Evento de tinta
+187	Cara de tinta
+188	Aguja de tinta
+189	Perla de tinta
+190	Pinchazo de tinta
+191	Se acaba la tinta
+192	Barcos de tinta
+193	Tinta y piel
+194	Tinta de espejos
+195	Tinta del silencio
+196	Boceto a tinta
+197	Piedra de tinta
+198	Luz interior
+199	Calma interior
+200	Inquisidor del Fuego Mental
+201	Inquisidor de la Espada
+202	Inquisidor del Tomo
+203	Inscribir
+204	Inscribe tres runas en un objeto
+205	Inscripción
+206	Evento de inscripción
+207	Perspicacia
+208	Lupa de inspección
+209	La inspección te retrasa
+210	Llega la inspiración
+211	Inspirar #/día
+212	Inspirar #/día (+#d#)
+213	Inspirar #/día (+#d#).
+214	Inspirar #/día.
+215	Inspirado
+216	Presencia inspiradora
+217	Muerte instantánea # (CD #).
+218	Instalar
+219	Instalar un paquete
+220	Teletransporte instantáneo.
+221	Instantáneo
+222	Ponérselo al instante
+223	Instrumento (#)
+224	Forja de instrumentos
+225	Int. #
+226	Int. #.
+227	Int. (Conocimiento Arcano)
+228	Int. (Historia)
+229	Int. (Investigación)
+230	Int. (Naturaleza)
+231	Int. (Religión)
+232	Int. +#, telepatía # pies, resistencia mágica
+233	Integración
+234	Devorador de intelectos
+235	Inteligencia
+236	Ventaja en Intim.
+237	Ventaja en Intimidar
+238	Intimidación
+239	Invertido
+240	Palma invertida
+241	Investigación
+242	Invis.
+243	Invis. #/día
+244	Invis. #/día, visión en la oscuridad # pies
+245	Invis. #/día, Evasión, +# velocidad
+246	Invis. #/día, teletransporte como acción adicional
+247	Invis. #/día.
+248	Invis. #/t
+249	Invis. #/t.
+250	Invis. a voluntad
+251	Invis. hasta que sueltes
+252	Invis.
+253	Invisibilidad #/día
+254	Invisibilidad #/día.
+255	Invisibilidad (#/día)
+256	Invisibilidad a voluntad
+257	Invisibilidad una vez al día.
+258	Flechas invisibles
+259	Acechador invisible
+260	Hilos invisibles
+261	Invisible tras matar #/día
+262	Invisible tras un disparo #/día
+263	Invisible tras un conjuro #/día
+264	Invisible en la oscuridad
+265	Invisible con luz tenue y en la oscuridad mientras estás quieto.
+266	Invisible mientras estás quieto
+267	Invisible mientras estás quieto #/día
+268	Invisible mientras estás quieto, silencioso
+269	Invisible mientras estás quieto.
+270	Invita a tus jugadores
+272	Hierro (⚒)
+273	Bellota de hierro
+274	Bastión de hierro
+275	Atadura de hierro
+276	Refuerzo de hierro
+277	Cadenas de hierro
+278	Cámara de hierro
+279	Cobra de hierro
+280	Núcleo de hierro
+281	Defensor de hierro
+282	Limaduras de hierro
+283	Canalizador de hierro
+284	Hierro de una horca
+285	Gólem de hierro
+286	Núcleo de gólem de hierro
+287	Corazón de gólem de hierro
+288	Remache de gólem de hierro
+289	Golemcillo de hierro
+290	Agarre de hierro
+291	Tripa de hierro
+292	Corazón de hierro
+293	Agarre de hierro
+294	Infusión de hierro
+295	Mandíbula de hierro
+296	Tornillo de mandíbula de hierro
+297	Eslabones de hierro
+298	Doncella de hierro
+299	Aguja de hierro
+300	Anillo del juramento de hierro
+301	Perforación de hierro
+302	Placas de hierro
+303	Vara de hierro
+304	Resistencia de hierro
+305	Anillo de hierro
+306	Rito de hierro
+307	Remachado de hierro
+308	Vara de hierro
+309	Infusión de hierro
+310	Estómago de hierro
+311	Hierro fundido al sol
+312	Velo de hierro
+313	Voluntad de hierro
+314	Hierro y Orden ganan +# en cada éxito.
+315	Núcleo de hierro
+316	Hierro de los campos de batalla sin fin de Shavarath
+317	Lanzas de hierro y cuero, unos pocos escudos de forja
+318	Corteza de hierro
+319	Corteza de hierro (✿◷)
+320	Malla de corteza de hierro
+321	Bastón de corteza de hierro
+322	Rompehierros para la fortaleza
+323	Calor del fuego de hierro
+324	Corazón de hierro
+325	Horno del corazón de hierro
+326	Emplumado de pluma de hierro
+327	Hidra de escamas de hierro
+329	Plegado de voluntad de hierro
+330	Voluntad de hierro
+331	Madera de hierro
+332	Cadencia de madera de hierro
+333	Costillas de madera de hierro
+334	Corte de madera de hierro
+335	Alabeo de la madera de hierro por vapor
+336	Lanzar la prueba
+337	Habla
+338	Actúa primero en cada combate
+339	Se puede usar como cuerda
+340	Puede excavar a través de la arena
+341	Puede agarrar a dos criaturas a la vez
+342	Puede hacer crecer plantas pequeñas
+343	Puede guardar un mensaje para decirlo después
+344	Puede rastrear por el olor
+345	No se oxida ni se puede desarmar.
+346	No se le puede empujar ni derribar
+347	Encaja en su sitio
+348	Se cuaja
+349	Atraviesa todas las ilusiones.
+350	Termina tus frases, normalmente mal.
+351	Vuela incluso sin viento
+352	Se desborda
+353	Brilla y ve en la oscuridad
+354	Brilla como un cielo nocturno
+355	Brilla cálido
+356	Se esconde en cualquier sombra
+357	Tararea una melodía que calma a los animales
+358	Es invisible a la adivinación
+359	Es leal más allá de la muerte
+360	Conoce el camino a la tumba más cercana
+361	Hay que ajustarlo de tamaño
+362	Nunca se moja
+363	Nunca se oxida ni se cansa
+364	Refleja las miradas mágicas
+365	Recuerda una vieja era del mundo
+366	Suena verdadero
+367	Protege a los aliados del calor
+368	Muestra sus sentimientos en colores
+369	Muestra la hora y la fecha
+370	Canta suavemente con el viento
+371	Huele justo como debe
+372	Nada y respira agua
+373	Absorbe bien la tinta
+374	Toma el color exacto
+375	Pica
+376	Folleto de objetos
+377	Recompensas por objetos
+378	Carta del objeto
+379	Cartas de objetos
+380	Duelo de objetos
+381	Árbol genealógico de objetos
+382	Linaje del objeto
+383	Piezas de objetos
+384	Piezas de objetos que han reunido los jugadores
+385	Reputación de los objetos
+386	Peticiones de objetos
+387	Rivalidades entre objetos
+388	Objeto destacado
+389	Historia del objeto
+390	El mundo de los objetos
+391	Los objetos en su nivel más alto cambian el mundo
+392	Objetos por forja
+393	Objetos por nivel (#)
+394	Los objetos pueden tener cuatro Fusiones en vez de tres.
+395	Los objetos reúnen # líneas de historia.
+396	Los objetos brillan según su nivel
+397	Objetos de esencias opuestas en el grupo
+398	Objetos por jugador
+399	Los objetos siguen # caminos.
+400	Objetos que crecen

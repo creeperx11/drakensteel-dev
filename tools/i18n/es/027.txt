@@ -1,0 +1,397 @@
+1	Mudo.
+2	Miconido adulto
+3	Soberano miconido
+4	Brote miconido
+5	Glifo místico
+6	Mítico
+7	Mítico (#-#, uno de #)
+8	Campaña mítica
+9	Materiales míticos de expedición (#)
+10	Materiales míticos
+11	Momentos míticos
+12	Obra mítica
+13	Mítico.
+14	Creador de mitos
+15	Herrero de mitos
+16	Herrero de mitos.
+17	Generador de herreros PNJ
+18	Herrero PNJ en la TV
+19	Herreros PNJ
+20	Los PNJ ofrecen recompensas por partes de monstruo
+21	Nabassu
+22	Nagpa
+23	Nalfeshnee
+24	Glifo del nombre
+25	Pon tú el nombre a cada objeto
+26	Ponle nombre
+27	Nombre de mando
+28	Nombre de la gran obra (p. ej.
+29	Nombra a la criatura
+30	Nombra a la criatura. La forja se empezó de nuevo
+31	Ponle nombre a tu mesa
+32	Atado al nombre
+33	Lasca de lápida sin nombre
+34	Ceremonia del nombre
+35	Colmillo de narval
+36	Narzugon
+37	# natural con #-#
+38	# natural en salvaciones: cúrate #d#.
+39	# natural: +#d# de daño.
+40	# natural: -# PG máx.
+41	# natural: envejecido (velocidad a la mitad)
+42	# natural: alergia (envenenado)
+43	# natural: espíritu furioso
+44	# natural: contragolpe arcano
+45	# natural: arrogancia
+46	# natural: arrogancia: desventaja en Perspicacia
+47	# natural: mala suerte
+48	# natural: calvo (sin Sigilo)
+49	# natural: frenesí.
+50	# natural: te hace sangrar (#d#)
+51	# natural: te hace sangrar: #d#
+52	# natural: cegado (lanzador)
+53	# natural: cegado (refracción)
+54	# natural: atado (apresado)
+55	# natural: magullado
+56	# natural: quemadura #d#.
+57	# natural: quemado
+58	# natural: ardiendo (#d#/turno)
+59	# natural: estallido (#d# de trueno)
+60	# natural: tintinea
+61	# natural: tintinea: desventaja en Sigilo
+62	# natural: turbio.
+63	# natural: consumido (#d# necrótico)
+64	# natural: corrompe.
+65	# natural: aplastar.
+66	# natural: maldición.
+67	# natural: maldito (desventaja en salvaciones)
+68	# natural: sordo
+69	# natural: sordo # h
+70	# natural: ensordecido # h
+71	# natural: ensordecido (permanente)
+72	# natural: ensordecido.
+73	# natural: exige comida.
+74	# natural: desventaja en Percepción.
+75	# natural: desventaja en conjuros.
+76	# natural: desventaja en Sigilo.
+77	# natural: decepcionado: desventaja en Sab.
+78	# natural: maldición del dragón.
+79	# natural: se cae con #.
+80	# natural: ahogado (velocidad #)
+81	# natural: ecos (desventaja en concentración)
+82	# natural: ecos: desventaja en concentración
+83	# natural: salvaje
+84	# natural: salvaje (desventaja en Car.)
+85	# natural: salvaje: desventaja en Car.
+86	# natural: congelación
+87	# natural: deslumbramiento
+88	# natural: frío de tumba
+89	# natural: podredumbre de tumba
+90	# natural: grasiento (se cae)
+91	# natural: codicioso.
+92	# natural: embrujado
+93	# natural: embrujado (desventaja en Sab.)
+94	# natural: embrujado: desventaja en Sab.
+95	# natural: pesado
+96	# natural: corazón apesadumbrado
+97	# natural: pesado.
+98	# natural: cazado.
+99	# natural: implosionado (daño de fuerza)
+100	# natural: pica: desventaja en Sigilo
+101	# natural: atasco.
+102	# natural: atascado
+103	# natural: solitario.
+104	# natural: pierde #d# Int.
+105	# natural: pierde toda la magia.
+106	# natural: perdido (sin teletransporte)
+107	# natural: perdido en la sombra
+108	# natural: ruidoso.
+109	# natural: locura.
+110	# natural: migraña
+111	# natural: migraña (desventaja en Int.)
+112	# natural: migraña: desventaja en Int.
+113	# natural: azotamentes (aturdido)
+114	# natural: lunático: desventaja en Sab.
+115	# natural: mudo # h
+116	# natural: terror nocturno
+117	# natural: ciego de noche: desventaja en Percepción
+118	# natural: rompejuramentos: desventaja en Car.
+119	# natural: sobrecurado: desventaja en Con.
+120	# natural: sobremedido: -# CA
+121	# natural: crecimiento excesivo
+122	# natural: crecimiento excesivo (-# pies de velocidad)
+123	# natural: crecimiento excesivo: -# pies de velocidad
+124	# natural: penitencia: desventaja en Sab.
+125	# natural: envenenado (mercurio)
+126	# natural: envenenado.
+127	# natural: poseído (ataca a los aliados)
+128	# natural: poseído (desventaja en Sab.)
+129	# natural: poseído.
+130	# natural: poseído: desventaja en Sab.
+131	# natural: broma: suelta el arma
+132	# natural: impostor
+133	# natural: impostor: desventaja en Car.
+134	# natural: apresado # t.
+135	# natural: apresado.
+136	# natural: rígido
+137	# natural: rígido (desventaja en concentración)
+138	# natural: rígido: -# CA
+139	# natural: cegado por la arena
+140	# natural: agarrotado
+141	# natural: duda de sí mismo
+142	# natural: duda de sí mismo (desventaja en Perspicacia)
+143	# natural: autojuzgado (desventaja en salvaciones)
+144	# natural: autojuzgado: desventaja en salvaciones
+145	# natural: autoenvenenado
+146	# natural: hacerse añicos.
+147	# natural: hecho añicos.
+148	# natural: se hace añicos.
+149	# natural: electrocutado
+150	# natural: chilla
+151	# natural: silencio.
+152	# natural: pecado (desventaja en Car.)
+153	# natural: sueño (inconsciente)
+154	# natural: lento -# pies.
+155	# natural: castigo.
+156	# natural: se engancha: -# pies
+157	# natural: astillas
+158	# natural: esporas
+159	# natural: sobresaltado: desventaja en Percepción
+160	# natural: partido.
+161	# natural: espinas (#d#/turno)
+162	# natural: salto temporal
+163	# natural: demasiado suave
+164	# natural: demasiado blando
+165	# natural: resaca
+166	# natural: resaca: derribado
+167	# natural: gafado
+168	# natural: usurpado: desventaja en Car.
+169	# natural: usurpador
+170	# natural: llanto (cegado)
+171	# natural: erróneo (objetivo al azar)
+172	# natural: vuelve a disparar.
+173	Colores de la nación
+174	# natural
+175	Talento natural
+176	d# natural (#-#)
+177	Guardia de la naturaleza
+178	Seda de nebulosa
+179	Nebulita
+180	Nebulita (✦)
+181	Escudo arcano de nebulita
+182	Canalizador de cristal de nebulita
+183	Visión en la oscuridad de nebulita
+184	Susurro de plumas de nebulita
+185	Afinación del mástil
+186	Necricor
+187	Truco necro.
+188	Foso necro.
+189	Nigromante
+190	Rechazo angélico necrótico
+191	Truco necrótico
+192	Carne necrótica
+193	Foso necrótico
+194	Ceguera del foso necrótico
+195	Corrupción del foso necrótico
+196	Profanación del temple necrótico
+197	Azote del temple necrótico
+198	Mejora de sombra necrótica
+199	Los conjuros necróticos ignoran la resistencia #/día.
+200	Solo necesitas # horas de sueño
+201	Bordado
+202	Evento de bordado
+203	Neh-thalggu
+204	Neogi
+205	Cría de neogi
+206	Amo neogi
+207	Cazador del vacío neogi
+208	Neotélido
+209	Nergaliid
+210	Lanzarredes
+211	Atrapa con redes a cualquiera que intente abordar
+212	Lingote de ortiga
+213	Neutral
+214	Neutralizado (sin veneno)
+215	Neutralizado (sin veneno).
+216	Neutralizado.
+217	Nunca con desventaja
+218	Nunca terminado
+219	Nunca se rompe; +# a Atletismo al trepar.
+220	Nunca brillante, nunca arruinado.
+221	Nunca se desafila.
+222	Nunca llega tarde
+223	Nunca mientas sobre tu trabajo
+224	Nunca lo temples en agua
+225	Nunca se oxida.
+226	Nunca se oxida; +# de daño contra constructos.
+227	Nunca vendas tu trabajo
+228	Nunca sorprendido con armadura de placas.
+229	Nunca sorprendido.
+230	Nunca se alabea en el agua.
+232	Nueva recompensa
+233	Código nuevo
+234	¿Forja nueva?
+235	Forja nueva
+236	Nuevos cotilleos
+237	Nuevo día de mercado
+238	Nuevo día de mercado (los precios siguen la demanda)
+239	Grupo nuevo
+240	Rivales nuevos
+241	Temporada nueva
+242	Nombre de la configuración nueva, p. ej.
+243	Nombre del villano nuevo
+244	Noticias
+246	Siguiente
+247	Siguiente capítulo
+248	Siguiente sesión
+249	Cuenta atrás para la siguiente sesión
+250	Condiciones de la forja de la siguiente sesión, conocidas de antemano
+251	Plan de forja de la siguiente sesión
+252	Siguiente paso, cuando acabe este
+254	Noche
+255	Emplumado nocturno
+256	Canalizador nocturno
+257	Saga nocturna
+258	Piedra corazón de saga nocturna
+259	Piedra corazón de saga nocturna (pura)
+260	Hierro nocturno
+261	Hierro nocturno (☾❧)
+262	Malla de hierro nocturno
+263	Horno nocturno
+264	Entramado nocturno
+265	Malla nocturna
+266	Mena nocturna
+267	Espíritu de búho nocturno
+268	Perla nocturna
+269	Placas nocturnas
+270	Carroñero nocturno
+271	Chubasco nocturno
+272	Terror nocturno (asustado # h, #d# psíquico)
+273	Vigilia nocturna
+274	Protección nocturna
+275	Mercado nocturno
+276	Ciego de noche
+277	Flor nocturna
+278	Colmillo nocturno.
+279	Pulido de vidrio nocturno
+280	Vidriado nocturno
+281	Horno nocturno
+282	Pesadilla
+283	Draco de pesadilla
+284	Filo de pesadilla
+285	Crin de pesadilla
+286	Pulido de pesadilla
+287	Runa de pesadilla
+288	Pastor de pesadillas
+289	Corazón etéreo de la pesadilla
+290	Pesadillas (desventaja en Sab.).
+291	Pesadillas.
+292	Tinta de belladona
+293	Raíz de belladona
+294	Acechador nocturno
+295	Espectro del velo nocturno
+296	Caminante nocturno
+297	Ala nocturna
+298	Madera nocturna
+299	Curva de madera nocturna
+300	Nilbog
+301	Siete vidas
+302	Espíritu de las nueve musas
+303	Sin desventaja en CA, retirarse como acción adicional.
+304	Sin ácido
+305	Sin daño de ácido.
+306	Sin aliento.
+307	Sin frío
+308	Sin daño de frío.
+309	Sin daño de frío
+310	No requiere concentración
+311	Sin desventaja en Sigilo
+312	Sin desventaja en Sigilo.
+313	Sin desventaja a largo alcance
+314	No se puede desarmar.
+315	Sin bono al daño
+316	Sin efecto y debilitado
+317	Sin cans.
+318	Sin cansancio
+319	Sin curación y marchito
+320	Sin invisibilidad y quemado
+321	Sin invisibilidad, quemado.
+322	Sin magia y agrietado
+323	Sin daño mágico
+324	Sin necro.
+325	Sin daño necrótico.
+326	Sin compet.
+327	Sin rad.
+328	Sin daño radiante.
+329	Sin componente somático
+330	Sin componente somático.
+331	Sin Sigilo
+332	Sin desventaja en Sigilo
+333	Sin desventaja en Sigilo por llevar armadura.
+334	Sin bono a Sigilo.
+335	Sin requisito de Fue.
+336	Sin requisito de Fue.
+337	Sin requisito de Fuerza.
+338	No se asfixia.
+339	Sin valor estético.
+340	Aún no hay respuestas.
+341	Aún no hay aprendices.
+342	Aún no hay planos.
+343	Sin favor.
+344	Aún no hay recompensas.
+345	Sin tope
+346	Aún no hay código de co-DM.
+347	Aún no hay encargos.
+348	Aún no hay compañeros.
+349	Sin criatura
+350	Aún no hay señales.
+351	No hay objetos malditos en el arsenal.
+352	Aún no hay datos.
+353	Aún no hay objetos soñados.
+354	Sin efecto
+355	Sin efecto, debilitado.
+356	Sin efecto.
+357	Ahora no hay ningún evento.
+358	Aún no hay gemas.
+359	Sin dios
+360	El objetivo no se puede curar, +#d# necrótico
+361	Sin curación, marchito.
+362	Aún no hay recompensas por objetos.
+363	Ningún objeto ha llegado aún a su nivel más alto.
+364	Ningún objeto ha llegado aún al nivel #.
+365	Aún no hay ningún objeto del arsenal que encaje.
+366	Aún no hay ningún objeto famoso.
+367	Aún no hay ningún objeto de rango Legendario o mejor.
+368	Aún no hay objetos en el arsenal.
+369	Aún no hay objetos con esencia.
+370	Aún no hay objetos.
+371	No hay leyendas esperando.
+372	Sin fuego mágico
+373	Sin daño mágico, agrietado.
+374	Sin curación mágica.
+375	Aún no hay miembros.
+376	Sin modificadores.
+377	No hay partes de monstruo en la cámara.
+378	Aún no hay movimientos.
+379	Sin música
+380	Aún no se ha jurado ningún juramento.
+381	Aún no hay nadie en la mesa
+382	Nadie lo lleva
+383	Nadie oyó nunca llegar a su portador.
+384	Aún nadie
+385	Aún no hay objetos con dueño que tengan esencia.
+386	Aún no hay objetos con dueño.
+387	Aún no se han reunido piezas.
+388	Sin penalización bajo el agua.
+389	Aún no hay ventaja.
+390	Sin jugadores
+391	Aún no hay jugadores conectados
+392	Aún no hay jugadores conectados.
+393	No hay jugadores conectados.
+394	Aún no hay jugadores.
+395	Aún no hay puntos.
+396	No hay problemas en esta página
+397	Los teléfonos no han informado de problemas
+398	Sin regeneración
+399	Aún no hay peticiones.
+400	Aún no hay tienda en esta ciudad.

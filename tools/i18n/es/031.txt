@@ -1,0 +1,395 @@
+1	Resiste lo cortante
+2	Resiste ese elemento
+3	Resist.
+4	Resistencia a todo el daño
+5	Resistencia al daño de fuerza.
+6	Resistencia al ácido.
+7	Resistencia a lo contundente.
+8	Resistencia al frío.
+9	Resistencia al frío; ventaja en Supervivencia en la nieve.
+10	Resistencia al fuego mientras estás en el agua.
+11	Resistencia al fuego.
+12	Resistencia a la fuerza.
+13	Resistencia al relámpago.
+14	Resistencia a lo necrótico.
+15	Resistencia al daño físico no mágico.
+16	Resistencia a un tipo de daño elegido al amanecer.
+17	Resistencia al daño perforante de armas naturales.
+18	Resistencia al daño de veneno.
+19	Resistencia al veneno.
+20	Resistencia al veneno; tus impactos ignoran la resistencia al veneno.
+21	Resistencia a lo radiante y lo necrótico.
+22	Resistente
+23	Resonancia
+24	Resonante
+25	Acorde resonante.
+26	Tejido resonante
+27	Respetado
+28	Descansar
+29	Descansa un día después de cada objeto
+30	Inquieto (-# a la iniciativa).
+31	Inquieto (desventaja en Sab.).
+32	Inquieto.
+33	Restaurar una copia
+34	Restaurar desde la segunda copia
+35	Restaurar anoche
+36	Apresar al impactar
+37	Apresar.
+38	Apresado # asaltos
+39	Apresado # t.
+40	Apresado con un crítico
+41	Apresado, #d# de fuerza/turno, -# CA
+42	Apresado.
+43	Resultado
+44	Resultados
+45	Resultados de las pruebas (# anotadas)
+46	Objetos legendarios retirados
+47	Recuperador
+48	Vagabundo retornado
+49	Palamnita retornado
+50	Centinela retornado
+51	Flecha que regresa
+52	Regresa.
+53	Revelar
+54	Revela ahora una línea de un objeto
+55	Revelado (desventaja en Sigilo).
+56	Aparecido
+57	Mena de ensueño
+58	Revivir #/semana
+59	Revivir #/semana sin diamante.
+60	Revivir sobre ti mismo #/semana, +#d# de fuego
+61	Revivir una vez por descanso largo.
+62	Revivir una vez por descanso largo; +# pies de velocidad
+63	Recompensa
+64	Recompensa de # monedas
+65	Recompensa, p. ej.
+66	Recompensas
+67	Rehacer la pieza
+70	Carga de rinoceronte
+71	Rinoceronte
+74	Aprovecha tu impulso para concentrarte.
+75	Caballo de monta
+76	Cristacero de Riedra
+77	Canalizador de la grieta.
+78	Sal de la grieta
+79	Hiendegrietas.
+80	Vidrio de grieta
+81	Viento de la grieta
+82	Juego amañado
+83	Aparejo
+84	Evento de aparejo
+85	El aparejo no se puede cortar
+86	Ahora mismo
+87	Justo a tiempo
+88	Rígido
+89	Rígido (desventaja en concentración)
+90	Rígido.
+91	Rilmani
+92	Esquirla de hacha de escarcha
+93	Fragmento de hoja de escarcha
+94	Filo de escarcha
+95	Mole de escarcha
+96	Malla de escarcha
+97	Escritura de escarcha
+98	Esquirla de escarcha
+99	Caparazón de escarcha.
+100	Acero de escarcha
+101	Acero de escarcha (❄◐)
+102	Placas de acero de escarcha
+103	Fuelle escarchado
+104	Guardia de escarcha.
+105	Hielo de corazón de escarcha
+106	Se escarcha, sin efecto
+107	Escarcha el aire
+108	Temple en agua de escarcha
+109	Madera de escarcha
+110	Cota de anillas (#)
+111	Esquirla del anillo del rey de las profundidades
+112	Anillo de polvo de Siberys
+113	Resonante
+114	Suena un aviso antes de cualquier emboscada
+115	Suena como una campana al golpearlo.
+116	Suena al impactar
+117	Cristal del tumulto
+118	Filo de la resaca
+119	Miembro de la resaca
+120	Resaca.
+121	Levántate con # PG una vez por descanso largo
+123	Hielo de corazón de Risia
+124	Riesgo
+125	Riesgo (opcional)
+126	Los riesgos se pueden contener.
+127	Atadura ritual
+128	Maestría ritual
+129	Rival
+130	Grupo rival
+131	Tiendas rivales
+132	Herrero rival (forja contra alguien)
+133	Herreros rivales
+134	Los herreros rivales venden materiales donde están
+135	Tiendas de los herreros rivales
+136	Rivales
+137	Lingote de remaches
+138	Mena de remaches
+139	Prensa de remaches
+140	Remachado
+141	Maestría acuática remachada
+142	Cierre remachado
+143	Restricción remachada
+144	Costuras remachadas
+145	Carga de las costuras remachadas
+146	Defensa remachada contra el trueno
+147	Debilidad remachada del titán
+148	Refuerzo de remaches
+149	Caminos
+150	Roc
+151	Pluma de roc
+152	Corazón de roc
+153	Garra de roc
+154	Pluma de viento de roc
+155	Saca # veces un # natural en la forja.
+156	Tirar un evento de ciudad
+157	Tira un d# aquí
+158	Tirar otro pronóstico
+159	Tirar un tesoro
+160	Saca un # natural en una técnica.
+161	Tira una mejora Legendaria al azar.
+162	Tira un efecto Legendario al azar de cualquier etapa.
+163	Tira un tesoro para este nivel
+164	Tirar d#
+165	Tira d# en
+166	Tira por mí
+167	Tirarlo (+#)
+168	Tirarlo como siempre
+169	Tirar algo de botín
+170	Tirar el Despertar
+171	Tira el d# de este evento
+172	Tira el d# de este paso
+173	Tirar el botín
+174	Tirar el clima
+175	Tira un tesoro hecho con materiales de la forja
+176	Tira dos veces y quédate con la mejor; +# de Inestabilidad después
+177	Se tira al empezar
+178	Derrumbe del techo
+179	Niveles de las salas
+180	Las salas se construyen una vez y duran para siempre.
+181	Raíz
+182	Infusión de raíces
+183	Telepatía de raíces
+184	Tejido de raíces
+185	Fibras crecidas de raíz
+186	Atado por raíces
+187	Tejido atado por raíces
+188	Enraizado
+189	Pariente de las raíces
+190	Proa de cuerda
+191	Rémora
+192	Talla rosa
+193	Mástil de palisandro
+194	Núcleo de podredumbre
+195	Filo de podredumbre
+196	Emplumado de podredumbre
+197	Canalizador de podredumbre
+198	Corazón de podredumbre
+199	Entramado de podredumbre
+200	Pulido de podredumbre
+201	Runa de podredumbre
+202	Escritura de podredumbre
+203	Trol podrido
+204	Protección de podredumbre.
+205	Podredumbre y flor
+206	Núcleo de podredumbre
+207	Podredumbre en la bodega
+208	La podredumbre se extiende
+209	Bolsa de esporas de seta podrida
+210	Hierro podrido
+211	Se pudre.
+212	Podrido
+213	Hueco podrido
+214	Tendón podrido
+215	Rugoso
+216	Talla tosca
+217	Rotura de la seda por la talla tosca
+218	Martillo tosco
+219	Rotura por el martillo tosco
+220	Planificador de rutas
+221	Real
+222	Himno real
+223	Armazón de barcaza real
+224	Decreto real
+225	Emplumado real
+226	Guardia real.
+227	Miembro real
+228	Arco largo real.
+229	Púrpura real
+230	Sello real
+231	Terciopelo real
+232	Corte real
+233	Corte real (solemne)
+234	Rubí
+235	Alfombra asfixiante
+236	Núcleo de alfombra asfixiante
+237	Engranaje de alfombra asfixiante
+238	Chapado de alfombra asfixiante
+239	Mena de ruina
+240	Escama de ruina
+241	Martilleo del canto de ruina
+242	Cantado en ruina
+243	Arruinado
+244	Regla
+245	Cartas de reglas
+246	Líneas regladas
+247	Gobierna las mareas.
+248	Rumores
+249	Runa
+250	Talla de runas
+251	Brújula rúnica
+252	Corte de runas
+253	Biblioteca de runas
+254	Precisión rúnica
+255	Óxido por agua de la precisión rúnica
+256	Cifrado rúnico
+257	Inscripción rúnica
+258	Lanzado con runas
+259	Pacto rúnico
+260	Temple rúnico
+261	Templado con runas
+262	Artesanía rúnica
+263	Artesanía rúnica, ligado a bestias y mecánico
+264	Rúnico
+265	Mira rúnica
+266	Rotura del vidrio de la mira rúnica
+267	Pacto del señor de las runas
+268	Runas
+269	Evento de runas
+270	Métodos de runas
+271	Runas sin miedo
+272	Runas de poder
+273	Runas de deshacer
+274	Herrero de runas
+275	Piedra rúnica
+276	Rúnico
+277	Coloso rúnico
+278	Escritura rúnica
+279	Colapso rúnico del vacío
+280	Armazón de patines
+281	Dirigir una forja
+282	Corre a la luz de la luna sin faroles
+283	Antena de óxido
+284	Monstruo corrosivo
+285	Antena de monstruo corrosivo
+286	Corazón de monstruo corrosivo
+287	Cuerda oxidada.
+288	Mordisco de óxido
+289	Óxido.
+290	Mantis oxidada
+291	Oxidado.
+292	Decadencia oxidante
+293	Piel oxidante
+294	Oxidándose.
+295	Se oxida (-# al impacto).
+296	Se oxida (pierde # espacio)
+297	Se oxida.
+298	Junta oxidada
+299	Juntas oxidadas
+300	Oxidado.
+301	Colmillo de sable
+302	Tigre dientes de sable
+303	Colmillo del rey dientes de sable
+304	Bigote de dientes de sable
+305	Llama sagrada
+306	Llama sagrada #/día
+307	Llama sagrada (#/día)
+308	Geometría sagrada
+309	Resina sagrada
+310	Protección de plata sagrada
+311	Estatua sagrada
+312	Monje de piedra sagrada
+313	Sacrificios de memoria, años de vida o vínculos
+314	Seguro −# CD
+315	Plano de seguridad
+316	Sabio
+317	Lingote del sabio
+318	Sahkil atormentado
+319	Sahuagin
+320	Barón sahuagin
+321	Navega hacia lo que más desea el capitán
+322	Flor del santo
+323	Filo del santo
+324	Mascarón del santo
+325	Lima del santo
+326	Corazón del santo
+327	Último aliento del santo
+328	Sudario del santo
+329	Iluminado por un santo
+330	Salamandra
+331	Serpiente de fuego salamandra
+332	Corazón de salamandra
+333	Núcleo del rey salamandra
+334	Escama de salamandra
+335	Salmuera
+336	Corona de sal de las profundidades
+337	Esquirla del trono del rey de la sal
+338	Curado en sal
+339	Ojos de buey de vidrio de sal
+340	Curado en marisma salada
+341	Salado
+342	Expedición de chatarra (# monedas)
+343	Perla de ungüento
+344	Ungüento santificado
+345	Santuario #/día
+346	Chorro de arena
+347	Fundición en arena
+348	Corazón de arena
+349	Infusión de arena
+350	Mezcla de arena
+351	Molde de arena
+352	Aguja de arena
+353	Ocre de arena
+354	Pulido con arena
+355	Prensado con arena
+356	Runa de arena
+357	Modelado de arena
+358	Infusión en arena
+359	Núcleo de arena
+360	Patines rozaarena
+361	Armazón de trineo de arena
+362	Zona de pruebas
+363	Malla de reloj de arena.
+364	Sonajero de reloj de arena
+365	Espíritu del reloj de arena
+366	Canalizador moldeaarena.
+367	Tormenta de arena #/día
+368	Arco de tormenta de arena.
+369	Nube de tormenta de arena #/día
+370	Flecha de tormenta de arena #/día
+371	Miembro de madera de arena
+372	Fauces de gusano de arena
+373	La savia hierve (alcance -#).
+374	Polvo de savia
+375	Esquirla de savia
+376	Hilo de savia
+377	Zafiro
+378	Dragón de zafiro
+379	Dragón de zafiro recién nacido
+380	Líneas de zafiro
+381	Jade onírico de Sarlona
+382	Sátiro
+383	Juerguista sátiro
+384	Portaespinas sátiro
+385	CD de salvación
+386	Guarda primero una copia de la forja
+387	Guardar y copiar para Discord
+388	Guardar como PDF
+389	Guardar como documento
+390	Guardar como archivo
+391	Guardar como página
+392	Revisión del guardado
+393	Guardar una ahora
+394	Salva a alguien de ahogarse.
+395	Salva a alguien en el último segundo.
+396	Guardar la crónica
+397	Guardar la página de la wiki
+398	Guarda tu forja en la nube
+399	Guardando
+400	Guardar y mover

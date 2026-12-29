@@ -1,0 +1,393 @@
+1	Perfecto
+2	Equilibrio perfecto
+3	Quemado perfecto
+4	Caos perfecto
+5	Color perfecto
+6	Tensión perfecta
+7	Ajuste perfecto
+8	Horno perfecto
+9	Nota perfecta
+10	Oído absoluto
+11	Memoria perfecta
+12	Momento perfecto
+13	Perfeccionado
+14	Perfectamente equilibrado.
+15	Perfectamente ajustado.
+16	Interpretación
+17	Ventajas por rango
+18	Núcleo de permafrost
+19	Invis. permanente.
+20	Movimiento perpetuo
+21	Historias personales de forja
+22	Herrerías personales
+23	Historias personales
+24	Ventaja en Persuadir
+25	Persuasión
+26	Peryton
+27	Mascota plaga
+28	Alma de la pestilencia
+29	Infusión de pétalos
+30	Mirada petrificante #/semana.
+31	Disparo petrificante #/semana.
+32	Ojo petrificante
+33	Falange
+34	Fuerza fantasmal #/día
+35	Asesino fantasmal #/día
+36	Filo fantasma.
+37	Vuelo fantasma
+38	Forma fantasma
+39	Regreso fantasma
+40	Golpe fantasma
+41	Andanada fantasma.
+42	Guerrero fantasma
+43	Oro funerario del faraón
+44	Desfase #/día
+45	Desfase #/día.
+46	Armadura de desfase.
+47	Flecha de desfase #/día.
+48	Flecha de desfase.
+49	Corte de desfase
+50	Fractura de madera de hierro por el corte de desfase
+51	Colmillo de desfase
+52	Corazón de desfase.
+53	Cambio de fase #/día
+54	Cambio de fase (etéreo)
+55	Cambio de fase o Excursión etérea una vez al día.
+56	Araña de fase
+57	Paso de fase
+58	Golpe de fase #/día.
+59	Flechas que cambian de fase
+60	Desfase.
+61	Existencia desfasada
+62	Desfasado (se mueve a través de enemigos).
+63	Seda sombría de Phiarlan
+64	Fénix
+65	Laca de ceniza de fénix
+66	Urna de ceniza de fénix
+67	Brasas de fénix
+68	Núcleo de fénix
+69	Ciclo del fénix
+70	Pluma de fénix
+71	Pluma de escribir de fénix
+72	Llama de fénix
+73	Emplumado de fénix
+74	Corazón de fénix
+75	Hierro de fénix
+76	Hierro de fénix (✹≈)
+77	Miembro de fénix
+78	Malla de fénix
+79	Matriz de fénix
+80	Penacho de fénix
+81	Cálamo de fénix
+82	Temple del renacer del fénix
+83	Manga de fénix
+84	Alma de fénix
+85	Espíritu de fénix
+86	Madera de fénix
+87	Plegado en ceniza de fénix
+88	Nacido del fénix
+89	Diseño de teléfono / escritorio
+90	Esquirla de filacteria
+92	Elige un destino
+93	Elige un material
+94	Elige la fila # en este paso
+95	Carterista.
+96	Estilo del dibujo
+97	Pidlwick II
+98	Perforador
+99	Pica
+100	Pica (#d# perforante)
+101	Fijar botones en la barra superior
+102	Brazo de pino
+103	Fijados
+104	Pip Dedosligeros
+105	Pirata
+106	Pistola (#d# perforante)
+107	Diablo de la sima
+108	Cuerno de diablo de la sima
+109	Escama de diablo de la sima
+110	Corazón del diablo de la sima
+111	Ascua del fuego de la sima
+112	Pixel art
+113	Duendecillo
+114	Polvo de ala de duendecillo
+115	Lugares impresos en el mapa, para explorar
+116	Portador de la plaga
+117	Traeplagas
+118	Espíritu de la plaga
+119	A prueba de plagas
+120	Sencillo
+121	Tejido liso
+122	Sencillo y perfecto.
+123	Mapa sencillo
+124	Plan
+125	Planear una caravana
+126	Planear un golpe
+127	Planear una ruta entre dos ciudades
+128	Planificar
+129	Planea la campaña en actos
+130	Encarnación planar
+131	Llave planar
+132	Estática planar
+133	Atadura planar
+134	Forjas planares
+135	Planetar
+136	Pluma de planetar
+137	Esquirla del halo de planetar
+138	Lágrima de planetar
+139	Martillo de aplanar
+140	Planta
+141	Crecimiento vegetal (a voluntad)
+142	Las plantas se apartan a tu paso.
+143	Jefe plasmoide
+144	Explorador plasmoide
+145	Guerrero plasmoide
+146	Placas
+147	Armadura de placas (#)
+148	Moldes de placas
+149	Plantilla de placas
+150	Rigidez de las placas atadas
+151	Tina de placas
+152	Placas de la visión clara.
+153	Rigidez de las placas bloqueadas
+154	Atadura de placas
+155	Montura de chapado
+156	Engaste de platino
+157	Juega sin fallos cualquier minijuego de artesanía.
+158	Jugarlo
+159	Jugar en la TV
+160	Jugador (vacío: alijo del grupo)
+161	Subastas de jugadores
+162	Recompensas de jugadores
+163	Folleto para jugadores
+164	Nombre del jugador
+165	Peticiones de jugadores que te esperan
+166	A partir de ahora se cuentan las tiradas de los jugadores.
+168	Jugadores
+169	Los jugadores necesitan
+170	Los jugadores gastan puntos de habilidad en tres ramas
+171	Los jugadores votan quién se queda cada objeto sin reclamar
+172	Jugadores con monedas sin gastar
+173	Jugadores#
+174	d# de los jugadores
+175	Objetos soñados de los jugadores y su progreso
+176	Martillos y yunques de los jugadores en la TV
+177	Renombre de los jugadores
+178	Toca solo una melodía fija
+179	Complácelo +#
+180	Comprométete con un patrón
+181	Plesiosaurio
+182	Plomada
+183	Línea de plomada
+184	Puntos
+185	Veneno #d#.
+186	Flecha envenenada.
+187	Aura venenosa # pies, inmune al veneno
+188	Aura venenosa.
+189	Nube venenosa #d#
+190	Remojo en veneno
+191	Rociada venenosa ignora la resistencia
+192	Envenena a un enemigo sin que te pillen.
+193	Rociada venenosa hace #d#, #/descanso; +# pies de velocidad
+194	Rociada venenosa hace #d#, #/descanso; visión en la oscuridad # pies
+195	Envenenado
+196	Envenenado # día
+197	Envenenado # h
+198	Envenenado (mercurio)
+199	Envenenado durante # hora
+200	Envenenado con un crítico
+201	Envenenado con un crítico (CD #)
+202	Envenenado.
+203	Serpiente venenosa
+204	Oso polar
+205	Garra de oso polar
+206	Piel de oso polar
+207	Huesos del asta
+208	Tejido del asta
+209	Arma de asta
+210	Parada mejorada con arma de asta
+211	Pulido y sellado
+212	Evento de pulido
+213	Pulido del sol del vacío
+214	Pulido
+215	Rueda de pulir
+216	Rechazar con educación
+217	Poltergeist
+218	Polukranos
+219	Glifos políglotas
+220	Poni
+221	Remaches saltados
+224	Los puertos le dan amarre gratis
+225	Posesión #/día.
+226	Poseído (ataca a los aliados)
+227	Poseído (desventaja en Sab.)
+228	Poseído.
+229	Finales posibles
+230	Publicar
+231	Publicar una recompensa
+232	Publicar un encargo
+233	Publica un contrato al azar en cada teléfono
+234	Publica un objeto que quieras que te hagan
+235	Publica recompensas en lugares emblemáticos
+236	Publicar cada objeto terminado automáticamente (con su dibujo)
+237	Publicarlo
+238	Publicar el pedido
+239	Publicar el resumen en Discord
+240	Publicar el registro de esta sesión
+241	Publicar tres
+242	Publicar en Discord
+243	Publicar dos recompensas
+244	Las publicaciones van a un canal de Discord.
+245	Potencia
+246	Alambique de pociones
+247	Alambique de pociones (#)
+248	Forja del alambique de pociones
+249	Poder
+250	Presupuesto de poder
+251	Poder por etapa
+252	Avisos de poder
+253	Tensión potente
+254	Galería de práctica
+255	Mano experta
+256	Manos expertas.
+257	Víctima de una broma
+258	Cuenta de oración
+259	Atadura de oración
+260	Líneas de oración
+261	Chispa de oración
+262	Rueda de oración
+263	Precisión
+264	Pliegue de precisión
+265	Torpeza del pliegue de precisión
+266	Plata de precisión
+267	Paso fantasma de ajuste preciso
+268	Sentido del depredador
+269	Preparar la sesión
+270	Aplastamiento por presión
+271	Vista previa
+272	Precio
+273	Lista de precios
+274	Los precios siguen lo que todos compran y venden
+275	Pinchado
+276	Sacerdote
+277	Sacerdote de Osybus
+278	Arco primigenio
+279	Núcleo de caos primigenio
+280	Furia primigenia
+281	Primordial
+282	Fósil de dragón primordial
+283	Inmunidad al fuego primordial
+284	Escoria primordial
+285	Chispa primordial
+286	Polvo de estrellas primordial
+287	Príncipe Caspar el Inquieto
+288	Imprimir
+289	Imprimir / guardar como PDF
+290	Imprimir para la pantalla del DM
+291	Imprimir la crónica
+292	Cartas de forja para imprimir
+293	Lista de precios imprimible para la pantalla del DM
+294	Miembro prismático
+295	Placas prismáticas
+296	Vara prismática
+297	Acero prismático
+298	Acero prismático (※◐)
+299	Prismático
+300	Estallido prismático
+301	Cataclismo prismático
+302	Núcleo prismático
+303	Filo prismático
+304	Lente prismática
+305	Corazón de cieno prismático
+306	Refracción prismática
+307	Rociada prismática #/día.
+308	Rociada prismática (#/día)
+309	Rociada prismática una vez al día.
+310	Rociada prismática.
+311	El tipo de daño prismático pasa a estar disponible.
+312	Profanado.
+313	Profesora Thalia Vex
+314	Promete que lo hará
+315	Derribado con un crítico
+316	Engaste de garras
+317	Engaste de garras, fundición en arena
+318	Propiedades
+319	Profecía
+320	Profecía.
+321	Propulsión
+322	Evento de propulsión
+323	Prosperidad
+324	Prot. contra el mal #/día
+325	Protege a un inocente que nunca podrá pagártelo.
+326	Estilo de combate Protección
+327	Protección contra el mal #/día
+328	Protección contra el bien y el mal #/día.
+329	Protector
+330	Puntada orgullosa
+331	Acero probado
+332	Pseudodragón
+333	Escama de pseudodragón
+334	Aguijón de pseudodragón
+335	Ojo de gema del pseudodragón
+336	Núcleo psiónico
+337	Cristal psiónico
+338	Cristal psiónico (◈✦)
+339	Placas de cristal psiónico
+340	Miembro psiónico
+341	Corona del psiónico
+342	Corona del psiónico.
+343	Contragolpe psiónico
+344	Filo psiónico
+345	Omnisciencia psiónica
+346	Psurlon
+347	Líder psurlon
+348	Psurlon suplantador
+349	Corteza de la psique
+350	Represalia psíquica #/día
+351	Represalia psíquica.
+352	Disparo psíquico.
+353	Perla del viento psíquico
+354	Psicopompo
+355	Pterahombre
+356	Pteranodon
+357	Publicar la Gaceta del Yunque
+358	Publicar en teléfonos y TV
+359	Residuo de pudín
+360	Atrae # pies #/turno
+361	Atrae # pies al impactar
+362	Atrae # pies al impactar #/día
+363	Pulso
+364	Pulso de #d# de fuerza.
+365	Piedra pómez
+366	Bombea con todo lo que tienes
+367	Titiritero (Dominar #/semana)
+368	Puro
+369	Mithril puro
+370	Purificación
+371	Purificar
+372	Fuego purificador.
+373	Purista
+374	Pureza
+375	Gusano púrpura
+376	Fauces de gusano púrpura
+377	Aguijón de gusano púrpura
+378	Bolsas
+379	Guardar un pergamino en la cámara (#)
+380	Guardar uno en la cámara
+381	Guardar uno en la cámara (#)
+382	Poner en subasta
+385	Acabado de pira
+386	Canalizador de pira
+387	Lingote de pira
+388	Entramado de pira
+389	Placas de pira
+390	Protección de pira.
+391	Corona del piromante.
+393	Cuadrón
+394	Quaggoth
+395	Recocido por terremoto
+396	Recocido de puño sísmico
+397	Calidad.
+398	Fractal de Quandrix
+399	Cantado en la cantera
+400	Bastón

@@ -1,0 +1,395 @@
+1	Obra de maestro
+2	Mejora rúnica maestra
+3	Concurso de obras maestras
+4	Maestros de todo fuego
+5	Obra maestra
+6	Gremio de la obra maestra
+7	Mutaciones de obra maestra con # naturales
+8	Obra maestra o mejor
+9	Mastín
+10	Mat. Ceniza
+11	Mat. Astral
+12	Mat. Oscuro
+13	Mat. Dragón
+14	Mat. Etéreo
+15	Mat. Pino helado
+16	Mat. Gigante
+17	Mat. Vidrio
+18	Mat. Hierro
+19	Mat. Vivo
+20	Mat. Nebulita
+21	Mat. Sombra
+22	Mat. Estrella
+23	Mat. Acero
+24	Mat. Madera solar
+25	Mat. Vacío
+26	Mat. Madera
+27	Mat. Tejo
+28	El mat. es Hueso
+29	El mat. es Pino helado
+30	El mat. es Vidrio
+31	El mat. es Madera de hierro
+32	El mat. es Nebulita
+33	El mat. es Sombra
+34	El mat. es Acero
+35	El mat. es Madera solar
+36	El mat. es Vacío
+37	El mat. es Madera
+38	El mat. es Tejo
+39	Material
+40	Inestabilidad del material
+41	Selección de material
+42	Cartas de materiales y técnicas para imprimir
+43	Plano del material
+44	Combinaciones de materiales
+45	Draft de materiales
+46	Expediciones de materiales
+47	Mercado de materiales
+48	Paso de material
+49	Materiales
+50	Los materiales #-# y todo método 🎲 de apuesta necesitan
+51	Los materiales #-# necesitan
+52	Materiales (#)
+53	Materiales y hallazgos
+54	Materiales, rarezas, suerte de los jugadores
+55	Telaraña de seda de la matrona
+56	Mate
+57	Mazo
+58	Mazo (#d# contundente)
+59	Demonio fauces
+60	Fauces de Yeenoghu
+61	PG máximos +#
+62	PG máximos +#.
+63	PG máx. -#
+64	Medido
+65	Pliegue medido
+66	Calor medido
+67	Golpe medido
+68	Tiller medido
+69	Meazel
+70	El mecanismo se rompe.
+71	El mecanismo se oxida.
+72	Lente de verdad de Medani
+73	Medicina
+74	Meditación
+75	Canalizador del médium
+76	Canalizador del médium.
+77	Mediano.
+78	Medusa
+79	Mirada de medusa
+80	Escama espejo de medusa
+81	Meenlock
+82	Alcanza la CD
+83	Colmillo de megalodón
+84	Megaciempiés
+85	Los atacantes cuerpo a cuerpo tienen -# pies de velocidad.
+86	Los atacantes cuerpo a cuerpo reciben #d# de fuego.
+87	Los atacantes cuerpo a cuerpo reciben #d# de relámpago.
+88	Fundir
+89	Funde tres objetos en uno nuevo y extraño
+90	Fundir.
+91	Fundido
+92	Fundiéndose.
+93	Se funde o se hace añicos.
+94	Agua de deshielo (-# CA).
+95	Memento mori
+96	Ceniza de memoria
+97	Fuga de memoria
+98	Cuarzo de memoria
+99	Cuarzo de memoria (◈✚)
+100	Placas de cuarzo de memoria
+101	Escritura de memoria
+102	Cocido en la memoria
+103	Fuego de la memoria
+104	Remendado dos veces
+105	Remendar
+106	Emplumado reparador
+107	Mentor
+108	Marca del mentor
+109	Menú
+110	Menús
+111	Mercane
+112	Los mercaderes respetan a quien lo lleva
+113	Hoja de la misericordia.
+114	Canalizador de misericordia
+115	Corazón de misericordia
+116	Entramado de misericordia
+117	Placas de misericordia
+118	Placas de misericordia.
+119	Pulido de misericordia
+120	Caparazón de misericordia.
+121	Hecho con misericordia
+122	Tritón
+123	Merregon
+124	Merrenoloth
+125	Merrow
+127	Metal
+128	Gran sierpe metálica
+129	Metales
+130	Impacto de meteoro #/día (#d#, # pies)
+131	Método
+132	Métodos
+133	Métodos (#)
+134	Migraña (desventaja en Int.)
+135	Migraña.
+136	Infusión en leche
+137	Extrae el veneno de una criatura peligrosa.
+138	Mímico
+139	Pegamento de mímico
+140	Corazón de mímico
+141	Piel de mímico
+142	Mín. # en los dados de daño
+143	Amplificación mental
+144	Mente en blanco leve #/día
+145	Flor de la mente
+146	Coral mental
+147	Núcleo de mente
+148	Filo mental
+149	Grabado mental
+150	Azotamentes
+151	Azotamentes (aturdido)
+152	Arcanista azotamentes
+153	Tinta de azotamentes
+154	Tentáculo de azotamentes
+155	Emplumado mental
+156	Canalizador mental
+157	Fortaleza mental
+158	Corazón mental
+159	Infusión mental
+160	Laca mental
+161	Vínculos mentales
+162	Malla mental
+163	Placas mentales
+164	Lector de mentes
+165	Runa mental
+166	Escritura mental
+167	Mente abrasada
+168	Caparazón mental
+169	Vista mental
+170	Protección mental
+171	Tejido mental
+172	Mente y Suerte ganan +# en cada éxito.
+173	Núcleo de mente
+174	La mente sobre el cuerpo
+175	Mente, ◐ Sueño
+176	Caparazón de engendro devoramentes
+177	Orbe de pensamiento devoramentes
+178	Entramado mental
+179	Sanguijuela mental
+180	Hoja mental.
+181	Quitina de azotamentes
+182	Quitina de azotamentes (◈♔)
+183	Placas de quitina de azotamentes
+184	Tendón de azotamentes
+185	Entramado de la forja mental
+186	Temple de vidrio mental
+187	Martilleo de placas mentales
+188	Escudo mental.
+189	Grabado de plata mental
+190	Acabado de plata mental
+191	Entramado de acero mental
+192	Acero mental
+193	Corte de piedra mental
+194	Muro mental
+195	Temple del pozo mental
+196	Testigo mental
+197	Excavación de la mina
+198	Minijuegos que puede sacar esta técnica
+199	Esbirros
+200	Ilusión menor
+201	Tonalidad menor
+202	Minotauro
+203	Corazón de minotauro
+204	Cuerno de minotauro
+205	Esqueleto de minotauro
+206	Minutos
+207	Vidrio de espejismo
+208	Malla de espejismo.
+209	Escama de espejismo
+210	Espejismo del mediodía
+211	Pliegue del cenagal
+212	Vidrio del cenagal
+213	Perla del cenagal
+214	Mirelle del Velo
+215	Espejo
+216	Imagen múltiple
+217	Imagen múltiple #/día
+218	Imagen múltiple y Escudo
+219	Monasterio del Lago Espejo
+220	Plata espejo
+221	Hilo espejo
+222	Espejo del metal verdadero
+223	Acabado pulido espejo
+224	Pulido espejo
+225	Espejo.
+226	Aguja de espejos
+227	Desalineado.
+228	Fallo de tiro
+229	Percance
+230	Engaño #/semana
+231	Esquema mal leído
+232	Temple en niebla
+233	Señora Nyx
+234	Paso brumoso a voluntad
+235	Paso brumoso
+236	Paso brumoso #/día
+237	Paso brumoso #/día.
+238	Paso brumoso (#/día)
+239	Paso brumoso a voluntad.
+240	Paso brumoso AA
+241	Paso brumoso como acción adicional.
+242	Paso brumoso a voluntad.
+243	Alcance de Paso brumoso +# pies.
+244	Paso brumoso al ser impactado #/día
+245	Paso brumoso.
+246	Mithril
+247	Mithril (⚒)
+248	Fractura del mithril por el frío
+249	Filigrana de mithril
+250	Placas de mithril
+251	Fallo del remache de mithril
+252	Alambre de mithril
+253	Mitridato
+254	Mezcla un segundo material en esta forja
+255	Mixto
+256	Cubo modron
+257	Engranaje modron
+258	Engranaje modron (▣◎)
+259	Jerarca modron
+260	Placas modron
+261	Emplumado de moho
+262	Moloch
+263	Moldeado fundido
+264	Escoria fundida
+265	Tragedia fundida
+266	Muda
+267	Molydeus
+268	Corteza del momento
+269	Hoja del momento.
+270	Impulso
+271	Mestizos
+272	Monodrón
+273	Monolito
+274	Cosecha de monstruos
+275	Guarida de monstruo
+276	Monstruo o PNJ
+277	Partes de monstruo
+278	Partes de monstruo y recolección
+279	Partes de monstruo (comunes, finas, ✦ selectas) (#)
+280	Monstruos que contrarrestan el equipo del grupo
+281	Monstruosidad
+282	Iluminación ambiental
+283	Estados de ánimo
+284	Luna
+285	Puerta lunar (teletransporte)
+286	Musgo lunar
+287	Pulido lunar
+288	Lágrima de la reina luna
+289	Rito lunar
+290	Blanco luna
+291	Tejo lunar
+292	Corazón maldito por la luna
+293	Atraído por la luna
+294	Ribete de plata lunar
+295	Rayo de luna #/día
+296	Rayo de luna (#/día)
+297	Asta de cervatillo lunar
+298	Pétalos de flor de luna
+299	Plegado a la luna
+300	Baño de luz de luna
+301	Quemadura de luz de luna.
+302	Luz de luna por el tejado
+303	Baño a la luz de la luna
+304	Canalizador lunar
+305	Pliegue a la luz de la luna
+306	Infusión a la luz de la luna
+307	Leche de luna
+308	Aguja de leche de luna
+309	Plata de pétalo lunar
+310	Piedra de marea lunar
+311	Plata lunar
+312	Plata lunar (☀❃)
+313	Varita de plata lunar
+314	Tejido de plata lunar
+315	Piedra lunar
+316	Dragón de piedra lunar recién nacido
+317	Lunático
+319	Temple del pozo lunar
+321	Más aspectos
+322	Morkoth
+323	Lucero del alba
+324	Lucero del alba (#d# perforante)
+325	Mornlash (nivel #) #/día.
+326	Musgo de la tumba de un héroe
+327	Mossring (nivel #) #/día.
+328	La obra más bella
+329	El arma más temible
+330	Habilidades más aprendidas
+331	Materiales más usados
+332	Técnicas más usadas
+333	Patrón Motemaking (nivel #; nivel # a nivel #)
+334	Madre Ilsa de las Hermanas Grises
+335	Madre Musgo
+336	Ficha de Madre Musgo
+337	Polillas
+338	Entraron polillas
+339	Escama de moho
+340	Forjado en moho
+341	Enredadera de montículo
+342	Monte Nimbo
+343	Canalizador de la montaña
+344	Corazón de la montaña
+345	Disparo de la montaña.
+346	Protección de la montaña
+347	Nudillo de la montaña
+348	Manto de la montaña.
+349	Forja de raíz de montaña
+350	Enraizado en la montaña
+351	Rompemontañas.
+352	Velo luctuoso
+354	Fragmento de las Tierras del Luto
+355	Boca de Grolantor
+356	Boca del Vacío
+357	Mover una ciudad
+358	Nombre del movimiento, p. ej.
+359	Hacer avanzar el mundo
+361	Mefítico de barro
+362	Confuso
+363	Se embrolla, sin efecto
+364	Amortiguado (sin trueno).
+365	Acero amortiguado
+366	Amortiguado.
+367	Mula
+368	Momia
+369	Señor momia
+370	Corazón del señor momia
+371	Vendaje del señor momia
+372	Vendaje de momia
+373	Mundano
+374	Artesanía mundana
+375	Cometa asesino
+376	Murksnare (nivel #) #/día.
+377	Turbio
+378	Musa
+379	Polvo de musa
+380	Alma de musa
+381	Espíritu de musa
+382	Canalizador de la musa.
+383	Museo
+384	Infusión de hongos
+385	Música de las esferas
+386	Notas musicales
+387	Infusión de almizcle
+388	Mosquete (#d# perforante)
+389	Mutación
+390	Mudo # h
+391	Mudo (sin hechizar).
+392	Mudo (sin inspirar).
+393	Mudo (sin trueno).
+394	Mudo (sin componente verbal # asaltos)
+395	Cristal mudo
+396	Obsidiana muda
+397	Obsidiana muda (∅♔)
+398	Placas de obsidiana muda
+399	Esquirla de obsidiana muda
+400	Punta de obsidiana muda
