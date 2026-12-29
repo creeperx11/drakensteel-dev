@@ -1,0 +1,375 @@
+1	Talla de flauta de hueso
+2	Mango de hueso
+3	Corazón de hueso
+4	Lentitud de la runa pesada de hueso
+5	Caballero de hueso
+6	Ejecución de la marca de hueso
+7	Naga de hueso
+8	Aguja de hueso
+9	Vara de hueso
+10	Proa de hueso
+11	Reliquia del santo de hueso
+12	Sal de hueso
+13	Escultura en hueso
+14	Engaste de hueso
+15	Precisión de la vista de hueso
+16	Astilla del trono de hueso
+17	Plumas de hueso
+18	Alabeo de las plumas de hueso por vapor
+19	Vial de hueso
+20	Hueso de los primeros dragones de la Profecía
+21	Hueso del volcán dormido
+22	Atadura del canto de hueso
+23	Cantado en hueso
+24	Poder de hueso contra hueso
+25	Flor de hueso
+26	Garra de hueso
+27	Túmulo del campo de huesos
+28	Sin huesos
+29	Huesos en las dunas
+30	Bonewane (nivel #) #/día.
+31	Disparo como acción adicional #/día
+32	Bonos (Serena, mecenas, Espíritu, ciudad, rango, presagio, mítico…)
+33	Libro de los finales
+34	Libro de los finales.
+35	Seda de polilla de biblioteca
+36	Don
+37	Don (una vez)
+38	Líder nato
+39	Jefe
+40	Brisa embotellada
+41	Risa feérica embotellada
+42	Último aliento embotellado
+43	Embotellado
+44	Evento de embotellado
+45	Atado
+46	Atado (apresado)
+47	Atado (velocidad #)
+48	Elemental del aire atado
+49	Anillo de aire atado
+50	Elemental del fuego atado
+51	Anillo de fuego atado
+52	Corazón atado.
+53	Atado por juramento
+54	Recompensas
+55	Recompensas y el tablón de recompensas
+56	Tablón de recompensas
+57	Trasgo lanzador
+58	Arcos, cuerdas y la paciencia de los árboles.
+59	Caja de ascuas rojas
+60	Daño cerebral.
+61	Cerebro en un frasco
+62	Marca
+63	Hierro de marcar
+65	Campana de latón
+66	Engranaje de latón
+67	Dragón de latón recién nacido
+68	Vidrio de latón
+69	Corazón de latón
+70	Campanas del casco de latón
+71	Búho de latón
+72	Escarabajo de latón
+73	Veleta de latón
+74	Voluntad valiente
+75	Rompe con #
+76	Rompe el hielo y templa en él
+77	Se rompe con #
+78	Se rompe (estético).
+79	Se rompe con #
+80	Se rompe con #.
+81	Se rompe con un crítico
+82	Se rompe con un impacto crítico.
+83	Se rompe con un impacto crítico.
+84	Se rompe con un # natural.
+85	Coraza (#
+86	Aliento #d#.
+87	Inmunidad al aliento
+88	Arma de aliento.
+89	Respirar bajo el agua
+90	Respirar bajo el agua # min al día
+91	Respirar agua # h/d.
+95	Prepara un remedio con hierbas que hayas recogido tú.
+96	Prepara pociones, aceites y flechas
+97	Filo de zarza
+98	Enredadera de zarza
+99	Núcleo brillante
+100	Talla brillante
+101	Esquirla de azufre
+102	Temple de azufre
+103	Cristal de salmuera
+104	Polvo de salmuera
+105	Lleva a un criminal ante un juicio justo.
+106	Devuelve a una criatura moribunda desde # PG.
+107	Quebradizo (-# CA).
+108	Quebradizo (-# daño).
+109	Quebradizo (se rompe con #).
+110	Plumas quebradizas.
+111	Corteza quebradiza
+112	Quebradizo por la edad (pierde # espacio)
+113	Quebradizo.
+114	Brocado
+115	Roto
+122	Chatarra rota
+126	Cuerda rota
+131	Arrancado de la serpiente que rodea el mundo.
+132	Roto o perdido
+134	Brontosaurio
+135	Bronce
+136	Dragón de bronce recién nacido
+137	Cansancio del bronce
+138	Gong de bronce
+139	Anulación mágica del bronce
+140	Chapado de bronce
+141	Marta de bronce
+142	Madera de bronce
+143	Juntas de madera de bronce
+144	Hilera de la madre de la camada
+145	Escoba de ataque animada
+146	Hermano Hollis
+147	Ficha del hermano Hollis
+148	Hermano Hollis, el campanero
+149	Oso pardo
+150	Magullado (#d# a ti)
+151	Flechas de hueso brutales
+152	Poder visceral brutal
+153	Tablero de hebillas
+154	Hebillas (-# CA).
+155	Hebillas.
+156	Osgo
+157	Jefe osgo
+158	Colmillo del jefe osgo
+159	Pellejo de osgo
+160	Construir
+161	Construye una mejora del Taller.
+162	Construye compañeros constructo con sus propios bloques de estadísticas
+163	Montar la mesa
+165	Aleta dorsal de bulette
+166	Placa de caparazón de bulette
+168	Voluminoso
+169	Cadencia del toro
+170	Hombre rana
+171	Caballero hombre rana
+172	Baluarte
+173	Mente de baluarte
+174	Baluarte.
+175	Quemar
+176	Quema #d#, -# impacto, CD #
+177	Quema #d#.
+178	Quema cuerpo a cuerpo #d#.
+179	Sol abrasador
+180	Quemar madera
+181	Quemadura.
+182	Quemado #d#.
+183	Quemado (#d# fuego)
+184	Quemado (#d# fuego/t).
+185	Quemado (#d# a ti)
+186	Quemado vivo
+187	Manos quemadas
+188	Piel quemada
+189	Cuerdas quemadas
+190	Quemado.
+191	Ardiendo
+192	Ardiendo (#d#/turno)
+193	Flecha ardiente.
+194	Duda ardiente
+195	Manos ardientes #/día
+196	Manos ardientes (#/día)
+197	Pezuña ardiente
+198	Recarga ardiente
+199	Quema
+200	Quema (vulnerabilidad a lo radiante).
+201	Te quema (#d#).
+202	Te quema.
+203	Quema la madera, -# CA.
+204	Quema.
+205	Velocidad de excavación # pies.
+206	Tiburón de tierra
+207	Estallido (#d# trueno)
+208	Entierra a un enemigo con tus propias manos.
+209	Fracaso (pierde # espacio)
+210	Botón
+211	Comprar (# monedas)
+212	Compra y vende materiales de expedición
+213	Zumbido
+214	Zumbando
+215	Mena de byeshk
+216	VD
+217	VD #
+218	VD #.#
+219	VD #/#
+220	Pulido en cabujón
+221	Carcajeante
+222	Recolector de cadáveres
+223	Calendario de Galifar
+224	Calendario, lunas y planos
+225	Invocar relámpagos #/día
+226	Invocar relámpagos #/día, Volar (Tormenta)
+227	Invocar relámpagos (#/día)
+228	Pedir a un jugador que tire
+229	Desatar una tormenta de esencias
+230	Pedir cualquier prueba a cualquier jugador
+231	Pedir iniciativa
+232	Hacerlo caer
+233	Pedir la tirada
+234	Llama al mar a bailar.
+235	Calma
+236	La calma antes de la tormenta
+237	Respiración tranquila
+238	Calmar emociones
+239	Piel en calma
+240	Calmarlo (#)
+241	Calma el agua a tu alrededor
+242	Calma a una multitud
+243	Cambion
+244	Camello
+245	Camuflaje
+246	Campaña
+247	Planificador de arcos de campaña
+248	Etapa de campaña
+249	Cronología de la campaña
+250	Wiki de la campaña
+251	Puede atar a un espíritu menor
+252	No pueden derribarte mientras estés sobre piedra.
+253	Cancelar
+254	Cristal de franqueza
+255	Vidrio de franqueza
+259	No se le puede desarmar
+260	No se le puede sujetar.
+261	No se puede romper
+262	Las armas normales no pueden agujerearlo
+263	No pueden derribarte
+264	No se te puede mover contra tu voluntad
+265	No se te puede mover contra tu voluntad mientras estás quieto.
+266	No se te puede mover mientras estás quieto
+267	No se puede quitar.
+268	El clima no puede combarlo
+269	No puede volcar
+270	No puede morir.
+272	Vaso canopo
+273	Seda de dosel
+274	Truco #/día.
+275	Tejido de lona
+276	Capitana Mara Vell
+277	Capitana Merra Gale
+278	Timón del capitán
+279	Silbato del capitán
+280	Caravanas
+281	Tahúr
+282	El trabajo cuidadoso quita # de Inestabilidad en vez de #.
+283	Bodega de carga
+284	Lo llevó la última reina del invierno.
+285	Carroñero reptante
+286	Festín de carroña
+287	Acechador de carroña
+288	Marioneta macabra
+289	Cumple una sentencia que te impusieron.
+290	Tallar
+291	Tablazón a tope
+292	Talla
+293	Evento de talla
+294	Lanza nivel #.
+295	Lanza Contraconjuro (nivel #) #/descanso largo.
+296	Lanza Bola de fuego #/descanso.
+297	Lanza Restablecimiento menor #/descanso largo.
+298	Lanza Ilusión menor a voluntad a través del objeto.
+299	Lanza Paso brumoso #/descanso corto.
+300	Lanza dos veces (acción adicional)
+301	Lanza en silencio #/día.
+302	Lanza sin componentes verbales #/día.
+303	El lanzador recibe #d# psíquico.
+304	El lanzador recibe #d# perforante.
+305	Fundición
+306	Evento de fundición
+307	Gato
+308	Gracia felina
+309	Brazo de catapulta
+310	Catástrofe.
+311	Catastrófico
+312	Categorías (separadas por comas)
+313	Krasis de categoría #
+314	Catedral
+316	Hierro de caldero
+317	Causa cansancio.
+318	Pescador de cavernas
+319	Araña de las cavernas
+320	Celestial
+321	Convergencia celestial
+322	Anillo de halo celestial
+323	Tinta celestial
+324	Resistencia mágica celestial
+325	Placas celestiales
+326	Espíritu celestial
+327	Acero celestial
+328	Acero celestial (☀▣)
+329	Tejo celestial
+330	Centauro
+331	Garra de centauro
+332	Glándula de centauro
+333	Piel de centauro
+334	Car. (Engaño)
+335	Car. (Intimidación)
+336	Car. (Interpretación)
+337	Car. (Persuasión)
+338	Rozadura
+339	Talla de cadenas
+340	Cántico de cadenas
+341	Diablo de las cadenas
+342	Canalizador de cadenas
+343	Cadena de la Puerta Celestial
+344	Corazón de cadenas
+345	Bisagra de cadena
+346	Infusión de cadenas
+347	Relámpago en cadena #/día.
+348	Relámpago en cadena #/semana
+349	Relámpago en cadena #/sem.
+350	Relámpago en cadena (#/día)
+351	Cota de malla (#)
+352	Lazo de cota de malla
+353	Pulido de cadenas
+354	Runa de cadenas
+355	Óxido de cadenas
+356	Escritura de cadenas
+357	Camisote de malla (#
+358	Hierba de cadena
+359	Envoltura de cadenas
+360	Núcleo de cadenas
+361	Cadena de los siete pecados
+362	Cadena del primer ancla
+363	Cadena, ◷ Tiempo
+364	Encadenado
+365	Cadena.
+366	Hoja de cadena.
+367	Rompecadenas
+368	Halo del ángel encadenado
+369	Frasco encadenado
+370	Horno de fuego encadenado
+371	Temple de fuego encadenado
+372	Atadura de eslabones
+373	Las cadenas atacan (reacción)
+374	Encadena a un objetivo #.º #/día
+375	Cadenas.
+376	Tejido de cadenas
+377	Desafío
+378	Valor de desafío
+379	Desafiarlos
+380	Cámara
+381	Evento de cámara
+382	Campeón
+383	Polvo del azar
+384	Vidrio del azar
+385	Hilo del azar
+386	Cambia de resistencia #/turno, refleja #d#
+387	Cambiar color
+388	Cambia el aspecto de toda la forja
+389	Cambia de diseño cada amanecer
+390	Engaste de canal
+391	Canalización.
+392	Rayo de caos #/día
+393	Rayo de caos +#d#
+394	Flecha de Rayo de caos #/día
+395	Núcleo del caos
+396	Tinte del caos
+397	Filo del caos
+398	Esencia del caos
+399	Evento del caos
+400	Filigrana del caos

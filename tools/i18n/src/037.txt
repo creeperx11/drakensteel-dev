@@ -1,0 +1,400 @@
+The Storm Sea
+The Storm Spires
+The Stormcaller's Order
+The Stringing stage settles.
+The Sundered Halo
+The Sunheart Rite
+The Sunken Bell
+The Sunken City Rises
+The Sunken Hall
+The Sunken Reef
+The Sunreach
+The Sword of a Thousand Dunes
+The Table
+The Talenta Plains
+The Tattoo forge is lit.
+The Tempering stage settles.
+The Temple of Dawn
+The Ten Hammers
+The Ten-Thousand Folds
+The Thelanis Smithy
+The Thinking Beast
+The Thousand Voices
+The Throne Rite
+The Throne Stands Empty
+The Thunderspire
+The Tidelord's Fold
+The Titan's Heart Beats
+The Towering Wood
+The Trident of the Deep Throne
+The Trophy Vault
+The True Mirror Shard
+The Tuning stage settles.
+The Twilight Grove
+The Unbreakable Law
+The Unclouded Eye
+The Underdark Deeps
+The Unseen Door
+The Unspoken Vow
+The Unwinding Hour
+The Unwritten Line
+The Vehicle forge is lit.
+The Verdant Maw
+The Verse of the Bleeding Sky
+The Verse of the Last Forge
+The Verse of the Shattered Crown
+The Voiceless Forging
+The Voicing stage settles.
+The Void Crown Rite (lost technique)
+The Void Looks Back (Disadvantage saves)
+The Waking Dream
+The Ward
+The Warforged Parts forge is lit.
+The Weapon forge is lit.
+The Weave
+The Weaving stage settles.
+The Well of Truth
+The Whispering
+The Whispering Mask
+The Whispering Stacks
+The Wild Hunt Rides By
+The Wild Hunt's Brand
+The Will stage settles.
+The Witchwood
+The Wolf Moon
+The Wolfmoon Steppe
+The Workshop
+The World Tree Blooms
+The World-Serpent Coil (lost technique)
+The Worldseed Staff
+The auction house
+The banner can turn invisible
+The banner never tears
+The banner of the first Lyrandar war-galleon, torn
+The bearer feels more themselves
+The board is empty.
+The body splits
+The chamber cracks
+The colors glow
+The crew sings while they work
+The dragonmarked houses
+The drinker acts first in the next fight
+The drinker becomes hard to see
+The drinker breathes water for # minute
+The drinker can speak with the dead once
+The drinker can't be Frightened for # hour
+The drinker can't be moved for # minute
+The drinker dreams true
+The drinker floats for # minute
+The drinker gains #d# temporary hit points
+The drinker has Advantage on Animal Handling
+The drinker has Advantage on Performance
+The drinker has Advantage on Persuasion
+The drinker makes no sound for # hour
+The drinker needs no water for a day
+The drinker reads surface thoughts once
+The drinker resists cold for # hour
+The drinker sees invisible creatures for # minute
+The duke's tournament, the commission is due
+The dye fades
+The first Instability each forging is ignored.
+The forge as designed.
+The forge did not finish loading.
+The forge grows with use
+The forge is in
+The forge itself answers.
+The forge smiles
+The forge waits.
+The forge's own reputation
+The forge's stash
+The gem glows
+The gem splits in two
+The great flood
+The great hunt
+The great work
+The hammer remembers each smith's favourite essences
+The hand of a titan, shrunk to fit.
+The heart goes cold
+The heart of a lost creation forge, cracked
+The heart says a word
+The heart shivers and fights you
+The hull drinks it in
+The item museum
+The limb whips back
+The loop
+The material adds +# of its first essence.
+The metal darkens
+The metal sings
+The midsummer festival
+The mine delve
+The moons
+The night market
+The old art of living tattoos.
+The part hums in tune
+The party
+The party base
+The plan will start at the next session.
+The plane of law and order.
+The planes
+The pole is a quarterstaff that can't break
+The rarest trophies on the wall glow
+The recipe book
+The restless dead
+The rival party makes a move
+The rune cipher
+The scrap pile
+The script eats light
+The sign of a ruler of all kings.
+The spirits of fallen allies march with it
+The stars inside never sit still.
+The subject faints
+The subject flinches
+The subject sees a vision
+The table names it
+The tattoo moves over your skin
+The thighbone of a Xen'drik giant
+The thirteen dragonmarked houses
+The twelve moons
+The vat explodes
+The vault (anyone can use it)
+The vault is empty.
+The watch carries
+The weapon gains +# HP regeneration per turn.
+The whole table rolls to lift a curse
+Thelanis
+Thelanis Dawn-Dew
+Thelanis, the Faerie Court
+Therendor
+Thermal Shock
+Thessa Rivetwright
+They are idle (tap to wake them)
+They type their character's name.
+Thief Watching
+Thief's Luck
+Thief.
+Thieves
+Thieves and collectors
+Thieves and collectors after famous items (DM only)
+Thinking Blade
+Thinking Heart
+Thinking Stone
+Third Eye
+This city's d# table of forge events
+This computer
+This list
+This party's Discord
+This week's patron challenges
+Thorn Arrows.
+Thorn Claws
+Thorn Inlay
+Thorn Needle
+Thorn Script
+Thorn Throne Splinter
+Thorn Trim
+Thorn of the Summer Queen
+Thornbark Wrapping
+Thornbarked
+Thornbriar
+Thornbriar Fold
+Thornheart.
+Thornhide.
+Thornmaze
+Thornqueen's Thorn
+Thorns (#d#/turn)
+Thorny
+Thought
+Thought Fold
+Thought Infusion
+Thought Lattice
+Thought Rune
+Thought Thread
+Thought Vanes
+Thought Ward.
+Thoughtbent Limb
+Thoughtglass
+Thoughtglass (◈◉)
+Thoughtglass Orb
+Thoughtglass Plate
+Thoughtseeker.
+Thoughtwood
+Thousand-Voiced
+Thrallhush (#nd level) #/day.
+Thrane
+Thread Crest
+Thread Fate.
+Three Bonds
+Three more
+Three per forging
+Three-step quests that wake an item's final form
+Thri-kreen
+Thri-kreen Gladiator
+Thri-kreen Hatchling Swarm
+Thri-kreen Marauder
+Thri-kreen Mystic
+Throne Bark
+Throne Heart.
+Throne Lattice
+Throne Shard
+Throne Soul
+Throne of Law
+Throne-Rited
+Thronehold (Thrane)
+Through walls #ft
+Throw the shutters open
+Thrown range x#.
+Thug
+Thunder +#d#.
+Thunder Arrow.
+Thunder Cantrip
+Thunder Chorus
+Thunder Clap #/day.
+Thunder Clap (Stun)
+Thunder Copper
+Thunder Copper Coil
+Thunder Crystal
+Thunder Edge
+Thunder Engine
+Thunder Etch
+Thunder Glass
+Thunder Horn
+Thunder Horn (ϟ✥)
+Thunder King's Heart
+Thunder Oak
+Thunder Reprisal.
+Thunder Roll
+Thunder Script
+Thunder Stone
+Thunder Stone Deafening
+Thunder Temper
+Thunder Ward.
+Thunder-Crowned
+Thunder-Tempered
+Thunderbath Quench
+Thunderbird Feather
+Thunderbird Fletch
+Thunderbird Heart
+Thunderbird Mail
+Thunderbird Quill
+Thunderbird Steel
+Thunderbird Steel (ϟ✚)
+Thunderbloom
+Thunderborn
+Thunderclap
+Thunderclap +#d#.
+Thunderclap Fold
+Thunderfield (#nd level; #th at level #) Bottle
+Thunderfire
+Thunderhawk
+Thunderhead
+Thunderhead Crowning
+Thunderhide
+Thunderhorn
+Thunderhymn Casting
+Thundernova (#nd level; #rd at level #)-Scar
+Thunderous Smite #/day
+Thunderstone
+Thunderstorm
+Thunderstrike.
+Thunderwave #/day
+Thunderwave (#/Day)
+Thunderwave +#d#.
+Thunderwave Recharge
+Thuranni Night-Glass
+Thurimbar (Zilargo)
+Thurl Merosska
+Tiamat
+Tick
+Tick Dust
+Ticker on (tap to turn off)
+Ticks, no effect
+Tidal Arrow.
+Tidal Hammering
+Tidal Sense
+Tidal Wave #/day
+Tidal Wave (#/Week)
+Tide Binding
+Tide Blessing
+Tide Blessing, Gambler's Kiss
+Tide Brass
+Tide Casting
+Tide Cradle
+Tide Heart
+Tide Lattice
+Tide Needle
+Tide Polish
+Tide Rhythm
+Tide Rune
+Tide Runes
+Tide Spark
+Tide Still
+Tide Weave
+Tide core
+Tide-Cooled
+Tide-Lorded
+Tide-Proof Seals
+Tidecalled
+Tidecaller Coral
+Tidecaller Focus.
+Tidecaller Inlay
+Tidecoil Shell
+Tidecut Coral
+Tideglass
+Tideglass Rhythm
+Tidemother's Scale
+Tidesilver
+Tidewood Steam
+Tidewrought
+Tidewrought Fold
+Tidewrought Quench
+Tidy the menus
+Tieflings of the Outlands
+Tier
+Tiger
+Tiger's Eye
+Time Binding
+Time Infusion
+Time Lag.
+Time Links
+Time Loop
+Time Lord Soul
+Time Sand
+Time Slip (lose a turn)
+Time Stop #/week
+Time Stop #/week, +# Spell DC
+Time Stop #/week, Haste #/day
+Time Stop (#/Month)
+Time Stop.
+Time Stutter
+Time Trick
+Time Trick.
+Time Weaver (Two Turns)
+Time core
+Time of day
+Time slows for attackers (Disadvantage #/turn)
+Time-Woven
+Timeless Ice
+Timeline
+Timeplate Hammering
+Timeslip Blossom
+Timeweave Folding
+Timeweave Thread
+Tin
+Tingle
+Tireless Healer
+Titan Arc-Cannon Coil
+Titan Armor Plate
+Titan Breaker
+Titan Command Shard
+Titan Heart-Core
+Titan Servo
+Titan Slayer
+Titan Targeting Eye
+Titan parts
+Titan salvage in the Mournland
+Titan's Blood
+Titan's Draw
+Titan's Femur
+Titan's Grip
+Titan's Heart
+Titan's Slam
+Titan's Slam, Scale Plating

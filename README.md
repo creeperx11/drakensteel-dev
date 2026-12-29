@@ -1476,3 +1476,13 @@ All three need the forge website (the Cloudflare Worker); from a file they say s
 - **Dice camera** (phones, off by default): a 🧪 switch in the phone's display settings (`grandforge.v5cam`) adds 📷 Real die beside the roll button. The phone reads the number with the browser's own `TextDetector` where one exists; the player always taps the number to confirm or correct it. The roll is sent with `cam:1` (and `camfix` when the reading was corrected).
 - **Speed check**: from a file, the DM page loads in about 0.3 s and the phone page in 0.1 s. Background work stays under 2% CPU, and each forging action takes 50 ms or less. The phone bottom-bar check now skips wide screens.
 - Test: `tests/batchV5.js` (uses Chromium's fake camera).
+
+## Batch V6: Spanish edition
+
+- The build writes `GrandForge.es.html` and `Player.es.html` beside the English pages. The app code is the same; a translation layer (`tools/i18n-rt.js`) swaps the text on screen, in pop-ups, on canvases and in spoken lines. Anything marked `data-notr` is left alone.
+- 🌐 ES / EN at the top of the forge and 🌐 Language / Idioma in the phone's Display tab switch pages. `?lang=es` on any page goes to the Spanish one, and player links from the Spanish forge open Spanish phone pages.
+- Translations live in `tools/i18n/es/NNN.txt`, one line per English piece in `tools/i18n/src/NNN.txt` (`line<TAB>translation`). Every number is written `#` and the counts must match. `tools/i18n/es-pat.json` holds patterns for pieces that are built from parts.
+- `node tools/i18n.js stats es` shows progress; `node tools/i18n-cov.js crawl.json` shows how much of each page's real text is covered.
+- So far: phones and TV about 98% of words, DM forge about 40%. The rest is translated in later updates.
+- The worker locks `GrandForge.es` like `GrandForge`; the core edition drops any translation that names the setting.
+- Test: `tests/batchV6.js`.

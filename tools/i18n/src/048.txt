@@ -1,0 +1,400 @@
+Every technique step has its own optional minigame, worth up to +# on that check
+Every time you start a new session, the forge also saves a separate cloud copy, so you can go back to how things were before last night.
+Every toxic property is cleansed.
+Every two levels above the first give +# at the Awakening (now +#).
+Every warforged component in the Armory, grouped by bearer, with its play numbers.
+Everyone forges at the same time against the clock.
+Everyone forges the item together.
+Everyone gets # seconds to roll on their phone (d#
+Everything breaks down eventually.
+Everything ends.
+Everything has a price.
+Everything is hotter
+Everything is scrambled with the link code, so the website can't read it.
+Everything lives in this browser.
+Everything players have asked for, in one list: renames, deeds, upgrades, Echo trials, trades and more.
+Everything the forge has
+Everything the forge remembers, in order: items forged, deeds, retirements and big moments.
+Everything the party has brought back.
+Evil creatures have effective -# AC against the wearer.
+Execute (Crit vs <#/# HP).
+Expedition materials change hands here; each purchase pushes the price up by #.
+Expeditions (🧭), monster harvests (🦴) and the Trophy Hunt supply fill it.
+Export adds a Foundry VTT journal and a spreadsheet (CSV)
+Export items for D&D Beyond, Foundry VTT and Roll# (Armory).
+Exposed (-# to attack rolls).
+Extra damage against Large creatures makes it a giant-killer.
+Extreme cold causes the runic ink to contract and crack.
+Extreme cold quenching shatters ethereal glass beyond repair.
+Eye Tyrant's Lens (◈◉✠◎※)
+Eye of the Blizzard (❄ϟ※)
+Eye of the Burning God (✹☀◎✠)
+Eye of the Hurricane (ϟ∅◷✦)
+Factions react to every finished item, and 📣 world events make some items wanted for a week.
+Faerie Fire at will.
+Fail and the patron holds a grudge
+Fail one and the trials start over.
+Failed steps leave flaws you can work out later, and finished items can be overforged, at a risk.
+Failures add nothing.
+Failures and risky choices add Instability.
+Fair prices.
+Fairy Gold (✤◐)
+Fairy Gold That Stays (✤♔▣)
+Fairy Ring Spore (◐✿※)
+Fallen Angel Feather (☀❃✦)
+Fallen Angel's Feather (☀❃✠ϟ▣)
+Fallen Grace
+Fallen Knight's Steel (⚒▣)
+Fallen Starstone (✦◉)
+Fallen-Blade Smelting
+Falling Stars
+Falling debris slides away.
+Fame raises what buyers pay and brings famous customers.
+Famous items change how NPCs treat their owners.
+Famous items draw thieves.
+Famous weapons of the Last War, found broken.
+Fang Crystal (✥ϡ)
+Fang Crystal (✥✿)
+Fang Thread (ϡ✥☾)
+Faster
+Faster.
+Fated against the old enemies
+Favor rises when you buy from them and deliver their commissions, and when a bearer of their mark uses it at the forge.
+Favorites bar
+Fear aura
+Fear brings dark customers and keeps thieves away.
+Feather fletching at legendary quality creates perfectly silent, invisible arrow flight.
+Feather fletching at mythic quality creates arrows that exist entirely in the Ethereal Plane during flight, passing through all physical barriers including walls.
+Feather fletching combined with soul-folded arrows creates projectiles that are guided by spiritual intent, finding gaps in armor with supernatural precision.
+Feather fletching on nebulite creates a static-charged surface that crackles and rustles constantly, making stealth impossible.
+Feral (-# to attack rolls).
+Fetter Shard (∞)
+Fever Tempering
+Few menus and no extra rules.
+Fey Bargain
+Fey Touched.
+Fey dust at legendary quality creates a permanent charm that transcends normal limitations.
+Fey strand at legendary quality captures a sliver of fey wild magic powerful enough to grant Wish once per year, plus +# AC and the Fey Touched trait.
+Fey things love bargains.
+Fey whimsy
+Fey-Blessed
+Field plate's heavy interlocking design is too much for bronzewood's organic structure.
+Fiend's Kiss Rouge (◈❥✤)
+Fiends and undead find it physically painful to approach.
+Fiends and undead that bite you or drain your life take #d# radiant.
+Fiends cannot willingly move within # ft of you.
+Fiends will not attack you unless you attack first.
+Fight now.
+Find a material, a passive or an essence (# materials)
+Find is now the magnifier at the end of the menu bar (Ctrl+K still works).
+Finds go to whoever rolled.
+Finish a Quick Forge in the middle tiers or better.
+Fire Coral (✹✿)
+Fire Immunity.
+Fire Resistance makes the caster completely immune to all fire damage.
+Fire Resistance.
+Fire and acid wash over the armor without full effect, the energy dispersed across the perfectly bonded molecular structure.
+Fire burns away astral silk's dimensional properties, weakening the string and reducing the bow's power output by #d# damage.
+Fire can't hurt your hands at the forge
+Fire cannot harm fire.
+Fire chars the wooden nock, weakening its grip on the arrow.
+Fire completely destroys ice fletching.
+Fire completely evaporates the deep sea material's water essence.
+Fire damage is halved (minimum #), and effects like Burn cannot be applied.
+Fire heals you instead of harming you.
+Fire heating before steam tillering creates contradictory forces in the wood.
+Fire heating scorches the feather fletching, creating a constant crackling and smoking effect that makes stealth impossible.
+Fire kills the living root's connection to the world-tree.
+Fire kills the living sap's regenerative properties.
+Fire quenching at this level infuses the blade with forge-fire that never goes out.
+Fire quenching scorches and hardens the leather straps.
+Fire, cold, acid, lightning, force, psychic, necrotic, radiant, bludgeoning, piercing, slashing
+Fire, wind, water and stone wrestle in the sky above the forge for a whole night.
+Fire-based abilities that normally have limited uses can be recharged through the demon horn's endless infernal supply.
+Fireball can be cast unlimited times.
+Fireball once per Long Rest; +# AC against the first hit each round
+Fireball once per Long Rest; command once per Short Rest
+Fireball once per Long Rest; detect Thoughts at will
+Fireball once per Long Rest; lightning Bolt once per Short Rest
+Fireball once per Long Rest; maximise one spell, #/Long Rest
+Fireball once per Long Rest; poison spray deals #d#, #/rest
+Fireball once per Long Rest; resist poison and disease
+Fireball once per Long Rest; revivify once per Long Rest
+Fireball once per Long Rest; spirit Guardians once per Long Rest
+Fireball once per Long Rest; wild Shape (CR #) once per Long Rest
+Fireball once per day.
+Fit and swap them on items you already have, from the item card or from a phone.
+Five short chapters that walk a new DM through the forge.
+Fix
+Fixed
+Flaking (-# to damage rolls).
+Flame Tongue Weapon (any sword), rare (requires attunement) You can take a Bonus
+Flame Tongue Weapon (any sword), rare (requires attunement) You can take a Bonus Action to toggle flames...
+Flame and Radiant gain +# on every success.
+Flame and Storm gain +# on every success.
+Flame gains +# on every success, and the forge stays Serene up to # more Instability.
+Flames die when they touch the surface.
+Flametouched Iron worked with sun-cast
+Flash Fire
+Flesh Fusion
+Flexibility #/#
+Flickers (-# to attack rolls).
+Flight # ft; once per long rest, a # ft pillar of light (#d# radiant, DC #).
+Flint Crystal (◆✹)
+Flint Ore (◆)
+Floats; you can stand on water for # minute once per day.
+Flow around them.
+Flux Glass (※◉◷)
+Fly # feet once per day.
+Fly # ft during storms.
+Fly # ft for # minutes once per Long Rest; your spells' save DC +#.
+Fly #/Day: The Angel Feather core releases its celestial flight essence, manifesting as luminous wings of pure light that carry the wearer through the sky.
+Fly #/Day: The vacuum freeze has created pockets of anti-gravity within the armor that can be released on command.
+Fly #/day, +# AC vs Evil, Mass Heal #/mo
+Fly #/day, Life Steal #d#, Resist Necrotic
+Fly at will.
+Fly speed # ft while wearing no heavy armor.
+Flying speed # ft.
+Flying speed equal to your walking speed.
+Focus goes dead for #d# days; caster takes #d# psychic.
+Fogbound Riveting
+Fold the pieces of a shattered item into the forging in progress.
+Fold the pieces of a shattered item into this forging
+Folded Planar Map (✦◎▣)
+Food and bodies kept with the item never rot.
+Food.
+Fool a crowd with a story that is not true.
+For each ally within # feet, the blade deals an additional +#d# damage.
+For each award the nominees appear on the TV and every phone votes; you reveal the winner (+# renown).
+For new players or a story-first table.
+For new tables.
+For one breath, something vast watches the work, and approves.
+For one moment, the blade and its wielder cease to interact with photons.
+For one night only, a market from another world sets up stalls on your street.
+For three nights the sky never darkens.
+For three turns, the wielder exists in a closed time loop
+Force a failed save #/day, reroll #/day
+Force damage exploits these fractures, making the bow dangerously fragile.
+Force damage is completely negated.
+Forest King's Antler Crown (✿♔✥▣❃)
+Foretold Strike
+Forge ambience
+Forge an item and press "Save to Armory".
+Forge an item bound to one already in the Armory
+Forge an item when the story calls for it; the party can find, steal or destroy them.
+Forge an item with # or more active synergy bonds.
+Forge an item with a Fusion or a Paradox to start the book.
+Forge another item at the same time, for another player
+Forge anything in secret to test an idea
+Forge forecast, 🔦 item spotlight, ⚔ encounter tuner and 🗣 town reactions (Tonight menus)
+Forge hands are NPCs who help at the forge.
+Forge heat at legendary quality infuses the weapon with permanent forge-fire.
+Forge heat at mythic quality infuses the weapon with the speed of the forge itself.
+Forge heat properly tempers steel crossbow components, hardening them to create a more protective framework.
+Forge heat tempering sets it ablaze from within.
+Forge heat warps yew's natural grain, making the bow heavy and clunky.
+Forge heat, material quality, master techniques, personal smithies, crafting professions and the Prophecy share this cap at the Awakening.
+Forge just right +#
+Forge music while you work
+Forge on another plane.
+Forge one with its broken relic as the material to restore it: it keeps the relic's power.
+Forge skins (Dwarven hall, Elven moon-forge, Infernal pit, Clockwork workshop, Frozen glacier forge) that the phones and TV follow.
+Forge strong items for your villains in one click.
+Forge the next item as the pair of an old one
+Forge the next item as the pair of one already made: twin blades, a sword and its scabbard, a shield and its helm.
+Forge traditions, 📜 legendary recipe hunts and 🏛 the great work, a party artifact forged over several sessions (This forging)
+Forge two items that belong together.
+Forge with the keyboard
+Forge your first item at this forge.
+Forge › At the anvil
+Forge › Traditions
+Forge → 🎬 Session: Start rolls the weather, opens a new market day, posts two commissions and clears the recap.
+Forged in Daanvi
+Forged in Fernia
+Forged in Mabar
+Forged in Thelanis
+Forgefather's Anvil Chip (⚒✹♔)
+Forgeheart metal requires atmospheric heat to maintain its enhanced density.
+Forgeheart metal, heated with the Song of Creation itself, channels the forge's creative energy into the wielder, enhancing every aspect of their being.
+Forgeheart metal, shaped with proper folding, achieves a molecular density that simply refuses to accept minor damage.
+Forging for" locks a bench to one player: only they roll for it, and they see it in full on their page.
+Forging on another plane changes the rules and adds a planar power to the item.
+Forging skill is on (tap to turn off)
+Forging skill, # or more).
+Forging skill, against d#
+Forging with a cursed artefact is a cleansing: survive without shattering or Critical heat and the curse becomes a strong power.
+Forsworn (-# to attack rolls).
+Fortune Bark (✤❃◎)
+Fortune's Favor / Long Shot / Lucky Mail / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus / Fortune's Focus
+Fortune's Focus
+Fortune's Trade
+Found
+Found by themselves from the party's items: two players' items whose dominant essences fuse (as in the fusion table), and any essence carried by three or more players.
+Found or stolen items give that player # renown.
+Found through a quest, a mythic teacher, or by collecting # fragments (a natural # at the Awakening, or an item of Legendary rank or better, gives one).
+Fourfold Quench
+Fox-Spirit Bargain (✤◐∞)
+Fragments about the forge where the gods made the world.
+Fragments of legendary techniques lie in far places.
+Fragments turn up in the slag of finished forgings (about # in #) or as treasure the DM hands out.
+Free loading, +# extra attacks, and Haste every turn for supernatural speed.
+Freedom of Movement all the time.
+Frightening Presence aura.
+From a vein that moved when the miners slept
+From before the Five Nations
+From glass that remembers the dreams of whoever holds it
+From metal that grows from a dead god's bones
+From silver that ebbs and flows with the moon
+Frost # or more, and no Flame at all.
+Frost (techniques with it are # easier)
+Frost Quench stabilizes and contains it.
+Frost Titan's Rib (❄◆⚒✥)
+Frost and Radiant gain +# on every success.
+Frost cannot make frost colder.
+Frost gains +# on every success.
+Frost of the Winter Court (❄♔∞)
+Frost quench creates extreme thermal contraction.
+Frost quenching freezes the threads until they crack and split.
+Frost quenching makes them brittle.
+Frostforge Coal (❄✹⚒)
+Frostpine's supernatural cold, amplified by ice fletching that never melts, creates a barrage of frozen projectiles that chill everything they touch.
+Frozen-Moment Strike
+Fulfil it and the item is blessed, every player gains # coin and # renown, the smith #.
+Fulgurite Glass (ϟ◆)
+Fungal Crown (❧✿◈✥)
+Furious sabotages, Joyful blesses.
+Furnace God's Tooth (✹⚒❃♔)
+Fuse a second material into this forging.
+Fuse two materials into a new alloy.
+Fusions (one essence at #+, the other at #+; at most three per item)
+Gain # temporary HP after each Short Rest.
+Gains a Volatile Quirk.
+Gale Crystal (ϟ)
+Gale Glass (ϟ✦)
+Gamble Ingot (✤)
+Gargantuan Slayer adds massive damage against the largest foes, and Volley lets the wielder hit multiple targets.
+Gargantuan Slayer, +#d# damage against Large+, and Siege Monster for destroying fortifications at range.
+Gargantuan Slayer.
+Garnet worked with lucky knots
+Gatestep (#st level) at will.
+Gear bonus cap and the highest tier per campaign stage
+Gears the size of cities, perfect order, perfect rules.
+Gem inlay provides a crystalline focus point.
+Gem nock at legendary quality creates a spell-absorbing crystal matrix.
+Gem nock at mythic quality becomes a spell-eating crystal of immense power.
+Gem setting at basic quality creates a simple light effect.
+Gem setting at great quality creates a three-color spray that cycles through damage types.
+Gem setting at legendary quality creates a prismatic refracting surface that releases devastating rainbow damage.
+Gem setting at mythic quality creates a self-sustaining prismatic array that releases devastating seven-color rays.
+Generated music on the TV display (Player.html?tv).
+Gentle and stubborn.
+Geode Core (◆✤)
+Get the forge ready before the players arrive.
+Ghallanda's Welcome
+Ghost Ingot (❃≈⁂)
+Ghost Lace (❃∅)
+Ghost Legion Standard (❃✠▣∞♔)
+Ghost Orchid worked with grave steep
+Ghost rivets anchor the armor in shadow.
+Ghost rivets anchor the armor partially in the Ethereal Plane, while Phase Silk extends this partial ethereality.
+Ghostblade / Spirit Fletching / Spirit Ward / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus / Medium's Focus
+Ghostly howling accompanies every strike.
+Ghosts of great smiths haunt the forges where they worked
+Ghoul King's Claw (❧❥✠)
+Giant bone, shaped by a giant's knucklebone nock, extends the sling's range dramatically.
+Giant gut string on giant's bane wood adds mass and impact force to each shot, creating a bludgeoning component that staggers targets.
+Giant knuckle at legendary quality creates a core that actively seeks large targets, adding the Giant Slayer property and +#d# damage against them.
+Giant knuckle at mythic quality creates the ultimate anti-giant weapon.
+Giant knuckle bone is too heavy for ethereal glass.
+Giant knuckle bone nock on giant's bane wood creates a resonance that transfers the force of a giant's punch into every shot.
+Giant's Bane wood, drawn with heavy-draw technique designed to penetrate massive targets, creates arrows that find the vital organs of even the largest foes.
+Giant's Might
+Giant's Nail (⚒◆)
+Giant's Salt (◆✚)
+Giant's bone carries the supernatural strength of its original owner.
+Giant's bone is meant for brute force, not precision.
+Giant's bone, shaped into massive plates that echo the original giant's proportions, carries its own supernatural strength.
+Giddy and unpredictable.
+Gifts raise trust (# stars makes a friend).
+Give a player a dragonmark (🐉 Dragonmarks) to see their standing in their house here.
+Give any special material, for testing or as a reward.
+Give one to a player; when they forge, use it here.
+Give players books in your story, then set how much each player has read.
+Glacial Reaver / Hoarfrost Volley / Rimeguard / Winter's Script / Winter's Script / Winter's Script / Winter's Script / Winter's Script / Winter's Script / Winter's Script / Winter's Script / Winter's Script
+Glacier Folding
+Glacier Soul (❄❃✿✚◷)
+Glacier's Heart (❄◆◷)
+Glamour Veil (◐◈◎)
+Glass Steel worked with sun-cast
+Glass of Ages (◷⁂✦)
+Glasswind Tempering
+Gleam Dust (☀◎)
+Gleam Ingot (☀)
+Gleam Thread (☀)
+Glimpse
+Gloam Crystal (☾✠◈)
+Gloamveil (#st level) at will.
+Gloom Glass (☾◐)
+Glowing runes drift off the anvil after each strike
+Glowmoss (✿☾)
+Glows near illusions.
+Glyph engravings in this hardened surface create additional protective wards.
+Go back to before any of the last # changes
+Go back to just before any of them.
+Go unseen for an entire day in a city that hunts you.
+God engravings impose divine order on the spirit string's wild nature.
+God-Marked
+God-Spark
+God-Touch divine energy conflicts with the bound spirit's nature.
+God-Touch divine energy directly opposes the demon horn's infernal nature.
+God-Touch divine energy violently rejects blood tempering's vampiric properties.
+God-Touch runes at mythic quality channel true divine power.
+God-Touch runes channel divine energy that conflicts fundamentally with the dragon's elemental nature.
+God-Touch runes channel divine energy through the armor.
+Godforged Iron (⚒☀♔▣❃)
+Godsmith
+Gold Heart worked with crystal growing
+Gold Thread worked with house crest
+Gold finds you
+Gold inlay at basic quality fills the focus with an overwhelming desire to keep it.
+Gold inlay at great quality creates a powerful mental compulsion that affects entire crowds.
+Gold inlay at legendary quality creates permanent mind-affecting power.
+Gold inlay at mythic quality creates permanent mind-affecting power that overrides target resistance.
+Gold leaf at legendary quality creates parabolic reflectors that focus light into each arrow.
+Gold leaf at mythic quality creates arrows of pure concentrated sunlight.
+Gold, materials, trophies and forged items for a challenge rating
+Golden Lion Mane (♔✥☀)
+Golden Ward
+Golden, from the Ring of Siberys: pure arcane power.
+Goldfire creates extreme thermal expansion.
+Golem Core
+Good.
+Grains of the First Hourglass (⁂◷▣)
+Grandmaster Golem Heart smith
+Grandmaster Warforged Parts smith
+Granite Ingot (◆✚♪)
+Grants resistance or immunity to one element type.
+Grapples slide off, webbing dissolves, and restraining effects simply fail to find purchase on the perpetually lubricated armor surface.
+Grapples slide off.
+Grave Emperor's Signet (♔✠❧∞)
+Grave Glass (✠)
+Grave Gold (✠♔)
+Grave Ore (✠❄)
+Great Successes are harder (−# on a natural # or # makes no difference to the DC, but every Critical adds a Pearl of the Deep).
+Great forgings leave a part.
+Great work pleases it; failures, Critical heat and shatters anger it.
+Greater Restoration once per Long Rest; +#d# fire on your spells
+Greater Restoration once per Long Rest; +#d# to healing you give
+Greater Restoration once per Long Rest; dream once per Long Rest
+Greater Restoration once per Long Rest; lucky: # luck point per Long Rest
+Grey ash and grey hearts.
+Grey ash falls for a whole day.
+Griffin Feather (✥ϟ)
+Griffon Queen's Heart (✥✦♔)
+Grim and patient.
+Grind them down.
+Grinds (-# to attack rolls).
+Gristle Crystal (❥)
+Groot Protocol (auto-heal).
+Grounded (-# to damage rolls).
+Group forging

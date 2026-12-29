@@ -1,0 +1,400 @@
+Minigames
+Mirror the Rune
+Misaligned
+Mischief
+Mistmark
+Mistmask
+Mistshroud
+Mistsight
+Mistspear
+Mix the Essence
+Modifier
+Monster Hunter
+Moon Gate
+Moonlight Burn
+Moonwatch
+More -# flaws
+More backlash
+More dice
+More named arrows
+More short forms
+Mornlash
+Mossbeckon
+Mossfield
+Mossguard
+Mossmask
+Mossring
+Mosswork
+Most checks come with a short crafting game.
+Moteburst
+Motechange
+Motecraft
+Motemaking
+Moteturn
+Moteunravel
+Motework
+Movement
+Muffled
+Murkglow
+Murkhost
+Murkmask
+Murkmask (#nd level) #/day and #-ft darkvision.
+Murkshroud
+Murksnare
+Murksnare (#st level): blinded # round (Con save).
+Murkveil
+Music and soundscape
+Music and soundscape volume
+Musky
+Mute
+Muted
+My recipe book
+Mythic (#).
+Mythic Finder
+Name, e.g.
+Named arrows
+Nat # / Nat #
+Nat #-#
+Nature
+Necrotic
+Needs a commission.
+Needs a hired hand.
+Needs a rival.
+Neutralized
+Never rusts
+New Cyre
+Newthrone
+Nick
+Niern
+Night Terror
+Nightmares
+No AC Disadv
+No Disadv
+No Disadv Stealth
+No Disarm
+No Heal
+No Heal / Withered
+No Magic
+No Magic / Unravel
+No Slot
+No Stealth Disadv
+No account needed.
+No color
+No healing
+No rolls yet.
+No sound in the radius around you
+Normal
+Not at a table yet
+Notable ones
+Nothing yet.
+Nothing you play here counts toward a forging.
+Novice
+Numb
+Numbered stars appear, then the numbers fade.
+Numbers in brackets
+Oathbreakers cannot wield it
+Obj Immunity
+Ocean Ward
+Off
+Off-key
+Off-key, Faint, Fickle, Late, Lone, Empty, Murky, Static, Faded, Rotten, Cloudy, Sickly and Plain mark a forge step that failed.
+Offer items to other players; the DM approves trades.
+Offered as a choice on your next called check
+Olath
+Omen Candle
+On a called check
+On a check
+On a fail, a creature with # HP or fewer drops to # HP; a bigger one takes an extra #d# damage instead.
+On a hit, a creature your size or smaller is knocked prone.
+On a hit, move the target the distance shown away from you (Shove) or toward you (Pull).
+On a hit, push a Large or smaller creature up to # ft straight away from you ("Push #" means # ft).
+On a hit, the target has disadvantage on its next attack roll before the start of your next turn.
+On a hit, the target makes a Constitution save (DC #
+On a hit, the target's armor loses # AC for # minute (Non-Mag: only non-magical armor; Magic: magical armor too).
+On a hit, the target's speed drops by # ft until the start of your next turn.
+On a hit, you have advantage on your next attack against that creature before the end of your next turn.
+On a natural # against a creature with a head, you cut off one of its heads.
+On a natural # the target must make a Constitution save (DC shown, DC # if none).
+On an item it starts at the highest level the party can cast and grows into this form from level #.
+On an item, the name of the method, essence or fusion that made it comes first.
+On the natural roll shown, the weapon jams: it cannot attack until you spend an action clearing it.
+Once per day, a ghostly scream: creatures within # ft (or around the arrow) make a Wisdom save (DC #) or take #d# psychic and are frightened until the end of their next turn.
+Once per day, as a bonus action, rage for # minute: +# damage on melee hits and resistance to bludgeoning, piercing and slashing.
+Once per day, as a bonus action, step into any shadow and out of another area of dim light or darkness you can see within # ft.
+Once per day, ask a creature one question: you know whether its answer was a deliberate lie.
+Once per day, regain one expended #st-level spell slot.
+Once per day, reroll a missed ranged attack.
+Once per forging, a failed check of yours becomes a Basic Success
+Once per forging, a natural # on your check counts as a plain failure
+Once per forging, a natural # on your check is only a failure.
+Once per item, a Basic Success of yours becomes a Great Success
+Once per long rest, as an action, take the form named for # minute and gain the listed benefits.
+Once per long rest, transform for # minute (or as shown).
+Once per rest, one attack that hits you misses instead (#% chance if stated).
+Once per turn, when you hit, don't roll this weapon's damage dice: they count as their highest number.
+Once per turn, when you take bludgeoning, piercing or slashing damage, reduce that hit to # damage.
+Once per turn.
+One creature within # ft grows or shrinks one size for # minute (concentration): +#d# or −#d# to its weapon damage.
+One creature within # ft: Constitution save or its weapon attacks deal half damage for # minute.
+One creature within # ft: Constitution save, #d#
+One creature within # ft: Constitution save, #d# necrotic damage (it can't drop below # HP from this), half on a success.
+One creature within # ft: Constitution save, #d# necrotic damage, half on a success.
+One creature within # ft: Strength save or charmed for # minute.
+One creature within # ft: Wisdom save or charmed for # minute.
+One creature within # ft: Wisdom save or it becomes a beast of your choice for # hour (concentration); a willing creature needs no save.
+One creature within # ft: Wisdom save or paralyzed for # minute (Humanoids only).
+One level of Exhaustion that does not go away with a long rest until the string is cut (Remove Curse).
+One mixture, # seconds.
+One of the item's Echoes wakes at once when it is forged.
+One of the item's powers is switched off, named in the bracket: Dulls = no light, Snuffed = no resistance, Solidifies = no bonus, Fades = no reroll, Shorted = no magic, Dried = all material properties lost, Melt = no cold, and so on.
+One of the item's powers is switched off, named in the bracket: Grounded = no lightning, Muffled = no thunder, Dims = no light, Doused = no magic, Mute = no charm or inspire, Neutralized = no poison, Scorched = no regen, Anchored = no teleport (or no reach), Clouded = no bonus.
+One piece of the pattern is flawed.
+One willing creature for # minute (concentration): +# AC, double speed and an extra action each turn.
+Ooze Form
+Open
+Open a gate for # minute to a place you have seen, up to # miles away.
+Orbit the Mote
+Order
+Oskilor
+Overdecorated
+Overfill and it spills.
+Overgrowth
+Pack Guard
+Pack Hunter
+Pack Hunter / Pack Shot / Pack Guard
+Pack Shot
+Pack Tactics
+Pale
+Paradox Anchor
+Paradoxes and Discord in this forging add no Instability.
+Paragon (#).
+Parry
+Parry Reaction
+Party stash
+Pass Trace
+Pass Wall
+Passage
+Pathcrossing
+Pathstep
+Patrahk'n
+Patron's Brazier
+Pattern Weave
+Penance
+Perc
+Perc = Perception, Athl = Athletics, Init = Initiative.
+Perfect Form
+Perfect Hands
+Perm
+Perm Invis
+Permanent Invis
+Permanent Invisibility
+Personality or look of the item, for roleplay. "Counts as magical": overcomes resistance to non-magical attacks. "+# Value": sells for more. "Perfectly balanced", "Draw feels alive", "Quality": only the bonus written next to them applies. "Folds down": it collapses to dagger size to carry or hide. "Gleams": advantage on Persuasion, as shown.
+Personality quirks of the item.
+Petrify
+Petrify Glance
+Petrify Shot
+Phase Armor
+Phase Armor / Phase Heart
+Phase Arrow
+Phase Shift
+Phase Silk
+Phase Strike
+Phase and Ghost
+Phasing
+Phoenix Ash
+Photo of the #D forge
+Pick what the moment needs.
+Pink
+Plague Aura
+Plants grow on it
+Play
+Player
+Plunge it (Space or tap) as the glow passes the gold mark, three times.
+Poison Aura
+Polish
+Port Krez
+Port Verge
+Possess
+Possessed
+Potion of Fire Breath
+Potion of Greater Healing
+Potion of Healing
+Practice Yard
+Practise any game in the ◎ Practice Yard.
+Pretender
+Pretender / Haughty / Greedy
+Primordial (#).
+Prism Shard
+Profaned
+Prone
+Psionic
+Psn
+Psy
+Psy = psychic, Lgt = lightning, Psn = poison, Ele = elemental, SA = Sneak Attack damage, Spd = speed, Lvl = level, Atks = attacks, Imm = immune to, Darkvis = darkvision, See Inv = see invisible creatures, Tele = teleport, Prot Evil = Wardshell (#st level), Prof = proficiency. "No Prof": you do not add your proficiency bonus with it.
+Psychic Reprisal
+Psychic Shot
+Psychic Shot / Thoughtseeker
+Psychic damage against you is halved.
+Pull
+Pull #ft
+Puppet Master / Blood Puppet
+Push
+Push #
+Pushing the forge heats it
+Put in
+Put the shields in order from # up, in as few swaps as you can.
+Put weights on the right pan until it matches the left exactly, then press Done.
+Pylas Maradal
+Pylas Pyrial
+Pyre Ward
+Pyrenova
+Pyreshell
+Quenched
+Quick
+Quick Loose
+Quick taps chain a combo.
+Rad, Necro, Bludg, Pierce
+Radiant
+Rainbow
+Rainbow (All # Resist)
+Rainbow light
+Raise modifier
+Rand Tele
+Rand Tele / Tele Miss
+Random Cantrip
+Random Cantrip every turn
+Random Eff
+Random Resist
+Random Teleport
+Ranged
+Ranged forge
+Ranged spell attack, # ft: #d# cold damage.
+Ranged spell attack, # ft: #d# damage of a random type (roll a d#: acid, cold, fire, force, lightning, poison, psychic, thunder).
+Ranged spell attack, # ft: #d# fire damage, and the target burns for #d# fire at the start of its next turn.
+Ranged spell attack, # ft: #d# fire damage.
+Ranged spell attack, # ft: #d# force damage.
+Ranged spell attack, # ft: #d# lightning damage, and it can't take reactions until its next turn.
+Ranged spell attack, # ft: #d# lightning damage.
+Ranged spell attack, # ft: #d# necrotic damage, and you regain HP equal to half the damage.
+Ranged spell attack, # ft: #d# necrotic damage.
+Ranged spell attack, # ft: #d# psychic damage, and it is frightened of you until your next turn.
+Ranged spell attack, # ft: #d# psychic damage.
+Ranged spell attack, # ft: #d# radiant damage.
+Rank rewards
+Rank rewards pay double coin
+Rapid Shot
+Rare
+Rare and strong.
+Rarity words
+Rattles
+Reach
+Reaction when you are hit or targeted
+Read the Heat
+Read the Sparks
+Read the Wind
+Read thoughts
+Readied
+Readied / Long range
+Readied shots (Ready action) get the bonus shown. "Long range has no Disadv": attacks at long range are not at disadvantage.
+Reagent Satchel
+Rebirth
+Recall
+Recharge
+Reckless
+Recoils
+Recoils, Flickers, Sour Note, Spalls
+Record the #D forge
+Red-weak
+Reflect
+Reflect #d#
+Regain
+Regain #d#+# HP.
+Regain the hit points shown at the start of each of your turns, as long as you have at least # HP.
+Regalport
+Regen
+Regen #/turn
+Regen String
+Regenerate
+Regenerating String
+Region and season names are where a material came from or when a bonus is active.
+Regrows
+Regrows / Regrowth
+Regrows nicks
+Regrowth
+Rejection
+Rejects Bonds
+Rejects You
+Rekindles
+Rekindles / Rebirth
+Rekkenmark
+Reload
+Renown
+Renown and skills
+Reprisals
+Requests and your own forging
+Reroll
+Reroll # Atk/d
+Reroll # Dmg die
+Reroll Charm
+Reroll a d# (an attack, check or save) after you see the roll, and use the new roll.
+Reroll any # once per day.
+Reroll the die named, once per turn for damage dice or per day as shown, and take the new result.
+Resist = take half that damage type.
+Resist acid, cold, fire, lightning and thunder. "Rainbow light": sheds colored light # ft and gives advantage against illusions.
+Resist, Immune, Vuln
+Resistance
+Restless
+Restless / Numb
+Restore #d#+# temporary HP to an armored ally.
+Restrained
+Restrained, Prone, Grappled
+Restring
+Return hand
+Returning
+Revealed
+Reveals which techniques in the next step will bond with the item, and which fit its essences.
+Reveriechain
+Reveriehush
+Reveriesnare
+Reverieyoke
+Reverieyoke (#th level) once per week.
+Rewind
+Rewrite the Sky
+Rheklor
+Rhukaan Draal
+Rimeguard / Rime Shell
+Ringing Ears
+Rise
+Rivets
+Roll
+Roll a Legendary success on a check.
+Roll a natural # on a called check.
+Roll calls fill the screen
+Roll on the Wild Magic Surge table (Player's Handbook, Sorcerer) when this triggers. "Your choice" means you may decide not to roll.
+Roll the d# (or let the page roll), pick an approach (Careful, Standard or Reckless), add supplies from your Bag, then send it.
+Roll two d#s and keep the higher (Adv) or the lower (Disadv). "Adv Stealth" = advantage on Stealth checks; "Disadv Wis" = disadvantage on Wisdom checks and saves.
+Rolls
+Rootbind
+Rootburst
+Rot
+Rot Ward
+Rotbane
+Rotlash
+Rotshell
+Rotspear
+Rotwane
+Rub back and forth across the dull surface until it shines, before time runs out.
+Rules
+Rules of the forge
+Rune Memory
+Rune of Steady Hands
+Runegaze
+Runeglimpse
+Runeomen
+Runereading
+Runesight
+Runeward Stone
+Rust
+Rusted
+Rusts
+Rusts / Rusty

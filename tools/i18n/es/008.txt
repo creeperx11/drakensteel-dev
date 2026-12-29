@@ -1,0 +1,352 @@
+1	#d# veneno.
+2	#d# psíq.
+3	#d# psíq. al impactar
+4	#d# psíq./t
+5	#d# psíquico
+6	#d# de daño psíquico al portador en cada impacto.
+7	#d# psíquico con crítico
+8	#d# psíquico con crítico.
+9	#d# rad.
+10	#d# rad. a muertos vivientes.
+11	#d# rad./t
+12	#d# radiante a ti
+13	#d# trueno en # pies con crítico
+14	#d# trueno con crítico
+15	#d# trueno con crítico.
+16	#d# trueno.
+17	#d# contundente, #/descanso.
+18	#d# contundente, #/descanso; +# iniciativa
+19	#d# contundente, #/descanso; resistes lo contundente
+20	#d# de daño por turno.
+21	#d# fuego a ti
+22	#d# de daño de fuerza al lanzador.
+23	#d# relámpago a ti
+24	#d# elemento al azar
+25	#d# elemento al azar, teletransporte # pies
+26	#d# al azar, las flechas se dividen
+27	#d# a ti, cegado # asaltos
+28	#d# a ti, derribado
+29	Miedo # pies.
+30	Veneno # pies.
+31	Atrae # pies.
+32	Empuja # pies, derribado.
+33	Empuja # pies.
+34	Conjuro de nivel # #/día.
+35	#½ min
+36	(# pt): +# Punto de Forja en cada éxito
+37	(# pt): +# punto de habilidad extra
+38	(# pt): +# punto de habilidad más
+39	(# pt): +# más a cada prueba de técnica
+40	(# pt): +# más al Despertar
+41	(# pt): +# a cada prueba de técnica
+42	(# pt): +# al Despertar
+43	(# pt): tu habilidad de Forja crece un #% más rápido
+44	(# fragmentos)
+45	(#–#): +# a la tirada del Despertar.
+46	(#–#): sin efecto.
+47	(+# a una prueba)
+48	(-# Inestabilidad)
+49	(-#, +# Inestabilidad).
+50	(-#, +# Inestabilidad); un # natural lo vuelve
+51	(Cualquier otro camino)
+52	(Canalizador arcano, Int. (Conocimiento Arcano))
+53	(Canalizador arcano, Sab. (Supervivencia))
+54	(Armadura, Int. (Conocimiento Arcano))
+55	(Armadura, Fue. (Atletismo))
+56	(Básico, +#)
+57	(interruptor Moldes agrietados)
+58	(interruptor Visiones en sueños)
+59	(Fama #+ y Miedo # o menos)
+60	(Miedo #+)
+61	(interruptor Desastres de forja)
+62	(interruptor Herreros fantasma)
+63	(Excelente o material, +#)
+64	(Instrumento, Car. (Interpretación))
+65	(Joyería, Des. (Juego de Manos))
+66	(Legendario, +#)
+67	(interruptor El precio del poder)
+68	(Prosperidad #+)
+69	(A distancia, Sab. (Supervivencia))
+70	(interruptor Grupo rival)
+71	(Arma, Int. (Religión))
+72	(Arma, Fue. (Atletismo))
+73	(una mota de magia rodea el canalizador)
+74	(un patrón de eslabones se ilumina y luego se apaga)
+75	(aparece un patrón de golpes)
+76	(un sello brilla sobre otros seis)
+77	(una chispa de magia flota alrededor del círculo)
+78	(una rueda de plumas gira alrededor del astil)
+79	(los golpes llegan por la izquierda o por la derecha)
+80	(tope +#)
+81	(escoria oscura burbujea sobre el metal fundido)
+82	(llena tres viales hasta sus líneas doradas)
+83	(mantén pulsado para accionar el fuelle)
+84	(conservar: ninguno)
+85	(aparecen estrellas numeradas y luego los números se desvanecen)
+86	(una pieza del patrón tiene un defecto)
+87	(puntuación #
+88	(saltan chispas en el yunque un momento)
+89	(toca las motas que suben con la esencia del objeto)
+90	(toca dos vecinos para intercambiarlos)
+91	(los blancos aparecen y desaparecen)
+92	(díselo al DM; sin interruptor)
+93	(la hoja se enfría pasando por sus colores)
+94	(las dos primeras técnicas)
+95	(la última técnica)
+96	(el acero brilla más caliente y más frío)
+97	(la tercera técnica)
+98	(el viento desvía la flecha)
+99	(la pieza rueda por una viga que se inclina)
+100	(tres correas no paran de soltarse)
+101	(tu puntería oscila con tu respiración)
+102	+ Añadir un acto
+103	+ Añadir señal
+104	+ Otro banco
+105	+ Grupo vacío
+106	+ Contratar
+107	+ Nueva configuración
+108	+# #.º
+109	+# CA
+110	+# CA #/día
+111	+# CA contra muertos vivientes.
+112	+# CA contra mordiscos y garras.
+113	+# CA contra armas de aliento.
+114	+# CA contra criaturas a las que no has atacado.
+115	+# CA contra ataques perforantes.
+116	+# CA contra ataques a distancia.
+117	+# CA contra conjuros.
+118	+# CA contra el primer impacto de cada asalto.
+119	+# CA y Evasión
+120	+# CA y Resistencia mágica
+121	+# CA y Consciente
+122	+# CA y salvaciones.
+123	+# CA para el constructo
+124	+# CA para el vehículo
+125	+# CA por cada # PG perdidos
+126	+# CA bajo el cielo nocturno.
+127	+# CA contra elementos.
+128	+# CA contra el mal
+129	+# CA contra infernales
+130	+# CA contra la magia
+131	+# CA contra empujones
+132	+# CA contra conjuros
+133	+# CA contra conjuros.
+134	+# CA contra muertos vivientes.
+135	+# CA contra críticos
+136	+# CA con un aliado adyacente
+137	+# CA mientras te concentras
+138	+# CA dentro del agua.
+139	+# CA mientras no te muevas
+140	+# CA mientras tocas
+141	+# CA mientras estás quieto
+142	+# CA sin armadura
+143	+# CA llevando armadura.
+144	+# CA empuñada a dos manos.
+145	+# CA mientras lo empuñas
+146	+# CA empuñando un escudo.
+147	+# CA mientras no te mueves.
+148	+# CA, +# CD.
+149	+# CA, +# salvaciones.
+150	+# CA, +# características.
+151	+# CA, -# a tus tiradas de salvación de Sabiduría.
+152	+# CA, ventaja en iniciativa.
+153	+# CA, Campo antimagia #/semana
+154	+# CA, aura +# salvaciones.
+155	+# CA, inmune a críticos.
+156	+# CA, Evasión
+157	+# CA, Jaula de fuerza #/semana
+158	+# CA, Acelerar por descanso corto.
+159	+# CA, inamovible
+160	+# CA, inmune a derribo, Terremoto #/semana
+161	+# CA, resistencia mágica
+162	+# CA, resistencia mágica.
+163	+# CA, Resistencia mágica.
+164	+# CA, resistencia #.
+165	+# CA, resiste toda la magia, Arrollar
+166	+# CA, resiste lo no mágico.
+167	+# CA, resiste rad./necro., Orden imperiosa #/día
+168	+# CA, Revivir sobre ti #/semana
+169	+# CA, Consciente
+170	+# CA, Consciente.
+171	+# CA, Retorno de conjuros #/día
+172	+# CA, Ola gigante #/día
+173	+# CA, Detener el tiempo (#/mes).
+174	+# CA, Tsunami #/semana
+175	+# CA, no se le puede mover ni hechizar
+176	+# CA, inmune a críticos #/día
+177	+# CA, vuelve de la muerte #/año
+178	+# Éter
+179	+# a todas las características
+180	+# Trato con Animales
+181	+# Aprendiz: Aprendizaje rápido.
+182	+# Conocimiento Arcano
+183	+# Atletismo
+184	+# ataque
+185	+# truco
+186	+# dado de frío
+187	+# Con.
+188	+# Con. (Superv.)
+189	+# concentración
+190	+# tiradas de salvación de Constitución
+191	+# tiradas de salvación de Constitución mientras tocas
+192	+# CD
+193	+# CD Encantamiento
+194	+# CD, +# espacio.
+195	+# CD, +# espacios.
+196	+# CD, +#d# daño
+197	+# CD, ignora Contraconjuro
+198	+# CD.
+199	+# daño
+200	+# daño.
+201	+# salvaciones de muerte.
+202	+# Des. (Acrob.)
+203	+# Des. (Sigilo)
+204	+# duración
+205	+# Experto: Hierro candente.
+206	+# daño de fuego
+207	+# dado de fuego
+208	+# Llama
+209	+# Llama, +# Arena
+210	+# Carne, +# Perdición
+211	+# dado de fuerza
+212	+# Puntos de Forja
+213	+# experiencia de habilidad de Forja
+214	+# Escarcha
+215	+# Gran maestro: Toque del gran maestro.
+216	+# Agarre.
+217	+# PG
+218	+# PG recuperados cada vez que impactas.
+219	+# PG de regeneración/turno.
+220	+# PG a todas las curaciones.
+221	+# PG/t.
+222	+# Historia
+223	+# impacto.
+224	+# impacto. d#.
+225	+# iniciativa.
+226	+# Perspicacia
+227	+# Inestabilidad
+228	+# Inestabilidad en el objeto
+229	+# Inestabilidad al empezar
+230	+# Inestabilidad.
+231	+# tiradas de salvación de Inteligencia
+232	+# Intimidar
+233	+# Intimidación
+234	+# Intimidación; los infernales lo perciben
+235	+# Hierro
+236	+# Oficial: Cabeza fría.
+237	+# Vida
+238	+# daño de relámpago.
+239	+# dado de relámpago
+240	+# Maestro: Recuperación del maestro.
+241	+# daño necrótico
+242	+# dado necrótico
+243	+# Novato: Manos firmes.
+244	+# Perc.
+245	+# Perc.
+246	+# Percepción
+247	+# Interpretación
+248	+# Persuasión
+249	+# Persuasión con mercaderes
+250	+# dado de veneno
+251	+# dado psíquico
+252	+# radiante
+253	+# dado radiante
+254	+# dado radiante o necrótico
+255	+# Radiante, +# Éter
+256	+# alcance
+257	+# alcance.
+258	+# alcance cuerpo a cuerpo
+259	+# regeneración
+260	+# regeneración por turno.
+261	+# salvaciones.
+262	+# Sombra, +# Sueño
+263	+# Sombra, +# Vacío
+264	+# Juego de Manos
+265	+# espacio
+266	+# coste de espacio
+267	+# velocidad
+268	+# velocidad para el portador.
+269	+# velocidad.
+270	+# CD de conjuros
+271	+# CD de conjuros y Resistencia mágica.
+272	+# CD de conjuros para todos los efectos del arma.
+273	+# CD de conjuros, trucos a voluntad
+274	+# CD de conjuros.
+275	+# CD de salvación de conjuros
+276	+# espacio de conjuro (el más alto).
+277	+# Fragmento Estelar cada tres objetos terminados.
+278	+# característica (máx. #).
+279	+# características.
+280	+# Sigilo
+281	+# Sigilo (suena en silencio)
+282	+# Sigilo en la oscuridad
+283	+# Piedra
+284	+# Tormenta
+285	+# Tormenta, +# Caos
+286	+# Tormenta, +# Marea
+287	+# puntos de golpe temporales por conjuro lanzado
+288	+# Marea, +# Vida
+289	+# valor
+290	+# Vacío
+291	+# arma.
+292	+# contra feéricos e infernales
+293	+# en el Despertar
+294	+# en el Despertar.
+295	+# en el Despertar
+296	+# en el Despertar en una forja planar
+297	+# en el Despertar para armaduras
+298	+# en el Despertar para objetos con Llama
+299	+# en el Despertar para los objetos de miembros del grupo
+300	+# en el Despertar en su lugar.
+301	+# daño de conjuros de frío
+302	+# daño cuando estás por debajo de la mitad de PG.
+303	+# día
+304	+# cada uno si no se gasta
+305	+# daño de conjuros de fuego
+306	+# concentración.
+307	+# daño de conjuros de fuerza
+308	+# fragmento
+309	+# pies de velocidad
+310	+# pies de velocidad al aire libre
+311	+# pies de velocidad.
+312	+# generoso
+313	+# iniciativa
+314	+# impulso
+315	+# mes
+316	+# más a cada total del Despertar.
+317	+# daño de conjuros necróticos
+318	+# por dado necrótico
+319	+# por dado radiante
+320	+# por dado necrótico
+321	+# puntos
+322	+# puntos ahora, +# Inestabilidad.
+323	+# daño de conjuros de veneno
+324	+# daño de conjuros radiantes
+325	+# reactivo
+326	+# reactivo en cada forja.
+327	+# renombre
+328	+# renombre.
+329	+# a salvaciones contra licántropos y feéricos
+330	+# ataque de conjuro
+331	+# ataque de conjuro.
+332	+# CD de salvación de conjuros
+333	+# CD de salvación de conjuros de noche
+334	+# CD de salvación de conjuros una vez al día
+335	+# CD de salvación de conjuros contra feéricos
+336	+# estricto
+338	+# a todas las puntuaciones de característica.
+345	+# a las salvaciones de concentración.
+347	+# a las tiradas de salvación de Constitución
+348	+# a las tiradas de salvación de Constitución.
+349	+# a las tiradas de salvación de Destreza
+357	+# a impactar.
+360	+# a la iniciativa
+361	+# a la iniciativa.
+362	+# a las pruebas de Perspicacia.
+363	+# a Intimidación
+372	+# a las pruebas de Interpretación.
+378	+# a Religión y Persuasión.
+389	+# a las pruebas de Fuerza
+398	+# a todas las tiradas de salvación mientras estés sintonizado.
+399	+# a todas las tiradas de salvación.
+400	+# a las tiradas de ataque y daño.

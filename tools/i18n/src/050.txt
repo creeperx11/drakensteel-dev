@@ -1,0 +1,400 @@
+It doesn't need fuel or air.
+It doesn't steal life
+It ends by itself.
+It ends with the session (or here): the winner gains # renown and bragging rights.
+It enjoys watching a plan slowly work.
+It expects to be admired and rewards loyalty.
+It feels warm like skin and likes to be held.
+It finishes your sentences and sulks when you act on instinct.
+It gains experience on every long rest, and you can give more for great deeds.
+It goes quiet and heavy when you act in anger.
+It goes well.
+It grinds away at problems until they wear down.
+It growls at strangers and purrs when you win.
+It grows louder and wilder as Instability rises, and changes with the city.
+It has stopped every blow for a thousand years.
+It hates being rushed and loves holding a line.
+It heals
+It helps at the bench in that player's forgings and learns from each one (levels at #, #, # and # forgings or errands).
+It helps.
+It holds three spell slots of #rd level that recharge at dawn; any creature attuned can cast a forge spell of the item through them.
+It hums along in battle and sulks in silence.
+It hums hotter when you hesitate and wants every fight finished quickly.
+It hums lullabies and forgets what day it is.
+It ignores the Loading property and long-range disadvantage.
+It is added to every forge check automatically.
+It is almost alive
+It is heavily obscured to everyone but you.
+It is off unless you switch it on here, and it stops when you close the page.
+It is released on a hit.
+It is sometimes not quite where you left it.
+It is warm, and it whispers names.
+It joins the Armory as an Imported item, so it can be given to a player, socketed, reforged or sent to phones like any forged item.
+It keeps up to three of their essences, joins the material table of the forge you choose (as a homebrew material) and goes into the table's discovery codex with its discoverer, who gains # renown.
+It loves a long shot and gets bored when you play it safe.
+It never lets go of anything, or anyone.
+It never speaks above a whisper and dislikes boasting.
+It opens one unique technique at the next technique step, and if the item survives its Awakening, it gains a unique power no other item has.
+It passes through allies without harming them, as if they were ghosts to it.
+It plays on the TV, and its bearer gains # renown.
+It points at your work and waits.
+It remembers everyone who ever held it, and mourns them a little.
+It rises from Reckless work, demanding techniques (base DC #+: +#, #+: +#, marked ⚠), failures (+#), natural #s (+#), bad events (+#), essence Discord and Paradox, and broken risks.
+It runs in the sandbox, so your real forge is untouched and players see nothing.
+It saves a backup, can copy the recap or post it to Discord, shows "Session over" on the TV and phones, and starts the next session.
+It sheds dim light like moonlight on water; you can breathe in rain-soaked air of any kind.
+It shows nothing players can't see, so it is safe to leave on the table.
+It shows on the TV, in Discord posts and on players' phones.
+It shows the current forging, the steps, the rolls as they come in, the time and the world, all large and easy to read, and it joins your table like a player's phone.
+It slowly heals its own scratches and dislikes needless killing.
+It smells faintly of wet leaves and likes old things.
+It speaks your secrets aloud at the worst moments (the DM decides when).
+It speeds up as Instability rises.
+It swells at the Awakening.
+It swells with confidence and ebbs into doubt.
+It takes a random power from each and gains one wild power of its own.
+It talks in its sleep, and sometimes knows things
+It tells you when you are lying, even to yourself.
+It ticks faintly and hates being late.
+It unlocks when the condition is met
+It wakes at the Awakening.
+It warms to Great (+#) and Legendary (+#) successes, natural #s (+#) and calm, Serene finishes (+#).
+It warms when you shield the weak and dims when you lie.
+It whispers names you never told it.
+It works nine times, then never again.
+It worries about your wounds more than you do.
+Item names grow
+Items age with their owners and gain Patina powers at #, # and # sessions; 🌳 item family tree (Item life)
+Items at level # or higher can start a legendary quest: three steps that end in a final form (+# to hit and damage and a once-per-rest blast of its essence).
+Items become famous at level #, after three deeds, or at legendary rarity.
+Items forged from now on remember the city.
+Items from CR minus # up to the CR, any forge, in the theme above.
+Items get stronger as the campaign goes on, so the forge stays worth using.
+Items it may have hit are listed once in the log.
+Items made from other items
+Items of opposed essences carried by different players react to each other.
+Items of the third tier and above wake with # echo, the top tiers with # or #.
+Items of the third tier and up awaken with # to # dormant powers drawn from their essences.
+Items of the third tier and up awaken with one more Echo.
+Items react to D&D Beyond: with the extension, a natural # or # makes the player's item react on their phone and on the TV, and three perfect strikes earn the item a deed.
+Items take notches from natural #s, crushing blows or acid (add them here).
+Items that left play with their story.
+Items that need attunement keep their powers asleep until the bearer attunes.
+Items your players have asked for from their page.
+Items, players, renown and materials are kept.
+Its attacks and spell attacks ignore half cover, and it sheds starlight on command.
+Its attacks and spells ignore resistance, and once per long rest it calls a meteor: #d# fire and bludgeoning in a #-ft radius within # ft (Dex save half).
+Its bearer has advantage on death saving throws.
+Its bonus (+# to +#) is added to every forge check automatically; nobody rolls it.
+Its colors change with the mood of the bearer
+Its core essence gives it a power that grows as it levels.
+Its drawbacks scale too
+Its essences count double toward Resonance, and most bonds hinge on it.
+Its essences join the material (+# each) and its passive joins the item as a power.
+Its essences set the direction of the whole forging.
+Its eye still tracks
+Its name flashes on the TV.
+Its next three saves against you are made with disadvantage.
+Its owner can become a living shadow at will: invisible in dim light, immune to nonmagical damage for # minute, once per long rest.
+Its owner can't be charmed or frightened, and once per long rest can step into a creature's dream to speak with it.
+Its owner can't be exhausted.
+Its owner gains proficiency in every skill the smith has.
+Its owner has truesight # ft while holding it.
+Its owner regains # HP whenever it scores a critical hit.
+Its people remember.
+Its price is written on the blade in frost.
+Its servants will come to take it back.
+Its things are kept apart from real players'.
+Its touch slows
+Its two essences add +# to every forging started there, local materials come up at its market, and your reputation there grows with each item forged (+#), commission delivered (+#) and auction sale (+#).
+Jade Heartwood (✿✥)
+Jagged Aundairian peaks where Arcanix scholars once charted the Ring of Siberys.
+Jaguar Claw (✥☾)
+Jet worked with bone setting
+Jinxed (-# to attack rolls).
+Jorasco's Grace
+Journals fill in as players forge.
+Judgement
+Just a good clean hit.
+Karrn the Conqueror's greatsword, broken at the siege of Thaliost
+Keep a forge, hearth or pyre burning through a whole night of storm.
+Keep a promise that binds you for a year.
+Keep a vow for a year and a day.
+Keep finished items within the # DMG rarity guidance for the party level
+Keep the metal in the gold band of the heat gauge.
+Keep the ones you use.
+Keep this forge open while you play
+Keep vigil over the dead through a whole night.
+Keep your nerve while a friend falls beside you.
+Kelp Fiber (≈✿)
+Key to the Sky Gate (✦∞▣◷)
+Khorvaire.
+Khyber Shard worked with shadow binding
+Kiln Dust (✹◆◆)
+Kiln Glass (✹)
+Kiln Ore (✹⁂)
+Kiln Spirit in a Jar (✹❃▣)
+Kind and fussy.
+Kindred Resonance (same dominant essence) still works as before.
+Kingdom Glowmoss (✿☀❧)
+Kingmaker's Tempering
+Kingslayer / Royal Longbow / Royal Guard / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre / Regal Sceptre
+Kneel?
+Knell Ingot (✠☾)
+Kraken Ink worked with tide needle
+Kraken-Called
+Kraken-Ink Quench
+Kundarak's Vault
+Lake Glass (≈◎)
+Lakes, rivers, and even mud become solid ground beneath the wearer's feet.
+Laminating at legendary quality creates layers so perfectly bonded that the limbs become indestructible.
+Laminating at mythic quality creates layers of such density that the wielder becomes a siege engine.
+Landing nothing at all adds +# Instability.
+Lantern of Lost Souls (❃☀∞)
+Lapis Lazuli worked with floating setting
+Largest parts of the save
+Laser cutting at basic quality creates a focused beam that improves accuracy.
+Laser cutting at great quality achieves such precision that critical hits are automatic.
+Laser cutting at legendary quality achieves such precision that every #-# on spell attacks becomes a Critical Hit.
+Laser cutting at mythic quality achieves such precision that every critical spell automatically becomes a Critical Hit.
+Last Verse
+Later forgings there have a # in # chance of meeting that smith's ghost, who challenges the new smith to a duel of skill (d#
+Laughs through every mistake.
+Laughter, music and a door that was not there.
+Lava Pearl (✹≈◆)
+Law Ore (▣)
+Law Shard (▣)
+Lead Heart worked with steady will
+Lead, and they will follow.
+Learn a secret no living creature was meant to know.
+Learn a song in a language no one alive speaks.
+Learn one spell of #th level or lower from any class; cast it once per long rest.
+Learn them through quests, the DM, or # fragments from natural #s and Legendary items.
+Leashed (-# to damage rolls).
+Leather pads conform perfectly to the wearer's body.
+Leaves faint scorch or frost marks wherever it rests overnight.
+Leech Glass (❥ϡ)
+Leechstone (❥ϡ)
+Legendary events and ancient methods strike twice as often.
+Legendary needs only DC
+Legendary results add # essence and natural #s add #
+Legendary, mythic, prime and patron materials are very strong: they form a Mythic Bond with every technique that shares an essence, never a flaw, and add +# at the Awakening and a Mythic Core power.
+Legion Unbroken
+Let a second DM follow and help from their own device
+Let it drink the light of a dying star (or a dragon's last breath).
+Let it work.
+Let me help.
+Let me.
+Let something beautiful rot away rather than use it.
+Let the real weather where you play affect the anvil
+Let them break on us.
+Let them come to us.
+Level #: +# Forge Point at the start of every forging
+Level #: +# more Forge Point at the start
+Level #: +# more at every Awakening (+# in all)
+Level #: A Legendary forge: +# more at every Awakening (+# in all)
+Level #: The first Instability of each forging is ignored
+Level #: The first check of each forging is # easier
+Level #: The first two checks of each forging are # easier
+Level IV (#+) and V (#+) add an Ascendant and an Apex power.
+Levels #–#: Uncommon
+Levels #–#: items stay Uncommon (Rare only on a natural # at the Awakening)
+Levels #–#: items stay Uncommon; a natural # at the Awakening can still make a Rare (switch in ⚙ All settings).
+Levels at #, #, #, # XP.
+Levels unlock powers.
+Leviathan Eye (≈◈◎✠)
+Leviathan Heartstone (≈ϟ◆✠)
+Leviathan Plate
+Leviathan Scale (≈ϟ)
+Leviathan Scale Armor worked with lap-strake hull: their shared essence runs true.
+Leviathan's Eye (≈◎✥)
+Librarian's Bell (∅▣)
+Lich's Broken Phylactery (✠◷◈❃)
+Life Bond.
+Life and Shadow gain +# on every success.
+Life gains +# on every success.
+Life or Radiant # or more, awakened from a Serene forge.
+Life, ❥ Flesh
+Light engravings emit constant illumination that destroys shadowthorn's shadow-melding properties.
+Light engravings emit photons that conflict with void timber's dark nature.
+Light forge size, beginner menus, and the chaos events resolve on their own.
+Lightless Iron (⚒☾∅)
+Lightning Bolt once per Short Rest; +#d# fire on your spells
+Lightning Bolt once per Short Rest; +#d# radiant vs fiends and undead
+Lightning Bolt once per Short Rest; darkvision # ft
+Lightning Bolt once per Short Rest; lucky: # luck point per Long Rest
+Lightning Bolt once per Short Rest; swim speed equal to walking speed
+Lightning Bolt once per Short Rest; wild surge on a crit (you may choose to keep it)
+Lightning Quench
+Lightning Sand Glass (ϟ⁂)
+Lightning arcs constantly from the blade to nearby metal objects.
+Lightning passes through the focus harmlessly, making the caster an electric null zone.
+Lightning strikes the chimney three times.
+Like First forge, but the table rolls the events too.
+Like a tree healing around a wound, the wood fibers knit themselves back together.
+Likes Crown, Order, Radiant, Iron; dislikes Chaos, Venom, Shadow
+Likes Life, Beast, Tide, Balm; dislikes Rot, Flame, Void
+Likes Radiant, Life, Balm, Order; dislikes Shadow, Rot, Void, Doom
+Likes Shadow, Silence, Luck, Venom; dislikes Order, Truth, Radiant
+Line up moments and fire them with one tap
+Line up moments before the session and fire each with one tap at the right time.
+Line-of-sight is the only limit.
+Linen Cloth worked with plain weave
+Lines of the Draconic Prophecy revealed by legendary items
+Link Pearl (∞⚒ϟ)
+Link your forge with another DM's
+Link your forge with another DM's.
+Linking tables works on your forge website (the Cloudflare address), not from a file or the Claude page.
+Liquid core at legendary quality creates a shapeshifting liquid metal core.
+Listen to the silence between the stars for an hour, alone.
+Lit (-# to attack rolls).
+Lit (-# to damage rolls).
+Live forge sounds and an animated anvil on the TV
+Living Brimstone (✹◆❧)
+Living Constellation (✦◎✤☀)
+Living Stone Core worked with sand mold
+Living forge background (glows with Instability, smoke on failures, shakes on a natural #)
+Living grafts of the Daelkyr, found in Khyber, in Dhakaani ruins or on cultists of the Dragon Below.
+Living metal
+Living steel already repairs itself slowly.
+Living steel's regenerative properties require an atmosphere to function.
+Living tissue around the wound blackens and decays.
+Living vines at legendary quality create a sentient plant network that auto-heals the caster.
+Living world (World menu): items you sell, give or lose keep travelling and send back news; # story customers come with a problem and you hear how your item did; the town has prosperity, fear, fame and order that change with your work, set prices and the watch's gear; # lasting choices mark the forge; and the 🏺 legacy vault carries items into your next campaign as ancient relics.
+Loading is free and the wielder gains an additional attack per turn.
+Lodestar Edge
+Long odds?
+Long scope at legendary quality creates a precision optic that extends range by # feet and grants the Eagle Eye ability.
+Long scope at mythic quality becomes the ultimate sniper optic.
+Look at his hands.
+Look for damaged parts of the save and repair them
+Look upon something that should not be seen and pass a DC # Wis save.
+Looped Strike
+Loose Scales
+Lord of Storms
+Lost limbs regrow in # hour.
+Lost methods that surface by chance at a later step
+Lost techniques that surface by chance (about # forging in #) at a later technique step.
+Louder!
+Louder, and from the heart!
+Loves ϟ Storm work.
+Loves ※ Chaos work.
+Loves ⁂ Sand work.
+Loves ∅ Silence work.
+Loves ≈ Tide work.
+Loves ▣ Order work.
+Loves ◆ Stone work.
+Loves ◈ Mind work.
+Loves ◉ Void work.
+Loves ◐ Dream work.
+Loves ◷ Time work.
+Loves ☀ Radiant work.
+Loves ☾ Shadow work.
+Loves ♪ Song work.
+Loves ⚒ Iron work.
+Loves ✠ Doom work.
+Loves ✤ Luck work.
+Loves ✥ Beast work.
+Loves ✦ Aether work.
+Loves ✹ Flame work.
+Loves ✿ Life work.
+Loves ❃ Spirit work.
+Loves ❄ Frost work.
+Loves ❥ Flesh work.
+Loves ❧ Rot work.
+Luckwood worked with wild tuning
+Lucky Tassel worked with song weave
+Lucky essence
+Lull Ingot (◐)
+Lull Shard (◐)
+Lunar Wolf Heart (✥☀☾❥)
+Lv #: # Star Shard
+Lv #: # Star Shards
+Lv #: # gp
+Lv #: a material blueprint
+Lv #: the title "Champion of the Season
+Lv #: the title "Season Journeyman
+Made from the last branch of a burned world-tree.
+Magic Missile aimed at you bounces back. "+#d# Dmg Type": extra damage of the item's main essence.
+Magic conductivity #/#
+Magic glue fuses the armor permanently to the wearer's soul.
+Magic tempering introduces unstable energy into the splints that undermines their structural integrity.
+Magic.
+Magical darkness does not block your sight.
+Magical darkness does not hinder you.
+Magma Steel (✹⚒)
+Magmaglass Lens (✹◎☀)
+Make a backup first if you might want it back.
+Make a deal with something that lives in the dark, and keep it.
+Make every check easier or harder for your table
+Make it quick.
+Make one extra attack each turn; you regain # HP whenever you take fire damage from no other source.
+Make them kneel.
+Make them proud.
+Make two attacks with one Attack action once per turn.
+Make up a plan on the spot, and have it work.
+Mammoth Hair Rope (✥◆)
+Mammoth Ivory (❄✥)
+Mammoth King Tusk (✥❄◆)
+Mammoth King's Tusk (❄✥♔)
+Mana Crystal (✦◈)
+Mane Bark (✥)
+Mane Glass (✥)
+Marked targets take +#d# damage and the wielder gains True Sight # feet to track them.
+Market day #.
+Marrow Pearl (❥❧ϡ)
+Marrow Thread (❥✠)
+Mass Cure Wounds #/day, foes you spare owe a favor
+Mass Heal #/Week: The God-Touch runes channel pure divine energy that floods out in a wave of restoration, healing the wearer and all friendly creatures within # feet for up to # hit points each.
+Mass Heal once per month.
+Mass Healing Word at #th, Temporary Hit Points
+Mass Suggestion on entire crowds simultaneously.
+Mass Suggestion once per Long Rest; allies within # ft gain +# to saves
+Mass Suggestion once per Long Rest; lucky: # luck points per Long Rest
+Mass Suggestion once per Long Rest; reroll one failed save, #/rest
+Mass Suggestion once per Long Rest; see through illusions within # ft
+Mass Suggestion once per Long Rest; spirit Guardians once per Long Rest
+Mass Suggestion once per Long Rest; turn undead as a #th-level cleric, #/rest
+Mass Suggestion plants irresistible thoughts in entire crowds.
+Mass inspiration
+Massive range extension and bonus damage at extreme range make the wielder a god of long-distance combat.
+Master-level tempering provides the power to activate it fully.
+Masterwork moments
+Masterwork mutations on natural #s, 💥 forge accidents on natural #s, ⚗ material combos, 💰 buyers who bid, 🎯 item bounties, ⚔ item duels, 🏰 the forge levels up, 🧬 family trees, 🌟 signature moves, ⏱ the party forge challenge and 🕯 cursed commissions.
+Material affinity
+Material memory
+Materials and techniques carry essences.
+Materials can welcome or fight a technique, and the hammer remembers each smith's favourite essences.
+Matron's Silk Web (ϡ☾∞∅)
+Maximise one spell, #/Long Rest; inspire: give an ally +#d# once per Short Rest
+Maximise one spell, #/Long Rest; lucky: # luck point per Long Rest
+Medani's Sight
+Meet it in a forging pledged to that patron for +# favor and # Star Shards.
+Meet its terms at the Awakening to earn its renown.
+Megalodon Fang (≈✥❥)
+Melt three items (failed, unwanted, or broken) into one strange new item.
+Melting point #/#
+Meltwater (-# to damage rolls).
+Mercy Blade / Healing Arrows / Mercy Plate / Healer Focus / Healer Focus / Healer Focus / Healer Focus / Healer Focus / Healer Focus / Healer Focus / Healer Focus / Healer Focus
+Mercy Finish
+Metal glows red to white-hot as it is forged, and unfinished items fill in from a shadow.
+Metal glows red, orange, then white-hot as the forging goes on
+Metals melt too fast and essences burn bright.
+Micro-fractures propagate through the crystalline lattice, creating weak points across the entire armor.
+Microscopic iron fibers continuously knit themselves back together, and this regenerative property extends to the wielder while the weapon is held.
+Midsummer Fire
+Mind Blast
+Mind Blossom worked with arcane infusion
+Mind Coral (◈◉)
+Mind Flayer Ink worked with clock face
+Mind Limb
+Mind gains +# on every success, and every Fusion is worth +# more at the Awakening.
+Mind-Eater Spawn Shell (◈✠◉)
+Mind-Eater Thoughtorb (◈♔∞)
+Mindblade / Thoughtseeker / Mindshield / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown / Psion's Crown
+Mirage Glass (⁂◐)
+Mirage Oil (⁂◐※)
+Mirage Scale (⁂)
+Mire Glass (❧)
+Mire Pearl (≈❧)
+Mirror Silver (◎☀)

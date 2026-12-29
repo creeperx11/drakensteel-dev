@@ -1,0 +1,400 @@
+A roguelike delve for materials, on the TV
+A roll still waiting
+A rule that changes each session
+A scrolling news banner on the TV
+A sealed door in the deep roads.
+A seed that sprouts in the dead.
+A shadow that fell from the Endless Night
+A shield cut from a mountain's heart.
+A short tour of what your edition has
+A short tutorial campaign for a new DM
+A smith's cairn on a volcanic pass.
+A smudge must be covered
+A splinter of a dream-spirit from Dal Quor
+A storm hits the yard
+A string breaks
+A sung-steel wire from goblin bards
+A thief targets a famous item
+A thread runs
+A three-chapter story for each player
+A three-stage heist on a dragon hoard
+A trapped insect whispers warnings
+A tree that grew around an anvil.
+A villain secretly orders an item
+A wandering artificer helps
+A wasting sickness
+A weekly newspaper for phones and the TV
+A window showing the season and weather
+AC #.
+AC +#
+AC +# (Nat)
+AWAKEN
+Aarakocra
+Aartuk Elder
+Aartuk Starling
+Aartuk Warrior
+Abber Nomad
+Aberrant Spirit
+Aberration
+Aboleth
+Aboleth Brain
+Aboleth Mucus
+Aboleth Tentacle
+Abominable Yeti
+Absolute Cryogenic Immunity
+Absolute Defense
+Absolute Domination
+Absolute Freeze
+Absolute Ward
+Absolute Zero
+Absolute Zero Armor
+Absolute Zero Quench
+Absorb # Spell/Day
+Absorb # spell/d
+Absorb #rd #/day.
+Absorb #st #/day
+Absorb #th #/day.
+Absorb (Lose HP)
+Absorb Any Spell
+Absorb Ele #/day
+Absorb Spell (#-#rd) to cast
+Absorb soul on crit.
+Absorbed
+Abyss Dust
+Abyss Glass
+Abyss Iron
+Abyss Quench
+Abyss-Bound
+Abyssal Arrow.
+Abyssal Brand
+Abyssal Chaos Glass
+Abyssal Chicken
+Abyssal Codex Ink
+Abyssal Coral
+Abyssal Drain
+Abyssal Edge
+Abyssal Hardening
+Abyssal Iron
+Abyssal Iron (☾※)
+Abyssal Ooze Core
+Abyssal Plate
+Abyssal Rage #/day.
+Abyssal Rage.
+Abyssal Thorn
+Abyssal Tide Heart
+Abyssal Undertow
+Abyssal Wretch
+Accident
+Acererak
+Achievements # / #
+Acid
+Acid Bath
+Acid Corrosion
+Acid Immune
+Acid Immune.
+Acid Quench
+Acid Quench Dissolution
+Acid Resist.
+Acid Steam Neutralization
+Acolyte
+Acrobatics
+Act first in the first round #/day
+Action Surge.
+Adamantine
+Adamantine (⚒)
+Adamantine Band
+Adamantine Plates
+Adamantine Siege Plating
+Adaptation (Change Resist #/turn)
+Adaptation.
+Adaptive Shell
+Add
+Add a member
+Add a pin
+Add villain
+Add your Intelligence modifier to initiative rolls.
+Add your own materials, techniques and supplies
+Add, then click its spot
+Adderport (Q'barra)
+Adds Instability
+Adept
+Adept's work
+Adjust encounters to the party's gear
+Adrenaline
+Adult Amethyst Dragon
+Adult Black Dragon
+Adult Blue Dragon
+Adult Brass Dragon
+Adult Bronze Dragon
+Adult Copper Dragon
+Adult Crystal Dragon
+Adult Deep Dragon
+Adult Dragon.
+Adult Emerald Dragon
+Adult Form.
+Adult Gold Dragon
+Adult Green Dragon
+Adult Moonstone Dragon
+Adult Oblex
+Adult Red Dragon
+Adult Sapphire Dragon
+Adult Silver Dragon
+Adult Topaz Dragon
+Adult White Dragon
+Advance one night
+Advantage Ally Near.
+Advantage Animal Handling.
+Advantage Con Saves
+Advantage Constitution saving throws
+Advantage Constitution saving throws to concentrate.
+Advantage Death Saves
+Advantage Disarm.
+Advantage Grapple
+Advantage Grapple vs you
+Advantage History
+Advantage History.
+Advantage Insight.
+Advantage Int/Wisdom saving throws
+Advantage Intelligence saving throws
+Advantage Intimidate
+Advantage Intimidation
+Advantage Nature checks.
+Advantage Nature.
+Advantage Next Check
+Advantage Perc
+Advantage Perc.
+Advantage Perception
+Advantage Perception (sight)
+Advantage Perception (smell)
+Advantage Performance
+Advantage Persuasion
+Advantage Persuasion.
+Advantage Saves Fear
+Advantage Saves vs Fey.
+Advantage Stealth
+Advantage Stealth after a shot
+Advantage Stealth in dim light
+Advantage Stealth vs you
+Advantage Stealth while sheathed.
+Advantage Stealth.
+Advantage Str
+Advantage Str Check.
+Advantage Str Saves
+Advantage Str checks
+Advantage Str/Ath Checks
+Advantage Wisdom (Perception).
+Advantage Wisdom saving throws
+Advantage on Arcana and History.
+Advantage on Athletics to climb
+Advantage on Charisma checks with nobles
+Advantage on Con Saves.
+Advantage on Constitution saves against poison and disease.
+Advantage on Constitution saving throws.
+Advantage on Deception and Persuasion.
+Advantage on Deception checks.
+Advantage on Deception.
+Advantage on Dexterity (Stealth) checks in dim light.
+Advantage on Grapple checks.
+Advantage on Initiative
+Advantage on Initiative.
+Advantage on Insight checks to detect lies.
+Advantage on Insight to spot lies
+Advantage on Insight.
+Advantage on Intimidation checks.
+Advantage on Perception (sight).
+Advantage on Perception checks from height.
+Advantage on Perception that relies on sight.
+Advantage on Perception that relies on smell.
+Advantage on Performance and gambling.
+Advantage on Performance.
+Advantage on Persuasion at court
+Advantage on Persuasion checks with nobles.
+Advantage on Persuasion while gambling.
+Advantage on Persuasion with greedy creatures.
+Advantage on Stealth checks while you stay silent.
+Advantage on Stealth for the crew
+Advantage on Stealth in darkness
+Advantage on Stealth in deserts.
+Advantage on Stealth in dim light.
+Advantage on Stealth in forests and jungles.
+Advantage on Stealth in forests.
+Advantage on Stealth in grass and brush.
+Advantage on Stealth in swamps.
+Advantage on Strength checks to lift and push.
+Advantage on Strength checks to shove.
+Advantage on Strength checks.
+Advantage on Strength saving throws.
+Advantage on Survival checks to track.
+Advantage on Wisdom checks.
+Advantage on Wisdom saving throws vs charm
+Advantage on attack rolls
+Advantage on attacks against wounded creatures.
+Advantage on checks to escape restraints and grapples.
+Advantage on checks to find gems and metal.
+Advantage on concentration saves.
+Advantage on death saves
+Advantage on grapple checks against Large creatures.
+Advantage on grapple checks.
+Advantage on grapples
+Advantage on next # attacks.
+Advantage on one save #/day
+Advantage on saves against being Blinded.
+Advantage on saves against being Charmed by royalty.
+Advantage on saves against being Charmed or Paralyzed.
+Advantage on saves against being Charmed.
+Advantage on saves against being Frightened by undead.
+Advantage on saves against being Frightened.
+Advantage on saves against being Grappled or Restrained.
+Advantage on saves against being Grappled.
+Advantage on saves against being Stunned.
+Advantage on saves against being blinded.
+Advantage on saves against being charmed or possessed.
+Advantage on saves against being frightened or goaded.
+Advantage on saves against being knocked Prone.
+Advantage on saves against charm and sleep.
+Advantage on saves against charm.
+Advantage on saves against disease.
+Advantage on saves against fear.
+Advantage on saves against gaze attacks.
+Advantage on saves against illusions.
+Advantage on saves against lycanthropy and curses.
+Advantage on saves against poison and charm.
+Advantage on saves against poison and disease.
+Advantage on saves against poison.
+Advantage on saves against sleep and illusions.
+Advantage on saves against sleep effects.
+Advantage on saves against spells.
+Advantage on saves against thunder.
+Advantage on saves vs confusion
+Advantage on saves vs sleep and illusions.
+Advantage on the first attack roll.
+Advantage on the next # spell attack rolls.
+Advantage on the next check.
+Advantage tracking
+Advantage vs Charm
+Advantage vs Charm.
+Advantage vs Frightened
+Advantage vs Grapple.
+Advantage vs Illusions.
+Advantage vs Magic.
+Advantage vs Petrify.
+Advantage vs Prone
+Advantage vs Shapechangers.
+Advantage vs Shove
+Advantage vs being drunk or Poisoned
+Advantage vs being moved
+Advantage vs charm
+Advantage vs creatures that lied to you today.
+Advantage vs illusions
+Advantage vs petrification
+Advantage vs spells
+Advantage vs spells #/day
+Adventure
+Adventure ideas suggested by each item
+Aegis Sigil
+Aegis of Dawn.
+Aegis of Law.
+Aegis of the Shield
+Aegisguard (#st level) Guardian
+Aeorian Absorber
+Aeorian Nullifier
+Aeorian Reverser
+Aereni Deathless Fletching
+Aereni Deathless Fletching (ancient technique)
+Aereni Deathless Heartwood
+Aether Core
+Aether Finish
+Aether Heart
+Aether Lacquer
+Aether Mail
+Aether Seams
+Aether Shell
+Aether Temper
+Aether core
+Aether, ♪ Song
+Aether-Latticed
+After a kill, +#d# on your next hit.
+After the night
+Against each other
+Age-of-Demons Binding
+Age-of-Demons Binding (ancient technique)
+Aged (Speed Halved)
+Aged (lose # slot)
+Aged (you age #d# years)
+Ageless Kiln
+Ageless Lattice
+Ageless Mail
+Ageless Plate
+Ageless Shell.
+Ages (Disadvantage Concentration)
+Ages (lose # slot)
+Ages.
+Air Elemental
+Air Elemental Core
+Air Elemental Myrmidon
+Airships
+Albino Dwarf Warrior
+Alch Soak
+Alchem
+Alchemical Hammer Explosion
+Alchemical Perfection
+Alchemical Silver
+Alchemically Enhanced Glyphs
+Alchemist-smith
+Alhoon
+Alkilith
+All # menu buttons work
+All In
+All buttons
+All off (keeps one)
+All on
+All settings
+All-Seeing Eye
+Allergy (Poisoned)
+Allies #ft +# vs Fear.
+Allies +# AC, Protection
+Allies +# vs Fear
+Allies +# vs Fear.
+Allies +#d# saves
+Allies +#d# saves, immune Deafen
+Allies gain +# ft speed on its call
+Allies have Advantage on grapples
+Allies have Advantage vs fear
+Allies hear you #ft.
+Allies hear your voice up to #ft.
+Allies near it can track by scent
+Allies near it don't feel cold
+Allies near it feel braver
+Allies near it have Advantage on death saves
+Allies near it resist fire
+Allies near it resist lightning
+Allies standing next to you gain +# AC.
+Allies who sleep under it dream of home
+Allies within # ft gain +# AC.
+Allies within # ft gain +# to initiative.
+Allies within # ft gain +# to saves.
+Allies within #ft +# to saves
+Allip
+Allosaurus
+Alloy
+Alloy lab
+Almiraj
+Alpha Soul
+Alpha's Call
+Alpha's Heart
+Alpha.
+Alt+A
+Alt+B
+Alt+H
+Alt+Q
+Alt+T
+Alter Reality.
+Always Advantage.
+Amber
+Amber Dial
+Ambush Drake
+Amethyst
+Amethyst Dragon
+Amethyst Dragon Wyrmling
+Amnizu
+Amphisbaena

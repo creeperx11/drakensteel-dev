@@ -1,0 +1,400 @@
++# to attack rolls
++# to attack rolls at long range
++# to attack rolls at night.
++# to attack rolls on your first turn
++# to attack rolls vs leaders
++# to attack rolls vs metal armor
++# to attack rolls vs oathbreakers
++# to attack rolls.
++# to checks at the Arcane forge.
++# to checks at the Armor forge.
++# to checks at the Ranged forge.
++# to checks at the Weapon forge.
++# to checks.
++# to concentration saves
++# to damage rolls
++# to damage rolls Type.
++# to damage rolls on a charge.
++# to damage rolls vs Dragons.
++# to damage rolls vs Large or bigger.
++# to damage rolls with this item.
++# to damage rolls, Str #.
++# to damage rolls.
++# to death saves.
++# to every Awakening.
++# to every check at a planar forge
++# to every check at the arcane forge
++# to every check at the armour forge
++# to every check at the instrument forge
++# to every check at the jewellery forge
++# to every check at the ranged forge
++# to every check at the tattoo forge
++# to every check at the weapon forge
++# to every forge check
++# to every technique check.
++# to every vehicle check
++# to harvest rolls; expedition coin is doubled.
++# to healing
++# to initiative
++# to initiative.
++# to material checks
++# to saves against being Frightened.
++# to saves vs Fear.
++# to spell attack rolls.
++# to spell attacks at night
++# to spell save DC.
++# to the Awakening roll.
++# to the fourth step checks
++# to the last step checks
++# to the next check
++# to the roll, +# Instability.
++# to the second step (shaping) checks
++# to the third step checks
++# to the vault
++# to your next forge check
++# week
++# ϟ Storm, +# ▣ Order
++# ※ Chaos, +# ≈ Tide
++# ▣ Order, +# ♔ Crown
++# ◈ Mind, +# ※ Chaos
++# ◐ Dream, +# ◈ Mind
++# ◐ Dream, +# ✤ Luck
++# ☀ Radiant, +# ✿ Life
++# ☾ Shadow, +# ✠ Doom
++# ✥ Beast, +# ✿ Life
++# ✹ Flame, +# ◆ Stone
++# ❃ Spirit, +# ✠ Doom
++#/+# AC, God-Tier.
++#d# Acid
++#d# Acid damage.
++#d# Acid.
++#d# Bludg
++#d# Bludg.
++#d# Bludgeon
++#d# Bludgeoning
++#d# Bludgeoning damage.
++#d# Bludgeoning vs Large.
++#d# Bludgeoning, Grapple # creatures
++#d# Cold
++#d# Cold and Fire
++#d# Cold damage.
++#d# Cold or Fire
++#d# Cold, Cone of Cold #/day
++#d# Cold, Restrained on crit
++#d# Cold, Tsunami arrow #/week
++#d# Cold, drag target #ft
++#d# Cold.
++#d# Damage to marked targets.
++#d# Damage.
++#d# Dmg
++#d# Dmg Type.
++#d# Dmg.
++#d# Ele.
++#d# Elem
++#d# Elem.
++#d# Elemental damage.
++#d# Elemental.
++#d# Fire
++#d# Fire damage.
++#d# Fire, Fire Storm #/week
++#d# Fire, Fireball #/day
++#d# Fire, Sunbeam #/day
++#d# Fire, arrow returns
++#d# Fire.
++#d# Fire/Rad.
++#d# Force
++#d# Force Dmg (#/Short Rest)
++#d# Force damage per hit.
++#d# Force damage.
++#d# Force, Dimension Door #/day
++#d# Force, Dispel Magic #/day
++#d# Force, Meteor Swarm #/year
++#d# Force, Reverse Gravity #/week
++#d# Force, ignore all cover
++#d# Force.
++#d# Holy.
++#d# Lg
++#d# Lgt.
++#d# Lifesteal.
++#d# Lightning
++#d# Lightning, Call Lightning #/day
++#d# Lightning, Lightning Bolt #/day
++#d# Lightning, chains
++#d# Lightning.
++#d# Necro
++#d# Necro.
++#d# Necrotic
++#d# Necrotic damage.
++#d# Necrotic, Black Tentacles #/day
++#d# Necrotic, Blight #/day
++#d# Necrotic, Frighten on hit
++#d# Necrotic, armor corrodes (-# AC)
++#d# Necrotic, no healing # rnd
++#d# Necrotic.
++#d# Pierce
++#d# Pierce.
++#d# Piercing
++#d# Piercing damage.
++#d# Poison
++#d# Poison, Cloudkill #/day
++#d# Poison, ignore Poison resistance
++#d# Poison, ignore resistance
++#d# Poison, poison spreads
++#d# Poison.
++#d# Psn.
++#d# Psy
++#d# Psy.
++#d# Psychic
++#d# Psychic, Dominate Beast #/day
++#d# Psychic, Mental Prison #/week
++#d# Psychic, Phantasmal Killer #/day
++#d# Psychic, Suggestion #/day
++#d# Psychic, read surface thoughts
++#d# Psychic.
++#d# Rad
++#d# Rad.
++#d# Radiant
++#d# Radiant damage against Fey creatures.
++#d# Radiant damage on all attacks.
++#d# Radiant damage vs shapechangers.
++#d# Radiant damage.
++#d# Radiant vs Fiends.
++#d# Radiant vs Shapechangers.
++#d# Radiant vs Undead.
++#d# Radiant vs oathbreakers
++#d# Radiant vs shapechangers
++#d# Radiant, Daylight #/day
++#d# Radiant.
++#d# SA.
++#d# Slash
++#d# Slash, Advantage vs Prone
++#d# Slash.
++#d# Slashing damage.
++#d# Sneak
++#d# Sneak.
++#d# Thunder
++#d# Thunder, push #ft
++#d# acid on hit.
++#d# cold on hit.
++#d# crit.
++#d# damage of the dragon's elemental type.
++#d# damage vs Large creatures.
++#d# fire
++#d# fire damage on hits.
++#d# fire on hit.
++#d# fire on spells; ignite on a crit.
++#d# fire on your spells
++#d# fire, +# AC, DC #
++#d# fire; immunity to fire.
++#d# from hiding, Silence #/day
++#d# lightning damage on hits.
++#d# lightning on hit.
++#d# lightning or thunder damage once per turn.
++#d# necrotic damage on hits.
++#d# necrotic on hit.
++#d# necrotic on your spells
++#d# necrotic; darkvision # ft, including magical darkness.
++#d# of a dragon's element
++#d# of your strongest element
++#d# on hit.
++#d# on hits against bleeding or wounded creatures.
++#d# on hits against creatures below half HP.
++#d# piercing on a grapple-hit.
++#d# poison damage on hits.
++#d# poison on hit once per Short Rest.
++#d# poison on hit once per turn.
++#d# poison on hit.
++#d# poison on your spells
++#d# radiant against incorporeal creatures.
++#d# radiant against undead and fiends.
++#d# radiant against undead.
++#d# radiant and +#d# fire on hit.
++#d# radiant on hit once per turn.
++#d# radiant vs fiends and undead
++#d# random element
++#d# random element, Chaos Bolt #/day
++#d# slashing on hit.
++#d# thunder on spells
++#d# thunder on your spells
++#d# to healing you give
++#d# vs Fiends
++#d# vs Fiends and Undead
++#d# vs Large
++#d# vs Lg
++#d# vs Lg.
++#d# vs Undead
++#d# vs Undead, Speak with Dead
++#d# vs Undead, ignore cover
++#d# vs Undead.
++#d# vs armored
++#d# vs beasts
++#d# vs celestials and fiends
++#d# vs fey
++#d# vs fey, Mass Suggestion #/week
++#d# vs illusions
++#d# vs lawbreakers, Heroism on allies #/day
++#d# vs liars
++#d# vs liars.
++#d# vs shapechangers, Moonbeam #/day
++#d# vs shapechangers.
++#d# vs targets below #/# HP.
++#d# vs targets below half HP.
++#d# vs tethered
++#d#, Blindness #/day, no thirst
++#d#, Entangle #/day
++#d#, Foresight #/week
++#d#, Hunter's Mark #/day
++#d#, Tree Stride #/day
++#d#, breath weapon arrow #/day
++#d#, ignore AC bonus from shields
++#ft Range.
++#ft Reach.
++#ft Speed
++#ft Speed when you Dash.
++#ft Speed.
++#ft Spell Range.
++#ft range
++#ft, Climb, Advantage Str Saves
+-# AC
+-# AC & Brittle.
+-# AC & Cursed
+-# AC & Deafened
+-# AC & Disadvantage Relig
+-# AC & Fading
+-# AC & Haunted
+-# AC & Stifling
+-# AC & Stuck
+-# AC & Unbalanced
+-# AC & Vulnerability to Acid.
+-# AC & Weakened.
+-# AC & Wounds Open
+-# AC permanently.
+-# AC today
+-# AC, Brittle.
+-# AC, Cracked.
+-# AC, Cursed.
+-# AC, Deafened.
+-# AC, Fading.
+-# AC, Haunted.
+-# AC, Stifling.
+-# AC, Stuck permanently.
+-# AC, Unbalanced.
+-# AC, Vulnerable to Acid.
+-# AC, Weakened.
+-# AC, Wounds reopen.
+-# AC/hr water
+-# Cha
+-# DC.
+-# Damage.
+-# Dex
+-# Hit.
+-# Instability
+-# Level, Damned.
+-# Lvl & Damned
+-# Max HP
+-# Max HP.
+-# Perc
+-# Range
+-# Speed, Heavy Encumbrance, -# AC
+-# Spell Slot.
+-# Str
+-# Wis
+-# focus.
+-# ft speed
+-# ft speed today
+-# points
+-# reagent
+-# to Damage Rolls.
+-# to Hit.
+-# to Initiative
+-# to attack and damage rolls.
+-# to attack rolls
+-# to attack rolls.
+-# to damage rolls
+-# to damage rolls.
+-# to saves today
+-# to the next check
+-# to the next check.
+-#d# Damage.
+-#d# Dmg
+-#d# Psy
+-#ft
+-#ft Speed to attackers #/day
+-#ft Speed.
+-#ft.
+A #-month forging season with levels and rewards
+A Child's Wish
+A Dragon Comes to the Forge
+A Field Guide to Monster Parts
+A Friend for Life
+A Fusion, and Aether # or more.
+A Gate Opens in the Wall
+A God Turns Its Gaze
+A Great Success needs only DC
+A Legendary part
+A Legendary part, found in a star-iron cover
+A Paradox, any kind.
+A Pure Thing
+A Pure item.
+A Rare ink
+A Rare part from a beast
+A Rare part from an old king's armour
+A Rare part, found in the diary's cover
+A Rare part, found pressed between the pages
+A Rival's Challenge
+A Saint Walks In
+A Shield for the Orphanage
+A TV awards ceremony with phone votes
+A Temple Relic
+A Titan Wakes Below
+A Very Rare gem
+A Very Rare part
+A War-God's Challenge
+A beam splits
+A blade that is mostly not there.
+A buyer arrives
+A change
+A city under siege
+A cloak woven of living flame.
+A co-DM opens the
+A coin under the mast
+A coronation
+A creature that is not on the list
+A crowd gathers
+A crowd gathers to listen
+A dagger that always finds a gap.
+A dark bargain
+A day passes
+A dragonshard from the deepest Khyber
+A dramatic sound
+A drop of your own blood
+A fairy tale, or a confession.
+A fanfare at every Awakening
+A gentle forge for new tables, in levels
+A ghost smith appears
+A gust lifts the cloth
+A hammer duet needs two players connected
+A hammer said to have shaped the mountains.
+A hood stitched from a moonless night.
+A joint locks up
+A judged contest, once a season
+A leaf of the wrong herb
+A library where the stacks rearrange each night.
+A line spreads
+A living hedge maze around a ruined smithy.
+A monthly leaderboard of forges
+A mythic material, free
+A new bounty is posted each long rest
+A new contract is posted
+A new market day
+A note echoes far too long
+A party artifact forged over several sessions
+A patron demands an item within # sessions
+A patron of this city asks
+A perfect stitch
+A player item wakes in the fight
+A pocket watch that remembers the last minute.
+A raised scar forms
+A ready-made campaign about running a forge
+A rival party that sabotages yours
+A rival smith sabotages the bellows

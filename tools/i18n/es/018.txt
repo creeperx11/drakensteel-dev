@@ -1,0 +1,391 @@
+1	Todos los objetos (#)
+2	Todos los objetos como libro imprimible o PDF
+3	Cada objeto tiene un engaste de gema más.
+4	Todos los interruptores en un solo sitio
+5	Todas las peticiones de los jugadores en una lista
+6	Los objetos de cada jugador de un vistazo
+7	Todos los rivales en un solo sitio
+8	Cada sesión como una tira de sucesos
+9	Todos los sistemas que tienes encendidos.
+10	Cada prueba de técnica es # más fácil (CD −#).
+11	Todas las formas de comprar y vender
+12	Todos forjan contra el reloj
+13	Todos forjan un objeto, cada uno con un papel
+14	Todo
+15	Todo lo reunido
+16	Todo lo que pasó, en orden: objetos, hazañas, retiros
+17	Todo lo que necesita tu atención esta noche (Alt+T)
+18	Todo lo que hay que comprobar antes de la noche de juego
+19	Todo lo que hay que comprobar antes de la noche de juego.
+20	Todo para preparar una sesión
+21	Evocador
+22	Ejemplo
+23	Disparo de ejecución.
+24	Cansancio #.
+25	Cansancio #
+26	Sello del exorcista
+27	Materiales de expedición
+28	Materiales de expedición (#)
+29	Regiones de expedición
+30	Expediciones
+31	Expediciones y cosechas
+32	Mensajero expeditivo
+33	Experiencia
+34	Experto
+35	Obra de experto
+36	Explosión (#d#)
+37	Explosión que hace #d# de daño de fuego.
+38	Exportar todos los objetos
+39	Expuesto (desventaja en Sigilo)
+40	Expuesto.
+41	Alcance extendido
+42	Extinguido
+43	Disparo extra #/día.
+44	Ataque extra como acción adicional.
+45	Talla de ojo
+46	Molde de ojo
+47	Mercader de ojos
+48	Lente del tirano ocular
+49	Ojo de la verdad
+50	Ojo de Xoriat
+51	Ojo de la ventisca
+52	Ojo del huracán
+53	Ojo de la tormenta
+54	Pagado con un ojo
+55	Draco ocular
+56	Eyegaze (nivel #) a voluntad.
+59	Temple de fábula
+60	Facciones
+61	Desvaído
+62	Tinte desvaído
+63	Se desvanece (sin repetición).
+64	Se desvanece y vuelve cada luna
+65	Se desvanece, sin efecto
+66	Se desvanece.
+67	Tinta que se desvanece
+68	Dragón feérico
+69	Polvo feérico
+70	Fuego feérico #/día
+71	Fuego feérico (#/día)
+72	Fuego feérico.
+73	Afinado feérico
+74	Fallo
+75	Haz fallar una salvación enemiga #/día
+76	El humo del fallo a veces toma forma
+77	Fallo.
+78	Desmayo
+79	Viento favorable
+81	Oro de hadas
+82	Oro de hadas que no desaparece
+83	Espora de anillo de hadas
+84	Cae desde gran altura y sobrevive.
+85	Cae despacio, como con Caída de pluma
+86	Pluma de ángel caído
+87	Pluma del ángel caído
+88	Acero del caballero caído
+89	Duramen de roble caído
+90	Hierro de estrella caída
+91	Piedra estelar caída
+92	Vida falsa #/día
+93	Vida falsa +#d#
+94	Fama
+95	Vínculo con el familiar
+96	Escudo familiar
+97	Árbol genealógico
+99	Cristal de colmillo
+100	Talla de colmillo
+101	Hilo de colmillo
+102	Colmillo y aguijón
+103	Colmillo de la madre de la manada
+104	Pensamiento lejano
+105	Rápido (iniciativa +#)
+106	Rápido (la mitad)
+108	Ascua del destino
+109	Unido al destino
+110	Flecha del destino #/sem.
+111	Flecha del destino.
+112	Sondeador
+113	Favor #
+114	Esencia favorita
+115	Favoritos
+116	La barra de favoritos muestra los botones usados hace poco
+117	Miedo
+118	Miedo #/día
+119	Miedo #/día, Orden imperiosa #/día
+120	Miedo +# CD.
+121	Aura de miedo.
+122	Miedo CD #.
+123	Pluma
+124	Caída de pluma
+125	Caída de pluma #/día sin espacio.
+126	Caída de pluma siempre.
+127	Caída de pluma una vez al día
+128	Caída de pluma.
+129	Emplumado de pluma
+130	Quemadura del emplumado de pluma
+131	Emplumado de pluma, cuerda de tripa, punta de acero
+132	Relicario de pluma
+133	Infusión de pluma
+134	Tejido de plumas
+135	Caballero de Vendaval de Plumas
+136	Peso pluma.
+137	Materiales destacados (#/#)
+138	Debilidad mental #/semana
+139	Alimentar
+140	Alimentar un objeto
+141	Salvaje
+142	Salvaje (desventaja en Car.)
+143	Salvaje (desventaja en concentración)
+144	Salvaje (desventaja en Int.)
+145	Curva salvaje
+146	Pliegue salvaje
+147	Salvaje.
+149	Fernia, el Mar de Fuego
+150	Calor de Fernia
+151	Herida infectada
+152	Traer más tinta
+153	Esquirla de grillete
+154	Sangre febril
+155	Sueño febril
+156	Visiones febriles
+157	Feérico
+158	Perdición feérica.
+159	Pacto feérico
+160	Maldición feérica.
+161	Sueños feéricos
+162	Polvo feérico
+163	Polen feérico
+164	Espíritu feérico
+165	Hebra feérica
+166	Supresión del hierro por la hebra feérica
+167	Embaucador feérico
+168	Deseo feérico
+169	Los feéricos no pueden subir a bordo sin invitación
+170	Los feéricos deben hacer una salvación para tocarte
+171	Tierras feéricas
+173	Feywild (campanillas brillantes)
+174	Encanto del Feywild (hechizo permanente)
+175	Tina de fibras
+176	Fortuna voluble
+177	Placas de campaña
+178	Infernal
+179	Colorete del beso del infernal
+180	Espíritu infernal
+181	Los infernales parlamentan contigo.
+182	Los infernales lo perciben.
+183	Los infernales te perciben.
+184	Los infernales reciben +#d# más.
+185	Voluntad feroz
+186	Quince métodos que todos los gremios han prohibido.
+187	Espíritu del mascarón
+188	Grabado de filigrana
+189	Llena # ranuras de encantamiento.
+190	Filtrar por nombre
+191	Filtrar por jugador o palabra
+192	Silencio final
+193	Pulido final
+194	Hora final
+195	Busca un monstruo (#)
+196	Busca un monstruo (#): nombre o tipo
+197	Buscar una herramienta
+198	Buscar una ciudad
+199	Buscar por nombre o esencia
+200	Buscar por nombre, esencia u origen
+201	Encuentra un tesoro por pura casualidad.
+202	Encuentra agua donde no la había.
+203	Fino
+204	Líneas finas
+205	Platillos de escala fina
+206	Filo de sutileza
+207	Propiedad Sutil.
+208	Sutil.
+209	La mejor protección
+210	Dedo de la muerte #/sem.
+211	Dedo de la muerte (#/mes)
+212	Terminar
+213	Termina una forja Serena.
+214	Termina antes un objeto.
+215	Termina diez forjas.
+216	Termina sin una sola cicatriz del calor Crítico.
+217	Termina tu primera forja.
+218	Objetos terminados
+219	Objetos terminados sin entregar
+220	Acabador
+221	Tiempos de acabado
+222	Tiempos de acabado activados
+223	Guardián primigenio firbolg
+224	Errante firbolg
+225	Flecha de fuego #/día
+226	Aura de fuego (#d#)
+227	Saeta de fuego
+228	Saeta de fuego +#d#.
+229	Coral de fuego
+230	Danza del fuego
+231	Elemental del fuego
+232	Núcleo de elemental del fuego
+233	Mirmidón elemental del fuego
+234	Chispa de elemental del fuego
+235	Gigante de fuego
+236	Acorazado gigante de fuego
+237	Llamaforjas gigante de fuego
+238	Cabeza de martillo del herrero gigante de fuego
+239	Gigante de fuego del fuego maligno
+240	Piedra de forja del gigante de fuego
+241	Corazón de fuego
+242	Inmune al fuego
+243	Inmunidad al fuego
+244	Inmunidad al fuego (positivo)
+245	Infusión de fuego
+246	Corazón de forja del señor del fuego
+247	Ópalo de fuego
+248	Temple de fuego
+249	Resistencia al fuego
+250	Resistencia al fuego y Renacer.
+251	Runa de fuego
+252	Escudo de fuego #/día
+253	Escudo de fuego (a voluntad)
+254	Sifón de fuego
+255	Tormenta de fuego #/semana
+256	Fuego y paciencia
+257	Flecha de fuego #/día
+258	Correas chamuscadas
+259	Bola de fuego #/día
+260	Bola de fuego #/día, aura de miedo
+261	Bola de fuego (#/día)
+262	Bola de fuego +#d#
+263	Flechas de Bola de fuego
+264	Flecha de Bola de fuego #/día
+265	Bola de fuego a voluntad.
+266	Bola de fuego.
+267	Puño de fuego
+268	Vidrio de luciérnaga
+269	Guantelete de fuego
+270	Corazón de fuego
+271	Brujo de Imix tritón de fuego
+272	Guerrero tritón de fuego
+273	Agarre firme
+274	Primer latido
+275	Primera escritura dracónica
+276	Primera escritura dracónica (técnica antigua)
+277	Primera luz
+278	Primer eslabón
+279	Primera canción
+280	Primera forja
+281	Primer impacto desde escondido +#d#
+282	Raíz del Primer Árbol
+283	Configuración inicial
+284	Pétalo de la primera floración
+285	Sacarlo y tirarlo
+286	Montaje
+287	Evento de montaje
+288	Atadura de montajes
+289	Chisporrotea
+290	Chisporrotea, sin efecto
+291	Mangual
+292	Mangual (#d# contundente)
+293	Caracol mangual
+294	Descascarado (-# CA).
+295	Facetas de llama
+296	Manga de llama
+297	Núcleo de llama
+298	Llama, ⚒ Hierro
+300	Calavera llameante
+301	Hierro tocado por la llama
+302	Curvatura de madera de llama
+303	Ira de llama
+304	Flechas llameantes.
+305	Inflamable (vulnerabilidad al fuego).
+306	Blindaje inflamable
+307	Hervor súbito
+308	Bonos fijos
+309	Defecto
+310	Impecable
+311	León de melena lanosa
+312	Sombra fugaz
+313	Coloso de carne
+314	Canalizador de carne
+315	Gólem de carne
+316	Corazón de gólem de carne
+317	Malla de carne
+318	Moldeado de carne
+319	Runa de carne
+320	Modelado de carne
+321	Protección de carne
+322	Núcleo de carne
+323	Crecido en carne
+324	Horno forjacarne
+325	Emplumado de sangre
+326	Emplumado de hueso
+327	Emplumado de sombra
+328	Desván del flechero
+329	Campo de tiro del flechero
+330	Emplumado
+331	Evento de emplumado
+332	Plantilla de emplumado
+333	Métodos de emplumado
+334	El emplumado se rompe.
+335	El emplumado arde.
+336	El emplumado queda destruido por completo.
+337	El emplumado se funde.
+338	El emplumado se destroza.
+339	Talla flexible
+340	Parpadea translúcido cada vez que sacas un # natural.
+341	Parpadea, sin efecto
+342	Parpadea.
+343	Vuelo de noche #/día (# min)
+344	Vuelo.
+345	Flind
+346	Cristal de pedernal
+347	Mena de pedernal
+348	Engaste flotante
+349	Flota en el aire cuando está sin energía
+350	Movimiento fluido
+352	Cuerpo de flauta
+353	Vidrio de flujo
+354	Volar #
+355	Volar # pies.
+356	Volar # pies; Gatestep (nivel #) a voluntad.
+357	Volar #.
+358	Volar #/día
+359	Volar #/día
+360	Volar #/día, teletransporte # pies, resistencia mágica
+361	Volar #/día.
+362	Volar # pies #/día.
+363	Volar # pies.
+364	Volar (a voluntad)
+365	Volar siempre.
+366	Volar siempre.
+367	Volar.
+368	Mono volador
+369	Serpiente voladora
+370	Espada voladora
+371	Núcleo de espada voladora
+372	Engranaje de espada voladora
+373	Chapado de la espada voladora
+374	Libertad de movimiento siempre, atraviesa enemigos
+375	Cuenta de concentración
+376	Niebla
+377	Nube de niebla
+378	Nube de niebla al impactar.
+379	Niebla de guerra para los jugadores
+380	Niebla.
+381	Neblinoso
+382	Vista neblinosa
+383	Pliegue
+384	Caminante del pliegue
+385	Perforante plegado
+386	Mapa planar plegado
+387	Se pliega al tamaño de una daga.
+388	Fomoriano
+389	Reptador profundo fomoriano
+390	Noble fomoriano
+391	Brujo fomoriano de la oscuridad
+392	La comida que tocas se estropea (útil contra envenenadores).
+393	Nota al pie.
+394	Para
+395	¿Para qué jugador?
+396	Prohibición #/sem., inmune a hechizos
+397	Técnicas prohibidas
+398	Técnicas prohibidas (métodos oscuros con precios permanentes)
+399	Absorción de fuerza
+400	Runas de impacto de fuerza

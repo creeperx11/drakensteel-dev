@@ -1,0 +1,400 @@
+#d# Pierce to wearer, Stunned #rnd, -# AC
+#d# Pierce/turn, Vulnerability to Bludgeon, -# Speed
+#d# Psychic, Frightened # hr
+#d# Radiant to you, Blinded # rnd
+#d# Radiant to you, Stunned # rnd
+#d# at the start of the target's next turn.
+#d# bludgeoning, #/rest; +#d# radiant vs fiends and undead
+#d# bludgeoning, #/rest; +#d# thunder on your spells
+#d# cold and has speed # for # round (DC # Dex half, no slow).
+#d# fire to every creature within # ft of the target.
+#d# radiant
+#d# radiant (DC # Dex half).
+#d# to you, Restrained # rnd
+#d# to you, can't breathe # rnd
+#–# pick a row, D rolls the step, E the event, W the Awakening.
+#–#: Legendary.
+#–#: Rare
+#–#: Very Rare
+(# pt): +# Forge Point at the start of each item
+(# pt): +# Forge Point on every Great result or better
+(# pt): +# Forge Point on every natural # at the anvil
+(# pt): +# Forge Point whenever one of your checks fails
+(# pt): +# Forge Points at the start of each item and +# to the Awakening
+(# pt): +# to checks on any technique you have used at least # times
+(# pt): +# to checks on techniques that carry two or more essences
+(# pt): +# to every smith's checks while you are connected
+(# pt): +# to every technique check and +# to the Awakening
+(# pt): +# to every technique check in a forge where you have finished # or more items
+(# pt): +# to the Awakening for each Great Success or better on the item (up to +#)
+(# pt): +# to the Awakening of every item while you are connected
+(# pt): +# to the Awakening of your items and +# renown for every item you finish
+(# pt): +# to the Awakening, and +# more if the item has no Instability
+(# pt): +# to the first technique check of each item
+(# pt): +# to your checks while Instability is # or less
+(# pt): +# to your checks while Instability is # or more
+(# pt): +# to your rolls when the table rolls together (disasters, rituals)
+(# pt): After a Great Success or better, +# to your next technique check
+(# pt): After a failed technique check, +# to your next one
+(# pt): Each failed technique check still gives the item # essence of a random kind
+(# pt): Each item you start gains # essence of a random kind
+(# pt): Each item you start gains # more essence
+(# pt): Each item you start gains # more essences of random kinds
+(# pt): Every #th item you finish gives back a Star Shard
+(# pt): Every Great Success or better removes # Instability
+(# pt): Every item started at the table gets +# Forge Point while you are connected
+(# pt): Every other smith gets +# to checks while you are connected
+(# pt): Instability gains of # or more on your items are halved
+(# pt): Once per item, a Basic Success becomes a Great Success
+(# pt): Once per item, a failed check becomes a Basic Success
+(# pt): Once per item, a failed technique check becomes a Basic Success
+(# pt): Once per item, a natural # on a technique check is only a failure
+(# pt): Once per item, a natural # on your check is only a failure
+(# pt): Once per item, a technique roll under # is rolled again (keep the higher)
+(# pt): Table-wide rolls (disasters, rituals) need one fewer success
+(# pt): The first # Instability each item gains is ignored
+(# pt): The first Instability each item gains is ignored
+(# pt): The next # Instability each item gains is ignored
+(# pt): When you finish an item, every connected player gains # Forging skill XP
+(# pt): While you are connected, every other smith gets +# Forge Point on a natural #
+(# pt): While you are connected, every smith (you too) gets +# to technique checks and the Awakening
+(# pt): While you are connected, once per item another smith's natural # is only a failure
+(# pt): While you are connected, the first Instability each other smith's item gains is ignored
+(# pt): Your Forging skill counts # more rank higher
+(# pt): Your Forging skill counts # rank higher
+(#+): −# to every check, minigames are one step harder and faster, and the work takes a lasting scar on the way in.
+(#–#): No penalty to checks.
+(+#): Serene forge +#
+(A bell that tolls before disasters) +# to every Awakening; every technique check is # harder; every forging starts with +# Doom.
+(A bottled thunderstorm, still rumbling) +# to every Awakening; every forging starts with +# Instability.
+(A brick from the first kiln) +# to every Awakening; every forging starts with +# Flame.
+(A chart of lucky stars for forging) Every forging starts with +# Aether; +# to the first technique check of every forging.
+(A circlet of the forge-kings) +# to every Awakening.
+(A cloth that smothers sparks and sound) The first # Instability each forging is ignored.
+(A cog from a tower that stopped time) +# Forge Point at the start of every forging; every forging starts with +# Time.
+(A compass that points to the perfect strike) Every technique check is # easier; −# Forge Point at the start of every forging.
+(A die carved from a lucky tooth) Every forging starts with +# Luck.
+(A die with a different number of sides every roll) +# to every Awakening; every forging starts with +# Instability; every forging starts with +# Chaos.
+(A fang that drips forever) Every forging starts with +# Venom.
+(A file blessed by a smith-saint) Every technique check is # easier.
+(A flask that never empties) Every forging starts with +# Life.
+(A fork that rings in the forge's key) Every forging starts with +# Song.
+(A fragment of a sky-ship engine) +# to every Awakening; every forging starts with +# Aether.
+(A glass full of singing sand) Every forging starts with +# Sand.
+(A hammer covered in gold leaf) +# to every Awakening; +# Forge Point at the start of every forging.
+(A horn that pulls the hammer true) +# to the first technique check of every forging.
+(A judge's gavel cast in bronze) Every technique check is # easier; every forging starts with +# Order.
+(A knuckle of stone from a mountain giant) Every forging starts with +# Stone.
+(A lamp that shows things as they are) Every forging starts with +# Truth.
+(A lamp whose flame is a spirit) Every forging starts with +# Spirit.
+(A lucky lead weight) +# Forge Point at the start of every forging; +# to the first technique check of every forging.
+(A meat hook turned smithing tool) Every forging starts with +# Instability; every forging starts with +# Flesh.
+(A mirror that shows flaws in metal) Every technique check is # easier; every forging starts with +# Truth.
+(A nail from a temple door) −# to every Awakening; every technique check is # easier; the first # Instability each forging is ignored.
+(A net that catches bad dreams and stray sparks) The first # Instability each forging is ignored; every forging starts with +# Mistsight (#nd level; #th at level #).
+(A polished plate that catches dawn light) Every forging starts with +# Radiant.
+(A quill that draws what you dreamed) Every forging starts with +# Mistsight (#nd level; #th at level #).
+(A ring sworn on by a guild of armourers) +# Forge Point at the start of every forging; the first # Instability each forging is ignored.
+(A royal coin used as a weight) Every forging starts with +# Crown.
+(A salve that soothes metal and smith alike) The first # Instability each forging is ignored; every forging starts with +# Balm.
+(A sheath that holds darkness) Every forging starts with +# Shadow.
+(A shell that holds the ocean's pull) Every forging starts with +# Tide.
+(A smooth stone held in the off hand) −# to every Awakening; the first # Instability each forging is ignored.
+(A stone that hums with thought) Every forging starts with +# Mind.
+(A vise that never lets go) −# to every Awakening; the first # Instability each forging is ignored; +# to the first technique check of every forging.
+(A whetstone that drinks a drop of blood) +# to every Awakening; every forging starts with +# Instability; every forging starts with +# Flesh.
+(An anvil that makes no sound) Every forging starts with +# Veilveil (#nd level).
+(An hourglass that runs slower near the forge) +# Forge Points at the start of every forging.
+(Bellows that blow cold air) The first # Instability each forging is ignored; every forging starts with +# Frost.
+(Bellows that roar like a gale) +# to every Awakening; every technique check is # harder.
+(Chalk that draws lines of nothing) Every forging starts with +# Void.
+(Dust swept from a comet's path) +# to every Awakening; every technique check is # harder; +# Forge Point at the start of every forging.
+(Embers that never go out) Every forging starts with +# Instability; every forging starts with +# Flame.
+(Margin notes from a dead master) Every technique check is # easier; −# Forge Point at the start of every forging; the first # Instability each forging is ignored.
+(Spores that eat rust) Every forging starts with +# Rot.
+(The first link of a legendary chain) The first # Instability each forging is ignored; every forging starts with +# Chain.
+(The tooth of a great wolf) Every forging starts with +# Beast.
+(The ↶ Undo button in the header still undoes the last forging choice.)
+(Tongs that once pulled nails from coffins) +# to every Awakening; every technique check is # harder.
+(Two tiny anvils on a chain) +# Forge Point at the start of every forging; +# to the first technique check of every forging.
+(Worn by a smith who never failed) Every technique check is # easier; +# to the first technique check of every forging.
+(a layer of steel slides back and forth above the stack)
+(a plate slides back and forth over its outline)
+(a week and #-# gp of materials) rolls d#
+(add a webhook in Forge → 📣 Discord first)
+(blend red, green and blue essence (each slider is labelled) until your vial matches the gold-rimmed one, then lock it)
+(both strike the same target in one round): each adds +#d# damage of its own kind.
+(copy the rune on the left onto the right grid as its mirror image, then press done)
+(draw one quick, steady stroke along the curved edge, from the gold dot to the grey one, without going back)
+(draw the glyph in one stroke, from its gold dot, staying close to its line).
+(each dent needs as many blows as the dots on it)
+(from linked characters, or the campaign stage).
+(gold the player pays to have the item forged)
+(hold to draw; the tension climbs faster and faster)
+(keep the edge on the gold mark as it wanders across the wheel)
+(natural # on both, +#).
+(one bearer attacks the other, or they argue): both attacks are at disadvantage, and each item whispers to its bearer.
+(put weights on the right pan until it matches the left exactly, then press done)
+(reroll an event or Chaos).
+(rub back and forth across the dull surface until it shines, before time runs out)
+(set the angle and the power, then loose over the wall onto the target, within five seconds)
+(slide the fulcrum under the blade until it sits level, then press set)
+(step closer only while the deer is grazing (green: move))
+(strike five times as the spark crosses the gold band)
+(tap the plates to turn them until every arrow points up)
+(tap the rivets in order, from # to the last, before time runs out)
+(tap tiles to turn them until a line of power runs from the left glyph to the right)
+(the letters of a word of power are scrambled)
+(the target moves and your arrow takes time to fly)
+(turn over two buckles at a time and find every matching pair in as few tries as you can)
+(turn the tension until your string vibrates like the gold wave, then lock it)
+(two rounds: watch the runes light up, then tap them in the same order)
+(wait for loose!, then tap as fast as you can)
+(watch the archers loose in a rhythm, then tap the same rhythm back)
+(work out how much metal the recipe needs and pick the answer before the coals cool)
++# AC (replaces the +#).
++# AC after an ally drops to # HP.
++# AC against the first hit each round; +# ft speed
++# AC against the first hit each round; +# initiative
++# AC against the first hit each round; +#d# thunder on your spells
++# AC against the first hit each round; Advantage on Charisma checks with nobles
++# AC against the first hit each round; Advantage on saves vs confusion
++# AC against the first hit each round; enemies you hit take -# to their next save
++# AC against the first hit each round; hold Person once per Long Rest
++# AC against the first hit each round; resist bludgeoning
++# AC against the first hit each round; silence once per Short Rest
++# AC against the first hit each round; zone of Truth once per Long Rest
++# AC and +# to attack rolls.
++# AC and Evasion: Additionally, the wearer gains Evasion
++# AC and Magic Resistance: Additionally, the wearer gains Magic Resistance (Advantage on saves against spells and other magical effects).
++# AC and Mass Heal per encounter from divine energy.
++# AC and Sentient: The armor gains sentience with Intelligence #, and can communicate telepathically with its wearer.
++# AC and Tidal Wave once per day.
++# AC and the ability to become immune to one spell per turn make the wielder nearly untouchable.
++# AC for # min, #/rest; +# initiative
++# AC for # min, #/rest; +#d# thunder on your spells
++# AC for # min, #/rest; Advantage on saves vs confusion
++# AC for # min, #/rest; banish a creature # round on a failed save, #/rest
++# AC for # min, #/rest; lesser Restoration once per Long Rest
++# AC for # min, #/rest; resist bludgeoning
++# AC for # min, #/rest; resist slashing
++# AC for # min, #/rest; silence once per Short Rest
++# AC for # min, #/rest; swim speed equal to walking speed
++# AC for # minute
++# AC for every # HP you are missing (max +#).
++# AC from divine protection.
++# AC from flawless construction.
++# AC from the chaotic shield.
++# AC from the weapon's responsiveness, complete immunity to acid damage, and the metal cannot rust
++# AC in dim light or darkness.
++# AC passively from constant warding fields.
++# AC represents near-perfect defensive capability.
++# AC while you have not moved this turn.
++# AC while you hold it in both hands.
++# AC while you stand on the ground.
++# AC, Aura +# Saves, Sacred Flame
++# AC, Immune Fire, breath weapon #/day
++# AC, Immune Necro/Rad, Mass Heal.
++# AC, Tidal Wave #/day, breathe water
++# AC, and once per long rest cast Gleamfield (#nd level; #th at level #)
++# AC, and the item ignores the first Critical Hit each day.
++# AC, immunity to being knocked Prone, Frightened or Charmed, and spells that target only you reflect back at the caster on a #-# on a d#.
++# AC; immunity to thunder and lightning.
++# AC; once per long rest Bulwarkrally (#nd level; #th at level #).
++# AC; resistance to bludgeoning and piercing while still.
++# AC; resistance to weapon damage; allies within # ft +# AC.
++# Flame essence, and forgings start # Instability hotter.
++# Forge Point and +# at the Awakening.
++# Forge Point at the start of each forging.
++# Forge Point on every Great result or better.
++# Forge Point, +# at the Awakening, and it may cool the metal (−# Instability) between steps.
++# Instability at the start of each forging, every DC +#, and it may lash out (+# Instability) between steps.
++# Instability at the start of each forging.
++# Luck to the next roll.
++# Radiant and +# Aether essence.
++# Range, See Invisible at # feet, and full True Sight that pierces all illusions.
++# Rot and +# Doom essence, and every check DC −# for the desperate.
++# Shadow
++# Shadow essence and +# at the Awakening.
++# Spell DC, absorb #th-level spells, and Counterspell at will.
++# Strength (if Heavy Plate), Advantage on Strength/Athletics checks.
++# Strength (to a maximum of #).
++# Strength to the caster (max #).
++# Tide essence and one more reagent.
++# at #
++# at the Awakening if it goes well.
++# at the Awakening makes up for them.
++# at the Awakening of your next item
++# at the Awakening on top, and its owner gains one Legendary Action per round (one attack).
++# at the Awakening when forging this kind of item.
++# at the Awakening, a higher rarity limit and a great power, for a price
++# at the Awakening, and the forge cools by # Instability when set.
++# at the Awakening, and the item gains a dragonmark power (the bearer's own mark, or a random one).
++# at the Awakening, and the smith's mark: items they forge show their name.
++# at the Awakening, the item gains the old item's power, and the forge takes +# Instability.
++# at the Awakening, the rarity limit rises by one and the item gains a great power, for a price (Instability, harder checks, a mythic material or a drawback).
++# ft speed (replaces the +#).
++# ft speed and Dash as a Bonus Action.
++# ft speed and a climbing speed equal to your speed.
++# ft speed at night.
++# ft speed, and advantage on Wisdom (Perception) checks that rely on smell.
++# ft speed; Advantage on checks to keep your footing.
++# ft to your reach or range.
++# gp to the party stash per long rest
++# maximum HP per level.
++# now, a favour owed
++# on the next check.
++# spell save DC (stacks).
++# spell save DC and spell attack rolls.
++# spell save DC.
++# to all damage.
++# to attack and damage (or AC) and its essence's greatest power once per long rest.
++# to attack and damage, and your sworn word becomes magically binding on others.
++# to attack and damage; once per day, ignore a creature's resistance.
++# to attack rolls and spell save DCs, and once per long rest it acts on its own: one extra attack or spell on its owner's turn.
++# to attack rolls and spell save DCs.
++# to attack rolls under the open night sky.
++# to attack rolls vs a creature you missed last turn.
++# to attack rolls vs cover.
++# to attack rolls when an ally is within # ft of your target.
++# to concentration saves.
++# to damage rolls after an ally drops to # HP.
++# to damage rolls against a creature when no other creature is within # ft of either of you.
++# to damage rolls vs a creature an ally is next to.
++# to damage rolls, -# to your Wisdom saving throws.
++# to damage rolls, but -# to your Wisdom saving throws.
++# to each of your two strongest essences.
++# to every check when the item has Dream
++# to every check when the item has Flame
++# to every roll, but his failures cost more.
++# to hit against the strongest enemy you can see.
++# to initiative (replaces the +#).
++# to initiative, and you cannot be surprised while conscious.
++# to ranged attack rolls with this weapon.
++# to ranged attacks and no Disadvantage at long range.
++# to saves vs Willyoke (#nd level; #rd at level #).
++# to saving throws against fiends and aberrations while you carry it.
++# to spell DCs; immunity to spells of #th level or lower.
++# to spell DCs; once per long rest Whisperhush (#nd level; #th at level #).
++# to spell attack rolls and save DCs.
++# to spell attacks and DCs; once per long rest, cast a spell of #th level or lower without a slot.
++# to spell save DC and spell attacks (or +# to the save DC of this item's effects).
++# to spell save DC and spell attacks (replaces the +#).
++# to spell save DCs.
++# to the Awakening total and one extra Echo.
++# to the Awakening, and +# to your checks at the Arcane Focus, Jewelry and Tattoo forges
++# to the first technique check of each item.
++# to your checks at the Armor and Instrument forges, and +# Forge Point at the start of each item
++# to your checks at the Weapon and Ranged forges, and your weapons gain +# to damage rolls
++# to your spell save DC.
++# when a step is rolled within # seconds
++#; once per long rest cast a spell of #th level or lower without a slot.
++#d# Fire damage on each attack.
++#d# Fire damage on every hit, and targets begin burning for #d# Fire per turn.
++#d# Fire damage, Fire Resistance, but the blade glows and crackles with visible flame, making stealth impossible while drawn.
++#d# Fire, foes cannot heal # rnd
++#d# Fire, foes hit cannot hide in smoke
++#d# Force, arrows pass through walls #/day
++#d# Force, extended range, and Gargantuan Slayer.
++#d# Lightning, chains to a #nd target
++#d# Necrotic, Power Word Kill arrow #/year
++#d# Necrotic, a Fear Aura that terrifies enemies, and complete Fire Immunity.
++#d# Necrotic, target cannot heal # rnd
++#d# Piercing damage and Vorpal on #-# means even glancing hits can be lethal.
++#d# Poison, poison spreads to a #nd target
++#d# Radiant damage on every hit, and a #-foot aura surrounds the blade where undead creatures take #d# Radiant damage per turn simply by being near it.
++#d# Radiant vs Fey.
++#d# Thunder, allies +# to attack rolls
++#d# acid on hit; nonmagical weapons that hit you corrode.
++#d# against marked creatures, and once per long rest cast Find the Path
++#d# bludgeoning on hit.
++#d# bludgeoning; double damage to objects and structures; Earthquake once per Long Rest.
++#d# bludgeoning; double damage to objects and structures; Stonebloom (#nd level; #th at level #) once per Long Rest.
++#d# bludgeoning; the bearer counts as one size larger for carrying and grappling.
++#d# cold damage once per turn; the target loses # ft of speed until your next turn.
++#d# cold; a hit reduces the target's speed by # ft.
++#d# damage to marked targets, True Sight at # feet, and Seeker arrows that cannot miss.
++#d# extra damage vs Large creatures.
++#d# fire and +#d# cold on hit.
++#d# fire and +#d# necrotic on hit.
++#d# fire damage once per turn on a hit or damaging spell.
++#d# fire on spells; ignite on a crit; +# ft speed
++#d# fire on spells; ignite on a crit; +#d# poison on your spells
++#d# fire on spells; ignite on a crit; +#d# thunder on your spells
++#d# fire on spells; ignite on a crit; +#d# to healing you give
++#d# fire on spells; ignite on a crit; Advantage on Charisma checks with nobles
++#d# fire on spells; ignite on a crit; Advantage on Wisdom saving throws vs charm
++#d# fire on spells; ignite on a crit; regrow a lost finger or eye over a week
++#d# fire on spells; ignite on a crit; resist slashing
++#d# fire on spells; ignite on a crit; speak with Dead once per Long Rest
++#d# fire on spells; ignite on a crit; wild surge on a crit (you may choose to keep it)
++#d# fire or necrotic on your hits.
++#d# fire; once per long rest a # ft line of dragonfire (#d#).
++#d# fire; resistance to fire; once per Long Rest a # ft cone of fire (#d#).
++#d# force damage once per turn on a hit or damaging spell.
++#d# force, and once per long rest cast Motemaking (#nd level; #th at level #) through it
++#d# force; fiends and undead can't teleport within # ft of you.
++#d# force; fly # ft while charging; Chain Lightning once per Long Rest.
++#d# force; fly # ft while charging; Sparklash (#nd level; #th at level #) once per Long Rest.
++#d# lightning, fly # ft, and once per long rest call Tidefield (#nd level; #th at level #)
++#d# necrotic on hits, and cast Blight (or Bane) the number of times shown.
++#d# necrotic on hits, but you have disadvantage on saves against being frightened.
++#d# necrotic, and once per long rest become a living shadow for # minute (resistance to all damage, Hide as a free action)
++#d# necrotic, and once per long rest cast Rotwane (#nd level; #th at level #)
++#d# necrotic; once per Long Rest, a # ft cloud of dead-grey mist (#d# necrotic, DC # Con).
++#d# necrotic; once per long rest Planar Binding on a fiend.
++#d# of that element.
++#d# on the first hit against a surprised creature.
++#d# piercing on hit.
++#d# piercing on hit; you can carry a Large creature while flying.
++#d# piercing when you hit after moving # ft straight.
++#d# piercing; once per Long Rest the ancestor's spirit takes a turn of its own (attack +#, #d#).
++#d# poison damage once per turn on a hit.
++#d# psychic damage once per turn on a hit or damaging spell.
++#d# psychic on hit.
++#d# psychic; once per Long Rest cast Mistsight (#nd level; #th at level #) or Whispersnare (#nd level; #th at level #).
++#d# psychic; see invisible; once per long rest a stunning nightmare shot.
++#d# psychic; truesight # ft; once per Long Rest, Reveriesnare (#nd level, DC #; #th at level #).
++#d# radiant against fiends and undead; Spirit Guardians once per Long Rest.
++#d# radiant against fiends and undead; Starfield (#nd level; #rd at level #) once per Long Rest.
++#d# radiant against fiends.
++#d# radiant.
++#d# radiant; Cha +# (max #); once per Long Rest, any ruler of the Five Nations hears your words as the voice of Galifar.
++#d# radiant; allies within # ft can't be Frightened; once per Long Rest, a dome of light that blocks the Mourning's mists for # hour.
++#d# radiant; once per long rest strike every creature you can see.
++#d# random element, Wild Surge at will
++#d# slashing and +#d# lightning; constructs obey a command word once per day.
++#d# slashing when you attack after moving # ft.
++#d# slashing; on a kill, one undead ally rises to serve you for # hour; once per Long Rest, Fear (DC #).
++#d# slashing; on a kill, one undead ally rises to serve you for # hour; once per Long Rest, Willyoke (#nd level, DC #; #rd at level #).
++#d# slashing; your crits deal an extra die of damage for every die.
++#d# thunder; allies who hear its ring get +# to saves.
++#d# thunder; once per Long Rest, Command any number of soldiers who can hear you (DC #).
++#d# thunder; once per Long Rest, Reveriechain (#st level) any number of soldiers who can hear you (DC #).
++#d# thunder; once per long rest grow Large with doubled damage dice.
++#d# to unarmed damage.
++#d# vs Undead, ghosts cannot touch you
++#d# vs celestials and fiends, they cannot teleport
++#d# vs flying, never Disadvantage at range
++#d# vs metal armor, disarm on crit
++#d# vs oathbreakers, Zone of Truth #/day
++#d# when you hit after moving # ft straight (once per turn).
++#d#, Forcecage #/week, foes cannot teleport away
+-# Con until a Long Rest.
+-# Target AC.
+-# at the Awakening for the next # items.
+-# ft speed on a hit
+-# to all rolls for # hour
+-# to the roll, -# Instability.
+A #-foot aura grants all allies +# to all saving throws.
+A #-foot aura of poison gas surrounds the wearer at all times, dealing #d# Poison damage per turn to enemies.
+A #-month forging season.
+A #–# brings a debuff for their next forging.
+A Flawed shard adds # Instability.
+A Fusion needs only # in one essence and # in the other.
+A Legendary part, and your name is written on the last page
+A Perfect makes two, a miss spoils the batch.
+A Script macro that makes one journal with a page per item: description, powers, flaws and lore, ready to show players.
+A Thrane templar's sword, quenched in the Silver Flame and shattered in Breland
+A Valenar bow carrying the spirit of an elf ancestor, its string burned
+A bar of silver moonlight falls across the anvil, and the metal drinks it.

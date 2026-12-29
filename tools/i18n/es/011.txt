@@ -1,0 +1,378 @@
+1	La pregunta de un aprendiz
+2	Un total del Despertar de # o más.
+3	Una gema infrecuente
+5	Un herrero enemigo que arma a tus villanos
+6	Un viejo constructor se para a ayudar
+7	Una vieja herbolaria da consejo
+8	Un viejo soldado cuenta una historia
+10	Antepasado
+11	Llamada de los antepasados
+12	Núcleo ancestral
+13	Infusión ancestral
+14	Placas ancestrales
+15	Rito ancestral
+16	Escritura ancestral
+17	Espíritu ancestral
+18	Bendición del antepasado
+19	Pacto del antepasado
+20	Jurado a los antepasados
+21	Martilleo ancestral
+22	Hueste ancestral
+23	Voz ancestral
+24	Piedra ancla
+25	Ancla de la ley
+26	Anclado (sin alcance).
+27	Anclado (sin teletransporte).
+28	Anclado.
+29	Antiguo
+30	Dragón amatista antiguo
+31	Puntas de flecha antiguas
+32	Dragón negro antiguo
+33	Antiguo corazón negro
+34	Dragón azul antiguo
+35	Dragón de latón antiguo
+36	Dragón de bronce antiguo
+37	Dragón de cobre antiguo
+38	Dragón de cristal antiguo
+39	Dragón profundo antiguo
+40	Dragón esmeralda antiguo
+41	Dragón de oro antiguo
+42	Dragón verde antiguo
+43	Mamut antiguo
+44	Dragón de piedra lunar antiguo
+45	Dragón rojo antiguo
+46	Dragón zafiro antiguo
+47	Dragón de plata antiguo
+48	Puntada antigua
+49	Dragón topacio antiguo
+50	Vitela antigua
+51	Dragón blanco antiguo
+52	Forjas antiguas que enseñan técnicas únicas
+53	Materiales antiguos
+54	Métodos antiguos
+55	Ruina antigua
+56	Técnicas antiguas
+57	Técnicas y materiales antiguos
+58	Androesfinge
+59	Anemia
+60	Anémico
+61	Ángel
+62	Pluma de ángel
+63	Núcleo de pluma de ángel
+64	Núcleo de pluma de ángel (❃☀)
+65	Corrupción sombría de la pluma de ángel
+66	Vuelo de ángel
+67	Acero de ángel
+68	Acero de ángel (☀)
+69	Lágrimas de ángel
+70	Alas de ángel (vuelo permanente)
+71	Placas solares forjadas por ángeles
+72	Testigo angélico
+73	Enfadarlo −#
+74	Farol de rape luminoso
+75	Espíritu enfadado (te ataca)
+76	Trato con Animales
+77	Armadura animada
+78	Guantelete animado
+80	Garra de ankheg
+81	Glándula de ankheg
+82	Piel de ankheg
+83	Anquilosaurio
+84	Saga annis
+85	Anuncio en la TV y los teléfonos
+86	Texto del anuncio
+87	Otro +# al cuarto paso
+88	Otro +# al último paso
+89	Otro jugador
+91	Plegaria atendida
+92	Respuestas
+93	Himno
+94	Antimagia
+95	Cono antimagia (#/día)
+96	Corteza de yunque
+97	Gaceta del Yunque
+98	Piedra de yunque de los ecos
+99	Rapaz forjada en yunque
+100	Cualquier enemigo de un valor de desafío
+101	Cualquier jugador
+102	Cualquier origen
+103	Cualquier fuerza
+104	Cualquier tipo
+105	Cualquiera (escribe un nombre)
+106	Cualquiera de la mesa
+107	Quien lo agarre recibe #d# perforante
+108	Simio
+109	Horno cumbre
+110	Escritura del apocalipsis
+111	Aplicar
+112	Aplicar automáticamente una tirada pedida
+113	Aplicarlo ahora
+114	Aprendiz
+115	Dormitorio de aprendices
+116	Historias de aprendices
+117	Trabajo de aprendiz
+118	Aprendices
+119	Enfoque
+120	Aprobaciones
+121	Mandil de los monjes de ceniza
+122	Aguamarina
+123	Cuna de aguamarina
+124	Arasta de la Red Infinita
+125	Alma del árbitro
+126	Filo del árbitro.
+127	Conducto de arco
+128	Fuga de arco.
+129	Disparo en arco #/día.
+130	Conocimiento Arcano
+131	Amplificador arcano
+132	Apoteosis arcana
+133	Contragolpe arcano
+134	Flujo arcano
+135	Flujo arcano
+136	Canalizador arcano (#)
+137	Solo canalizador arcano
+138	Andanada de fuerza arcana
+139	Fallo arcano
+140	Núcleo del dios arcano
+141	Estallido del martillo arcano
+142	Infusión arcana
+143	Lente arcana
+144	Léxico arcano
+145	Marca arcana.
+146	Maestría arcana
+147	Planetario arcano
+148	Placas arcanas
+149	Reflejo arcano
+150	Vista arcana
+151	Escudo de conjuros arcano
+152	Canalizador arcano
+153	Oleada arcana
+155	Arcchain (nivel #; nivel # a nivel #) (doble)
+156	Archidruida
+157	Arquero
+158	Archimago
+160	Archimago de la forja
+161	Canalizador del archimago.
+162	Arconte de las estrellas fugaces
+163	Arconte del Triunvirato
+165	Cuerda de tripa de dragón de Argonnessen
+166	Cuerda de tripa de dragón de Argonnessen (técnica antigua)
+168	Armamento
+169	Evento de armamento
+171	Armadura (#)
+172	Casco blindado
+173	La armadura queda destruida.
+174	Armadura de Agathys #/día
+175	Perforante (ignora # CA) #/día
+176	Acero perforante
+177	Perforante (ignora # CA) #/día
+178	Puente blindado
+179	Caparazón blindado
+180	Taller del armero
+181	Arsenal
+182	Arsenal JSON
+183	Objetos del arsenal sin dueño
+184	Armadura de los antiguos reyes
+185	Llegas justo cuando más te necesitan.
+186	Esperanza de la flecha
+187	Las flechas impactan a criaturas etéreas.
+188	Las flechas ignoran el viento
+189	Las flechas nunca se desvían.
+190	Las flechas vuelven a la mano tras disparar.
+191	Las flechas revelan lo invisible
+192	Las flechas revelan objetivos invisibles
+193	Las flechas se teletransportan más allá de la cobertura media.
+194	Las flechas doblan esquinas # pies
+195	Mascota elemental artística
+196	Articulado
+197	Armadura articulada ligera
+198	Artefacto o mejor
+199	Artefacto.
+200	Artífice
+201	Artesano
+204	Asciende hacia Siberys (fragmentos de Siberys, # días)
+205	Ascendido
+206	Pruebas de ascensión
+207	Mezcla de ceniza
+208	Vara de fresno
+209	Fragilidad por agua de ceniza
+210	Ceniza del Reino de los Muertos
+211	Ceniza de un fénix
+212	Ceniza del Quinto Fénix
+213	Plegado en ceniza
+214	Despertado en ceniza
+215	Ceniza.
+216	Rama cenicienta
+217	Filo crítico ceniciento
+218	Llama cenicienta
+219	Pliegue ceniciento
+220	Estela cenicienta
+221	Ceniciento.
+222	Cenizas.
+223	Lluvia de ceniza
+224	Esquirla de vidrio de ceniza
+225	Devoracenizas
+226	Paso del Viento de Ceniza
+227	Pedir una bendición
+228	Pedir un encargo
+229	Pedir consejo
+230	Pedir el d# del Despertar
+231	Pedir el d#
+233	Pedir ayuda
+234	Aspecto de Bahamut
+235	Aspecto de Tiamat
+236	Asesino
+237	Aceite de asesino
+238	Enredadera asesina
+239	Agarre del asesino
+240	Silencio del asesino
+241	Lente del ensayador
+242	Alineación astral
+243	Bambú astral
+244	Plaga astral
+245	Hueso astral
+246	Diamante astral
+247	Acorazado astral
+248	Metal a la deriva astral
+249	Madera a la deriva astral
+250	Madera a la deriva astral (◉∞)
+251	Varita de madera a la deriva astral
+252	Aristócrata elfo astral
+253	Comandante elfo astral
+254	Guardia de honor elfo astral
+255	Sacerdote estelar elfo astral
+256	Guerrero elfo astral
+257	Vuelo astral
+258	Paso infinito astral
+259	Platalunar astral
+260	Seda astral
+261	Debilidad al fuego de la seda astral
+262	Rotura de la seda astral con madera de hierro
+263	Túnica de seda astral
+264	Plata astral
+265	Cuerdas astrales
+266	Ámbar gris de ballena astral
+267	Paso del viento astral
+268	A # estás
+269	En el yunque
+270	En la mesa
+271	En la mesa ahora
+272	Trabajando
+273	Dominar monstruo a voluntad.
+275	Atletismo
+276	Te ataca
+277	Te ataca
+278	Te ataca.
+280	Ataque
+281	Ataca dos veces por turno.
+282	El atacante recibe #d# cont. con un crítico.
+283	Atacantes -# CA # asaltos
+284	Atacantes -# a la siguiente salvación
+285	Los atacantes tienen -# en su siguiente salvación.
+286	Atacantes -# pies de velocidad
+287	Atacantes cegados con un crítico #/día
+288	Desventaja para los atacantes #/día
+289	Desventaja para los atacantes #/día (destello cegador)
+290	Desventaja para los atacantes #/día (doble ilusorio)
+291	Desventaja para los atacantes, #d# a # PG
+292	Atacantes asustados con un crítico
+293	Los atacantes por debajo de #/# PG tienen desventaja
+294	Los atacantes repiten #/día
+295	Los atacantes repiten un crítico #/día
+296	Los atacantes reciben #d# de frío
+297	Los atacantes reciben #d# de fuego
+298	Los atacantes reciben #d# de relámpago
+299	Los atacantes reciben #d# de veneno
+300	Atacar mientras estás escondido no revela tu posición.
+301	Te ataca
+302	Atrae a los muertos vivientes
+303	Atrae a los muertos vivientes.
+304	Sintonizado
+305	Sintonización
+307	Subasta
+308	Subastas entre jugadores, por monedas de forja
+309	Público
+311	Aura # pies.
+312	Aura +#
+313	Aura +# salvaciones
+314	Aura +# salvaciones
+315	Aura +# salvaciones, Orden imperiosa #/día
+316	Aura +# a todas las salvaciones
+317	Aura de vida (# pies)
+318	Aurel el Firme
+320	Uro
+321	Aurora
+322	Vidrio de aurora
+323	Prisma de aurora
+324	Velo de aurora
+325	Tejido de aurora
+326	Tejido de aurora
+327	Crítico automático con #-#
+328	Preparación automática
+329	Renacer automático.
+330	Refleja automáticamente Proyectil mágico.
+331	Automático
+332	Refleja automáticamente al lanzador los conjuros dirigidos.
+333	Corazón de autómata
+334	Eladrín otoñal
+335	Solo en otoño
+336	Avatar (inmune a necro./rad.)
+337	Avatar (inmune a necro./rad., Curación en masa)
+338	Avatar de lo divino
+339	Avatar o mejor
+340	Fuerza media del Despertar por etapa de campaña
+341	Técnica media (CD I #)
+342	Despertar
+343	Despierta una forja Crítica sin que se destroce.
+344	Despierta una forja Serena en los niveles superiores.
+345	Despierta un objeto cuya esencia más fuerte sea Bestia.
+346	Despierta un objeto cuya esencia más fuerte sea Suerte.
+347	Despierta un objeto cuya esencia más fuerte sea Mente.
+348	Despierta un objeto cuya esencia más fuerte sea Arena.
+349	Despierta un objeto cuya esencia más fuerte sea Sombra.
+350	Despierta un objeto con una Fusión.
+351	Despertarlo
+352	Arbusto despertado
+353	Árbol despertado
+354	Despertar
+355	Tope de bono del Despertar
+356	Concederlo
+357	Premios
+358	Votación de premios
+359	Pico hacha
+361	Núcleo de azer
+362	Esencia de azer
+363	Esquirla de azer
+365	Choza reptante de Baba Lysaga
+367	Babuino
+368	Guardar el progreso
+369	Contragolpe
+370	Reacción adversa
+371	Copia de seguridad
+372	Mala racha (desventaja en la #.ª salvación)
+373	Mala suerte (# natural con #-#)
+374	Mal presagio (desventaja en la #.ª salvación)
+375	Tejón
+377	Hombre del saco
+378	Equilibrio
+379	Armazón de la viga de equilibrio
+380	Informe de equilibrio
+381	Informe de equilibrio y ajustes de dificultad.
+382	Informe de equilibrio, dificultad, equilibrio de la forja y del equipo
+383	Reglas de equilibrio activadas
+384	Equilibrado
+385	Filo equilibrado
+386	Regla de equilibrio
+387	Calvo (sin Sigilo)
+388	Calvo.
+390	Rayo en bola
+391	Montura de balista
+392	Baño de bálsamo
+393	Núcleo de bálsamo
+394	Emplumado de bálsamo
+395	Corazón de bálsamo
+396	Entramado de bálsamo
+397	Aceite de bálsamo
+398	Pulido de bálsamo
+399	Núcleo de bálsamo
+400	Martilleo de placas de bálsamo

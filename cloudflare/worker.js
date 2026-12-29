@@ -94,7 +94,7 @@ export default {
     }
 
     const dmJs = /^\/dm\/[a-f0-9]{16}\.js$/.test(p);
-    if (dmJs || /^\/GrandForge(\.html)?\/?$/i.test(p)) {
+    if (dmJs || /^\/GrandForge(\.[a-z]{2})?(\.html)?\/?$/i.test(p)) {
       if (!dmAllowed(request, env)) {
         return new Response('The DM page needs the DM password.\n', {
           status: 401,

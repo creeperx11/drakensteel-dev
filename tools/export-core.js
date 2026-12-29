@@ -32,7 +32,15 @@ let build = text('tools/build.js');
 const cut = build.indexOf('/* ------------------------------------------------------------------ */\n/* Core edition');
 build = build.slice(0, cut).replace(/\/\* Editions\.[\s\S]*?\*\/\n/, '').replace("const KHORIMG = 'assets/khorvaire.webp';", "const KHORIMG = '';").replace(/^const MAPDATA = .*$/m, "const MAPDATA = 'null'; // no built-in world map: each DM uploads their own");
 put('tools/build.js', core(build));
-['tools/itemart.js', 'tools/site.js', 'tools/keywords.js', 'tools/forgespells.js', 'tools/expansion.js', 'tools/expansion2.js', 'tools/expansion3.js', 'tools/newforges.js'].forEach(f => put(f, core(text(f))));
+['tools/itemart.js', 'tools/site.js', 'tools/keywords.js', 'tools/forgespells.js', 'tools/expansion.js', 'tools/expansion2.js', 'tools/expansion3.js', 'tools/newforges.js', 'tools/newforges2.js'].forEach(f => put(f, core(text(f))));
+// Translations: pieces that name the setting are blanked (their line stays, so the numbering holds)
+['tools/i18n.js', 'tools/i18n-rt.js'].forEach(f => put(f, core(text(f))));
+(() => { const D = path.join(ROOT, 'tools', 'i18n'); if (!fs.existsSync(D)) return; const ban = new RegExp(W.banned.source, 'i'), drop = {};
+  const rel = (...a) => path.join('tools', 'i18n', ...a);
+  fs.readdirSync(path.join(D, 'src')).forEach(f => { drop[f] = {}; put(rel('src', f), fs.readFileSync(path.join(D, 'src', f), 'utf8').split('\n').map((l, i) => { if (ban.test(l) || PRIVATE.some(p => p.test(l))) { drop[f][i + 1] = 1; return '' } return l }).join('\n')) });
+  fs.readdirSync(D).filter(d => d !== 'src' && fs.statSync(path.join(D, d)).isDirectory()).forEach(lang => fs.readdirSync(path.join(D, lang)).forEach(f => put(rel(lang, f), fs.readFileSync(path.join(D, lang, f), 'utf8').split('\n').filter(l => { const m = /^(\d+)\t(.*)$/.exec(l); return m && !(drop[f] && drop[f][m[1]]) && !ban.test(m[2]) }).join('\n') + '\n')));
+  fs.readdirSync(D).filter(f => /-pat\.json$/.test(f)).forEach(f => put(rel(f), fs.readFileSync(path.join(D, f), 'utf8')));
+})();
 // Server, site files and deploy
 ['cloudflare/worker.js', 'sw.js', 'manifest-player.webmanifest', 'manifest-dm.webmanifest', 'index.html', '_headers', 'deploy/ci/smoke.js', 'deploy/ci/check-and-go-live.yml'].forEach(f => put(f, core(text(f))));
 put('wrangler.jsonc', text('wrangler.core.jsonc').replace(/^\/\/.*\n/gm, '').replace('"directory": "core"', '"directory": "."'));

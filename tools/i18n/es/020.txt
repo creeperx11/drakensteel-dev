@@ -1,0 +1,392 @@
+1	Cañón de escarcha
+2	Cubierto de escarcha
+3	Condensador de escarcha
+4	Zumbido de escarcha
+5	Druida de la escarcha
+6	Grabado de escarcha
+7	Gigante de escarcha
+8	Trenza de gigante de escarcha
+9	Gigante de escarcha eterno
+10	Moldeador de hielo gigante de escarcha
+11	Icor de gigante de escarcha
+12	Hierro de gigante de escarcha
+13	Hierro de gigante de escarcha (❄⁂)
+14	Jarl gigante de escarcha
+15	Placas de gigante de escarcha
+16	Saqueador gigante de escarcha
+17	Costilla de gigante de escarcha
+18	Escaldo gigante de escarcha
+19	Diente de gigante de escarcha
+20	Gigante de escarcha del agua maligna
+21	Nudillo del gigante de escarcha
+22	Corazón de escarcha
+23	Infusión de escarcha
+24	Laca de escarcha
+25	Liquen de escarcha
+26	Eslabones de escarcha
+27	Mezcla de escarcha
+28	Aguja de escarcha
+29	Emplumado de búho de escarcha
+30	Temple de escarcha
+31	Rito de escarcha
+32	Salamandra de escarcha
+33	Caparazón de escarcha
+34	Chispa de escarcha
+35	Costilla del titán de escarcha
+36	Vigilia de escarcha
+37	Tallado de escarcha
+38	Gusano de escarcha
+39	Núcleo de escarcha
+40	Escarcha de la Corte del Invierno
+41	Escarcha, ◆ Piedra
+42	Escamas quebradizas por la escarcha
+43	Runas desvaídas por la escarcha
+44	Templado en escarcha
+45	Corazón salvaje templado en escarcha
+46	Hilos rasgados por la escarcha
+47	Pliegue de vetas de escarcha
+48	Veteado de escarcha
+49	Miembro curvado por la escarcha
+50	Marca de congelación
+51	Congelación.
+52	Congelado
+53	Quemadura de escarcha
+54	Frasco escarchado
+55	Horno de fuego frío
+56	Carbón de forja de escarcha
+58	Pino escarchado
+59	Congelación profunda del pino escarchado
+60	Fusión del pino escarchado por vapor
+61	Acero de escarcha
+62	Alba helada
+63	Corazón helado
+64	Silencio helado
+65	Andanada helada
+66	Forja helada en un glaciar
+67	Cumple un encargo.
+68	Cumple cinco encargos.
+69	Vidrio de fulgurita
+70	Completo
+71	Tripulación completa
+72	Las lunas llenas refuerzan sus esencias
+73	Velocidad completa sobre arena y hielo
+74	Completo esta noche
+75	Humos
+76	Negro funeral
+77	Marcha fúnebre
+78	Pira funeraria
+79	Caparazón fúngico.
+80	Corona fúngica
+81	Furioso
+82	Diente del dios del horno
+83	Placas del horno.
+84	Evento del humo del horno
+85	Fusionar
+86	Fusiona dos materiales en una aleación nueva
+87	Pegado a la mano.
+88	Fusión
+89	Herrero de fusiones
+90	Plano de fusión
+91	Fusiones y Paradojas
+92	Fusiones y círculos entre objetos de distintos jugadores
+93	APUESTA
+96	Cristal de vendaval
+97	Fuerza de vendaval
+98	Vidrio de vendaval
+99	Paso de vendaval
+100	Zancada de vendaval
+101	Rompevendavales
+102	Galeb duhr
+103	Nacido del vendaval
+104	Martilleo nacido del vendaval
+106	Cocina de galera
+107	Horca
+108	Curva de la horca
+109	Roble de la horca
+110	Canalizador de soga de horca
+111	Hablante de la horca
+112	Extraño galvánico
+113	Gambito
+114	Lingote de apuesta
+115	Espíritu jugador
+116	Brigantina del jugador
+117	Brasas del jugador
+118	Moneda del jugador
+119	Dados del jugador
+120	Guantes del jugador
+121	Oro del jugador
+122	Oro del jugador (✤※)
+123	Beso del jugador
+124	Arce del jugador
+125	Rito del jugador
+126	Filo de jugador
+127	Huecos
+128	Jurado al jardinero
+129	Matagárgolas.
+130	Fuerza gargantuesca
+131	Gárgola
+132	Lasca de gárgola
+133	Corazón de gárgola
+134	Piedra de ala de gárgola
+135	Granate
+136	Nudos de granate
+137	Garrick Hijodepiedra
+138	Garrick Hijodepiedra (Maestro)
+139	Las puertas de la casa se te abren
+140	Gatestep (nivel #) siempre.
+141	Gateway (nivel #) a voluntad.
+143	Recolección
+144	Chillón (pierde # espacio)
+145	Chillón.
+147	Mazo de la ley
+148	Mirón
+149	Tren de engranajes, tensión del resorte, temporización del escape
+150	Equilibrio del equipo
+151	Tope de bonos del equipo
+152	Atadura de engranajes
+153	Cubo gelatinoso
+154	Banco del tallador de gemas
+155	Polvo de gemas
+156	Canalización de fuerza de gemas
+157	Gran sierpe de gemas
+158	Incrustación de gemas
+159	Culata de gema
+160	Estallido del martillo por la culata de gema
+161	Engaste de gemas
+162	Engaste de gema
+163	Caja de gemas (#)
+164	La gema se destroza.
+165	Engastes de gemas
+166	Las gemas y sus temperamentos
+167	Suave (−#)
+168	Manos suaves
+169	Nombre amable
+170	Nombre amable, cadenas de hierro, nudo de la suerte
+171	Voluntad amable
+172	Núcleo de geoda
+174	Poniéndote cómodo
+175	Primeros pasos
+176	Piedra del hogar de Ghallanda
+178	Ghast
+179	Glándula de hedor de ghast
+180	Capa de camuflaje
+181	Fantasma
+182	Flecha fantasma.
+183	Flechas fantasma.
+184	Escalofrío fantasmal
+185	Coro fantasmal
+186	Forma fantasmal (invisible permanente)
+187	Gasa fantasmal
+188	Vidrio fantasmal
+189	Armonía fantasmal
+190	Casco fantasmal
+191	Lingote fantasmal
+192	Tinta fantasmal
+193	Horno fantasmal
+194	Encaje fantasmal
+195	Farol fantasmal
+196	Estandarte de la legión fantasma
+197	Miembro fantasmal
+198	Arce fantasmal
+199	Orquídea fantasma
+200	Pino fantasma
+201	Remache fantasmal
+202	Caparazón fantasmal
+203	Paso fantasmal
+204	Puntada fantasmal
+205	Hilo fantasmal
+206	Toque fantasmal.
+207	Plumas fantasmales
+208	Protección fantasmal.
+209	Herreros fantasma
+210	Lámpara fantasma
+211	Iluminado por fantasmas
+212	Tocado por fantasmas
+213	Hoja fantasma.
+214	Vuelo fantasmal.
+215	Recocido con luz fantasmal
+216	Fantasmal.
+217	Los fantasmas están apagados (toca para encender)
+218	Fantasmas de herreros muertos
+219	Agua fantasmal
+220	Tejido fantasmal
+221	Madera fantasma
+222	Madera fantasma (❃◎)
+223	Tablones de madera fantasma
+224	Necrófago
+225	Garra de necrófago
+226	Garra del rey necrófago
+227	Gigante
+228	Simio gigante
+229	Tejón gigante
+230	Murciélago gigante
+231	Fuerza contundente gigante
+232	Jabalí gigante
+233	Impacto de hueso de gigante
+234	Ciempiés gigante
+235	Serpiente constrictora gigante
+236	Cangrejo gigante
+237	Cocodrilo gigante
+238	Águila gigante
+239	Alce gigante
+240	Escarabajo de fuego gigante
+241	Rana gigante
+242	Cabra gigante
+243	Ganso gigante
+244	Contundencia de tripa de gigante
+245	Hiena gigante
+246	Matagigantes
+247	Anillo del rey gigante
+248	Nudillo de gigante
+249	Rotura del vidrio por nudillo de gigante
+250	Lagarto gigante
+251	Lince gigante
+252	Pulpo gigante
+253	Búho gigante
+254	Buey gigante
+255	Serpiente venenosa gigante
+256	Rata gigante
+257	Escorpión gigante
+258	Caballito de mar gigante
+259	Tiburón gigante
+260	Imprecisión de la seda gigante
+261	Núcleo matagigantes
+262	Andanada matagigantes
+263	Matagigantes.
+264	Tortuga mordedora gigante
+265	Hámster espacial gigante
+266	Araña gigante
+267	Seda de araña gigante
+268	Vidrio estelar gigante
+269	Zancudo gigante
+270	Sapo gigante
+271	Buitre gigante
+272	Avispa gigante
+273	Comadreja gigante
+274	Araña lobo gigante
+275	Perdición de los gigantes
+276	Hueso de gigante
+277	Uña de gigante
+278	Alcance de gigante
+279	Sal de gigante
+280	Fuerza de gigante desatada
+281	Uña del pie de gigante
+282	Martilleo de saber gigante
+283	Abominación farfullante
+284	Farfullador
+285	Regalo
+286	Regalo # po
+287	Gigante
+288	Fortuna dorada
+289	Martillo dorado
+290	Temple dorado
+291	Protección dorada
+292	Girallon
+293	Gish githyanki
+294	Kith'rak githyanki
+295	Caballero githyanki
+296	Comandante supremo githyanki
+297	Guerrero githyanki
+298	Anarca githzerai
+299	Iluminado githzerai
+300	Monje githzerai
+301	Zerth githzerai
+302	Dar
+303	Dar #
+304	Dar una pieza
+305	Dar una pieza al azar
+306	Dar un objeto a un jugador
+307	Dar e intercambiar
+308	Regala algo que ganaste por suerte.
+309	Dar monedas
+310	Dar px al objeto
+311	Da antes algunos objetos terminados a los jugadores.
+312	Dales la página del jugador.
+313	Dar a
+314	Dar al grupo
+315	Da tu propia sangre para salvar a alguien.
+316	Glabrezu
+317	Pliegue glacial
+318	Agarre glacial
+319	Saqueador glacial.
+320	Glaciar
+321	Filo del glaciar
+322	Corazón del glaciar
+323	Corazón del glaciar (❄❥)
+324	Malla del glaciar
+325	Deshielo del glaciar
+326	Pino del glaciar
+327	Vara del glaciar
+328	Alma del glaciar
+329	Zancada del glaciar
+330	Corazón del glaciar
+331	Paciente como un glaciar
+332	Gladiador
+333	Guja
+334	Guja (#d# cortante)
+335	Velo de hechizo
+336	Deslumbramiento (cegado # asaltos)
+337	Vidrio
+338	Alambique de vidrio
+339	Soplado de vidrio
+340	Estallido de vidrio (#d# a ti, cegado # asaltos)
+341	Cañón de cristal
+342	Entramado del desierto de vidrio
+343	Estallido del martillo de vidrio
+344	Armónica de cristal
+345	Corazón de vidrio
+346	Caparazón de vidrio.
+347	Acero vítreo
+348	Vidrio de un observatorio gigante caído
+349	Vidrio de los siglos
+350	Soldaduras rotas por el vidrio
+351	Pulido en tormenta de vidrio
+352	Azotado por la tormenta de vidrio
+353	Fuego vítreo
+354	Polvo de destello
+355	Lingote de destello
+356	Hilo de destello
+357	Destella.
+358	Planear # pies.
+359	Planear.
+360	Ala planeadora
+361	Cristal del crepúsculo
+362	Globo de invulnerabilidad #/día
+363	Globo de protección #/día
+364	Vidrio sombrío
+365	Infusión sombría
+366	Brillante
+367	Resplandor
+368	Brillante
+369	Gota brillante
+370	Tinta brillante
+371	Musgo luminoso
+372	Brilla tenue.
+373	Brilla como brasas al tocarlo
+374	Brilla cerca de espíritus # pies.
+375	Brilla cerca de muertos vivientes
+376	Brilla cuando hay espíritus a # pies o menos.
+377	Fallo del pegamento
+378	Pegamento débil.
+379	Glifo
+380	Flechas de glifo.
+381	Endurecimiento por glifo
+382	Guarda de conjuros potenciada por glifos
+383	Gnoll
+384	Gnoll colmillo de Yeenoghu
+385	Gnoll roedor de carne
+386	Cazador gnoll
+387	Señor de la manada gnoll
+388	Gnoll marchito
+389	Pasa un día entero sin decir una palabra.
+390	Volver atrás en el tiempo
+391	Bajar a la mina
+392	Pasa tres días sin comida ni agua.
+393	Objetivo
+394	Cabra
+395	Esquirla de cuerno de cabra
+396	Trasgo
+397	Jefe trasgo
+398	Fetiche del jefe trasgo
+399	Amuleto de oreja de trasgo
+400	Corona de ratas del rey trasgo

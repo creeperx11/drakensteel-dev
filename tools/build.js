@@ -723,6 +723,19 @@ const grabJSON = (re) => { const m = tpl.match(re); return m ? JSON.parse(m[1]) 
 const MAPDATA = JSON.stringify({ c: (grabJSON(/var CITIES=(\[[\s\S]*?\]\]);\n/) || []).map(c => [c[0], c[1], c[2], c[4]]), p: grabJSON(/var KHOR_POS=(\{[^;]*\});/) || {}, r: (grabJSON(/var ROUTES=(\[[\s\S]*?\]\]);/) || []).map(r => [r[0], r[1], r[2]]) }).replace(/</g, '\\u003c');
 fs.writeFileSync(path.join(ROOT, 'Player.html'), inlinePeer(PSRC).replace('/*__MAPDATA__*/null', () => MAPDATA).replace('__KHORIMG__', () => KHORIMG));
 console.log('Wrote Player.html (' + Math.round(fs.statSync(path.join(ROOT, 'Player.html')).size / 1024) + ' KB)');
+/* Translated pages: GrandForge.<lang>.html and Player.<lang>.html, the same pages with tools/i18n-rt.js on top */
+const I18N = require('./i18n.js');
+const withLang = (html, lang, L, keep) => {
+  let dict = L.dict; if (keep) dict = Object.fromEntries(Object.entries(dict).filter(([k, v]) => keep(k) && keep(v)));
+  const js = 'window.GF_LANG=' + JSON.stringify(lang) + ';window.GF_DICT=' + asParse(JSON.stringify(dict).replace(/</g, '\\u003c')) + ';window.GF_PAT=' + JSON.stringify(L.pat).replace(/</g, '\\u003c') + ';\n' + I18N.RT;
+  return html.replace(/<html lang="en">/, '<html lang="' + lang + '">').replace(/<head>/, () => '<head>\n<script>' + js + '</script>');
+};
+const LANGS = ['es'].map(lang => [lang, I18N.load(lang)]).filter(([, L]) => L.n);
+LANGS.forEach(([lang, L]) => {
+  fs.writeFileSync(path.join(ROOT, 'GrandForge.' + lang + '.html'), withLang(outHtml, lang, L));
+  fs.writeFileSync(path.join(ROOT, 'Player.' + lang + '.html'), withLang(fs.readFileSync(path.join(ROOT, 'Player.html'), 'utf8'), lang, L));
+  console.log('Wrote ' + lang + ' pages: ' + L.n + ' of ' + L.total + ' pieces translated' + (L.bad.length ? ' (' + L.bad.length + ' skipped: wrong number of #)' : ''));
+});
 console.log('Wrote GrandForge.html (' + Math.round(outHtml.length / 1024) + ' KB)');
 
 /* ------------------------------------------------------------------ */
@@ -737,7 +750,10 @@ const coreData = coreText(JSON.stringify(Object.fromEntries(Object.entries(forge
 const coreDm = coreText(inlinePeer(coreEd(tplSrc).replace(/var EDITION='full'/g, "var EDITION='core'").replace('/*__CORE_SHIMS__*/', () => fs.readFileSync(path.join(ROOT, 'src', 'core-shims.js'), 'utf8')).replace('/*__FORGE_DATA__*/null', () => asParse(coreData))).replace('/*__QRCODE__*/', () => QRCODE).replace('__KHORIMG__', ''));
 const corePl = coreText(inlinePeer(coreEd(PSRC_RAW).replace(/var EDITION='full'/g, "var EDITION='core'")).replace('/*__MAPDATA__*/null', 'null').replace('__KHORIMG__', ''));
 let left = [];
-[['GrandForge.html', coreDm], ['Player.html', corePl]].forEach(([n, t]) => {
+const coreKeep = (t) => !new RegExp(CORE_WORDS.banned.source, 'i').test(t);
+const corePages = [['GrandForge.html', coreDm], ['Player.html', corePl]];
+LANGS.forEach(([lang, L]) => { corePages.push(['GrandForge.' + lang + '.html', withLang(coreDm, lang, L, coreKeep)], ['Player.' + lang + '.html', withLang(corePl, lang, L, coreKeep)]); });
+corePages.forEach(([n, t]) => {
   fs.writeFileSync(path.join(coreDir, n), t);
   const hits = {}; let m; const re = new RegExp(CORE_WORDS.banned.source, 'gi');
   while ((m = re.exec(t))) { const k = m[0].toLowerCase(); hits[k] = (hits[k] || 0) + 1; }

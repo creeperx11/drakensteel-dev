@@ -1,0 +1,400 @@
+Stillpoint
+Sting Ore
+Stirge
+Stock Carve
+Stock Carve Steel Sluggishness
+Stoke the forge (+# heat)
+Stolen Shards
+Stolen Tools
+Stolen Voice
+Stone Cursed
+Stone Giant
+Stone Giant Dreamwalker
+Stone Giant Rockspeaker
+Stone Giant of Evil Earth
+Stone Golem
+Stone Golem Heart
+Stone Heart
+Stone Infusion
+Stone Rune
+Stone Sentinel
+Stone and Iron gain +# on every success.
+Stone core
+Stoneborn Grip
+Stoneflesh
+Stonemelder
+Stoneskin #/day
+Stoneskin #/day.
+Stoneskin once per Long Rest.
+Stonetongue Root
+Stop
+Storage
+Store # Scroll
+Store one cantrip
+Store one dying creature's soul (Speak with Dead).
+Storied Edge
+Storm Bamboo
+Storm Binding
+Storm Bolt
+Storm Born
+Storm Chord
+Storm Clouds
+Storm Copper
+Storm Copper (ϟ❧)
+Storm Copper Plate
+Storm Copper Wand
+Storm Core
+Storm Damage
+Storm Eagle Plume
+Storm Edge
+Storm Etching
+Storm Finish
+Storm Flight Bow
+Storm Focus
+Storm Front
+Storm Giant
+Storm Giant Hair
+Storm Giant Quintessent
+Storm Giant Tempest Caller
+Storm Glass Dust
+Storm Grey
+Storm Gull Feather
+Storm Gut Shock
+Storm Heart
+Storm Herald
+Storm Honey
+Storm King (Control Weather)
+Storm King's Eye
+Storm Kiss
+Storm Lord's Trident Tip
+Storm Mail
+Storm Mix
+Storm Needle
+Storm Pennon
+Storm Plate
+Storm Polish
+Storm Raising
+Storm Rite
+Storm Rivets
+Storm Roc Talon
+Storm Rune
+Storm Split
+Storm Squid Ink
+Storm Steep
+Storm Titan's Crown
+Storm Ward.
+Storm Weave
+Storm Wire
+Storm and Tide gain +# on every success.
+Storm core
+Storm in a Jar
+Storm, ※ Chaos
+Storm-Scoured
+Storm-Season Coral
+Stormbound
+Stormcaller Pearl
+Stormcaller.
+Stormcopper
+Stormcrown Tempering
+Stormcrowned
+Stormglass Lanterns
+Stormhome (Aundair)
+Stormplate Hammering
+Stormsteel
+Story
+Story beats with choices for apprentices
+Story hooks
+Storyteller
+Str (Athletics)
+Str Req #
+Str Req +# & Exhaustion.
+Strahd Zombie
+Strahd von Zarovich
+Strange Visitor
+Strangest magic
+Strangled (Speed #)
+Strangulation
+Strength
+Strength # required to wield.
+Strength Requirement #.
+Strength requirement increased by +#, causes Exhaustion.
+Strength-Drain Touch
+Stretched Skin
+Stride #ft.
+Strike #d#.
+Strike Manual
+Strike.
+String can't be sundered
+String sings
+Stringing
+Stringing Event
+Strings Tuning
+Strixhaven Professor
+Strong Swimmer
+Strongest essence
+Stronghold
+Structural compromise from concentrated shock points.
+Strung with hair from a sleeping god.
+Stuck?
+Studded Leather Armor (#
+Stun #/day (DC #)
+Stun #/day (DC #).
+Stun #/t.
+Stun Arrow #/day
+Stun Arrow #/day.
+Stun Crit
+Stun DC#
+Stun DC#.
+Stun Lock.
+Stun Reprisal #/day.
+Stung
+Stunned # rnd, #d# Psychic
+Stunned #rnd, Poisoned, #d# Acid/turn
+Stunned #t.
+Stunning Psychic Arrows
+Su-monster
+Subtle #/day
+Subtle casting #/day
+Subtle spell #/day
+Succubus
+Suffocation
+Suggest a moment now
+Suggestion #/day
+Suggestion (#/Day)
+Suggestion arrow #/day
+Suggestions each round
+Suggestions on/off
+Sulfur Burn
+Sulfur Crystal
+Sulfur Gland
+Sullen
+Summer Eladrin
+Summer only
+Summon Dire Wolf #/day
+Summon Dire Wolf #/day, Pack Tactics
+Summon Dire Wolf #/turn.
+Sun Bark
+Sun Brass
+Sun Bronze
+Sun Bronze (☀❧)
+Sun Bronze Plate
+Sun Disc
+Sun Dust
+Sun Heart
+Sun Lattice
+Sun Limb
+Sun Metal.
+Sun Pharaoh's Mask
+Sun Plate
+Sun Rite
+Sun Thread
+Sun Yellow
+Sun-Burnished
+Sun-Cast
+Sun-Seal.
+Sunbeam
+Sunbeam #/day
+Sunbeam (#/Day)
+Sunbeam or Hunger of Hadar #/day
+Sunbeam.
+Sunbrand
+Sunburst #/day, +# Spell DC
+Sunburst #/day.
+Sunburst #/mo, Immune Rad/Necro
+Sunburst #/week
+Sunburst (#/Month)
+Sunburst Arrows
+Sundered.
+Sunderflame Edge.
+Sunfire Heart
+Sunforge Amber
+Sunforge Ingot
+Sunglass
+Sunglass Furnace
+Sunhearted
+Sunhome Guardian
+Sunlight
+Sunlight Weapon
+Sunlight blind
+Sunlit Temper
+Sunlit Truth
+Sunplate Hammering
+Sunsail Canvas
+Sunshot.
+Sunsteel
+Sunstone
+Sunstone Lines
+Sunstrike
+Sunwell Burnish
+Sunwell Kiln
+Sunwood
+Sunwood Angel Radiance
+Sunwood Heart
+Sunwood Necrotic Corruption
+Sunwood Solar Flare
+Sunwood Solar Sight
+Sunwoven Fold
+Super
+Supernova
+Supply
+Surf Dust
+Surf Ore
+Surge Channel
+Surge Rider
+Surge at will
+Surge at will, Prismatic Spray #/day
+Surge on crit
+Surge on crit (choose)
+Surge on crit (your choice)
+Surge on crit.
+Surprise-Club Knot
+Survive a deadly poison without help.
+Survive a deadly wound without magical healing.
+Survive a plague or a deadly disease.
+Survive a sandstorm in the open.
+Survive a shipwreck or a storm at sea.
+Survive a wild magic surge.
+Svirfneblin
+Swallows itself, no effect
+Swallows sound in # ft
+Swarm
+Swarm of Bats
+Swarm of Beetles
+Swarm of Centipedes
+Swarm of Cranium Rats
+Swarm of Crawling Claws
+Swarm of Gremishkas
+Swarm of Hoard Scarabs
+Swarm of Insects
+Swarm of Poisonous Snakes
+Swarm of Quippers
+Swarm of Rats
+Swarm of Ravens
+Swarm of Wasps
+Swashbuckler
+Swear
+Swear an oath
+Swear it will never be sold
+Sweats.
+Sweet Smell
+Sweet Tone
+Swift
+Swift Route.
+Swim Speed
+Swim Speed.
+Swim speed # ft
+Swim speed # ft.
+Swim speed # ft; Advantage on Stealth underwater.
+Swim speed equal to half your speed.
+Swim speed equal to walking speed
+Swim speed equal to your walking speed
+Swim speed while held.
+Swim speed.
+Switch them on
+Sword Wraith
+Sword Wraith Commander
+Sword Wraith Warrior
+Sylbaran (Breland)
+Symbionts
+Synaptic Static #/day
+Synergies grow with craft.
+Synergy
+Synergy (optional)
+Sypheros
+Syrania
+Syranian Sky-Silk
+THE ANVIL GAZETTE
+TV
+TV and screens
+TV intro
+TV music pack
+TV reads reveals
+TV weather
+TV weather and time
+TV weather looks
+Table music
+Table names it
+Table started, still connecting
+Tables
+Tactician
+Taer Shantara (Valenar)
+Taer Valaestas (Valenar)
+Tail Spike Cluster
+Tainted (lose # slot)
+Tainted.
+Take #d# Lightning damage on each draw.
+Take back the last forging step (already there)
+Take back the last step (Ctrl+Z)
+Take on
+Take on an apprentice
+Take one extra action, #/Long Rest.
+Take one extra action, #/Long Rest; resist bludgeoning
+Take one extra action, #/Long Rest; resist slashing
+Take the bet
+Take the job
+Taking back a choice
+Talenta Plains
+Tanarukk
+Tanazir Quandrix
+Tangle.
+Tangled (Restrained)
+Tangled Loom
+Tangled.
+Tantamar (Mror Holds)
+Tapestry
+Tar-Black Pine
+Target -# AC # rnd
+Target -# next save
+Target -# on its next save when hit.
+Target Restrain.
+Target Slow.
+Target can't cast verbal spells # rnd
+Target cannot heal # rnd
+Tarnish
+Tarnished
+Tarnished (-# AC).
+Tarnished Luck.
+Tarnished glory, no effect
+Tarnished.
+Tarnishes, no effect
+Tarrasque
+Tarrasque Scale
+Tassel Weave
+Tattoo (#)
+Tattoo forge
+Tattooists and scribes.
+Tavern
+Tavern Room
+Teach
+Teach the item something no one else knows.
+Teach the item's secret to an apprentice.
+Teach them, patiently
+Teach to the party
+Teaches
+Team forging
+Teardrop Cut
+Teaser
+Technique
+Technique blueprint
+Techniques players have made their own
+Tectonic Might
+Tectonic Tempest
+Tele #
+Tele #.
+Telekinesis (#/Day)
+Telekinesis.
+Telekinetic Bond
+Telepathic Link
+Telepathic Spirit Link
+Telepathy # ft.
+Telepathy #ft.
+Telepathy (#ft), Cannot be removed
+Telepathy.
+Teleport #ft #/day.
+Teleport #ft after a kill.
+Teleport #ft when hit #/day
+Teleport #ft.
+Teleport (At-Will)
+Teleport.
+Teleporting Arrows
+Tell a truth that costs you dearly.

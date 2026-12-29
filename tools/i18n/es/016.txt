@@ -1,0 +1,385 @@
+1	Caminante del desierto
+2	Desecación
+3	Diseño
+4	Evento de diseño
+5	Destruir.
+6	Detectar mentiras #/día
+7	Detectar mag.
+8	Detectar magia
+9	Detectar pensamientos
+10	Detectar pensamientos #/día
+11	Detectar pensamientos #/día sin espacio.
+12	Detectar pensamientos a voluntad sobre criaturas que toques.
+13	Detectar pensamientos a voluntad.
+14	Detecta el defecto.
+16	Pluma de deva
+17	Esquirla del halo de deva
+18	Corazón de deva
+19	Libro de cuentas del diablo
+20	Devorar.
+21	Devorado
+22	Devorador
+24	Des. (Acrobacias)
+25	Des. (Juego de Manos)
+26	Des. (Sigilo)
+27	Des. (máx. #))
+28	Des. +#, Invis. #/día
+29	Des. -#d#
+30	Culata de Des. a la CA
+31	Des. a la CA +#
+32	Des. a la CA.
+33	Des.)
+34	Destreza
+35	Destreza +# e Invisibilidad #/día
+36	Destreza a la CA +#
+41	Perfección dhakaani
+44	Dergoloth
+45	Mena de diadema
+46	Diamante
+47	Campo de diamantes
+48	Muela de diamante
+49	Duro como el diamante
+50	Dados
+51	Dado de la deshechura
+52	Dificultad
+53	Diluido
+54	Tenue
+55	Luz tenue
+56	Tenue.
+57	Puerta dimensional #/día
+58	Puerta dimensional al ser impactado #/día
+59	Arquero dimensional
+60	Desgarro dimensional
+61	Debilitamiento dimensional
+62	Dimetrodonte
+63	Se atenúa (sin luz).
+64	Se atenúa (pierde # espacio)
+65	Se atenúa, sin efecto
+66	Se atenúa.
+67	Alfa terrible
+68	Trol terrible
+69	Lobo terrible
+70	Colmillo de lobo terrible
+71	Pellejo de lobo terrible
+72	Enlace directo
+73	Barra de señales del director
+74	Modo director
+75	Endecha (+#d# #/día).
+76	Corteza de endecha
+77	Guardia de endecha.
+78	Colina de la endecha
+79	Perla de endecha
+80	Disparo de endecha.
+81	Desventaja en la #.ª salvación
+82	Desventaja en Conocimiento Arcano
+83	Desventaja en Atl.
+84	Desventaja en Atl.
+85	Desventaja en Atletismo
+86	Desventaja en ataque
+87	Desventaja en Car.
+88	Desventaja en Car. # día
+89	Desventaja en Car. # semana
+90	Desventaja en Con.
+91	Desventaja en Con. # h
+92	Desventaja en salvación de Con.
+93	Desventaja en conc.
+94	Desventaja en concentración
+95	Desventaja en salvación de Des.
+96	Desventaja en salvación de Des. y Torpe.
+97	Desventaja en daño
+98	Desventaja en Perspicacia
+99	Desventaja en Int.
+100	Desventaja en Int. # h
+101	Desventaja al cargar
+102	Desventaja a larga distancia
+103	Desventaja a larga distancia
+104	Desventaja en magia
+105	Desventaja en Perc.
+106	Desventaja en Perc. con luz
+107	Desventaja en Perc.
+108	Desventaja en Percepción
+109	Desventaja en Pers.
+110	Desventaja en Pers.
+111	Desventaja en Persuasión
+112	Desventaja en Persuasión.
+113	Desventaja del veneno contra ti
+114	Desventaja a distancia contra ti
+115	Desventaja en salvaciones
+116	Desventaja en salvaciones # h
+117	Desventaja en salvaciones contra conjuros
+118	Desventaja en salvaciones.
+119	Desventaja al cambiar de forma.
+120	Desventaja en Juego de Manos.
+121	Desventaja en conjuros.
+122	Desventaja en Sigilo
+123	Desventaja en Sigilo y Maldito
+124	Desventaja en Sigilo y Gafado
+125	Desventaja en Sigilo y Envenenado.
+126	Desventaja en Sigilo y Lento
+127	Desventaja en Sigilo y Lento.
+128	Desventaja en Sigilo.
+129	Desventaja en Fue.
+130	Desventaja en Sab.
+131	Desventaja para escapar.
+132	Desventaja en el primer ataque
+133	Desventaja para esconderse.
+134	Desventaja en los ataques.
+135	Desventaja en concentración.
+136	Desventaja en pruebas de Des.
+137	Desventaja en pruebas de Des. durante # hora
+138	Desventaja en tiradas de salvación de Destreza, Torpe.
+139	Desventaja en el primer ataque
+140	Desventaja en iniciativa
+141	Desventaja en iniciativa y Ciego
+142	Desventaja en iniciativa, cegado.
+143	Desventaja en iniciativa.
+144	Desventaja en tiradas de salvación de Inteligencia hoy
+145	Desventaja en Percepción con luz.
+146	Desventaja en Percepción hoy
+147	Desventaja en Interpretación hoy
+148	Desventaja en Persuasión hoy
+149	Desventaja en Sigilo, Maldito.
+150	Desventaja en Sigilo, Gafado.
+151	Desventaja en Sigilo, envenenado.
+152	Desventaja en Sigilo, ralentizado.
+153	Desventaja en Sigilo.
+154	Desventaja en todos los ataques.
+155	Desventaja en todas las tiradas de salvación.
+156	Desventaja en tiradas de ataque
+157	Desventaja en tiradas de ataque # h
+158	Desventaja en tiradas de ataque y Rigidez
+159	Desventaja en tiradas de ataque.
+160	Desventaja en la primera salvación
+161	Desventaja en los siguientes # ataques.
+162	Desventaja en la primera tirada de ataque
+163	Desventaja en la primera tirada de ataque/turno
+164	Desventaja en la primera prueba de concentración de cada día.
+165	Desventaja en tu siguiente ataque
+166	Desventaja en tus propios ataques # asaltos
+167	Desventaja en salvaciones # h
+168	Decepcionado
+169	Desastres
+170	Cuerpo disciplinado
+171	Discordia (sordo # asaltos)
+172	Bot de Discord
+173	Discord sin configurar
+174	Webhook de Discord
+175	Discordia con Sueño
+176	Discordia con Mente
+177	Discordia con Piedra
+178	Coro discordante
+179	Descubierto por
+180	Libro de descubrimientos
+181	Códice de descubrimientos (#)
+182	Bono a Retirarse.
+183	Desintegrar (#/mes)
+184	Disipar magia (#/día)
+185	Disipar magia como reacción #/día
+186	Bestia trasplazante
+187	Piel de bestia trasplazante
+188	Pantalla
+189	Disolver magia.
+190	Disuelve lo no mágico.
+191	Disuelto
+192	Susurros disonantes
+193	Destilación
+194	Evento de destilación
+195	Distraído
+196	Desciende a Khyber (fragmentos de Khyber, # días)
+197	La adivinación no puede ver al portador
+198	Divino
+199	Égida absoluta divina
+200	Égida divina
+201	Vínculo divino
+202	Detección divina
+203	Grabado divino
+204	Juicio divino
+205	Derecho divino
+206	Vista divina #/día
+207	Chispa divina
+208	Divino o mejor
+209	Pruebas divinas
+210	Divinidad
+211	Mareado.
+212	Esquirla de la lámpara del genio
+213	Djinni
+214	Seda de djinni
+215	Chispa de deseo del djinni
+216	Daño y Azotado
+217	Daño/t
+218	Daño/t y Maldito
+220	Comerciante dohwar
+224	Ceniza gris de Dolurrh
+225	Dominio
+226	Dominar #/día
+227	Dominar #/día.
+228	Dominar #/sem., Telepatía # pies
+229	Dominar bestia (#/día)
+230	Dominar monstruo #/semana, +# CD de conjuros
+231	Dominar persona #/día
+232	Dominar persona #/descanso.
+233	Ponerse # acción
+234	Ponerse +# min y Torpe
+235	Ponerse como acción adicional
+236	Ponérselo lleva # minuto más, Torpe.
+237	Se pone y se quita en # acción.
+238	Campana de la perdición
+239	Esencia de la perdición
+240	Canalizador de la perdición
+241	Tripa de la perdición
+242	Corazón de la perdición.
+243	Entramado de la perdición
+244	Miembro de la perdición
+245	Malla de la perdición
+246	Placas de la perdición
+247	Pulido de la perdición
+248	Caparazón de la perdición
+249	Sello de la perdición
+250	Núcleo de la perdición
+251	Martilleo de placas de la perdición
+252	Temple del agua de la perdición
+253	Corazón doble
+254	Doppelganger
+255	Latente
+256	Los vínculos de sinergia latentes despiertan igualmente como Avivados (+#).
+257	Las dosis dañan a los muertos vivientes que las tocan
+258	Las dosis nunca se estropean
+259	Punteado
+260	Apagado (sin magia).
+261	Llamas apagadas
+262	Apagado.
+263	Emplumado de paloma
+264	Descargar una copia completa
+265	Trabajo de tiempo libre
+266	Dracoliche
+267	Gema filacteria de dracoliche
+268	Acorazado draconiano
+269	Soldado de a pie draconiano
+270	Mago draconiano
+271	Cerebro draconiano
+272	Caparazón adaptable dracónico
+273	Amplificación dracónica
+274	Inmunidad dracónica al aliento
+275	Elemento dracónico
+276	Guardia dracónica
+277	Corazón dracónico
+278	Protección de la Profecía Dracónica
+279	Protección de la Profecía Dracónica (técnica antigua)
+280	Rugido dracónico.
+281	Forma dracónica (forma de dragón)
+282	Alma dracónica
+283	Espíritu dracónico
+285	Caballo de tiro
+286	Dragón
+287	Aspecto de dragón
+288	Bendecido por dragones
+289	Sangre de dragón
+290	Hueso de dragón
+291	Alabeo del hueso de dragón por el agua
+292	Elegido del dragón
+293	Cáscara de huevo de dragón
+294	Miedo de dragón #/día
+295	Piedra corazón de dragón
+296	Piel de dragón (CA +# e inmunidad)
+297	Cazador de dragones
+298	Escama de dragón
+299	Bisel de escama de dragón
+300	Lasca de escama de dragón
+301	Avistado por dragones
+302	Seda de dragón
+303	Alma de dragón
+304	Hablante de dragones
+305	Tortuga dragón
+306	Tortuga dragón
+307	Aleta de tortuga dragón
+308	Corazón de tortuga dragón
+309	Golpe al dragón
+310	Golpe al tesoro de un dragón
+311	Dragón de la desesperación
+312	Aliento de dragón #/día sin espacio.
+313	Flecha de Aliento de dragón #/día
+314	Maldición del dragón.
+315	Alma de dragón
+316	Tocado por dragones
+317	Cieno de sangre de dragón
+318	Gólem de hueso de dragón
+319	Dracónido de Bahamut
+320	Dracónido de Sardior
+321	Dracónido de Tiamat
+322	Sectario colmillo de dragón
+323	Injertador de carne de dragón
+324	Atadura de piel de dragón (técnica perdida)
+325	Técnicas de marca de dragón
+326	Herederos de marca de dragón
+327	Marcas de dragón
+328	Dragonel
+330	Escama de dragón
+331	Escama de dragón (◆✹)
+332	Martilleo de escama de dragón
+333	Hallazgo de fragmento de dragón.
+334	Fragmentos de dragón
+335	Vínculo del alma de dragón
+336	Sectario alma de dragón
+337	Ascua del alma de dragón
+338	Sectario ala de dragón
+339	Drena # PG/t y Condenado
+340	Drena # PG/t.
+341	Flecha drenante.
+342	Represalia drenante.
+343	Drena # PG por turno, Condenado.
+344	Drena # PG.
+345	Drena # PG/t.
+346	Compañero draco
+347	Cuerno de draco
+348	Tendón de draco
+350	La tensión parece viva.
+351	Bastidor de peso de tensión
+352	Inconveniente
+353	Pavor
+354	Pavor (asustado # asaltos)
+355	Aura de pavor #/día
+356	Aura de pavor.
+357	Alma del rey del pavor
+358	Correteador del pavor
+359	Pensamiento de pavor
+360	Guerrero del pavor
+361	Susurro de pavor
+362	Sueño #/semana
+363	Atadura onírica
+364	Botella de sueños
+365	Jaula de sueños
+366	Talla onírica
+367	Tela onírica
+368	Corriente onírica
+369	Ojo onírico
+370	Canalizador onírico
+371	Gasa onírica
+372	Corazón onírico
+373	Infusión onírica
+374	Horno onírico
+375	Líneas oníricas
+376	Molde onírico
+377	Aguja onírica
+378	Pacto onírico
+379	Pintor de sueños
+380	Placas oníricas
+381	Escritura onírica
+382	Caparazón onírico
+383	Canción onírica
+384	Chispa onírica
+385	Vapor onírico
+386	Vigilia onírica
+387	Protección onírica.
+388	Tejido onírico
+389	Núcleo onírico
+390	Objetos oníricos
+391	Sueño una vez por descanso largo
+392	Visiones en sueños
+393	Visiones en sueños para todos
+394	Ebrio de sueños
+395	Alambre hilado en sueños
+396	Despertado en sueños
+397	Atrapasueños
+398	Red atrapasueños
+399	Canalizador del soñador.
+400	Corazón del soñador

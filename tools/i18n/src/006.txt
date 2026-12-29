@@ -1,0 +1,400 @@
+The Great Crag
+The Market
+The Mournland
+The Quench
+The Void Looks Back
+The anvil
+The armor changes with you
+The armor heals itself and you
+The blade cools through its colors.
+The color modes also shift the colors of the whole page, item pictures and minigames included, so reds and greens stay different.
+The creature you hit gets the penalty shown until the start of your next turn (or on its next save).
+The damage ignores resistance (and immunity, if shown). "Ignores +# AC from shields": the target's shield bonus does not count. "Ignore cover": half and three-quarters cover give the target no bonus.
+The extra attack from fighting with two light weapons is part of your Attack action, so it does not cost your bonus action.
+The extra damage shown is half fire and half necrotic, so fire resistance only halves part of it.
+The first Instability each of your items gains is ignored
+The forge
+The forge in one minute
+The forge is on the road.
+The forge stays Serene up to # more Instability this forging.
+The front page of the Anvil Gazette
+The item awakens one tier higher (unless it shatters).
+The item awakens with one more Echo (if it reaches the third tier).
+The item awakens with one more Echo, and one of its Echoes is already awake.
+The item breaks when stated (on a natural #, or at once).
+The item can cast one spell once per day, with no spell slot.
+The item can catch fire
+The item can hold four Fusions instead of three.
+The item can hold four Fusions, and each Fusion needs only # and #.
+The item cannot be broken, bent or rusted by normal means.
+The item eats at you
+The item feeds on you
+The item fights your aim
+The item gains the Signature power of its strongest essence, even below tier III.
+The item gives light (bright in the radius shown, dim for the same again), or glows faintly when the named creatures are within # ft, warning you.
+The item is a character with the Intelligence shown, its own personality and goals, and can speak to its wielder (Telepathy if listed).
+The item is ruined by that step
+The item is the bane of that creature type: +#d# damage against it, and the creature has disadvantage on saves against the item's powers. "Bonewane (#st level) #/d" is the Bane spell, once per day.
+The item makes no sound.
+The item repairs its own damage overnight. "Repair #/d": once a day it can undo a Brittle, Cracked or broken result.
+The item sheds bright light # ft; undead and fiends in it have disadvantage on attacks against you.
+The item weighs almost nothing
+The item's extra damage all turns necrotic, or -# AC on armor, as shown.
+The item's tier.
+The last failed technique of this forging becomes a Basic success.
+The letters of a word of power are scrambled.
+The magic went in weaker than planned
+The market (# supplies)
+The more of one essence an item gathers, the stronger its powers: tiers I to V at #, #, #, # and #.
+The next event roll gets +#, steering it toward the good results.
+The next event roll is made twice; the better result counts.
+The next failed technique costs no points and adds less Instability.
+The next forge hand you ask helps at +# and cannot fumble.
+The next minigame is one step easier.
+The next natural # on a check counts only as a failure.
+The number shown on the d# itself, before any bonus. "Shatters on Nat #" happens only when the die shows #.
+The omen is read again, undoing the old one.
+The rest are roleplay only, with no rule effect.
+The shape is off
+The smith or wielder takes the damage shown once, when the step goes wrong.
+The steel glows hotter and cooler.
+The tables show which bonds a choice would form.
+The target catches fire
+The target moves and your arrow takes time to fly.
+The techniques used on items forged for you shape your style (Stormwright, Frostwright...).
+The total picks the item's tier, from scrap to legend.
+The two-minute tour
+The weapon hits incorporeal and ethereal creatures normally and ignores their resistance.
+The wind pushes the arrow off course.
+The work rolls along a tilting beam.
+Theme
+These are D&D spells (Xanathar's Guide to Everything).
+They are not powers.
+They have no rule effect
+They work once per day unless the item says otherwise.
+Thief
+This forging's item cannot shatter at the Awakening.
+This forging's item cannot wake cursed.
+This forging's item earns # more coin when it is finished.
+This item can neither shatter nor wake cursed.
+Thornfield
+Thornring
+Thornwall
+Thought Ward
+Thoughtseeker
+Thrallbane
+Thrallbind
+Thrallchain
+Thrallhush
+Thralllash
+Thrallsnare
+Three bolts that restrain on a hit (DC # Str).
+Three glyphs.
+Three loads.
+Three patterns.
+Three runes.
+Three sets.
+Three shots.
+Three straps keep slipping.
+Three volleys.
+Three walls.
+Three words.
+Thrifty
+Throne Heart
+Thronehold
+Thrown
+Thunder
+Thunder Arrow
+Thunder Reprisal
+Thunder Ward
+Thunderfield
+Thunderlash
+Thundernova
+Thunderring
+Thunderwall
+Thurimbar
+Tick it before you play.
+Tidal Arrow
+Tidal Wave
+Tide
+Tidebane
+Tidebeckon
+Tidebloom
+Tidefield
+Tidefield (#th level) once per day.
+Tidering
+Tidewall
+Tighten the Straps
+Tilt left and right to keep it in the gold middle while gusts push it about.
+Time
+Time Slip
+Time Weaver
+Time stops
+Titan (#).
+Titan's
+Too Heavy
+Too Soft
+Too tight is as bad as too loose.
+Topple
+Torn
+Torn / Bruised
+Touch
+Touch a creature that died within the last # days: it returns to life with # HP.
+Touch a creature that died within the last # years: it returns to life with all HP.
+Touch a creature that died within the last minute: it returns to life with # HP.
+Touched by Fate
+Toxic
+Toxic Arrow
+Toxic Mail
+Trace the Glyph
+Traelyn
+Trample
+Trample (Prone)
+Trample Shot
+Translucent
+Travel
+Trolanport
+Trophy Hunt
+True Flight
+True Line
+Truth
+Truth Ward
+Try any crafting game.
+Tsunami
+Tune the String
+Turn over two buckles at a time and find every matching pair in as few tries as you can.
+Turn the tension until your string vibrates like the gold wave, then Lock it.
+Twangs
+Twin Hammer
+Two Star Shards for the forge.
+Two circuits.
+Two constellations.
+Two essences together can form a Fusion; opposite essences clash into Discord or a Paradox.
+Two rounds
+Two spirits appear within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# bludgeoning damage.
+Two spirits appear within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# psychic damage.
+Two-Handed
+Type the table code your DM gave you.
+Tzanthus
+Unbreakable
+Unbreakable / Indestructible
+Uncanny Dodge.
+Uncommon
+Unconscious
+Unconscious / Sleepwalker
+Undead and constructs give no healing.
+Undertow
+Undetectable
+Undo
+Uneven
+Unheard
+Unheard / Whisper Arrow
+Unlucky
+Unlucky / Bad Luck
+Unravel
+Unraveled
+Unruly
+Unruly / Unstable
+Unscramble the Word
+Unseasoned
+Unseasoned, Uneven, Wobbly, Misaligned: -# to hit (or -# Perception, as shown). "Scope shatters": the sight broke, no range bonus.
+Unstable
+Until # items
+Up to # creatures gain # temporary HP at the start of each of their turns and can't be frightened, for # minute.
+Up to # creatures within # ft add #d# to attack rolls and saves for # minute (concentration).
+Up to # creatures within # ft regain #d#
+Up to # creatures within # ft: Charisma save or banished to a harmless demiplane for # minute (concentration).
+Up to # creatures within # ft: Charisma save or subtract #d# from attacks and saves for # minute.
+Up to # creatures within # ft: Dexterity save or charmed for # hours and follows your reasonable suggestions.
+Up to # creatures within # ft: Dexterity save or frightened for # minute.
+Up to # creatures within # ft: Strength save or charmed or confused for # minute (any creature).
+Up to # creatures within # ft: Wisdom save or charmed for # hours and follows your reasonable suggestions.
+Up to # creatures within # ft: Wisdom save or charmed or confused for # minute (any creature).
+Up to # creatures within # ft: Wisdom save or frightened for # minute.
+Up to # creatures within # ft: Wisdom save or paralyzed for # minute (any creature).
+Up to # creatures within # ft: Wisdom save or stunned for # minute (# HP or fewer).
+Urthhold
+Use
+Use dice like #d#+# or #d#+#d#
+Use the damage type of its dominant essence (fire for Flame, cold for Frost, lightning for Storm, and so on); the DM decides if it is unclear.
+Use the penalty written next to it (-# Atk, -# AC, Disadv, lose # slot, Vuln Fire...).
+Use your reaction when hit
+Use ⤓ Save a copy on any item, or ☁ Cloud save on the Claude page (if the DM shared the forge with you as a Contributor) to keep them safe and move to another device.
+Uses as shown.
+Uses per day (regained at dawn or after a long rest), per week, or per rest. "Bastionshell (#rd level) #/d" means you can use Bastionshell (#rd level) once, then again after a long rest.
+Uses per day as shown.
+Usurper
+Utility
+Vacuum
+Valshar'ak
+Varna
+Vathirond
+Vedykar
+Veilmask
+Veilshroud
+Veilveil
+Veilwall
+Venom
+Versatile
+Versatile (d#): use the bigger die two-handed.
+Very Rare
+Very hard
+Very rare
+Vex
+Vitalbalm
+Vitalmend
+Vitalshell
+Vitalsong
+Void
+Void Suck
+Void Touched / Oily
+Volley
+Volley / Scatter / Extra Shot / Rapid Shot
+Volley Rhythm
+Vorpal
+Vorpal #
+Vorpal #-#
+Vralkek
+Vuln = take double. "Vuln Fire" means you (or the item, if it says so) take double fire damage.
+Vuln Fire
+Vulnerable
+Vulyar
+Wail
+Wail Arrow
+Wait # seconds before sending a roll, so I can take it back
+Wait for LOOSE!, then tap as fast as you can.
+Waiting for the DM to light the forge.
+Waking Chime
+Walk Walls
+Walk Walls / Pass Wall
+Wardguard
+Warding
+Warding Paste
+Warding Rune
+Wardmantle
+Wards on armor
+Wardshell
+Warped
+Warped / Bent / Buckles
+Warps
+Watch the archers loose in a rhythm, then tap the same rhythm back.
+Water got into the metal
+Waterlogged
+Watertight / Waterproof
+Wave Shell
+Weakened
+Weakened, Withers, Pale, Dull
+Weaker versions of the spell, once per day unless shown: Duskwane-lite = poisoned and disadvantage on Con saves for # minute; Starfield-lite = #-ft radius, #d# per turn; Glacierburst-lite = #d# cold in a #-ft radius; Ironmantle-lite = immune to charm and mind reading for # hour; Mossmask (#st level) Hit = a hit creates a #-ft fog cloud; Cone Cold = Frostbloom (#th level); Sandstorm Cloud = see Squallring (#th level) / Sandstorm; Antimagic Cone = a #-ft cone where magic stops working for # round.
+Weapon
+Weapon forge
+Weapon masteries (# rules)
+Weapon properties
+Weavecraft
+Weavelash
+Weavemaking
+Weaverally
+Weaveshift
+Weavesurge
+Weaveword
+Weavework
+Weeping / Refraction
+Weeps
+Weeps, Creaks, Revealed, Bald
+Weightless
+Weightless / Featherweight
+Were/Ghost Bane
+What do you want? e.g. a flame longsword
+What is it for?
+What the short ability words on forged items do at the table.
+What you find is yours
+What your rank gives you
+When a forging is yours, only you roll for it, and the DM may let you keep forging on your own: each next step arrives as soon as you finish the last.
+When a melee attack would hit you, use your reaction to add +# to AC against it.
+When a spell or magical attack damages you, the caster takes the damage shown (once per turn).
+When a word appears with no bracket, use the rule in this codex.
+When an item is finished at the forge, you can keep it here (or the DM gives it to your character).
+When it looks up (red: freeze), do not move.
+When the DM calls on you, it appears here.
+When the DM sends you on an expedition or to harvest a monster, you roll the d#.
+When the forge calls on you, a card appears on your page: choose, roll or play a short crafting minigame.
+When the forge calls you, the card at the top shows what to do.
+When you drop to # HP, everything within # ft takes #d# necrotic.
+When you drop to # HP, you instead regain hit points (Rekindles: half your max HP; Rebirth: all of them) and burst in flame (Rebirth adds a Kilnnova (#rd level) centered on you).
+When you hit a creature, a spectral chain binds it to you: it cannot move farther away from you until the end of its next turn (Strength save DC # ends it early).
+When you hit with a melee attack, you can make one more attack against a second creature within # ft of the first, also in reach.
+When you hit, you regain hit points equal to the extra damage shown ("Lifesteal #d#": deal #d# extra necrotic and heal #d#). "Life Drain #/d" works once per day for #d#.
+When you score a critical hit, roll one extra weapon damage die and add it.
+Whetstone
+Whetting Oil
+Whisper Arrow
+Whisper Secrets
+Whisperbind
+Whisperchain
+Whisperhush
+Whisperlash
+Whispersnare
+Whisperyoke
+Whisperyoke (#st level): Wisdom save DC # or fall asleep for # minute (wakes if damaged).
+Wild Magic
+Wild Magic +#: when you cast a spell, roll a d#; on a #-# (instead of #) you roll on the Wild Magic Surge table.
+Wild Magic Surge
+Wild Surge
+Wild Surge on crit
+Wildhide
+Willbind
+Willchain
+Willhush
+Willnova
+Willsnare
+Willyoke
+Win a forge duel.
+Windcrossing
+Windleap
+Windleap (#nd level) and one #st-level spell once per day each.
+Windstep
+Windstride
+Windway
+Winter
+Winter Ward
+Winter's Bite
+Wisdom save or the creature is cursed for # minute: your attacks deal it #d# extra necrotic damage and it has disadvantage on one ability's saves.
+Wish
+With no bracket, the item gives nothing from that step.
+With no number
+Witherbane
+Withered
+Witherguard
+Witherlash
+Withermark
+Withers
+Witherwall
+Witherwane
+Witness Ward
+Wobbly
+Work out how much metal the recipe needs and pick the answer before the coals cool.
+Workshop
+World Breaker
+Worldsmith (#).
+Wroat
+Wyvernskull
+Xandrar
+Yellowed
+You age the number of years shown.
+You and up to # creatures step to any place you know on this plane, or onto another plane.
+You are always invisible.
+You are invisible for # minute, even while you attack or cast (concentration).
+You are invisible until the start of your next turn.
+You are poisoned (disadvantage on attacks and checks) for the time shown.
+You can hire hands when a forging for you is at its first step (choosing the material).
+You can take the Disengage action as a bonus action.
+You can walk on lava and burning ground without harm.
+You cannot end the attunement until the curse is removed (Remove Curse).
+You cannot regain hit points while attuned (Withered: also your max HP drops by # until the curse ends).
+You earn a point for each item forged for you (two for a strong one).
+You earn a shard when you roll a natural # on a called check; a Stardust Pouch from the Workshop gives two, and the DM can grant them.
+You inscribe a glyph that triggers a chosen effect when a creature passes it (save vs the item's DC).
+You learn where a creature or object you know is, within #,# ft, or ask the DM one question about the next # days.
+You lose #d# Intelligence permanently (Balmbalm (#th level) restores it).
+You lose your next turn.
+You make # berries (each heals # HP) or a fist-sized piece of plain material.
+You make a plain object up to a #-ft cube from shadowstuff; it lasts # hour per level of this spell.

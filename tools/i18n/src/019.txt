@@ -1,0 +1,400 @@
+Force Strike
+Force a failed save #/day
+Forcecage #/week
+Foresee a death and fail to prevent it.
+Forest Green
+Forest King's Antler Crown
+Foretold
+Forge
+Forge # items.
+Forge (anvil and drone)
+Forge Crown
+Forge Festival
+Forge Fire
+Forge Fire Weapon
+Forge Hands
+Forge Haste
+Forge Heat
+Forge Heat Immolation
+Forge Hymn
+Forge Log
+Forge Mastery
+Forge Points
+Forge a Legendary item.
+Forge a Pure item.
+Forge a cursed item.
+Forge a villain item
+Forge accidents on natural #s
+Forge an item carrying two Gifts or Scars.
+Forge an item of the top tier.
+Forge an item with a Fusion.
+Forge an item with a Paradox.
+Forge at all four forges.
+Forge at the Mythic campaign stage.
+Forge cam
+Forge cam on (tap to turn off)
+Forge campaign
+Forge cat
+Forge city
+Forge conditions
+Forge conditions each session
+Forge creature
+Forge disaster
+Forge disasters
+Forge duels
+Forge duels between players or against NPC smiths
+Forge events
+Forge fee on the road
+Forge festival
+Forge festivals
+Forge fire
+Forge for
+Forge forecast
+Forge hall
+Forge hand
+Forge heat
+Forge here
+Forge in all four forges.
+Forge in secret; nothing is saved
+Forge in silence
+Forge it
+Forge league
+Forge level
+Forge on another plane
+Forge one item with three players taking turns.
+Forge only before dawn
+Forge only for those in need
+Forge plan
+Forge prices on the road
+Forge relics
+Forge rules
+Forge setups
+Forge size
+Forge skins
+Forge statistics
+Forge statistics (all sessions)
+Forge stock
+Forge strong items for your villains
+Forge the loadout
+Forge traditions
+Forge under six different omens.
+Forge under six different patrons.
+Forge with a trophy material.
+Forge with two forge hands.
+Forge › Smiths
+Forge → At the anvil
+Forge → Forge rules
+Forge → Smiths
+Forge → Traditions
+Forge → 📣 Discord.
+Forge's Endurance
+Forge-Ash Beard
+Forge-Born.
+Forge-Kin Visit
+Forge-Pressed
+Forged
+Forged in a dream of a god.
+Forgefather's Anvil Chip
+Forgeheart
+Forgeheart Void Weakening
+Forget a player
+Forget this player
+Forging
+Forging books
+Forging books and what each player has read
+Forging fees
+Forging for
+Forging replay
+Forging skill
+Forging skill bonus
+Forging tale
+Forgive someone who wronged you.
+Forgotten
+Formless
+Formless Adaptation
+Fortune Arrows
+Fortune Bamboo
+Fortune Bark
+Fortune Falls
+Fortune Favors
+Fortune Finish
+Fortune Focus
+Fortune Glyph
+Fortune Heart
+Fortune Kiln
+Fortune Limb
+Fortune Plate
+Fortune Rune
+Fortune Shell
+Fortune Soul
+Fortune's Brass
+Fortune's Brass (✤♪)
+Fortune's Brigandine
+Fortune's Edge
+Fortune's Favor.
+Fortune's Favored
+Fortune's Favour
+Fortune's Focus.
+Fortune's Lute Pick
+Fortune's Tooth
+Fortune's Wheel
+Fortune-Favoured
+Fossil
+Foundry VTT journal (macro)
+Four Fires
+Four-Leaf
+Four-Leaf Gambeson
+Four-Leaf Locket
+Four-Leaf Reed
+Four-Leaf Wood
+Four-Leaf Wood (✤✿)
+Fox-Spirit Bargain
+Fractal Mascot
+Fractine
+Fractured
+Fractured.
+Fragment Binding
+Fragment sites
+Fragments
+Frame
+Frame Casting
+Frame Event
+Fraz-Urb'luu
+Free (testing, or a gift)
+Free a prisoner or slave.
+Free some space
+Freedom Stock
+Freedom of Movement.
+Freeze #/day.
+Freezer Burn
+Freezing Arrow #/day.
+Freezing Arrow.
+Freezing Sphere #/week
+Freezing Volley
+Friday group
+Fried (#d# Lightning)
+Friendly rivalries
+Friendly rivalry
+Fright Aura
+Frighten
+Frighten (DC #).
+Frighten DC#.
+Frighten attackers on crit (DC #).
+Frighten on crit
+Frightened
+Frightened # hr, #d# Psychic
+Frightened # rnd
+Frightened Start
+Frightened on crit
+Frightened.
+Frightens wild animals
+Frightful Presence #/day.
+Frightful Roar #/day.
+Frog
+Froghemoth
+From Dirge Hill
+From Fortune Falls
+From Grimhollow
+From House Cannith
+From House Deneith
+From House Ghallanda
+From House Jorasco
+From House Kundarak
+From House Lyrandar
+From House Medani
+From House Orien
+From House Phiarlan
+From House Sivis
+From House Tharashk
+From House Thuranni
+From House Vadalis
+From Serpent Vale
+From The Abyssal Rift
+From The Anvil Plains
+From The Ashen Peaks
+From The Astral Sea
+From The Black Mire
+From The Blight Moor
+From The Bone Garden
+From The Chain Pit
+From The Clocktower Ruins
+From The Clockwork City
+From The Coral Throne
+From The Courts of Brass
+From The Crimson Marsh
+From The Crystal Caverns
+From The Dragon Graveyard
+From The Dreaming Shore
+From The Drowned Library
+From The Dune Sea
+From The Echo Vale
+From The Ember Deeps
+From The Emerald Jungle
+From The Fangwild
+From The Flesh Gardens
+From The Forgotten Temple
+From The Frozen Wastes
+From The Giant's Steps
+From The Glass Desert
+From The Glimmerfen
+From The Hollow Necropolis
+From The Hollow Star
+From The Infinite Library
+From The Ironwood Forest
+From The Mind Maze
+From The Mirror Deeps
+From The Mirror Lake
+From The Moonlit Vale
+From The Nightbloom Fields
+From The Old Battlefield
+From The Quiet Wood
+From The Rift March
+From The Salt Flats
+From The Shadow Realm
+From The Sky Harbor
+From The Sky Ruins
+From The Smoking Isles
+From The Soul Mere
+From The Storm Coast
+From The Storm Spires
+From The Sunken Reef
+From The Thunderspire
+From The Twilight Grove
+From The Underdark Deeps
+From The Verdant Maw
+From The Well of Truth
+From The Witchwood
+From a banshee, laid to rest
+From a basilisk's lair
+From a beholder
+From a cursed artefact
+From a demon of the Abyss
+From a destroyed iron golem
+From a destroyed lich
+From a displacer beast
+From a dragon's chest
+From a fire salamander
+From a frost giant
+From a liquid metal that hides from light
+From a meteor crater
+From a mind flayer
+From a patron
+From a pegasus, freely given
+From a phoenix's nest
+From a storm roc
+From a unicorn, freely given
+From a wyvern
+From a yeti
+From an ancient scroll
+From an ancient treant
+From an owlbear
+From ancient ruins
+From bronze that breathes like a sleeping animal
+From copper that crawls toward lightning
+From iron grown inside an ancient tree
+From the Aboleth
+From the Adult Blue Dragon
+From the Adult Silver Dragon
+From the Adult White Dragon
+From the Air Elemental
+From the Ancient Black Dragon
+From the Androsphinx
+From the Animated Armor
+From the Ankheg
+From the Azer
+From the Balor
+From the Banshee
+From the Basilisk
+From the Behir
+From the Black Pudding
+From the Bugbear
+From the Bulette
+From the Centaur
+From the Chimera
+From the Chuul
+From the Cloaker
+From the Cloud Giant
+From the Couatl
+From the Deva
+From the Dire Wolf
+From the Djinni
+From the Dragon Turtle
+From the Dryad
+From the Earth Elemental
+From the Efreeti
+From the Ettin
+From the Fire Elemental
+From the Fire Giant
+From the Flesh Golem
+From the Flying Sword
+From the Frost Giant
+From the Gargoyle
+From the Gelatinous Cube
+From the Ghoul
+From the Giant Eagle
+From the Giant Scorpion
+From the Giant Shark
+From the Giant Spider
+From the Goblin
+From the Green Hag
+From the Griffon
+From the Hell Hound
+From the Hill Giant
+From the Hobgoblin Captain
+From the Hydra
+From the Imp
+From the Iron Golem
+From the Kraken
+From the Last War
+From the Lich
+From the Manticore
+From the Medusa
+From the Mimic
+From the Minotaur
+From the Mournland's fallen titans
+From the Mummy Lord
+From the Night Hag
+From the Nightmare
+From the Ogre
+From the Orc War Chief
+From the Otyugh
+From the Owlbear
+From the Pegasus
+From the Phase Spider
+From the Pit Fiend
+From the Planetar
+From the Polar Bear
+From the Pseudodragon
+From the Purple Worm
+From the Rakshasa
+From the Remorhaz
+From the Roc
+From the Rug of Smothering
+From the Rust Monster
+From the Saber-Toothed Tiger
+From the Salamander
+From the Shadow
+From the Shambling Mound
+From the Solar
+From the Stone Golem
+From the Storm Giant
+From the Tarrasque itself
+From the Treant
+From the Troll
+From the Unicorn
+From the Vampire
+From the Water Elemental
+From the Werewolf
+From the Wight
+From the Will-o'-Wisp
+From the Winter Wolf
+From the Wraith
+From the Wyvern
+From the Xorn
+From the Young Gold Dragon
+From the Young Green Dragon
+From the Young Red Dragon
+From the Zombie
+From the deep sea
+Frost Aura.
+Frost Brittleness

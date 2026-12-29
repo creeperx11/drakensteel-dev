@@ -1,0 +1,400 @@
+For # minutes you see and hear a place you know within # mile.
+For # minutes you sense magic within # ft and learn an item's properties by touch.
+For # minutes you watch a creature you name, anywhere on this plane (Wisdom save to resist).
+For Hire
+Forge hands
+Forge hands help you at +# when you ask them
+Forge results with the effect written beside them.
+Forge spells
+Forge-Sovereign (#).
+Forge-hand's Salve
+Forge-hand's Wage
+Forms
+Four draws, and an overdraw snaps.
+Four recipes.
+Four rounds.
+Four shots.
+Four strikes.
+Fragile
+Frayed
+Free Cast
+Freedom
+Freedom of Movement
+Freeze
+Freezing
+Freezing Arrow
+Fright / Fear Aura
+Frighten / Fear DC
+Frighten DC
+Frightened of the item for # hour and #d# psychic damage.
+Frightful / Draconic Roar
+Frightful Presence
+Frightful Presence once per day.
+Frost
+Frost / Hellfire Aura
+Frostbite
+Frostbloom
+Frostlash
+Frostmantle
+Frostwater Cask
+Full-size market
+Furnace Plate
+Fused to hand
+Fusion Catalyst
+Fusions, Paradoxes and flaws on items forged for you are written here, so you can aim for (or avoid) them next time.
+Gain the levels of Exhaustion shown (each level: -# to d# rolls and -# ft speed).
+Galethspyre
+Garg Slayer
+Gargantuan Slayer
+Gatecall
+Gatecrossing
+Gateleap
+Gatestep
+Gatestride
+Gateway
+Gatherhold
+Gaudy
+Gem Pouch
+Ghalt
+Ghost / Seeking / Homing Arrows
+Ghost Arrow
+Ghost Arrows
+Ghost Arrows ignore cover and walls up to # ft thick.
+Ghost Bane
+Ghost Form
+Ghost Touch
+Ghost Ward
+Ghostflight
+Giant / Gargantuan Slayer
+Giant Slayer
+Gilded Leaf
+Give an item nine deeds.
+Gives the forge one more reagent.
+Glacierburst
+Glacierdart
+Glare
+Glare / Lost in Shadow
+Glass Burst
+Glass Shell
+Gleamfield
+Gleamhost
+Gleamrally
+Gleamsurge
+Gleamsurge (#th level): allies in it have advantage on saves, and attackers have disadvantage against them; fiends and undead that hit them are blinded.
+Glide
+Glide #ft
+Gloamdart
+Gloamlash
+Gloamveil
+Glows
+God-Touch
+Godforged (#).
+Gold Flux
+Golden motes count double.
+Grand Forge
+Grapple
+Grave Chill
+Grave Plate
+Grave Rot
+Gravebane
+Graverekindle
+Gravespear
+Gravity Well
+Gravity Well (arrow): the same around where the arrow lands, once per day.
+Graywall
+Graze
+Greed / Perm Charm
+Greedy
+Green-weak
+Green-weak (deuteranopia) is the most common kind; red-weak is protanopia; blue-yellow is tritanopia.
+Greenheart
+Grindstone
+Gritty
+Groot Protocol
+Grounded
+Grounded, Muffled, Dims, Doused
+Guided tour
+Guiding
+Guild Charter
+HP regen
+Half-see-through
+Halo
+Halo Arrow
+Halonova
+Halorally
+Halves the forge's Instability and mends one scar.
+Hammer Out Dents
+Hammer Rhythm
+Hard
+Hard and Very hard need #% for Perfect, #% for +#, #% for +#.
+Harpoon
+Harpoon Shot
+Harvest
+Harvest Guard
+Harvest a prime part from a monster.
+Haste Always
+Haste SR
+Hatheril
+Haughty
+Haunted
+Haunted, Possessed, Migraine
+Have an item survive a Critical forge.
+Heal # HP on crit
+Heal # on hit
+Heal on hit
+Healing
+Heavy
+Heavy (Range -#)
+Heavy (Str Req)
+Heavy Heart
+Hellfire
+Hellfire Arrow
+Hellfire Burn
+Helping save the forge from a disaster
+Herald's
+Hero (#).
+Hidden Blade
+Hidden Blade / First hit from hiding
+Hide BA
+Hide BA / Intimidating
+Hide as a bonus action (in dim light, as shown).
+Hides the Renown, Shop, Altar and Brew tabs until you have items to use them with.
+Highest
+Hire up to two hands for your own forging, from your purse, before it begins.
+Hit each one exactly that many times; too many raises a bump.
+Hits Ethereal
+Hits Ethereal": the weapon can hit creatures on the Ethereal Plane and incorporeal creatures normally. "Ethereal" or "Incorporeal" on you: you can pass through objects (ending a turn inside one deals #d# force) and cannot be grappled or held.
+Hitting it again does not stack this.
+Hoarnova
+Hoarwall
+Hold Focus
+Hold the Line
+Hold to draw; the tension climbs faster and faster.
+Hold to pour, let go to stop and move to the next vial.
+Hold to pump the bellows.
+Hold to widen its orbit and let go to tighten it; keep it inside the gold ring.
+Holy Aura
+Homing
+Hover / Perm Fly
+How many
+How many dice
+How the forge works
+How the forge works, for players.
+How to read item text
+How you earn it
+Huge and bigger creatures can make a Strength save (DC #) to resist.
+Hums
+Hums / Rattles / Loud
+Hunter's Sight
+Hush
+Hushmail / Whisper Mail
+Hymn Ward
+I am a co-DM
+Ice Storm-lite
+Icewater Bucket
+If it disagrees with you, the DM can have it resist (a Charisma contest).
+If your attack misses, the target still takes damage equal to your ability modifier (same damage type).
+Ignite
+Ignite on crit
+Ignore Res
+Ignore Res/Imm
+Ignore any single hit that deals less damage than the number shown; a hit that meets it deals full damage.
+Ignore cover/AC
+Ignore immunity
+Ignores
+Immortal (#).
+Immovable / Mountain's Mantle
+Immune = take none.
+Immunity
+Immunity to being charmed and to having your thoughts read.
+Immunity to fire damage.
+Impenetrable
+Impenetrable (Dmg Thresh #): ignore hits of less than # damage.
+Incorporeal
+Indestructible
+Inferno
+Infinite Range (Line): your line spells reach as far as you can see.
+Infinity Ammo
+Infinity Ammo / Returning
+Init
+Initiative
+Initiative / Saves bonuses
+Inspire
+Inspire #/d
+Instability
+Instakill
+Instakill #
+Instant Success
+Instead of a spell slot, lose # HP per spell level (#d# back on a kill, as shown).
+Instrument
+Intimidating
+Inventory
+Iron
+Ironmantle
+Ironshell
+Irontown
+It Grew With Me
+It deals no ability modifier damage.
+It dies if it cannot survive without it.
+It gives you away
+It makes noise
+It repeats the save at the end of each of its turns.
+It shows everything it does, and you can save a copy or ask to reforge or temper it.
+It stays hot
+Item quirks (no rule effect)
+Items
+Items forged for you awaken with one more Echo.
+Items forged for you earn skill points
+Items made for you appear on your Items tab with everything they do.
+Its ears twitch just before it looks; if it sees you move, you lose ground.
+Jal Paeridor
+Jam
+Jam / Load Act / Unseasoned
+Jammed
+Jammed / Drop
+Jams
+Jams on Nat #
+Jar of Sparks
+Jewelry
+Jinx
+Jinxed
+Join
+Join the table
+Journeyman (#).
+Ka'rhashan
+Karrlakton
+Keen
+Keen #
+Keen does not stack with itself.
+Keep the edge on the gold mark as it wanders across the wheel.
+Keep the heat inside the gold band, and fight the gusts.
+Keep them, rename them, add notes, attune to up to #, tick off charges as you use them (rests refresh them), and enter your stats so they show your real to-hit and damage.
+Keep your finger or pointer on it for as long as it lasts.
+Kennrun
+Keyword codex
+Keywords
+Khorvaire
+Kilnbloom
+Kilnfield
+Kilnlash
+Kilnnova
+Kindlebalm
+Kindlecraft
+Kindling
+Knockback
+Know
+Know Lies
+Know if a target is lying
+Korinath
+Korranberg
+Korth
+Korunda Gate
+Lakeside
+Large
+Larger
+Laser Beam
+Laser Beam / Lightning Loop
+Late
+Lathleer
+Lava Walk
+Lead the Target
+Learn
+Leave the others alone.
+Legend (#).
+Legendary
+Legendary and mythic materials only ever form bonds, never flaws.
+Let go inside the gold band.
+Level drain
+Ley Lines
+Lgt
+Lichdom
+Life
+Life Bond
+Life Drain
+Life Steal
+Lifesteal
+Light
+Lightning
+Lightning Arrow
+Lightning Loop
+Lightning Loop.
+Lite spells
+Living Carapace
+Living Legend
+Load Act
+Load BA
+Load Free
+Load Free / Load BA
+Loading
+Lodestone
+Lone
+Long
+Long Shot
+Long range has no Disadv
+Longsword
+Loose
+Loose / Slippery
+Loose ahead of it so they meet.
+Loose four arrows (Space or tap) in the calm moments, on the bullseye.
+Lord of Shadows
+Lore
+Loreomen
+Loresight
+Lose #d# HP/t
+Lose #d# Int
+Lost in Shadow
+Loud
+Lower modifier
+Luck
+Lucky
+Lucky #/d
+Lucky Horseshoe
+Lucky Mail
+Lucky Shot
+Lucky Strike
+Lullbind
+Lullhush
+Lullsnare
+Lullyoke
+Lunar Veil
+Madness
+Magic Resist
+Magic Resistance
+Make potions, oils and special arrows from your own purse: pay, play one crafting game, and the result goes to your pack.
+Maker's Mark
+Making
+Mana Leak
+Mana Leak / Random Eff
+Mana Pour
+Map
+Mark Prey
+Market
+Marketplace
+Mass Inspire
+Master (#).
+Master's Eye
+Master's Plans
+Masterwork is a fine non-magical item (+# to hit).
+Match the Buckles
+Max Dmg
+Max Dmg #/turn
+MaxHP -#: your maximum HP is # lower while attuned.
+Medium
+Medium (armor): add up to +# Dex to AC.
+Melee attackers
+Melts
+Mendbalm
+Mending Wax
+Mends one forge scar.
+Mendsong
+Mental Prison
+Merchant
+Mercy Shell
+Merylsward
+Migraine
+Min
+Min # Dmg dice
+Mind
+Mind Blank-lite
+Mind Blast once per day.
+Mindshield

@@ -1,0 +1,393 @@
+1	Chamán trasgo
+2	Dios
+3	Matadioses
+4	Mano de dios
+5	Astillado por un dios
+6	Robado a un dios
+7	Robo divino
+8	Condenación del toque divino
+9	Rechazo divino del toque divino
+10	Embrujo del toque divino
+11	Hierro forjado por dioses
+12	Divinidad.
+13	Matadioses
+14	Runa matadioses
+15	Matadioses o mejor
+16	Incrustación de astilla divina
+17	Se enfría, sin efecto
+18	Se calla, sin efecto
+19	Quedarse sin deudas da +# en el Despertar en su lugar.
+20	Oro
+21	Banda de oro
+22	Batido de oro
+23	Corazón de dragón de oro
+24	Escama de dragón de oro
+25	Bigote de dragón de oro
+26	Dragón de oro recién nacido
+27	Fiebre del oro
+28	Corazón de oro
+29	Incrustación de oro
+30	Pan de oro
+31	Tinta de pan de oro
+32	Anulación de sombras del pan de oro
+33	Pan de oro de la fortuna
+34	Mezcla de oro
+35	Tapón de oro
+36	Hilo de oro
+37	Dorado
+38	Manuscrito de pan de oro
+39	Bienvenida del dragón dorado.
+40	Filo dorado
+41	Canalizador dorado
+42	Destello dorado
+43	Hora dorada
+44	Fuego dorado
+45	Agrietamiento por fuego dorado
+46	Dorado con pan de oro
+47	Miembro de latón de gólem
+48	Arcilla de gólem
+49	Arcilla de gólem (◆▣)
+50	Placas de arcilla de gólem
+51	Tablilla de arcilla de gólem
+52	Corazón de gólem
+53	Corazón de gólem (#)
+54	Forja de corazones de gólem
+55	Cable de tendón de gólem
+56	Puntada de gólem
+57	Lasca de piedra de gólem
+58	Buena luz
+59	Bayas buenas #/día
+60	Bayas buenas #/día.
+61	Gorgona
+62	Goristro
+63	Gorran Cavahondo
+64	Ficha de Gorran Cavahondo
+65	Gorran Cavahondo, el Rey de la Montaña
+66	Cotilleos
+67	Clasificar un fragmento de dragón
+68	Clasifica un fragmento de dragón antes de añadirlo
+69	Clasificar y añadir
+70	Injerto
+71	Injertar un simbionte
+72	Gran diseño
+73	Gran maestro
+74	Mandil del gran maestro
+75	Obra de gran maestro
+76	Ojo de la abuela saga
+77	Lingote de granito
+78	Piel de granito
+79	Agarre +#
+80	Agarre +# a todos los enemigos a su alcance.
+81	Agarra a los atacantes con un crítico
+82	Agarra al impactar #/turno
+83	Agarrar/constreñir, alcance # pies
+84	Aferra los barcos que embiste
+85	Arco de garfio.
+86	Tumba
+87	Talla funeraria
+88	Tierra de tumba
+89	Sello del emperador de la tumba
+90	Vidrio de tumba
+91	Oro de tumba
+92	Corazón de tumba
+93	Horno de tumba
+94	Cordaje de tumba
+95	Mezcla de tumba
+96	Musgo de tumba
+97	Moho de tumba
+98	Aceite de tumba
+99	Mena de tumba
+100	Placas de tumba.
+101	Rito funerario
+102	Podredumbre de tumba (#d# a ti)
+103	Infusión de tumba
+104	Susurro de tumba
+105	Templado en la tumba
+106	Temple del frío de la tumba
+107	Núcleo de tumba
+108	Sepulturero
+109	Tenazas del sepulturero
+110	Acero de tumba
+111	Acero de tumba (✠☾)
+112	Placas de acero de tumba
+113	Pomo de guarda de tumbas
+114	Acabado de guardián de tumbas
+115	Colapso gravitatorio
+116	Gravedad
+117	Amplificador de gravedad
+118	Flecha de pozo de gravedad #/día
+119	Pozo de gravedad.
+120	Cieno gris
+121	Desgarrador gris
+122	Slaad gris
+124	Graz'zt
+125	Grasa #/día
+126	Grasiento (se cae)
+127	Excelente
+128	Gran campana.
+129	Gran fuelle
+130	Gran éxito
+131	Gran éxito
+132	Muy cazado
+133	Gran hacha
+134	Gran hacha (#d# cortante)
+135	Gran garrote
+136	Gran garrote (#d# contundente)
+137	Restablecimiento mayor #/día
+138	Restablecimiento mayor una vez por descanso largo.
+139	Restablecimiento mayor una vez por descanso largo; +# iniciativa
+140	Emisario mayor engendro estelar
+141	Mayor, descarga absoluta
+142	Mayor, mente cumbre
+143	Mayor, ley del caos
+144	Mayor, mundo lúcido
+145	Mayor, panacea
+146	Mayor, mar de dunas
+147	Mayor, vínculo soberano
+148	Mayor, el fin de los días
+149	Mayor, la última nota
+150	Mayor, el conjuro irrompible
+151	Mayor, hilo del destino
+152	Mayor, corona del crepúsculo
+153	Mayor, imperecedero
+154	Mayor, rueda del renacimiento
+155	Mayor, terremoto mundial
+156	Espadón
+157	Espadón (#d# cortante)
+158	Codicia (hechizado por el oro)
+159	Codicioso.
+160	Abishai verde
+161	Corazón de dragón verde
+162	Escama de dragón verde
+163	Lengua de dragón verde
+164	Dragón verde recién nacido
+165	Saga verde
+166	Slaad verde
+167	Protección verde
+168	Sanador verde
+170	Placas de corazón verde
+171	Temple de agua verde
+172	Miembro de madera verde
+173	Pulido de madera verde
+174	Grell
+176	Engranaje de gremlin
+177	Té de gremlin
+178	Perla de niebla gris
+179	Grick
+180	Pluma de grifo
+181	Grifo
+182	Capa de plumas de grifo
+183	Pluma de escribir de grifo
+184	Remera de grifo
+185	Corazón de la reina grifo
+186	Penacho de la reina grifo
+187	Cálamo de grifo
+188	Garra de grifo
+189	Garra de grifo (✥ϟ)
+190	Vista sombría
+191	Voluntad sombría
+193	Grimlock
+194	Grimorio de la plaga.
+195	Grimorio de la noche.
+196	Grimtooth, el Guardián del Moho
+197	Agarre
+198	Agarre de la araña
+199	Agarre rugoso
+200	Cristal de cartílago
+201	Arena
+202	Arenoso.
+203	Grizzla
+204	Ficha de Grizzla
+205	Grizzla, la Cazadora Salvaje
+206	Protocolo Groot (autocuración)
+207	Puesto a tierra (sin relámpago).
+208	Puesto a tierra (pierde # espacio)
+209	Puesto a tierra.
+210	Tirada de grupo
+211	Grupos y compartir
+212	Horno de la arboleda
+213	Haz crecer un jardín en un cementerio.
+214	Crecer y cambiar
+215	Mano del cultivador
+216	Gruñe, sin efecto
+217	Crecido en una tina
+218	Crecido, no forjado, de las astas de un rey del bosque.
+219	Crece salvaje
+220	Se endurece con el tiempo húmedo
+221	Gruk Dos-Martillos
+222	Grung
+223	Grung de élite
+224	Guerrero grung de élite
+225	Grung salvaje
+227	Guardia
+228	Draco guardián
+229	Guardián
+230	Naga guardiana
+231	Retrato guardián
+232	Alma guardiana
+233	Espíritu guardián
+234	Núcleo de espíritu guardián
+235	Piedra guardiana
+236	Los guardias se inclinan ante él
+237	Orientación #/día
+238	Orientación +#/día.
+239	Guía
+240	Guía a los muertos a casa.
+241	Flecha guía.
+242	Saeta guía #/día
+243	Saeta guía #/día.
+244	Saeta guía +#d#.
+245	Flecha de Saeta guía #/día
+246	Saeta guía.
+247	Golpe del gremio
+248	Guerras de gremios
+249	Gremios
+250	Los gremios compiten cada mes por el favor de la ciudad
+251	Plaga de Gulthias
+252	Cuerda de tripa
+253	Fractura del emplumado de hueso por la cuerda de tripa
+254	Cuerdas de tripa
+255	Ginoesfinge
+256	Núcleo giroscópico
+257	PG por un espacio de nivel # #/día
+258	PG por un espacio #/día
+259	PG por un espacio de hasta nivel # #/día
+260	Explorador hadozee
+261	Marinero hadozee
+262	Guerrero hadozee
+263	Hadrosaurio
+264	Ojo del aquelarre de sagas
+265	Ojo de saga
+266	Diente de saga
+267	Nudo de saga
+268	Pelo de unicornio
+269	Se te eriza el pelo.
+270	Culata de gatillo sensible
+271	Grieta finísima
+272	Alabarda
+273	Alabarda (#d# cortante)
+274	Semiplacas (#
+275	Semidragón
+276	Salón de la fama
+277	Salón de las leyendas
+278	Pliegue sagrado
+279	Flecha de halo.
+280	Mena de halo
+281	Anillo de halo
+282	Halo de la visión
+283	Temple del anillo de halo
+284	Halo.
+285	Con halo
+286	Halorally (nivel #) #/día.
+287	Martillo
+288	Dúo de martillos
+289	Martillo de los siglos
+290	Martillo del primer herrero
+291	Vínculo roto por el martillo
+292	Cadenas destrozadas por el martillo
+293	Gemas destrozadas por el martillo
+294	Protecciones destrozadas por el martillo
+295	Magia silenciada por el martillo
+296	Ballesta de mano (#d# perforante)
+297	Pinchazo a mano
+298	Mano del dios de la forja
+299	Mano del dios de la forja.
+300	Repartir
+301	Repartir un material
+302	Repartir un trofeo como botín
+303	Repartir cualquier material
+304	Corte en la mano.
+305	Hacha de mano
+306	Hacha de mano (#d# cortante)
+307	Manéjese con cuidado
+308	Vista previa del folleto
+309	Fresno del verdugo
+310	Hierro del verdugo
+311	Hierro del verdugo (✠∞)
+312	Soga del verdugo
+313	Placas del verdugo
+314	Capitán del puerto
+315	Verdades duras
+316	Endurecido
+317	Endurecido.
+318	Suerte resistente
+319	Bandido harengon
+320	Francotirador harengon
+321	Armazón de arpa
+322	Arce de arpa
+323	Cuerda de arpa de los cuatro vientos
+324	Disparo de arpón.
+325	Madera de arpa
+326	Madera de arpa (♪✿)
+327	Lamelar de madera de arpa
+328	Arpía
+329	Guardia de la cosecha.
+330	Cosecha partes de monstruos derrotados
+331	Acero de trigo dorado de la cosecha
+332	Bronce de la luna de la cosecha
+333	Cosecha.
+334	Partes de monstruo cosechadas
+336	Acelerar
+337	Acelerar #/descanso corto.
+338	Acelerar #/día
+339	Acelerar #/día (a ti mismo)
+340	Acelerar #/día, Ceguera #/día
+341	Acelerar #/día, ataque extra #/turno
+342	Acelerar #/día, disparo extra #/turno
+343	Acelerar #/día.
+344	Acelerar #/t
+345	Acelerar (#/día)
+346	Acelerar siempre.
+347	Repetidor acelerado
+348	Acelerar.
+350	Embrujar
+351	Perla del embrujo
+352	Embrujado (desventaja en Sab.)
+353	Embrujado (desventaja en Sab.).
+354	Remache embrujado
+355	Acero embrujado
+356	Forjas embrujadas
+357	Embrujado.
+358	Halcón
+359	Plumas de halcón
+360	Dominio del halcón
+361	Cabeza del martillo de un dios
+362	Cúrate # PG con un crítico.
+363	Cúrate # PG extra en descansos cortos
+364	Cúrate # PG extra cuando te curan
+365	Curar #/semana
+366	Cúrate #d# #/día.
+367	Cúrate #d# al matar
+368	Curación +#d#.
+369	Cura a un desconocido que nunca podrá pagártelo.
+370	Canalizador del sanador.
+371	Tarro de bálsamo del sanador
+372	Litera del sanador
+373	Cruz del sanador
+374	Curación +#
+375	Flecha curativa #d# #/día
+376	Flecha curativa +#d#.
+377	Flecha curativa.
+378	Flechas curativas.
+379	Mano sanadora
+380	Corazón sanador.
+381	Himno sanador
+382	Escritura sanadora
+383	Espíritu sanador (a voluntad)
+384	Aguas sanadoras
+385	Palabra curativa +#d#
+386	Palabra curativa +#d#.
+387	Flecha curativa #d# #/día
+388	Cura # PG en cada descanso corto
+389	Revisión
+390	Oír el ambiente
+391	Oír la fanfarria
+392	Se oye a una milla
+393	Soplado del corazón
+394	Talla del corazón
+395	Talla de corazón
+396	Motor del corazón
+397	Cultivo del corazón
+398	Lingote del corazón
+399	Remachado del corazón
+400	Modelado del corazón

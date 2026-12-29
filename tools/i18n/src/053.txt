@@ -1,0 +1,400 @@
+Once per day, Rotbane (#nd level, DC #; #rd at level #).
+Once per day, Sanctuary makes them untouchable.
+Once per day, Shadow Walk to any dark destination, and arrows carry devastating necrotic damage.
+Once per day, Stonecrossing (#nd level; #th at level #).
+Once per day, Thundernova (#nd level; #rd at level #).
+Once per day, Willsnare (#nd level; #th at level #) on a sea creature (DC #).
+Once per day, Windleap (#nd level) through a shadow.
+Once per day, Windway (#st level) with no slot.
+Once per day, a #-ft cloud of sand blinds one creature (Constitution saving throw).
+Once per day, a cloud of ink: # ft radius heavily obscured underwater.
+Once per day, a cloud of steam (as Mossmask (#st level)).
+Once per day, a coin you spend returns to your purse at dawn.
+Once per day, a creature must treat you as nobility for # hour (Wisdom saving throw).
+Once per day, a creature that meets your gaze is Restrained (DC # Con).
+Once per day, a creature you hit makes a DC # Constitution saving throw or starts to drown (Incapacitated for # round).
+Once per day, a hit reduces the target's max HP by the damage.
+Once per day, a nonmagical lock you touch opens on its own.
+Once per day, a pool appears that heals #d# to everyone who drinks.
+Once per day, a shimmering ward gives +# AC against one attack.
+Once per day, a thrown acorn deals #d# bludgeoning.
+Once per day, a touch rusts a nonmagical metal object.
+Once per day, a wail: creatures within # ft take #d# psychic.
+Once per day, a whirlwind: creatures in a # ft cylinder are Restrained (DC # Str).
+Once per day, act first in the initiative order.
+Once per day, add #d# to a roll after seeing it.
+Once per day, allies who hear it gain +#d# to their next attack.
+Once per day, an arrow can detonate as a full Fireball.
+Once per day, ask a question of the sea; the DM answers truthfully in one word.
+Once per day, ask a spirit one yes-or-no question.
+Once per day, become ethereal until the end of your turn.
+Once per day, become invisible until the end of your next turn.
+Once per day, cast a song that grants #d# temporary HP to # allies.
+Once per day, coat the item in poison: the next hit poisons (Constitution saving throw).
+Once per day, complete invisibility.
+Once per day, create # gallons of fresh water.
+Once per day, fly # ft for # minute.
+Once per day, fly # ft for # minutes.
+Once per day, gain Advantage on any one check.
+Once per day, gain resistance to one damage for # minute.
+Once per day, gain temporary HP equal to your level.
+Once per day, it can absorb a spell of #rd level or lower, negating it entirely.
+Once per day, know whether a creature is lying.
+Once per day, know whether a statement is a lie.
+Once per day, look like an object for # hour.
+Once per day, plant it: a sapling grows that gives cover.
+Once per day, reflect a spell attack back (as Aegisguard (#st level)).
+Once per day, regain #d# HP as a Bonus Action.
+Once per day, regain HP equal to half the damage of one hit.
+Once per day, release a Sunburst centered on the blade.
+Once per day, reroll a roll made against you.
+Once per day, roar: creatures within # ft must save (DC # Wis) or be Frightened.
+Once per day, see through illusions for # minute.
+Once per day, send a raven with a message (as Animal Messenger).
+Once per day, send a short dream message to someone you know.
+Once per day, shadowy wings sprout and the wearer can fly.
+Once per day, silence a #-ft area for # minute.
+Once per day, spectral wings manifest and the wearer can fly.
+Once per day, split a ray spell to hit a second target.
+Once per day, stabilize a dying creature at range.
+Once per day, swap places with a willing creature within # ft.
+Once per day, take the Dodge action as a Bonus Action.
+Once per day, teleport # ft with a willing ally.
+Once per day, the armor can reshape itself to adapt to any situation
+Once per day, the crystal can release stored prismatic energy as a devastating spray of seven colored rays, each with a different effect.
+Once per day, the eye can channel enough power for a single #th-level spell
+Once per day, the scarab burrows and finds a hidden way in a wall or floor.
+Once per day, the wearer can cast Command as if they were a divine being, their voice carrying absolute authority.
+Once per day, the wearer can cast Fireball through the armor's demonic conduit.
+Once per day, the wearer can cast a stored spell of up to #rd level.
+Once per day, the wearer can release a #-foot cone of absolute zero that freezes everything it touches solid.
+Once per day, the wearer can release this stored cold as a devastating #-foot cone of absolute zero.
+Once per day, the wearer can shift entirely into the Ethereal Plane, becoming invisible and intangible to material creatures.
+Once per day, the wielder can Shadow Walk through darkness to any destination.
+Once per day, the wielder can release a Cone of Cold.
+Once per day, the wielder can release a Sunbeam
+Once per day, the wielder can use the blade to possess a creature, controlling their body.
+Once per day, they can Call Lightning from the sky.
+Once per day, this cold can be released as a devastating Cone of Cold.
+Once per day, turn invisible until you attack or cast a spell.
+Once per day, up to three allies can move # ft as a Reaction.
+Once per day, when you drop to # HP, drop to # instead (DC #
+Once per day, when you hit, regain #d# HP: the blood remembers.
+Once per day, when you take slashing damage, gain #d# temporary HP.
+Once per day, when you would die, drop to # HP instead.
+Once per forging a natural # counts as a plain failure; −# Instability at the Awakening.
+Once per forging, a failed technique you roll yourself is rolled again.
+Once per forging, ignore # Instability from a rune
+Once per forging; materials only.
+Once per item, a Basic Success becomes a Great Success.
+Once per item, a failed technique check becomes a Basic Success.
+Once per item, a natural # on a technique check is only a failure.
+Once per long rest, Duskwane (#nd level; #th at level #) on a creature you hit.
+Once per long rest, a #-foot wave rushes from you: Str save or pushed # feet and knocked prone.
+Once per long rest, a #-ft circle of blight: plants wither and enemies inside take #d# necrotic each turn for # minute.
+Once per long rest, a creature you can see makes a Wis save or is stunned until the end of its next turn.
+Once per long rest, a creature you hit forgets the last minute (Wis save).
+Once per long rest, a creature you touch regains #d# hit points and loses one level of exhaustion.
+Once per long rest, a deafening note: #d# thunder in a #-ft cone (Con save half, deafened on a fail).
+Once per long rest, a hit against a creature below a quarter of its HP kills it (a creature of CR above your level makes a DC # Con save instead).
+Once per long rest, a hit deals an extra #d# fire damage; a creature immune to fire takes half of it instead.
+Once per long rest, a hit forces a Con save: on a fail the target is paralysed for # minute (save at the end of each turn).
+Once per long rest, a small earthquake (#ft radius, DC # Dex or prone).
+Once per long rest, after you hit with it, you become invisible until the end of your next turn.
+Once per long rest, an ally within # ft can breathe water for # hour.
+Once per long rest, an ally within # ft regains #d# HP plus your level.
+Once per long rest, an ancestor's whisper gives you advantage on a Wisdom check.
+Once per long rest, as a reaction when a spell targets only you, roll a d#: on #–# it targets its caster instead.
+Once per long rest, as a reaction, give an ally within # ft +# AC against one attack.
+Once per long rest, ask an ancestor spirit one question; you can see invisible creatures within # feet.
+Once per long rest, ask the DM whether a choice will lead to someone's death.
+Once per long rest, ask the item one question about a creature you can see.
+Once per long rest, become a pillar of light for # minute: you shed bright light # ft and enemies that start their turn in it take #d# radiant damage.
+Once per long rest, become a storm for # minute: fly # ft, and creatures that hit you take #d# lightning.
+Once per long rest, become incorporeal for # minute: resistance to all damage.
+Once per long rest, become stone for # minute: resistance to all damage.
+Once per long rest, call # ancestral spirits for # minute: each gives an ally advantage on attacks.
+Once per long rest, call a bolt onto a creature within # ft: #d# lightning (DC # Dex half).
+Once per long rest, call a falling star: #d# radiant in a #-foot radius (Dex save half).
+Once per long rest, call a gale: creatures of your choice within # ft are pushed # ft and knocked prone (Str save).
+Once per long rest, cast Calm Emotions (DC #) through the item.
+Once per long rest, cast Calm Emotions through the item.
+Once per long rest, cast Charm Person through the item.
+Once per long rest, cast Detect Thoughts through the item.
+Once per long rest, cast Disguise Self through the item without a spell slot.
+Once per long rest, cast Goodberry through the item without a spell slot.
+Once per long rest, cast Major Image through the item.
+Once per long rest, cast Plant Growth through the item.
+Once per long rest, cast Speak with Dead through the item.
+Once per long rest, change your appearance as Disguise Self for # hour.
+Once per long rest, command up to # creatures within # ft (as a #th-level command spell, Wis save).
+Once per long rest, create a #-ft sphere of total silence for # minutes that only you can speak within.
+Once per long rest, curtain of lights: enemies within # ft are blinded until the end of their next turn (Con save).
+Once per long rest, declare a law in a #-ft area: creatures that break it take #d# radiant.
+Once per long rest, end every disease, poison and curse on up to # creatures within # ft, and each regains #d# HP.
+Once per long rest, end the grappled or restrained condition on yourself.
+Once per long rest, erupt: #d# fire in a #-ft radius around you (Dex save half); you are immune.
+Once per long rest, flare it: each enemy within # feet makes a Con save or is blinded until the end of its next turn.
+Once per long rest, freeze a #-ft cube solid for # minute.
+Once per long rest, freeze a creature solid for # round (Con save).
+Once per long rest, gain resistance to force damage and advantage on saves against spells for # minute.
+Once per long rest, give a rallying cry: up to six allies regain #d# HP.
+Once per long rest, give an ally within # ft advantage on one check, attack or save.
+Once per long rest, give an ally within # ft up to # of your HP.
+Once per long rest, issue a command (as a #th-level enchantment) to any number of creatures within # ft that can hear you.
+Once per long rest, it lets its owner relive any moment: reroll any one d# after seeing the result, keeping either.
+Once per long rest, learn whether a creature you can see is lying.
+Once per long rest, lift up to # allies into the air with you for # minutes.
+Once per long rest, make a potion that heals #d#
+Once per long rest, make a roll with advantage; if it still fails, your next roll has disadvantage.
+Once per long rest, make an illusion as real as you like within # ft for # minute: creatures must save (Int) to tell.
+Once per long rest, mark a creature: if it is below # HP at the end of your next turn, it dies (Con save to resist; on a success it takes #d# necrotic).
+Once per long rest, move up to your speed when initiative is rolled.
+Once per long rest, one hit becomes a critical hit.
+Once per long rest, open a tunnel # ft wide and # ft long through stone.
+Once per long rest, plunge a #-ft radius into magical darkness that only you can see through, for # minute.
+Once per long rest, raise a #-ft wave: #d# bludgeoning (Str save half) and creatures are pushed # ft.
+Once per long rest, raise a maelstrom # ft across for # minute: creatures in it take #d# bludgeoning each turn and are restrained (Str save).
+Once per long rest, read the surface thoughts of every creature within # ft for # minute.
+Once per long rest, reduce the damage of one hit by #d#.
+Once per long rest, regain one spell slot of #rd level or lower (or gain #d#+# temporary HP if you cast no spells).
+Once per long rest, regain one spell slot of up to #th level.
+Once per long rest, reroll a failed Charisma check.
+Once per long rest, reroll a failed Intelligence or Wisdom check.
+Once per long rest, reroll a failed Wisdom check.
+Once per long rest, reroll a failed saving throw: an old smith steadies you.
+Once per long rest, reroll all fire damage dice of one hit and take either result.
+Once per long rest, revive a fallen ally with # HP.
+Once per long rest, ring it: enemies within # ft are poisoned and take #d# poison (DC # Con).
+Once per long rest, see what happened in a place up to a day ago.
+Once per long rest, speak its name: it returns to your hand and you regain a used ability of the item.
+Once per long rest, stop time for # round: take one extra full turn.
+Once per long rest, summon # dire wolves that fight for you for # hour.
+Once per long rest, swap any two dice results that you can see, yours or others'.
+Once per long rest, take a reaction before a creature resolves its attack.
+Once per long rest, take an extra full turn right after this one.
+Once per long rest, the DM tells you of one hidden thing nearby.
+Once per long rest, turn a failed Dexterity save into a success.
+Once per long rest, turn a hit against you into a miss; you take #d# necrotic damage.
+Once per long rest, walk on water and ice as if it were solid ground for # minute.
+Once per long rest, when an attack hits you, become invisible until the start of your next turn.
+Once per long rest, when you drop to # HP, burst into flame: creatures within # ft take #d# fire.
+Once per long rest, when you would drop to # HP, drop to # instead.
+Once per long rest, you can become invisible for # minute (concentration).
+Once per long rest, you can teleport up to # feet to a space you can see as a bonus action.
+Once per month, Mass Heal can be cast through the armor's divine conduit, restoring up to # HP to all allies.
+Once per month, release a Sunburst.
+Once per month, the wearer can release a Sunburst dealing devastating Radiant damage in a #-foot radius.
+Once per rest, the full power of entropy can be unleashed as Disintegrate.
+Once per rest.
+Once per round, the wielder can use a Reaction to add +# AC against a single attack, creating a momentary perfect guard.
+Once per short rest, a #-ft line of wind pushes creatures # ft (Str save).
+Once per short rest, a bolt leaps from it: #d# lightning in a #-ft line (Dex save half).
+Once per short rest, a creature you hit makes a Cha save or is banished to an empty plane until the end of its next turn.
+Once per short rest, a hit deals an extra #d# thunder damage and pushes the target # ft.
+Once per short rest, a jet of water pushes a creature # feet.
+Once per short rest, add #d# to a roll after seeing it.
+Once per short rest, as a reaction, give an ally within # ft +# AC against one attack.
+Once per short rest, as a reaction, grant +# AC to an ally within # feet against one attack.
+Once per short rest, blind creatures in a #-ft cone (Con save).
+Once per short rest, breathe a #-ft cone of it: #d# damage (Dex save half).
+Once per short rest, chain a creature you hit: it can't teleport, fly or move more than # ft from you for # minute (Str save at the end of each turn).
+Once per short rest, mark a creature for # minute: your hits deal it +#d# damage and you know where it is.
+Once per short rest, mark a quarry: you always know where it is for # hours and your hits deal it +#d# damage.
+Once per short rest, pull a creature # ft toward you and knock it prone (Str save).
+Once per short rest, strike the ground: creatures within # feet make a Str save or fall prone.
+Once per short rest, teleport # ft as part of your movement.
+Once per short rest, the target falls asleep until damaged (Wis save).
+Once per short rest, the target is dragged # ft toward you and restrained until your next turn (Str save).
+Once per short rest, the target is stunned until the end of its next turn (Int save).
+Once per short rest, undo a single attack that just hit you (it misses instead).
+Once per short rest, when you hit, repeat the hit's damage dice against a second creature within # feet.
+Once per short rest, when you hit, the target and each creature within # feet take #d# thunder damage.
+Once per short rest, when you hit, the target can't move away from you until the end of its next turn.
+Once per short rest, when you hit, the target takes +#d# force damage and can't teleport or turn invisible until your next turn.
+Once per short rest, when you hit, the target's speed drops to # until the start of your next turn (Con save ends it).
+Once per short rest, your hit poisons the target for # minute (Con save at the end of each of its turns).
+Once per turn on a hit, pull the target # ft toward you or push it # ft away.
+Once per turn on a hit, push the target # ft and deal +#d# thunder.
+Once per turn on a hit, the target has −# to its next saving throw before your next turn.
+Once per turn on a hit, the target takes #d# necrotic and cannot regain HP until the start of your next turn.
+Once per turn when you deal necrotic or poison damage, regain HP equal to half of it.
+Once per turn when you hit, curse the target: its next saving throw before your next turn has disadvantage.
+Once per turn when you hit, regain HP equal to half the damage dealt (max twice your proficiency bonus).
+Once per turn you may teleport # ft before an attack.
+Once per turn, a bite heals you for half the damage.
+Once per turn, a missed shot reappears and may be rerolled against a different target within # ft.
+Once per turn, a weapon or armor you touch while singing gains +# until your next turn.
+Once per turn, add your proficiency bonus to fire damage you deal.
+Once per turn, after you roll a d#, you may swap it for the result of your previous d# roll.
+Once per turn, the blade can phase through walls, doors, or armor as if they weren't there.
+Once per turn, the wielder can Blink
+Once per turn, when hit by bludgeoning, piercing, or slashing damage, the wielder can simply declare the damage negated.
+Once per week, Find the Path.
+Once per week, Foldcrossing (#nd level; #th at level #) for you and up to five allies.
+Once per week, Gatecrossing (#nd level; #th at level #) (no material cost), open for # round.
+Once per week, Pyrenova (#nd level, DC #; #th at level #) on a single # ft area.
+Once per week, Stonebloom (#nd level, DC #; #th at level #) centred where you strike the ground.
+Once per week, summon a devil of CR # or lower that serves you for # hour.
+Once per week, the caster can summon a devastating Tidal Wave that sweeps across the battlefield, drowning enemies and reshaping terrain.
+Once per week, they can trigger a localized Earthquake that shakes the ground and topples structures.
+Once per week, trap the soul of a creature that dies within # ft.
+Once per week, when a creature within # ft dies, it lives on as a spirit for # minutes and can still act and speak.
+Once, after an event: roll the d# again and keep the better result.
+Once, at Awakening: roll #d# and keep the higher.
+Once, before a check: it becomes a Great Success, whatever the die says.
+One button to open a game night, one to close it.
+One click makes a smith's shop for the city you are in, with an owner, a personality and stock.
+One click rolls a whole treasure hoard.
+One copper
+One damage die of each lightning or thunder spell deals maximum.
+One dose can revive a creature dead for # minute
+One free Potion of Healing per long rest for the party stash
+One free blueprint each season (at the #st long rest of a new season)
+One in ten shots becomes a Critical Hit.
+One in ten shots becomes devastating.
+One in ten spells is a guaranteed critical.
+One item each session gets a reason to matter
+One item each session that has not mattered lately gets a reason to matter tonight.
+One may also start by itself when days pass on the calendar.
+One of the most devastating spells.
+One per forging, set before the first technique.
+One per forging.
+One per smith; you can reset it here.
+One relic at a time.
+One scratch is all I need.
+One short card per rule. "Show on TV" puts it on the table display for a minute.
+One signature per smith; naming a new one replaces the old.
+One tap rolls its parts, gold for the party stash, materials and a chance of a magic item or blueprint, by its challenge rating.
+One technique step counts as a Great Success without a roll.
+Only significant force gets through.
+Only the forge keeps moving.
+Only the forge remembers.
+Only the three strongest Fusions take hold in one item.
+Only the wielder can interact with it, summoning it to their hand from any distance as a Bonus Action.
+Only you can see this.
+Only you forge, approve requests and change the world.
+Open a stand-in test player beside the forge, so you can try the player side on this screen
+Open the forge on a second device, such as a tablet or a laptop beside you.
+Opens in Excel, Google Sheets or Numbers: one row per item.
+Opponents have difficulty tracking the weapon's actual position.
+Or not.
+Orb of Torment (❥◈✠)
+Orchid Glass (◐✿)
+Order, ✦ Aether, ◎ Truth
+Orien's Road
+Orla's Rule
+Out loud.
+Outrun a storm, a stampede or a mounted foe.
+Over #.#× the party average is flagged as ahead, under #.#× as behind: a hint for who should get the next good loot or forging.
+Overlord's Chain
+Owlbear Feather (✥⚒)
+Owlbear Fury
+Owlbear Musk worked with arcane infusion
+Pack Fang / Hunter's Howl / Wildhide / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem / Wild Shape Totem
+Pack Guard (+# AC near allies).
+Pack Leader
+Packbound Quench
+Pact of a Thousand Thorns (ϡ∞✿✠)
+Pain glyph at legendary quality creates an aura of psychic agony.
+Pain glyph's agony magic, delivered through shadow feather arrows that bypass physical defenses, creates pure necrotic pain that drains life force.
+Pain is only the body talking.
+Painful and dangerous.
+Paint or draw something you saw in a dream.
+Paired items, 👁 essence spirits (This forging), 🗑 the scrap pile and 🔣 the rune cipher (Item life)
+Pale (-# to damage rolls).
+Panels still have their own switches; they all change the same settings.
+Paradoxes (opposed pairs, both #+; Greater when both reach #)
+Paralyze on hit (no save).
+Paralyzed # turn, then -# Speed & Exhaustion
+Parry Reaction for +# AC vs one attack per round.
+Party level used
+Pass Wall once per day.
+Pass all three and it Ascends
+Passes through all physical barriers.
+Passes through allies unharmed.
+Paste a D&D Beyond magic item into the Armory
+Patches, rivets and good leather.
+Pathstep (#nd level; #rd at level #) at will.
+Patience.
+Patient and cold.
+Patient and precise.
+Patient and sly.
+Pearl Nacre (≈☀)
+Pearl of the Drowned Queen (≈♔❃)
+Penalties always count.
+People cross the street when the party passes with their new gear.
+People forget your name a minute after hearing it.
+People of the world ask for items, for rewards.
+People of the world ask the forge for items.
+Perfect law
+Perfect order
+Perform for a crowd of a hundred or more.
+Permafrost Core (❄◆✿◷)
+Permanent Haste, True Sight, and +# AC from mechanical perfection that never winds down.
+Permanent Invisibility.
+Permanent flight, dual damage immunity, and a protective aura that strengthens all saving throws.
+Permanent until removed by Remove Curse or stronger magic.
+Permanent until repaired.
+Petrifying Gaze
+Phantom Edge / Phantom Volley / Mirage Mail / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus / Dreamer Focus
+Pharaoh's Funeral Gold (♔✠⁂)
+Phase Silk provides dimensional flexibility.
+Phase cut at legendary quality creates arrows that exist in multiple positions simultaneously.
+Phase cut at mythic quality creates arrows that exist between dimensions.
+Phase cutting ironwood's dense grain creates dimensional fault lines.
+Phase cutting void timber opens dimensional rifts in each arrow.
+Phase silk requires fluid movement.
+Phase silk's dimensional flexibility is locked in place by rigid plate shaping.
+Phase through up to #ft of solid matter once per turn.
+Phoenix Feather worked with hot steep
+Phoenix Matrix (✹✿◷☀❃)
+Phoenix Quill (✹◎)
+Phoenix feather's eternal flame makes the focus immune to fire damage.
+Phones
+Phones can take back a choice for # seconds.
+Phones get notes with a timeline, and several characters on one phone.
+Photo mode
+Phylactery Binding
+Physical attacks have a #% miss chance from the incorporeal quality.
+Physical attacks pass through the ethereal portion, effectively granting +# AC from the 'missing' parts of each attack.
+Physical defenses pass through it.
+Pick Weapon, Ranged, Armor or Arcane Focus at the top, and who it is for.
+Pick a beaten monster, roll all its loot in one tap
+Pick a city on the map to set up there.
+Pick a forge tab, choose a material (or let a player choose), then work through the steps.
+Pick a material from the table, or let fate choose.
+Pick a material, pick a technique and roll a d# at each step, then roll the Awakening.
+Pick a technique, then roll its check.
+Pick a theme; items players forge from then on enter automatically.
+Pick the monster the party beat.
+Pick the stage and the
+Pick the villain, the forge and how strong the item should be.
+Pick, roll, pick, roll, Awaken.
+Picks are made on their phones.
+Pieces are kept when an item shatters.
+Pin up to # buttons to the top bar so you don't have to open the menus mid-game.
+Pit Fiend Scale (✹✠∞▣♔)
+Pit Fire Ember (✹∞✠)
+Pixie Wing Dust (✦✤◐)
+Places printed on the map.
+Places where fragments of legendary techniques can be found
+Plain-spoken and loyal.
+Plan the campaign in acts.
+Plan the materials and omen the forge offers next session
+Plan what the forge offers next session.
+Planar Annealing
+Planar-forged among the fey
+Planar-forged in fire
+Planar-forged in perfect order
+Planar-forged in shadow
+Planar-forged in stone
+Planar-forged in the astral sea
+Planar-forged in the heavens
+Planar-forged in the pit
+Planar-forged in the sky
+Planar-forged under the sea
+Plane Shift once per Long Rest; cast one spell with no verbal parts each turn
+Plane Shift once per Long Rest; spirit Guardians once per Long Rest
+Planned materials are marked 🗓 and listed first in the material table, and the omen you pick is the one that greets the first forging.
+Plans are just jokes we have not told yet.

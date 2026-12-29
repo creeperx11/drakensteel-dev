@@ -1,0 +1,400 @@
+Grow.
+Grown from the last tree of a dead forest.
+Grown, not forged, from a seed of the first forest.
+Guardian Stone (◆▣)
+Guild news sometimes follows a long rest.
+Gut string and bone vanes create incompatible vibration frequencies.
+Gut string at legendary quality creates maximum energy transfer.
+Gut string at mythic quality combines devastating power with speed.
+Gyroscope Core (▣ϟ)
+Hag Tooth (✠◐)
+Hag's Knot (✠∞◈)
+Half of each of its essences (max #) carries over, the lineage counts up (Generation II, III...), and the old soul adds +# Instability.
+Hall of Legends, Hall of Fame, mythic moments and timelines
+Hallowed Edge
+Halo Ore (☀✿⚒)
+Hammer shaping creates micro-fractures throughout the ethereal glass.
+Hammer shaping dents and cracks the warding sigils, destroying their protective magic.
+Hammer shaping's vibrations shatter the crystal heart.
+Hammer shaping's vibrations shatter the delicate gem nock.
+Hammer tempering hardens the chains until they're brittle.
+Hammer tempering shatters the delicate gem inlays.
+Hammer tempering shatters these magical channels with brute force.
+Hammer tempering's blunt force cracks the Warding Block's defensive runes.
+Hammer tempering's brute force shatters the magical adhesive bonds.
+Hand out any special material
+Hand them out from 🎁 Hand out, or find them on expeditions.
+Hand these out as loot.
+Hard metals make checks harder but hit harder; flexible ones forgive a failure; conductive ones help the Awakening.
+Harder techniques make them harder and a Critical forge makes them faster.
+Harder, but +# at the Awakening if it goes Great or better
+Hardness #/#
+Harp String of the Four Winds (♪ϟ✦)
+Harvest (Heal #d# on kill).
+Harvest Moon
+Harvest monsters, send expeditions, or hand out trophies, and they gather here.
+Harvested monster parts sell here.
+Haste as a Bonus Action once per turn.
+Haste once per Short Rest.
+Haste once per turn.
+Haunt Pearl (❃✤)
+Have a priest of a forge god bless it at dawn.
+Have it oiled by a smith who forged a Mythic item.
+Have someone who loves you speak your name to it.
+He is lying.
+Head of a God's Hammer (⚒♔ϟ❃)
+Heads, your next attack is a critical hit.
+Heal once per Long Rest; +#d# fire on spells; ignite on a crit
+Heal once per Long Rest; Advantage on saves vs sleep and illusions
+Heal once per Long Rest; lucky: # luck points per Long Rest
+Heal once per Long Rest; revivify once per Long Rest
+Heal once per Long Rest; take one extra action, #/Long Rest
+Healer's Cross worked with healing hand
+Healing Bell
+Healing effects become damage.
+Heart Ingot (✿)
+Heart of a Floating Isle (◆✦▣)
+Heart of the Burning Peak (✹◆♔✿)
+Heart of the Endless Night (◉☾∅◷✠)
+Heart of the Gem Dragon (♔◈◆✥)
+Heart of the Ice Queen (❄♔∞✠)
+Heart of the Last Oasis (✿≈✚)
+Heartbeat Forging
+Heartsap Amber (✿◷)
+Heartwood Grafting
+Heat Mirage Shard (✹◐※)
+Heat Steel (⁂✹)
+Heat gauge
+Heat in the work.
+Heat welding iron at primordial temperatures transforms the metal's relationship with heat entirely.
+Heavy Plate shaping maximizes every ounce of weight.
+Heavy draw at legendary quality creates a bow that requires significant strength but delivers devastating power.
+Heavy draw at mythic quality creates the ultimate anti-big-creature weapon.
+Heavy draw's extreme tension is too much for silk string.
+Heavy lamination adds so much weight that darkwood loses its signature lightness.
+Heavy property.
+Heavy runes amplify the giant's bane's anti-large properties, adding force damage that staggers even the biggest targets.
+Heavy runes at legendary quality channel gravitational force into each arrow.
+Heavy runes at mythic quality channel gravitational force that crushes even Gargantuan creatures.
+Heavy runes carved into a bone sling add weight that slows the wielder.
+Heavy runes on darkwood add weight that eliminates darkwood's speed bonus and imposes an additional -# foot speed penalty.
+Hellforged Iron (✹∞)
+Hellish Rebuke once per day.
+Help it along.
+Helps without being asked.
+Henna worked with clock face
+Herald's Horn (♪♔)
+Here, use ⤓ Back up progress in the Armory, and restore that file on the Claude page to move your forge into the cloud.
+Here.
+Hexwood (※✠)
+Hidden Blade (Advantage on the first attack roll).
+Hide BA in dim light.
+Hide Pearl (✥ϡ)
+Hide Pearl (✥✿)
+Hide Thread (✥)
+High Instability makes the Awakening harder and can crack the item.
+High prosperity raises prices and brings richer customers.
+Higher rolls are better.
+Hill Rune Stone (◆▣)
+Hire up to two at the material step
+Hired guards
+History entries that name them say "a former smith" instead.
+Hits deal +#d# cold and reduce speed by # ft.
+Hits deal +#d# force and can't be reduced by resistance.
+Hits deal +#d# lightning and +#d# thunder.
+Hits deal +#d# necrotic and the target can't heal for # minute (Con save at the end of its turns).
+Hits deal +#d# necrotic.
+Hits deal +#d# poison and poison the target for # minute (Con save at the end of each turn).
+Hits deal +#d# psychic.
+Hits deal +#d# radiant against creatures that lied to you.
+Hits deal +#d# radiant and harm incorporeal creatures fully.
+Hits deal +#d# slashing.
+Hits deal +#d# thunder.
+Hmph.
+Hoar Scale (❄)
+Hoard Gold (♔✤)
+Hold Monster #/day, tethered foes have Disadvantage
+Hold a battle line with your allies through a whole fight.
+Hold a doorway, bridge or line alone for three rounds.
+Hold and shape red-hot metal bare-handed.
+Hold on.
+Hollow Moon Petal (◐✿☾)
+Hollow chambers at legendary quality create an infinite-range conduit.
+Hollowed (-# to damage rolls).
+Holy Aura # feet (allies have Advantage on saves, enemies have Disadvantage on attacks against allies).
+Holy water and necrotic energy annihilate each other on contact.
+Holy water at legendary quality creates a permanent divine aura that strengthens all allies within # feet and grants +# to all saving throws.
+Holy water infuses the silver plating with divine consecration.
+Holy water makes it a weapon of divine judgment against them.
+Holy water purifies the poison soak entirely.
+Holy water quenches angel steel to its full divine potential.
+Holy water quenching at this level creates a permanently consecrated weapon.
+Holy water rejects blood iron's vampiric properties, creating a cursed weapon that actively undermines its wielder.
+Holy water tempering at mythic quality creates armor of pure celestial power.
+Holy water tempering floods it with divine light.
+Holy water tempering, combined with an Angel Feather core, creates armor of pure divine provenance.
+Holy water's divine light destroys the Shadow Weave's connection to darkness.
+Homing property.
+Horn Shard (✥ϡ❃)
+Horn of a Bull worked with war cadence
+Horns sound.
+Hour Thread (◷)
+Hourglass Pendant worked with clockwork mount: their shared essence runs true.
+Hourglass Sand (◷⁂)
+Hourglass Sand worked with time infusion
+House Vol (the lost mark)
+Houses Phiarlan and Thuranni
+Hover #ft.
+Hover at # feet keeps the wielder safely above the battlefield.
+How famous each item is, and how NPCs react to it
+How lawful the town is.
+How much the town fears the forge.
+How rich the town is.
+How the forge has really played at your table.
+How the forge works, by topic.
+How townsfolk react to the party's newest items.
+How well known the forge is.
+How well the roll went shows in the scene, from a golden beam on a critical to cracks and smoke on a failure.
+How you get shards
+Hum with me.
+Humidity warps the body
+Hunger
+Hungry and loyal.
+Hunt a dangerous beast and eat what you killed.
+Hunter's Mark at legendary quality creates a devastating tracking system.
+Hunter's Mark at mythic quality creates the ultimate tracking system.
+Hunter's Mark on bone-vaned arrows creates a tracking system that guides the arrow to the marked target and amplifies damage on impact.
+Hunter's Pact
+Hunters who forge with bone, blood and the spirit of the kill.
+Huntsman's Quench
+Hush / Whisperstring / Hushmail / Silent Script / Silent Script / Silent Script / Silent Script / Silent Script / Silent Script / Silent Script / Silent Script / Silent Script
+Hush Scale (∅♪)
+Hush Shard (∅)
+Hydra Edge
+Hymn Ore (♪∅❧)
+Hymn Pearl (♪≈❧)
+Hymn Rune
+I / II / III at # / # / #
+I already know what they will do.
+I always see you.
+I can feel her.
+I can feel your heartbeat.
+I can wait a minute.
+I cannot pretend.
+I do not.
+I dreamed this fight.
+I hate this cave.
+I have a feeling.
+I have held worse.
+I have seen how this ends.
+I have waited a thousand years.
+I know his real name.
+I mean it.
+I remember this moment.
+I see you.
+I smell fear.
+I was born to burn, not to wait.
+I went somewhere while you slept.
+I will hold.
+IV adds an Ascendant power and V an Apex power, so a Flame weapon and a Flame armor never feel the same.
+Ice Emperor's Crown (❄♔▣∅)
+Ice Glass (❄)
+Ice That Holds a Moment (❄◷▣)
+Ice armor
+Ice fletching at legendary quality creates arrows that flash-freeze whatever they hit.
+Ice fletching at mythic quality flash-freezes targets solid.
+Ice that never melts, from the Plain of Ice
+If a half failed it is
+If at least half the table succeeds, the forge is saved (+# Forge Points); if not, +# Instability and #% of the party stash is lost.
+If cleansed
+If either half failed, the bond stays
+If it comes true, the item is
+If it goes out, the party loses half of what it found.
+If the focus is destroyed, the feather reforms it.
+If the item is stolen, or shatters and you claim, the owner is paid its value.
+If you move at least # ft straight before you hit, deal +#d# and the target falls prone (DC # Str negates).
+Ignis Heartforge (✹⚒▣♔)
+Ignite Stone (✹ϟ※)
+Ignore Resistance and Immunity.
+Ignore it.
+Ill omen
+Illuminates # feet.
+Illuminates #ft.
+Illusions within # ft of you visibly flicker.
+Immune Fear/Charm.
+Immune to ALL conditions (Charmed, Frightened, Paralyzed, Poisoned, Stunned, etc.).
+Immune to Acid.
+Immune to Blindness.
+Immune to Cold damage.
+Immune to Fire, Poison, and Acid.
+Immune to Fire.
+Immune to Force damage.
+Immune to Necrotic and Poison damage.
+Immune to Necrotic and Radiant.
+Immune to Necrotic damage from the radiant saturation.
+Immune to Necrotic.
+Immune to Radiant damage.
+Immune to acid and poison.
+Immune to acid.
+Immune to acid; magical darkness never hinders you.
+Immune to all elemental damage.
+Immune to being Charmed, Frightened or Petrified.
+Immune to charm and fear; +# AC against the first hit each round
+Immune to charm and fear; +#d# fire on spells; ignite on a crit
+Immune to charm and fear; allies within # ft gain +# to saves
+Immune to charm and fear; bind a creature with spectral chains (Restrained # min), #/rest
+Immune to charm and fear; command once per Short Rest
+Immune to charm and fear; control Water once per Long Rest
+Immune to charm and fear; regain one #rd-level slot, #/Long Rest
+Immune to charm and fear; revivify once per Long Rest
+Immune to charm and fear; see through illusions within # ft
+Immune to charm and fear; stoneskin once per Long Rest
+Immune to charm and fear; take one extra action, #/Long Rest
+Immune to cold.
+Immune to disease and poison.
+Immune to fire.
+Immune to force damage.
+Immune to heat exhaustion.
+Immune to lightning and thunder.
+Immune to lightning.
+Immune to lightning; your grapples deal #d# bludgeoning each turn.
+Immune to one damage type of your choice.
+Immune to petrification and forced movement; greater Restoration once per Long Rest
+Immune to petrification and forced movement; lucky: # luck points per Long Rest
+Immune to petrification and forced movement; maximise one spell, #/Long Rest
+Immune to petrification and forced movement; reroll one failed save, #/rest
+Immune to petrification and forced movement; revivify once per Long Rest
+Immune to poison.
+Immune to psychic damage.
+Immune to spells of #th level or lower once per Long Rest for # minute.
+Immune to the dragon's element.
+Immune to the effects of extreme cold.
+Immune to thunder and lightning.
+Immunity # type.
+Immunity to being Charmed; Loreomen (#nd level) at will.
+Immunity to cold.
+Immunity to cold; once per long rest, freeze everything in a # ft radius (DC # Con or restrained).
+Immunity to fire.
+Immunity to lightning and thunder.
+Immunity to lightning.
+Immunity to necrotic damage.
+Immunity to necrotic.
+Immunity to poison and necrotic.
+Immunity to poison damage.
+Immunity to poison.
+Immunity to the blinded condition.
+Immunity to the charmed and frightened conditions.
+Immunity to the charmed condition.
+Immunity to the poisoned condition.
+Immunity to thunder damage, and your first attack in each fight has advantage.
+Impatient and proud.
+Imprisonment (chaining) once per item life; +# AC against the first hit each round
+Imprisonment (chaining) once per item life; bane, no concentration, #/rest
+Imprisonment (chaining) once per item life; lightning Bolt once per Short Rest
+Imprisonment (chaining) once per item life; poison spray deals #d#, #/rest
+Imprisonment (chaining) once per item life; reroll one failed save, #/rest
+In a fight, a player's item can wake: it speaks, surges or shields its bearer.
+In bright light, the first attack against you each turn has disadvantage.
+In darkness, it illuminates a #-foot radius with warm starlight.
+In darkness, the blade glows faintly.
+In daylight, +# ft speed and +# to attack rolls.
+In dim light or darkness you are lightly obscured to creatures more than # feet away.
+In exchange, the wearer gains #-foot telepathy and the armor becomes an extension of their body.
+In light, each cut trails a brief arc of concentrated radiance.
+In shadow, the wearer is virtually undetectable.
+In the Armory, give an item to a player: it appears on their page with everything it does.
+In the mine delve, your lamp lasts # rooms longer
+In the mine, you can always see one room ahead
+In the print window pick
+In total darkness, the blade looks like a fallen star.
+Inevitable's Core (▣◎∞◷⚒)
+Infernal Pact
+Infernal Soul Coin (❃∞♔)
+Ink Pearl (≈◈)
+Ink of Mirrors worked with dream needle
+Inkstone (◈◎)
+Insects cover the forge, the street and the sky.
+Instability.
+Instead of controlled communication, the wearer receives static, whispers from the void, and intrusive thoughts.
+Instead of flight, the wielder gains Haste
+Instead of merely absorbing blood, the blade creates a tiny void at the point of impact that pulls vitality directly from the target's life force into the wielder.
+Instead of protecting the wearer, it feeds on them.
+Instead of repelling undead, the corrupted radiance acts as a beacon that attracts them.
+Instead of seeing through darkness, the conflicting energies blind the wielder.
+Insurance costs #% of the item's value once.
+Intimidating Presence.
+Invisibility #/Day: The magic glue's adhesive properties extend to light itself at this quality level
+Invisibility #/day and #-ft darkvision.
+Invisibility #/day, Evasion against all area effects, and Darkvision extending to # feet.
+Invisibility once per turn.
+Invisible for # round after you are hit, #/rest.
+Invisible for # round after you are hit, #/rest; +#d# fire on your spells
+Invisible for # round after you are hit, #/rest; +#d# poison on your spells
+Invisible for # round after you are hit, #/rest; banish a creature # round on a failed save, #/rest
+Invisible for # round after you are hit, #/rest; enemies you hit take -# to their next save
+Invisible for # round after you are hit, #/rest; lucky: # luck point per Long Rest
+Invisible for # round after you are hit, #/rest; resist slashing
+Invisible for # round after you are hit, #/rest; silence once per Short Rest
+Invisible for # round after you are hit, #/rest; wild surge on a crit (you may choose to keep it)
+Invisible for # round after you are hit, #/rest; zone of Truth once per Long Rest
+Invisible in darkness.
+Invisible in dim light and darkness until you attack.
+Invisible threads at legendary quality create telekinetic puppet strings that can dominate creatures at range.
+Invulnerability.
+Iron Acorn (⚒✤)
+Iron From a Gallows (⚒✠▣)
+Iron Pole worked with twill weave
+Iron and Stone gain +# on every success.
+Iron gains +# on every success, and a Great Success needs only DC
+Iron or Stone # or more, and # active synergy bonds.
+Iron's conductivity, amplified by rune carving, creates a magnetic field that absorbs all lightning.
+Iron's natural hardness, when shaped with a defensive folding technique, creates a self-repairing lattice within the blade structure.
+Iron's raw density, when shaped with the seismic force of Titan's Slam, compresses the metal into an impenetrable lattice that absorbs and dissipates all bludgeoning impacts.
+Iron, ◷ Time, ▣ Order
+Ironbark (⚒✿)
+Ironwood worked with war cadence
+Ironwood's anti-magical density suppresses the fey strand's wild magic.
+Ironwood's extreme density cuts through astral silk's dimensional fibers.
+Ironwood's extreme density fractures the essence bind's magical containment.
+Ironwood's extreme density, focused by bone vanes that act like blade edges, creates arrows that cut as much as pierce.
+Irreparable damage.
+Is one player's gear far ahead of the rest?
+Is there a smith, guild or patron your character owes something to?
+Is this real?
+Issue #
+It Was Like That When I Found It
+It adds # of each of its essences; each technique adds # on a Basic success, # on Great or Legendary, # on a natural #.
+It answers truthfully in one word.
+It appears here and in the Table card.
+It attacks the caster for #d# psychic damage per turn until banished.
+It becomes a lumpy, misshapen mass.
+It becomes a mundane piece of metal.
+It burns through water and magic protection alike.
+It burns with the warmth of a lost home
+It burns you for # fire damage each time you roll a natural # with it.
+It can cast light and spare the dying at will
+It can light and put out fires within # ft and warns you of danger (+# Initiative).
+It can never be lost or broken while its smith lives, and it knows everything its smith knows.
+It can never break, bend or be disarmed.
+It can't be lost, stolen or destroyed except by its true name.
+It can't rust, rot or be destroyed by acid, and you have advantage on saves against disease.
+It cannot be removed by any means short of divine intervention or the wearer's death.
+It cannot be shattered, melted, or dissolved.
+It cannot be stolen while you live; if lost, it returns to your hand at dawn.
+It catches the light
+It changes color with its mood and loves a bad idea.
+It changes how the forge works for them.
+It clings to victims and cannot be extinguished by normal means.
+It contains the essence of a destroyed place: once per long rest, its owner can call that place around them for # minute (a #-ft area of difficult terrain for enemies, and +# to attacks for allies).
+It cools at failures (−#), natural #s (−#), Critical heat (−#) and shatters (−#).
+It costs the forge's coin unless you tick "Free".
+It counts as a divine weapon
+It counts heartbeats and is never surprised.
+It counts your steps and hates a promise left unkept.
+It crackles when bored and loves open skies.
+It creaks and groans with every movement, eliminating any chance of stealth.
+It critiques your spellwork and quotes dead archmages.
+It distrusts magic and respects good maintenance.
+It doesn't just freeze; it stops molecular motion entirely at the point of contact.
+It doesn't just strike true
+It doesn't make the wielder more skilled

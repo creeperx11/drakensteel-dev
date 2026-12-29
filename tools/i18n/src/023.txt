@@ -1,0 +1,400 @@
+Ice Fletch
+Ice Fletch Fire Destruction
+Ice Floe
+Ice Glass
+Ice Knife #/day
+Ice Knife +#d#.
+Ice Knife arrow #/day
+Ice Mephit
+Ice Rune
+Ice Shards
+Ice Spire Ogre
+Ice Storm-lite #/day
+Ice That Holds a Moment
+Ice Toad
+Ice Troll
+Ice Wolf
+Ice in the Veins
+Ichor Bones
+Identify At-Will
+Idle
+If # HP, full heal
+If Material is Adamantine
+If Material is Angel Steel
+If Material is Blood Iron
+If Material is Deep Sea
+If Material is Dragonscale
+If Material is Nebulite
+If Material is Silvered
+If Material is Star Metal
+If Material is Void Metal
+If both halves succeeded, the risk is
+If it gets stuck
+Ignis Heartforge
+Ignite Stone
+Ignite small flames at will
+Ignore Cover
+Ignore Disadvantage from blindness #/day.
+Ignore Immunity.
+Ignore Resist
+Ignore Resist Force
+Ignore Resistance.
+Ignore Str Req.
+Ignore Strength requirement for armor.
+Ignore all Resistances.
+Ignore blindness #/day
+Ignore cover.
+Ignore cover/AC.
+Ignore desert heat and thirst
+Ignore difficult sand
+Ignore difficult terrain from sand and loose earth.
+Ignore half cover
+Ignore heat and thirst
+Ignore immunity.
+Ignore resistance
+Ignore them
+Ignores +# AC from shields.
+Ill Omen
+Illegible.
+Illusionist
+Illusions within # ft flicker visibly.
+Ilse Vane
+Ilse Vane (Master)
+Imbued
+Imix
+Immolation
+Immovable.
+Immune Acid.
+Immune Acid/Fire, Lava Walk
+Immune Blind.
+Immune Bludg
+Immune Bludgeoning.
+Immune Breath.
+Immune Charm
+Immune Charm #/day
+Immune Charm and Fear, Telepathy #ft
+Immune Charm while still
+Immune Charm, #d# Psychic reprisal
+Immune Charm/Fear/Possess, Telepathy
+Immune Cold
+Immune Cold, Armor of Agathys #/day
+Immune Cold.
+Immune Dragon Breath.
+Immune Ele Breath
+Immune Fear while still
+Immune Fear.
+Immune Fire
+Immune Fire.
+Immune Fire/Poison/Acid.
+Immune Lightning
+Immune Lightning, Call Lightning #/day
+Immune Magic.
+Immune Necro.
+Immune Necro/Poison.
+Immune Non-Mag
+Immune Poison
+Immune Poison, attackers Poisoned
+Immune Poison/Disease
+Immune Poison/Disease, Speak Plants/Animals
+Immune Poison/Disease.
+Immune Poisoned
+Immune Psychic
+Immune Rad.
+Immune Radiant
+Immune Radiant, Daylight #/day
+Immune Sleep/Charm
+Immune Type +# DC.
+Immune Type.
+Immune conditions.
+Immune physical damage #/turn.
+Immune to Acid and Fire, Lava Walk.
+Immune to Fear while concentrating.
+Immune to Fear.
+Immune to Fire damage.
+Immune to Lightning damage.
+Immune to Sleep and Charm.
+Immune to all breath weapons.
+Immune to being knocked Prone.
+Immune to being moved against your will.
+Immune to charm while worn
+Immune to exhaustion from heat.
+Immune to having thoughts read.
+Immune to the dragon's elemental breath.
+Immune to the mist's madness
+Immunity # School.
+Immunity # spell
+Immunity Charm/Fear
+Immunity Fire
+Immunity One Element
+Immunity to Bludgeoning damage.
+Immunity to Charm and Fear
+Immunity to Cold damage.
+Immunity to Fire
+Immunity to Fire damage.
+Immunity to Fire.
+Immunity to Force.
+Immunity to Necrotic
+Immunity to Necrotic/Rad.
+Immunity to Poison and Disease.
+Immunity to disease.
+Immunity to the dragon's breath weapon element.
+Immunity to thunder damage.
+Imp
+Imp Horn
+Imp Stinger
+Imp's Contract
+Impenetrable (Dmg Thresh #)
+Imploded (Force Dmg)
+Import a D&D Beyond item
+Improviser
+In
+In Discord
+In the Zone
+In the forge's vault
+In the works
+Incorp
+Incorporeal.
+Incubus
+Indestruct
+Indestructible Limbs
+Indestructible.
+Inevitable's Core
+Infection
+Infernal
+Infernal (harsh and deep)
+Infernal Backdraft
+Infernal Iron
+Infernal Iron (✹)
+Infernal Majesty
+Infernal Soul Coin
+Infernal pit
+Inferno (Immunity Fire)
+Inferno (Resist Fire/Necro)
+Infinite Range (Line)
+Infinity.
+Inflict Wounds +#d#
+Inflict Wounds +#d#.
+Infuse
+Infuse Event
+Infusing
+Infusing Event
+Initiative +#
+Ink
+Ink Bands
+Ink Black
+Ink Chart
+Ink Event
+Ink Face
+Ink Needle
+Ink Pearl
+Ink Poke
+Ink Runs Dry
+Ink Ships
+Ink and Skin
+Ink of Mirrors
+Ink of Silence
+Ink sketch
+Inkstone
+Inner Light
+Inner Quiet
+Inquisitor of the Mind Fire
+Inquisitor of the Sword
+Inquisitor of the Tome
+Inscribe
+Inscribe three runes on an item
+Inscribing
+Inscribing Event
+Insight
+Inspection Loupe
+Inspection delays you
+Inspiration strikes
+Inspire #/day
+Inspire #/day (+#d#)
+Inspire #/day (+#d#).
+Inspire #/day.
+Inspired
+Inspiring Presence
+Instakill # (DC#).
+Install
+Install a pack
+Instant teleport.
+Instantaneous
+Instantaneous Donning
+Instrument (#)
+Instrument forge
+Int #
+Int #.
+Int (Arcana)
+Int (History)
+Int (Investigation)
+Int (Nature)
+Int (Religion)
+Int +#, Telepathy #ft, Magic Resist
+Integration
+Intellect Devourer
+Intelligence
+Intim Advantage
+Intimidate Advantage
+Intimidation
+Inverted
+Inverted Palm
+Investigation
+Invis
+Invis #/day
+Invis #/day, Darkvision #ft
+Invis #/day, Evasion, +# Speed
+Invis #/day, Teleport Bonus Act
+Invis #/day.
+Invis #/t
+Invis #/t.
+Invis At-Will
+Invis until release
+Invis.
+Invisibility #/Day
+Invisibility #/day.
+Invisibility (#/Day)
+Invisibility At-Will
+Invisibility once per day.
+Invisible Arrows
+Invisible Stalker
+Invisible Threads
+Invisible after a kill #/day
+Invisible after a shot #/day
+Invisible after a spell #/day
+Invisible in darkness
+Invisible in dim light and darkness while still.
+Invisible while still
+Invisible while still #/day
+Invisible while still, silent
+Invisible while still.
+Invite your players
+Irian
+Iron (⚒)
+Iron Acorn
+Iron Bastion
+Iron Binding
+Iron Bracing
+Iron Chains
+Iron Chamber
+Iron Cobra
+Iron Core
+Iron Defender
+Iron Filings
+Iron Focus
+Iron From a Gallows
+Iron Golem
+Iron Golem Core
+Iron Golem Heart
+Iron Golem Rivet
+Iron Golemling
+Iron Grip
+Iron Gut
+Iron Heart
+Iron Hold
+Iron Infusion
+Iron Jaw
+Iron Jaw Vise
+Iron Links
+Iron Maiden
+Iron Needle
+Iron Oath Ring
+Iron Piercing
+Iron Plate
+Iron Pole
+Iron Resilience
+Iron Ring
+Iron Rite
+Iron Riveting
+Iron Rod
+Iron Steep
+Iron Stomach
+Iron Sun-Cast
+Iron Veil
+Iron Will
+Iron and Order gain +# on every success.
+Iron core
+Iron from the endless battlefields of Shavarath
+Iron spears and leather, a few forge-made shields
+Ironbark
+Ironbark (✿◷)
+Ironbark Mail
+Ironbark Staff
+Ironbreaker for the Hold
+Ironfire Heat
+Ironheart
+Ironheart Kiln
+Ironquill Fletch
+Ironscale Hydra
+Irontown (Karrnath)
+Ironwill Folding
+Ironwilled
+Ironwood
+Ironwood Cadence
+Ironwood Ribs
+Ironwood Slashing
+Ironwood Steam Warping
+Issue the trial
+It Speaks
+It acts first in every fight
+It can be used as a rope
+It can burrow through sand
+It can grapple two creatures at once
+It can grow small plants
+It can store one message to speak later
+It can track by scent
+It can't rust or be disarmed.
+It cannot be pushed or knocked Prone
+It clicks into place
+It curdles
+It cuts through every illusion.
+It finishes your sentences, usually wrong.
+It flies even with no wind
+It foams over
+It glows and sees in the dark
+It glows like a night sky
+It glows warm
+It hides in any shadow
+It hums a tune that calms animals
+It is invisible to divination
+It is loyal beyond death
+It knows the way to the nearest grave
+It must be resized
+It never gets wet
+It never rusts or tires
+It reflects magic gazes
+It remembers an old age of the world
+It rings true
+It shades allies from heat
+It shows its feelings in colors
+It shows the time and the date
+It sings softly in the wind
+It smells just right
+It swims and breathes water
+It takes the ink well
+It turns the exact color
+Itches
+Item booklet
+Item bounties
+Item card
+Item cards
+Item duel
+Item family tree
+Item lineage
+Item parts
+Item parts players have collected
+Item reputations
+Item requests
+Item rivalries
+Item spotlight
+Item story
+Item world
+Items at their highest level change the world
+Items by forge
+Items by tier (#)
+Items can hold four Fusions instead of three.
+Items gather # lines of lore.
+Items glow by tier
+Items of opposed essences across the party
+Items per player
+Items take # paths.
+Items that grow

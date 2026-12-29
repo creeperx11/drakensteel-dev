@@ -1,0 +1,400 @@
+Rusty
+SA
+Sabotage Oil
+Sack of Hard Coal
+Sagegaze
+Sageglimpse
+Sagereading
+Sagesight
+Sagesurge
+Saint's Candle
+Salvebalm
+Salvemend
+Salverekindle
+Salvesong
+Sanctuary / Cantrips At-Will
+Sanctuary At-Will
+Sand
+Sandblind
+Sandblind / Seized / Undertow
+Sandglass of Patience
+Sandstorm
+Sap
+Save
+Save a clip of every Awakening
+Save a copy or download them as LootStash or card pictures.
+Save the rolls you make often, then roll them with one tap.
+Saved rolls
+Saves
+Saving your page
+Say what you want first
+Scar
+Scatter
+Score a Perfect on a minigame.
+Screech
+Scroll of Insight
+Search
+Search the guide
+Search, or open any topic.
+Searing Arrow
+Seasons and places
+See #ft into the Ethereal
+See Ethereal
+See Invis
+See Invisible
+See ghosts, spirits and the Ethereal Plane within # ft (Sense Life: sense living creatures within # ft through walls).
+Seeker
+Seeker / Seeking Arrow
+Seeking / Homing
+Seeking Arrow
+Seeking Arrows
+Seerbeckon
+Seergaze
+Seerglimpse
+Seeromen
+Seerreading
+Seersight
+Sees Inv
+Seized
+Seized / Tangled
+Self Pain / Corrupts / Drains / Doomed
+Self-Doubt
+Self-Judged
+Self-Judged / Sin / Usurper's / Fey Curse
+Self-Poisoned
+Self-Poisoned / Spores
+Self-repair
+Sell an item at the auction house.
+Send the request
+Sense Life
+Sense life
+Senses
+Sentience
+Sentient
+Sentient / Sentience
+Serene gives +# at the Awakening.
+Serene, Tempered, Volatile, then Critical.
+Serpent Heart
+Session recap
+Set the angle and the power, then loose over the wall onto the target, within five seconds.
+Seven arrows.
+Shackled
+Shade Mantle / Shroud / Shroudmail
+Shademask
+Shadeshroud
+Shadeveil
+Shadow
+Shadow Plane Walker
+Shadow Walk
+Shadow Walk #/d
+Shae Joridal
+Shae Loralyndar
+Sharavacion
+Share coin, materials and brews through the Party stash.
+Shared by the whole party.
+Sharn
+Sharpen the Edge
+Shatter Reprisal
+Shattered
+Shatters
+Shatters / Snaps / Splits
+Sheds
+Sheds light / Glows
+Shells and mails
+Shield Wall
+Shield of Stars
+Shifting Resist
+Shock Bolt / Shock Grasp
+Shocked
+Shocked, Frostbite, Grave Chill
+Shop
+Shorted
+Shots and arrows
+Shots curve to their target
+Shots that deal +#d# of their kind (+#d# for once-a-day ones): Flaming / Searing = fire, Hellfire = fire and necrotic, Tidal = cold and the target is pushed # ft, Abyssal = necrotic, Blood = +#d# and you take #d#, Drain = necrotic and you heal half, Holy = radiant (double vs undead), Wind = thunder and pushed # ft, Mountain = bludgeoning and prone (Str save), Raptor = advantage against flying targets, Thorn / Living = piercing and -# ft speed.
+Shove
+Shove #ft
+Shove / Pull
+Show me around again
+Shrieks
+Shrieks / Ringing Ears
+Shy
+Siege
+Siege Monster
+Sigil Match
+Sigilblessing
+Sigilbloom
+Sigilbreak
+Sigilcraft
+Sigildart
+Sigildart (#st level) aimed at you bounces back. "+#d# Dmg Type": extra damage of the item's main essence.
+Sigilmaking
+Sigilshift
+Sigilstar
+Sigilsurge
+Sigilunravel
+Sigilwork
+Silence
+Silence # ft around the target for # round.
+Silence Aura
+Silence Aura #ft
+Silence Aura (#ft)
+Silent
+Silent / Unheard
+Silent Guard
+Silent Kill
+Silent footfalls
+Silted
+Silvering Oil
+Simple mode
+Singing
+Singing Arrow
+Six layers.
+Six sigils.
+Siyar
+Skairn
+Skim the Slag
+Skip this minigame
+Slack / Dull String
+Slack String
+Sleep Arrow
+Sleepwalker
+Sleetmantle
+Sleetwall
+Slide the fulcrum under the blade until it sits level, then press Set.
+Slide your aim against the wind so the two cancel out, then press Loose.
+Slippery
+Slips
+Slot
+Slot Cost
+Slow #/d
+Slow (mastery)
+Slow (spell)
+Slow on crit
+Slowed
+Slowed # rnd
+Slowing
+Slowing Shot
+Slowing, holding and moving enemies
+Small creatures have disadvantage with it. "Str Req #": without Strength #, you have disadvantage on attacks (armor: -# ft speed).
+Smited
+Smited / Rejection / Sun Metal
+Smith skills
+Smith's Ration
+Smith's Tonic
+Smoky
+Smoldering
+Smoulders
+Snaps
+Snare Bolts (#)
+Sneak
+Sneak (+#d# Sneak, SA)
+Sneeze
+Snuff the sky
+Snuffed
+Soft
+Soft, Muted, Quenched, Chilled
+Solidifies
+Some finds hide surprises.
+Some techniques work well together (synergy bonds, ★) and some fight (risk bonds, ⚠).
+Something goes wrong for the wielder, as written next to it.
+Song
+Sooty
+Soul Eater
+Soul Nick
+Sound channels
+Sound off
+Sound on
+Sound volume
+Sour Note
+Space, Enter or tap the bar.
+Spalls
+Sparkburst
+Sparkdart
+Sparklash
+Sparkring
+Sparks flash on the anvil for a moment.
+Spd
+Speak Plants
+Speak Plants/Animals
+Speak mind-to-mind with any creature within the range shown that knows a language.
+Special shots, uses as shown (once per day if not).
+Speed Halved / Time Lag / Singularity
+Speed of Light
+Spell Slot
+Spell boosts
+Spellguard
+Spellguard (armor): the same, and spell attacks against you have disadvantage.
+Spells cast this way
+Spells from an item still need concentration if the spell normally does. "+# Concentration": +# to Constitution saves to keep concentrating. "Adv Concentration": advantage on them.
+Spells on an item
+Spells on items are forge spells, made from the method, essence or fusion that gave them; look each one up under ✦ Forge spells.
+Spellward
+Spend HP
+Spend HP for slots
+Spend it in the Workshop (supplies for the forge), the Market (expedition materials), on forge hands for your own forging, or on brewing potions, oils and arrows in the Brew tab.
+Spilled / Strangled = speed # for # round; Greasy = you drop it on a natural #; Wrong = your spell hits a random target on a natural #; Leaked = vulnerable to acid; Conductive = vulnerable to lightning; Bloated = it counts as Heavy; Sliced = you bleed #d# at the start of your turns until healed.
+Spirit
+Spirit / Ghost Ward
+Spirit Anvil
+Spirit Guardians-lite
+Spirit Sight
+Spirit Ward
+Splits
+Spoken voices
+Spoken voices volume
+Spores
+Spot the Flaw
+Spring
+Squallbloom
+Squallbloom (#nd level) = #d# thunder to the attacker, Drain = it takes #d# necrotic and you heal that much, Thunder = #d# thunder and pushed # ft, Stun = Con save or stunned # round, Chains Attack = the armor's chains make an attack (#d#
+Squalllash
+Squallring
+Stack the Layers
+Stalk the Prey
+Stampede
+Stampede / Trample Guard
+Stampede Shot
+Standard
+Standard D&D conditions.
+Standard D&D properties.
+Standard, Mundane and Non-magical mean no magic at all. "Artifact.
+Star Altar
+Star Fusion
+Star Ward
+Star-Called Help
+Star-touched
+Starbeacon
+Starbinding
+Starblessing
+Starbloom
+Stardart
+Stardust Pouch
+Starfall Strike
+Starfield
+Starforged (#).
+Starguard
+Starilaskur
+Starlantern
+Starlight Signature
+Starquench
+Starring
+Starshell
+Stash materials can be used in anyone's forging.
+Static Field
+Steady Aim
+Steady Gloves
+Steady Hands
+Steal
+Step closer only while the deer is grazing (green: move).
+Stern
+Sterngate
+Sticky
+Stiff
+Stiff / Too Heavy
+Stone
+Stonebloom
+Stonechain
+Stonecrossing
+Stonenova
+Stoneshell
+Stonewall
+Stonework
+Storm
+Storm King
+Storm Sphere
+Storm Sphere / Earth Tremor / Tidal Wave
+Storm Ward
+Stormhome
+Stormnova
+Stormwall
+Str Save Fail
+Str, Dex, Con, Int, Wis, Cha
+Strike Pattern
+Strike five times as the spark crosses the gold band.
+Strike when its glow matches the color asked for.
+Strings and limbs
+Stun
+Stun Arrow
+Stun Reprisal
+Subtle
+Subtle casting
+Subtle spell
+Summer
+Summon Dire Wolf
+Sun Metal
+Sunbloom
+Sunchain
+Sundered / Bends / Sap Boils
+Sunlantern
+Sunspear
+Sunwall
+Supplies you buy in the Workshop and potions and arrows you brew show up here.
+Survival
+Sweats
+Switch element
+Switch element each shot
+Swollen with water
+Sylbaran
+THE GRAND
+Table code
+Table display
+Table rolls
+Taer Shantara
+Taer Valaestas
+Take #d# on each draw: damage every time you draw it.
+Take out
+Takes effect on purchase
+Tangled
+Tantamar
+Tap a pin to read it.
+Tap a strap to tighten it and keep all three inside the gold band.
+Tap and hold a game word to see what it means
+Tap as the gap reaches the gold marker at the top, four times.
+Tap each bubble before it sinks back in, and leave the bright flux alone.
+Tap for music
+Tap its twin before the light fades.
+Tap that side as the blow reaches the gold zone next to the shield.
+Tap the gold ones fast; leave the red ones alone.
+Tap the matching arrows in order (or press the arrow keys), as fast as you can.
+Tap the plates to turn them until every arrow points up.
+Tap the rising motes of the item's essence.
+Tap the rivets in order, from # to the last, before time runs out.
+Tap the same squares to rebuild it, then press Done.
+Tap the stars in order.
+Tap them in the right order.
+Tap tiles to turn them until a line of power runs from the left glyph to the right.
+Tap to drop it; only the part that lands on the layer below stays.
+Tap to set it down when it lines up, four plates.
+Tap too early and the shot is wasted.
+Tap two neighbors to swap them.
+Target
+Target -# AC / -# save
+Target Gallery
+Targets pop up and vanish.
+Tattoo
+Tele Miss
+Telepathy
+Telepathy #ft
+Teleport yourself and one willing creature up to # ft.
+Tellyn
+Tempering Oil
+Tempest Mail
+Tempo Drum
+Ten targets.
+Teryk
+Test features
+Tether
+Tether #/d
+Text size
+Thaliost
+Thaws
+The Anvil Eternal (#).
+The Ashen Peaks
+The Awakening
+The DM and player choose a spell that fits its essences, of a level no higher than the item's tier allows (#th for Legendary unless stated).
+The DM gives you coin.
+The DM runs a forging
+The DM sees it instantly.
+The DM's forge appears here once they open it.
+The Drowned Library

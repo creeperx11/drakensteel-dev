@@ -1,0 +1,400 @@
+Core Silk
+Core breaks.
+Core shatters.
+Coronation Oil
+Corpse Flower
+Corrode
+Corrode Arm.
+Corroded (-# Hit).
+Corroded.
+Corrodes.
+Corrosive Edge
+Corrosive Volley
+Corrupt
+Corrupted (Necrotic only).
+Corrupted.
+Corrupts.
+Corvin Ashgrave
+Cosmic
+Cosmic Horror
+Cosmic Range
+Couatl
+Couatl Plume
+Couatl Scale
+Couatl's Prismatic Heart
+Counter
+Counter verbal spells #/day
+Counterspell
+Counterspell #/day
+Counterspell +# #/day
+Counterspell +# vs verbal spells.
+Counterspell once per Short Rest.
+Counterweight
+Counts as magical
+Courtly
+Coven Cauldron Shard
+Crab
+Cracked
+Cracked Beam
+Cracked Bell (No Thunder).
+Cracked Flask
+Cracked Glue
+Cracked Lens
+Cracked Stone
+Cracked.
+Crackles, no effect
+Cracks & -# AC
+Cracks (No Telepathy).
+Cracks (lose # slot)
+Cracks on Nat #.
+Cracks.
+Crafting minigames.
+Crafting professions
+Crag Cat
+Crag Scale
+Cragwar (Breland)
+Cranium Rat
+Crawling Claw
+Creaks (Disadvantage Stealth).
+Creaks.
+Creased
+Create
+Create/Destroy Water
+Creation Schema.
+Creation's Blessing
+Creature (e.g.
+Creatures grappling you take #d# piercing each turn.
+Creatures that touch you take #d# fire.
+Creatures you hit in darkness take +#d# necrotic.
+Cree (Eldeen Reaches)
+Crimson Core
+Crimson Edge
+Crimson Heart
+Crit
+Crit #-# vs Objects.
+Crit #-#, Luck feat #/day
+Crit #-#, Reroll any #/day
+Crit #-#.
+Crit #.
+Crit Immunity.
+Crit on #-# (Spells)
+Crit on #-# (Spells).
+Critical
+Critical Immunity
+Critical Nock
+Critical hits against you become normal hits
+Critical hits on #-#.
+Critical success
+Crits Normal
+Crits against you become hits #/day
+Crits blind
+Crits ignore cover.
+Crocodile
+Crooked Nock
+Cross Hand
+Cross a desert on foot.
+Crossroads
+Crossroads & Commissions
+Crow's Nest
+Crow's Nest, Cargo Hold, Galley Kitchen
+Crown Fitting
+Crown Focus
+Crown Fragment
+Crown Gold Trim
+Crown Guard
+Crown Heart
+Crown Infusion
+Crown Ink
+Crown Joining
+Crown Lattice
+Crown Rune
+Crown Saffron
+Crown Setting
+Crown Still
+Crown Thread
+Crown core
+Crown of Fire
+Crown of Hoarfrost
+Crown of Living Smoke
+Crown of Wild Antlers
+Crown of the Drowned King
+Crown of the Ninth Pit
+Crown of the Sky Kings
+Crown of the Storm King
+Crown-Gifted
+Crown-Royal Teak
+Crowned at Court
+Crownless King's Gift
+Crownquill Fletch
+Crucible
+Crumbles, no effect
+Crumbles.
+Crumpled Frame
+Crush.
+Crushed (Str Save Fail)
+Crushing Force
+Crushing Wave Priest
+Crushing Wave Reaver
+Crushing Weight
+Crypt Iron
+Crystal
+Crystal (◆)
+Crystal Blade
+Crystal Core
+Crystal Dragon
+Crystal Dragon Scale
+Crystal Dragon Wyrmling
+Crystal Fracture
+Crystal Geode
+Crystal Growing
+Crystal Heart
+Crystal Heart Hammer Shattering
+Crystal Lens
+Crystal Shatter
+Crystal Vial
+Crystal shatters.
+Crystalized Mana
+Crysteel Mold
+Ctrl+K
+Ctrl+Shift+Z
+Ctrl+Z
+Cube Core
+Cube Jelly
+Cue bar off (tap to show)
+Cult Fanatic
+Cultist
+Curdled
+Cure Wounds
+Cure Wounds #/day
+Cure Wounds (#/Day)
+Cure Wounds +#d#.
+Cure Wounds arrow #/day
+Cure Wounds by arrow #/day
+Cure Wounds free #/day
+Cure Wounds.
+Cure a minor ailment once a day
+Cure a minor ailment once per day
+Curious Will
+Curse Runes
+Curse-Born
+Curse-Weaver
+Curse.
+Cursed (Disadvantage All)
+Cursed (Disadvantage Saves)
+Cursed (Disadvantage Saves).
+Cursed Coin
+Cursed Ebony
+Cursed Gold (✠※)
+Cursed Gold Plate
+Cursed Junk
+Cursed Junk or better
+Cursed artefacts (a cleansing forging) (#)
+Cursed commission
+Cursed or corrupted items
+Cursed.
+Curses
+Customers
+Cut
+Cutting
+Cutting Event
+Cyclops
+Cyclops Lens
+D&D rarity (# rules)
+D&D rarity limits
+D&D rarity limits: on
+DC
+DC #
+DC #: success #%, Great #%, Legendary #%
+DC #–#
+DC I
+DC I (average #)
+DC lists
+DCs +#
+DM PC
+DM code
+DM page
+DM screen
+DM tablet
+DM tools
+Daanvi
+Daanvi, the Perfect Order
+Daashor's Chant
+Dabus
+Daelkyr
+Daelkyr Half-Blood
+Dagger
+Dagger (#d# piercing)
+Dal Quor
+Damage Threshold #.
+Damage below # cannot break concentration
+Damage dice roll at least #.
+Dancing Lights
+Dancing Lights at will.
+Danthaven (Thrane)
+Darguun
+Dark (Shadow, Doom, Venom...)
+Dark Bargain
+Dark Tide Knight
+Dark bargains with a price
+Darkens, no effect
+Darkling
+Darkling Elder
+Darkmantle
+Darkness #/day
+Darkness #/day without a slot.
+Darkness hides it completely
+Darkness or Daylight #/day
+Darkvis
+Darkvision
+Darkvision # ft
+Darkvision # ft (or +# ft).
+Darkvision # ft.
+Darkvision #ft
+Darkvision #ft while held.
+Darkvision #ft.
+Darkvision through magical darkness # ft.
+Darkvision.
+Darkwood
+Darkwood Frame
+Darkwood Heavy Lamination
+Dart (#d# piercing)
+Dash Bonus.
+Date in Khorvaire
+Dawn
+Dawn Dew Pearl
+Dawn Edge
+Dawn Focus
+Dawn Kiln
+Dawn Lattice
+Dawn Mail
+Dawn Ore
+Dawn Plate
+Dawn Shell
+Dawn Ward
+Dawnbent Limb
+Dawnblade.
+Dawnkilned
+Dawnlight.
+Dawnsong
+Day
+Daylight #/day
+Daylight #/day.
+Daylight (#/Day)
+Dazzled.
+Dead Air
+Dead Air Crystal
+Dead Air Plate
+Dead Air Steel
+Dead Air Steel (∅♔)
+Dead Air Yew
+Dead God's Thought
+Dead Wood (No Magic)
+Dead Wood (lose # slot)
+Dead Wood.
+Deadeye Mechanism.
+Deaf
+Deaf # hr
+Deaf # rnd
+Deafen Enemies (# rnd)
+Deafened
+Deafened # hr
+Deafened #hr
+Deafened (Perm)
+Deafened.
+Death Dog
+Death Giant Reaper
+Death Giant Shrouded One
+Death Grip
+Death Kiln
+Death Kiss
+Death Knell Bell
+Death Knight
+Death Lord's Ring
+Death Mark
+Death Mask of the Plague Lord
+Death Slaad
+Death Tyrant
+Death's Edge
+Deathknell
+Deathknell Forging
+Deathknell.
+Deathknelled
+Deathless
+Deathless Nerve
+Deathlock
+Deathlock Mastermind
+Deathlock Wight
+Dec #
+Decay Ingot
+Decay Shard
+December #
+Deception
+Decorated
+Dedicate to
+Deep
+Deep Bark
+Deep Crystal Lattice
+Deep Dragon Scale
+Deep Dragon Wyrmling
+Deep Freeze
+Deep Gnome
+Deep Ingot
+Deep Quench Tank
+Deep Scion
+Deep Sea
+Deep Sea (❄≈)
+Deep Sea Dousing
+Deep Shard
+Deep Study
+Deep expeditions (# coin, DM rolls d#)
+Deepfire Quench
+Deepiron
+Deepsense
+Deepwinter Ice
+Deer
+Default stock
+Default stock (no named setup)
+Defeat a creature that is immune to fire.
+Defense
+Defense Cracking
+Deinonychus
+Delethorn (Eldeen Reaches)
+Delicate
+Delicate Carve
+Demands food.
+Demigod
+Demilich
+Demo campaign
+Demogorgon
+Demon
+Demon Chains
+Demon Gut
+Demon Gut God Engraving Drain
+Demon Horn
+Demon Ichor
+Demon Lord Bow
+Demon Necrotic Channel
+Demon Prince Horn
+Demon Prince's Horn
+Demon Silk
+Demon Spider Queen Silk
+Demon's Horn
+Demon-Toxic Aura
+Demoralize
+Deneith Bulwark Steel
+Dense
+Densewood Core
+Dented
+Dents rune
+Derro
+Derro Savant
+Desert Cactus Milk
+Desert Fang
+Desert Lattice
+Desert Linen
+Desert Mail.
+Desert Ochre
+Desert Rose Crystal
+Desert Sandglass
+Desert Sun
+Desert Sun Kiln

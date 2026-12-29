@@ -1,0 +1,341 @@
+1	Durante # minutos ves y oyes un lugar que conoces a # milla o menos.
+2	Durante # minutos percibes la magia a # pies o menos y conoces las propiedades de un objeto al tocarlo.
+3	Durante # minutos observas a una criatura que nombres, en cualquier lugar de este plano (salvación de Sabiduría para resistir).
+4	Se contrata
+5	Ayudantes de forja
+6	Los ayudantes de forja te ayudan con +# cuando se lo pides
+7	Resultados de forja con el efecto escrito al lado.
+8	Conjuros de forja
+9	Soberano de la Forja (#).
+10	Ungüento del ayudante
+11	Salario del ayudante
+12	Formas
+13	Cuatro tensados; si te pasas, se rompe.
+14	Cuatro recetas.
+15	Cuatro asaltos.
+16	Cuatro disparos.
+17	Cuatro golpes.
+18	Frágil
+19	Deshilachado
+20	Lanzamiento gratis
+21	Libertad
+22	Libertad de movimiento
+23	Congelar
+24	Gélido
+25	Flecha gélida
+26	Espanto / Aura de miedo
+27	Asustar / CD de miedo
+28	CD de asustar
+29	Asustado del objeto durante # hora y #d# de daño psíquico.
+30	Rugido aterrador / dracónico
+31	Presencia aterradora
+32	Presencia aterradora una vez al día.
+33	Escarcha
+34	Aura de escarcha / fuego infernal
+35	Congelación
+39	Barril de agua helada
+40	Mercado a tamaño completo
+41	Placa de horno
+42	Pegado a la mano
+43	Catalizador de fusión
+44	Aquí se anotan las Fusiones, Paradojas y defectos de los objetos forjados para ti, para que la próxima vez los busques (o los evites).
+45	Ganas los niveles de Cansancio indicados (cada nivel: -# a las tiradas de d# y -# pies de velocidad).
+47	Matagárgantuas
+48	Matador de Gargantuescos
+56	Chillón
+57	Bolsa de gemas
+59	Flechas fantasma / buscadoras / teledirigidas
+60	Flecha fantasma
+61	Flechas fantasma
+62	Las Flechas fantasma ignoran la cobertura y los muros de hasta # pies de grosor.
+63	Perdición de fantasmas
+64	Forma fantasmal
+65	Toque fantasmal
+66	Protección contra fantasmas
+68	Matador de gigantes / Gargantuescos
+69	Matagigantes
+70	Hoja dorada
+71	Da a un objeto nueve hazañas.
+72	Da a la forja un reactivo más.
+75	Destello
+76	Destello / Perdido en la sombra
+77	Estallido de cristal
+78	Caparazón de cristal
+83	Gleamsurge (nivel #): los aliados dentro tienen ventaja en las salvaciones y los atacantes tienen desventaja contra ellos; los infernales y muertos vivientes que los impacten quedan cegados.
+84	Planear
+85	Planear # pies
+89	Brilla
+90	Toque divino
+91	Forjado por dioses (#).
+92	Fundente de oro
+93	Las motas doradas cuentan doble.
+94	Gran Forja
+95	Agarrar
+96	Frío sepulcral
+97	Placa sepulcral
+98	Podredumbre sepulcral
+102	Pozo de gravedad
+103	Pozo de gravedad (flecha): lo mismo alrededor de donde cae la flecha, una vez al día.
+105	Roce
+106	Codicia / Hechizo permanente
+107	Codicioso
+108	Débil al verde
+109	La debilidad al verde (deuteranopía) es la más común; la debilidad al rojo es la protanopía; la azul-amarilla es la tritanopía.
+110	Corazón verde
+111	Muela de afilar
+112	Arenoso
+113	Protocolo Groot
+114	Conectado a tierra
+115	Conectado a tierra, Amortiguado, Se atenúa, Empapado
+116	Visita guiada
+117	Guía
+118	Carta del gremio
+119	Regeneración de PG
+120	Medio transparente
+121	Halo
+122	Flecha de halo
+125	Reduce a la mitad la Inestabilidad de la forja y repara una cicatriz.
+126	Martillea las abolladuras
+127	Ritmo de martillo
+128	Difícil
+129	Difícil y Muy difícil necesitan #% para Perfecto, #% para +# y #% para +#.
+130	Arpón
+131	Disparo de arpón
+132	Cosecha
+133	Guardia de la cosecha
+134	Cosecha una parte selecta de un monstruo.
+135	Prisa siempre
+136	Prisa por descanso corto
+138	Altivo
+139	Embrujado
+140	Embrujado, Poseído, Migraña
+141	Haz que un objeto sobreviva a una forja Crítica.
+142	Cura # PG con crítico
+143	Cura # al impactar
+144	Cura al impactar
+145	Curación
+146	Pesado
+147	Pesado (alcance -#)
+148	Pesado (req. Fue)
+149	Corazón pesado
+150	Fuego infernal
+151	Flecha de fuego infernal
+152	Quemadura de fuego infernal
+153	Ayudar a salvar la forja de un desastre
+154	Del heraldo
+155	Héroe (#).
+156	Hoja oculta
+157	Hoja oculta / Primer golpe desde el escondite
+158	Esconderse AA
+159	Esconderse AA / Intimidante
+160	Escóndete como acción adicional (con luz tenue, según se indica).
+161	Oculta las pestañas Renombre, Tienda, Altar y Elaborar hasta que tengas objetos para usarlas.
+162	El más alto
+163	Contrata hasta dos ayudantes para tu propia forja, de tu bolsa, antes de empezar.
+164	Golpea cada una exactamente esas veces; si te pasas, sale un bulto.
+165	Impacta a lo etéreo
+166	Impacta a lo etéreo»: el arma puede impactar con normalidad a criaturas del Plano Etéreo y a criaturas incorpóreas. «Etéreo» o «Incorpóreo» sobre ti: puedes atravesar objetos (terminar un turno dentro de uno hace #d# de fuerza) y no se te puede agarrar ni sujetar.
+167	Volver a impactarlo no acumula esto.
+170	Mantén la concentración
+171	Aguanta la línea
+172	Mantén para tensar; la tensión sube cada vez más rápido.
+173	Mantén para verter, suelta para parar y pasa al siguiente vial.
+174	Mantén para accionar el fuelle.
+175	Mantén para ampliar su órbita y suelta para estrecharla; mantenla dentro del anillo dorado.
+176	Aura sagrada
+177	Teledirigido
+178	Levitar / Vuelo permanente
+179	Cuántos
+180	Cuántos dados
+181	Cómo funciona la forja
+182	Cómo funciona la forja, para jugadores.
+183	Cómo leer el texto de los objetos
+184	Cómo se gana
+185	Las criaturas Enormes o mayores pueden hacer una salvación de Fuerza (CD #) para resistirse.
+186	Zumba
+187	Zumba / Traquetea / Ruidoso
+188	Vista de cazador
+189	Silencio
+190	Malla susurrante
+191	Protección del himno
+192	Soy co-DM
+193	Tormenta de hielo leve
+194	Cubo de agua helada
+195	Si no está de acuerdo contigo, el DM puede hacer que se resista (una tirada enfrentada de Carisma).
+196	Si tu ataque falla, el objetivo recibe igualmente un daño igual a tu modificador de característica (del mismo tipo).
+197	Prender
+198	Prende con crítico
+199	Ignora resist.
+200	Ignora resist./inmun.
+201	Ignora cualquier impacto que haga menos daño que el número indicado; un impacto que lo iguale hace el daño completo.
+202	Ignora cobertura/CA
+203	Ignora inmunidad
+204	Ignora
+205	Inmortal (#).
+206	Inamovible / Manto de la montaña
+207	Inmune = no recibes daño.
+208	Inmunidad
+209	Inmunidad a ser hechizado y a que te lean los pensamientos.
+210	Inmunidad al daño de fuego.
+211	Impenetrable
+212	Impenetrable (umbral de daño #): ignora los impactos de menos de # de daño.
+213	Incorpóreo
+214	Indestructible
+215	Infierno
+216	Alcance infinito (línea): tus conjuros de línea llegan tan lejos como alcanzas a ver.
+217	Munición infinita
+218	Munición infinita / Retornable
+219	Inic.
+220	Iniciativa
+221	Bonos a iniciativa / salvaciones
+222	Inspirar
+223	Inspirar #/d
+224	Inestabilidad
+225	Muerte instantánea
+226	Muerte instantánea #
+227	Éxito instantáneo
+228	En vez de un espacio de conjuro, pierdes # PG por nivel de conjuro (recuperas #d# al matar, según se indica).
+229	Instrumento
+230	Intimidante
+231	Inventario
+232	Hierro
+236	Creció conmigo
+237	No suma daño por modificador de característica.
+238	Muere si no puede sobrevivir sin ello.
+239	Te delata
+240	Hace ruido
+241	Repite la salvación al final de cada uno de sus turnos.
+242	Muestra todo lo que hace, y puedes guardar una copia o pedir que se vuelva a forjar o templar.
+243	Se mantiene caliente
+244	Peculiaridades del objeto (sin efecto en reglas)
+245	Objetos
+246	Los objetos forjados para ti despiertan con un Eco más.
+247	Los objetos forjados para ti dan puntos de habilidad
+248	Los objetos hechos para ti aparecen en tu pestaña Objetos con todo lo que hacen.
+249	Mueve las orejas justo antes de mirar; si te ve moverte, pierdes terreno.
+251	Atasco
+252	Atasco / Carga: acción / Sin curar
+253	Atascado
+254	Atascado / Soltar
+255	Se atasca
+256	Se atasca con un # natural
+257	Tarro de chispas
+258	Joyería
+259	Gafe
+260	Gafado
+261	Unirse
+262	Únete a la mesa
+263	Oficial (#).
+266	Afilado
+267	Afilado #
+268	Afilado no se acumula consigo mismo.
+269	Mantén el filo sobre la marca dorada mientras recorre la rueda.
+270	Mantén el calor dentro de la franja dorada y lucha contra las ráfagas.
+271	Consérvalos, cámbiales el nombre, añade notas, sintonízate con hasta #, marca las cargas al usarlas (los descansos las recuperan) e introduce tus estadísticas para que muestren tu ataque y daño reales.
+272	Mantén el dedo o el puntero encima mientras dure.
+274	Códice de palabras clave
+275	Palabras clave
+283	Yesca
+284	Retroceso
+285	Saber
+286	Saber mentiras
+287	Saber si un objetivo miente
+292	A orillas del lago
+293	Grande
+294	Más grande
+295	Rayo láser
+296	Rayo láser / Bucle de relámpago
+297	Tarde
+299	Caminar sobre lava
+300	Adelántate al objetivo
+301	Aprender
+302	Deja los demás en paz.
+303	Leyenda (#).
+304	Legendario
+305	Los materiales legendarios y míticos solo forman vínculos, nunca defectos.
+306	Suelta dentro de la franja dorada.
+307	Drenaje de nivel
+308	Líneas ley
+309	Lig.
+310	Conversión en liche
+311	Vida
+312	Vínculo vital
+313	Drenaje de vida
+314	Robo de vida
+315	Robo de vida
+316	Ligero
+317	Relámpago
+318	Flecha de relámpago
+319	Bucle de relámpago
+320	Bucle de relámpago.
+321	Conjuros leves
+322	Caparazón vivo
+323	Leyenda viviente
+324	Carga: acción
+325	Carga: AA
+326	Carga gratis
+327	Carga gratis / Carga AA
+328	Carga
+329	Piedra imán
+330	Solitario
+331	Largo
+332	Disparo lejano
+333	Sin desventaja a larga distancia
+334	Espada larga
+335	Suelto
+336	Suelto / Resbaladizo
+337	Dispara por delante para que coincidan.
+338	Suelta cuatro flechas (Espacio o toque) en los momentos de calma, en el centro de la diana.
+339	Señor de las Sombras
+340	Saber
+343	Pierdes #d# PG/t
+344	Pierdes #d# Int.
+345	Perdido en la sombra
+346	Ruidoso
+347	Modificador más bajo
+348	Suerte
+349	Afortunado
+350	Afortunado #/d
+351	Herradura de la suerte
+352	Malla de la suerte
+353	Disparo afortunado
+354	Golpe afortunado
+359	Velo lunar
+360	Locura
+361	Resistencia mágica
+362	Resistencia a la magia
+363	Haz pociones, aceites y flechas especiales con tu propia bolsa: paga, juega un juego de artesanía y el resultado va a tu mochila.
+364	Marca del artesano
+365	Fabricación
+366	Fuga de maná
+367	Fuga de maná / Efecto al azar
+368	Vertido de maná
+369	Mapa
+370	Marcar presa
+371	Mercado
+372	Mercado
+373	Inspiración en masa
+374	Maestro (#).
+375	Ojo del maestro
+376	Planos del maestro
+377	Obra maestra es un objeto no mágico de calidad (+# para impactar).
+378	Iguala las hebillas
+379	Daño máx.
+380	Daño máx. #/turno
+381	PG máx. -#: tus PG máximos son # menos mientras estés sintonizado.
+382	Mediano
+383	Media (armadura): suma hasta +# de Des. a la CA.
+384	Atacantes cuerpo a cuerpo
+385	Se funde
+387	Cera de reparación
+388	Repara una cicatriz de la forja.
+390	Prisión mental
+391	Mercader
+392	Caparazón de piedad
+394	Migraña
+395	Mín.
+396	Mín. # en dados de daño
+397	Mente
+398	Mente en blanco leve
+399	Explosión mental una vez al día.
+400	Escudo mental

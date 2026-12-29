@@ -1,0 +1,395 @@
+1	Recuperas los PG indicados cuando ocurre la condición (al impactar, con un crítico, al matar, por debajo de la mitad de PG, en un descanso corto).
+2	Ves dónde cae cada disparo.
+3	Recibes el daño indicado una vez, o cada turno si dice /t. «Pierdes #d# Int.»: tu Inteligencia baja #d# hasta un descanso largo.
+4	Recibes el daño de fuego indicado (#d# fuego/t = al inicio de cada uno de tus turnos mientras lo sostengas; si no, una vez, cuando falla el paso).
+5	Te vuelves invisible y dejas un doble ilusorio a través del que puedes ver, durante # hora.
+6	Conviertes materias primas en un objeto terminado de hasta un cubo de # pies (no objetos mágicos).
+7	Tu Bolsa guarda lo que posees.
+8	Tu habilidad de Forja crece el doble de rápido
+9	Tus usos del Altar Estelar cuestan # fragmento menos (nunca menos de #)
+10	Tus Fragmentos Estelares se usan en la carta del Altar Estelar.
+11	Tu puntería oscila con tu respiración.
+12	Tus ataques con este objeto hacen un crítico con una tirada de # o #. «Crítico #-# contra objetos» solo funciona contra objetos y estructuras.
+13	El nombre de tu personaje
+14	Tu encargo paga la mitad más de renombre en esta forja.
+15	Tu primer renombre de cada sesión
+16	Tus forjas empiezan con # de Inestabilidad menos.
+17	Tus forjas empiezan con un reactivo más.
+18	Que tu gremio gane la guerra de gremios
+19	Tus impactos hacen +#d# de frío, y una criatura que recibe este daño de frío no puede usar reacciones hasta su siguiente turno.
+20	Tus impactos prenden fuego al objetivo
+21	Tus objetos
+22	Tus objetos y ajustes viven en este navegador.
+23	Tu leyenda arde con más fuerza
+24	Tu leyenda inspira a la mesa
+25	Tus PG máximos bajan la cantidad indicada hasta un descanso largo.
+26	Tu impulso salta enseguida a Racha caliente (+# a las pruebas).
+27	Tus # naturales en pruebas pedidas te dejan un Fragmento Estelar
+28	Tu siguiente técnica no puede quedar por debajo de un Éxito básico (un # natural sigue fallando).
+29	Tus propias tiradas de abajo también van a la mesa.
+30	El don de tu mecenas se puede invocar una vez más en esta forja.
+31	Tu renombre
+32	Tus resultados deciden lo fuerte que será el objeto.
+33	La obra de tu rival flaquea
+34	Tu carta de tirada
+35	Tus disparos hacen daño psíquico en su lugar (Buscapensamientos: e ignoran la cobertura contra criaturas que percibas por telepatía).
+36	Tu estilo de herrería
+37	Tu espíritu y hasta # compañeros viajáis por los planos mientras vuestros cuerpos descansan a salvo.
+41	una nube de # pies de radio durante # minuto; las criaturas dentro quedan cegadas y reciben #d# cortante al inicio de sus turnos.
+42	un bono a la tirada, pero más Inestabilidad.
+43	velocidad de excavación.
+44	una esencia de cadena que no se vinculó.
+45	una criatura que te impacta recibe #d# psíquico.
+46	el arma metálica de una criatura que te impacta pierde # de daño hasta que se repare.
+47	un crítico contra una criatura por debajo de #/# de sus PG.
+48	velocidad de vuelo (el número indicado, o igual a tu velocidad).
+49	un material, luego varios pasos de técnica, algunos eventos al azar y por último el Despertar, donde nace el objeto.
+50	un # natural cuenta como un fallo normal.
+51	velocidad de vuelo permanente que te permite levitar.
+52	una runa se abolla, -# a su bono.
+53	un arma arrojadiza vuelve a tu mano tras el ataque.
+54	acción
+55	ventaja (o el bono indicado) en tu primer ataque de cada combate.
+56	ventaja en Intimidación.
+57	ventaja en Persuasión e Intimidación; los aliados a # pies o menos no pueden ser asustados.
+58	ventaja en Sigilo mientras esté envainado.
+59	ventaja en Sigilo, y una vez al día te vuelves invisible con luz tenue u oscuridad hasta que ataques.
+60	ventaja en las salvaciones contra conjuros.
+61	ventaja para escapar de agarres, redes y ataduras.
+62	los aliados a # pies o menos obtienen +# a las salvaciones contra miedo y hechizos.
+63	los aliados a # pies o menos del objetivo obtienen ventaja en su siguiente ataque.
+64	los aliados a # pies o menos recuperan # PG al inicio de su turno si tienen al menos #.
+65	un aliado a # pies o menos recupera #d# PG.
+66	como Loreomen (nivel #) sobre una criatura a la que impactas.
+67	como Sagegaze (nivel #).
+68	como Sageglimpse (nivel #) y Eyegaze (nivel #).
+69	como Seerglimpse (nivel #).
+70	como Sparkdart (truco).
+71	como Tidebane (nivel #) una vez al día.
+72	como Veilshroud (nivel #) una vez al día.
+73	como el conjuro Squalllash (nivel #).
+74	según está escrito.
+75	al inicio de cada turno, elige un tipo de daño que resistir.
+76	los atacantes que te impactan reciben #d# psíquico.
+77	atacar con él no revela tu posición si estabas escondido.
+78	vídeo automático
+79	cegado # asalto.
+80	acción adicional
+81	se rompe con un # natural.
+82	respiras bajo el agua durante el tiempo indicado.
+83	respiras agua, nadar # pies, Thornring (nivel #) una vez por semana.
+84	no puede recibir daño como objeto.
+85	lanza Balmbalm (nivel #) #/d.
+86	lanza Sagereading (nivel #) o Runereading (nivel #) cuando quieras.
+87	lanza Sigilblessing (nivel #) sobre ti #/d.
+88	lanza Sigilblessing (nivel #) una vez por descanso corto.
+89	lanza Sparkdart (truco) (o el conjuro de relámpago indicado) gratis una vez por turno.
+90	lanza ese conjuro sin espacio.
+91	hechizado por el oro o por los feéricos hasta Levantar maldición.
+92	elige el tipo de daño del daño extra de cada disparo.
+93	las criaturas que terminan su turno a # pies o menos reciben #d# de frío / fuego.
+94	las criaturas que te impactan cuerpo a cuerpo reciben el daño indicado.
+95	las criaturas a # pies o menos no pueden respirar ni hablar (sin conjuros verbales).
+96	las criaturas que enredas tienen desventaja para escapar.
+97	los críticos contra ti cuentan como impactos normales.
+98	modo d#
+99	ensordecido # asalto.
+100	ensordecido permanentemente hasta que lo curen.
+101	desventaja en Atletismo.
+102	desventaja en las pruebas de Carisma.
+103	desventaja en las salvaciones de concentración.
+104	desventaja en las salvaciones de Des.
+105	desventaja en Persuasión.
+106	desventaja en Sigilo (Calvo: sin bono a Sigilo, o -# de alcance en un arco, según se indica).
+107	desventaja en Sigilo.
+108	desventaja en las tiradas de ataque con él hasta que te acepte (lo decide el DM, normalmente tras una hazaña que apruebe).
+109	desventaja en las tiradas de salvación, según se indica.
+110	desventaja en tu primer ataque de cada combate (o al recargar).
+111	desventaja en tu primera salvación de cada día.
+112	los dragones te son hostiles.
+113	cada amanecer, tira un tipo de daño al azar que resistes ese día.
+114	cada vez que lanzas, tira en esa tabla.
+115	cada aliado que elijas.
+116	cada herrero obtiene +# (en vez de +#) mientras estés conectado
+117	cada herrero obtiene +# a las pruebas de forja mientras estés conectado
+118	se repara solo tras un descanso largo.
+119	vuelo # pies, +# CA y un Arma de aliento (un cono de # pies del elemento del objeto, daño indicado, salvación de Des. para la mitad, recarga #-#).
+120	bueno para combatir con dos armas.
+121	te curas #d# al matar.
+122	te curas #d# cuando muere una criatura a # pies o menos.
+123	si la tirada falla, tira otra vez y quédate con la nueva.
+124	ignora # puntos de CA una vez al día.
+125	ignora cobertura y muros, y puede impactar a objetivos etéreos.
+126	ignoras el calor y la sed, resistes el fuego.
+127	las ilusiones a # pies o menos no pueden engañarte.
+128	inmune a hechizos y a la lectura de la mente.
+129	inmune al frío.
+130	inmune a las enfermedades, resistes lo necrótico.
+131	inmune al veneno, ventaja contra agarres.
+132	inmune al sueño y a las pesadillas, ventaja en las salvaciones de Sabiduría.
+133	en vez de recibir daño, el objetivo recupera los PG indicados.
+134	invisible de noche.
+135	invisible hasta que ataques.
+136	aparece en tu Bolsa, y solo pueden usarlo las forjas hechas para ti.
+137	no puede formar vínculos de objeto ni resonancia afín.
+138	sale como Legendario, diga lo que diga el dado (un # natural sigue siendo un # natural).
+139	pierde una ranura de encantamiento.
+140	rechaza a quien haya roto un juramento.
+141	sigue puesto cuando usas Forma salvaje o te polimorfan y conserva su bono a la CA.
+142	una vez al día desaparece a un bolsillo al azar cercano.
+143	derribado (y recibe el daño indicado).
+144	sabes dónde hay criaturas vivas dentro del alcance indicado.
+145	saltas hasta # pies y no recibes daño por caída este turno.
+146	aprende habilidades de herrero en tu pestaña Renombre, como Ahorrador (+# reactivo) u Ojo del maestro (+# en el Despertar).
+147	la larga distancia se duplica.
+148	pierdes # PG al inicio de cada uno de tus turnos mientras estés sintonizado.
+149	pierdes los PG indicados cada turno mientras lo sostengas.
+150	pierde # ranura de encantamiento.
+151	la magia como Eyeglimpse (nivel #) o Visión verdadera no te revela.
+152	haz un ataque a distancia extra como acción adicional (una vez al día con Disparo extra).
+153	los atacantes cuerpo a cuerpo reciben #d# de relámpago.
+154	los atacantes cuerpo a cuerpo reciben #d# de veneno.
+155	atraviesas los espacios de los enemigos.
+156	debe arrastrarse o gastar la mitad de su velocidad para levantarse; los ataques cuerpo a cuerpo contra él tienen ventaja.
+157	sin bono a Sigilo, o desventaja en Sigilo, según se indica.
+158	sin cambios.
+159	sin desventaja a larga distancia y ventaja en Percepción para localizar objetivos.
+160	sin desventaja a larga distancia e ignora la cobertura media; Teledirigido también da el bono indicado.
+161	sin desventaja a larga distancia, e ignoran la cobertura media y de tres cuartos.
+162	sin ruido, ventaja en Sigilo.
+163	sin ruido; lanza Veilveil (nivel #) #/d y eres invisible mientras no te muevas (Malla susurrante).
+164	nadie puede hacer que lo sueltes contra tu voluntad.
+165	nadie dentro puede lanzar conjuros que requieran hablar, y todos dentro quedan ensordecidos.
+166	con #
+167	con una buena tirada, tiras con ventaja.
+168	al impactar, un relámpago salta a una segunda criatura a # pies o menos por la mitad del daño.
+169	al impactar, obtienes #d# PG temporales.
+170	al matar, obtienes el bono de PG máximos indicado hasta un descanso largo.
+171	con un # natural se atasca hasta que uses una acción.
+172	con un # natural el espíritu del objeto te ataca a ti (recibes el daño del arma).
+173	con un # natural lo sueltas.
+174	con un # natural debes atacar a la criatura más cercana.
+175	con un # natural te teletransportas #d# x # pies en una dirección al azar.
+176	una vez al día vas primero en el primer asalto.
+177	una vez al día, +# CA hasta tu siguiente turno como reacción.
+178	una vez al día, una línea de luz de # pies, #d# radiante (salvación de Des. para la mitad).
+179	una vez al día, una criatura falla automáticamente una salvación contra ti.
+180	una vez al día, un impacto te atraviesa (sin daño).
+181	una vez al día, un impacto detiene al objetivo (velocidad #) durante # asalto.
+182	una vez al día, un conjuro se repite gratis en el siguiente turno.
+183	una vez al día, un ataque que ignora la armadura (CA del objetivo #).
+184	una vez al día, haz al espíritu del objeto una pregunta sobre la zona; el DM responde con la verdad.
+185	una vez al día, lanza un segundo conjuro como acción adicional.
+186	una vez al día, todo en una línea de # pies recibe #d# y cae derribado (salvación de Fue.).
+187	una vez al día, haz que falle un ataque que te iba a impactar.
+188	una vez al día, haz un ataque a distancia contra cada criatura que veas en un radio de # pies.
+189	una vez al día, juega dos turnos seguidos.
+190	una vez por descanso largo, caes a # PG en vez de a #.
+191	una vez por descanso, repite una salvación fallada.
+192	una vez por semana, salvación de Con. o petrificado (como un basilisco).
+193	una vez por semana, salvación de Int. o el objetivo queda atrapado en una ilusión durante # minuto (incapacitado).
+194	una vez, una prueba tiene éxito automáticamente.
+195	un conjuro de utilidad de nivel # una vez al día.
+196	una tirada de ataque contra hasta tres criaturas a # pies o menos entre sí.
+197	un nivel.
+198	un disparo por acción.
+199	-# Car. permanente hasta Balmbalm (nivel #).
+200	acelerado permanentemente (sin perder turno).
+201	página del jugador
+202	apunta el teléfono a tu d# real y intenta leer el número (siempre lo confirmas tú)
+203	envenenado hasta un descanso largo.
+204	bonificador por competencia) o cae derribado.
+205	derribado (salvación de Fue.).
+206	atrae al objetivo # pies hacia ti.
+207	empuja # pies.
+208	aura radiante, los muertos vivientes tienen desventaja al atacarte.
+209	radiante, necrótico, contundente, perforante.
+210	alcance a la mitad, o -# al daño, según se indica.
+211	alcance reducido según se indica.
+212	reacción
+213	refleja un rayo o un conjuro a distancia al día.
+214	recuperas #d# PG al inicio de cada turno mientras estés por debajo de la mitad de PG, y resistes el veneno.
+215	recuperas #d# PG al inicio de cada turno mientras estés por debajo de la mitad de PG.
+216	recargarlo cuesta una acción adicional.
+217	recargar cuesta una acción.
+218	resistes el frío; los atacantes cuerpo a cuerpo reciben #d# de frío y pierden # pies de velocidad.
+219	resistes el fuego y el frío; los atacantes cuerpo a cuerpo reciben #d# de fuego.
+220	resistes el fuego; los atacantes cuerpo a cuerpo reciben #d# de fuego.
+221	resistes el relámpago y el trueno.
+222	resistes el relámpago; los atacantes que te impactan cuerpo a cuerpo reciben #d# de relámpago.
+223	resistes lo necrótico, y los ataques de muertos vivientes contra ti tienen desventaja.
+224	resistes el trueno y el relámpago; los atacantes cuerpo a cuerpo reciben #d# de trueno.
+225	apresado # asalto.
+226	apresado (termina con una salvación de Fue.).
+227	tira con ventaja (dos d#, quédate con el más alto).
+228	ver Aura de miedo.
+229	ves el Plano Etéreo.
+230	ves criaturas invisibles dentro del alcance indicado.
+231	uno mismo.
+232	velocidad #, los ataques contra él tienen ventaja y sus ataques y salvaciones de Des. tienen desventaja.
+233	te cuelas por huecos de # pulgadas e inmune al ácido.
+234	puedes estar de pie sobre el agua durante # minuto una vez al día.
+235	más firme, enfría la forja.
+236	velocidad de nado, respiras agua, resistes el ácido.
+237	t = una vez en cada uno de tus turnos. asalto = # segundos, hasta el inicio de tu siguiente turno.
+238	t, /turno, asalto
+239	te teletransportas hasta # pies a un espacio que puedas ver.
+240	teletransporte, como el conjuro, de noche.
+241	ese paso simplemente no añadió nada al objeto.
+242	el DM puede imponer una locura a corto plazo cuando despierte.
+243	el bono indicado solo mientras estés por debajo de la mitad de PG.
+244	el daño indicado a todo lo que esté a # pies o menos.
+245	la desventaja o el -# indicado hasta un descanso largo (Del usurpador: # semana).
+246	la esencia rechaza el material, desventaja según se indica.
+247	el daño extra solo se aplica mientras estés escondido.
+248	el canalizador deja de funcionar y recibes el daño psíquico indicado.
+249	la forja falló por completo; el objeto es inútil.
+250	el objeto recibe el daño radiante o necrótico indicado y pierde # ranura.
+251	el objeto funciona como un objeto simple, no mágico.
+252	el metal brilla (luz brillante # pies) y hace +#d# de fuego.
+253	el minijuego es un nivel de dificultad más fácil.
+254	el siguiente ataque contra el objetivo tiene ventaja.
+255	el presagio se vuelve a leer.
+256	la penalización indicada, y si no hay ninguna, el objeto se rompe con un # natural.
+257	la penalización indicada, o se pierde el poder nombrado («Grietas (sin Telepatía)»).
+258	la CD de salvación de su efecto de miedo.
+259	el disparo atraviesa muros de hasta # pies de grosor.
+260	la pérdida de velocidad indicada.
+261	la cuerda nunca se rompe y se repara sola.
+262	el objetivo queda ralentizado durante # asalto.
+263	el arma ignora la propiedad Carga.
+264	el arma fabrica su propia munición.
+265	pierden # puntos.
+266	este disparo impacta automáticamente y es crítico.
+267	toque.
+268	tocarlo te envenena (salvación de Con. CD #).
+269	inconsciente durante # asalto.
+270	usa Fue. o Des.
+271	vorpal, afilado, ralentizar, se oxida...
+272	vulnerable al fuego.
+273	vulnerable a lo necrótico / al fuego.
+274	atraviesas muros (terminar un turno dentro de uno hace #d# de fuerza).
+275	mira cómo se iluminan las runas y tócalas en el mismo orden.
+276	al ser impactado, te teletransportas #d# x # pies al azar.
+277	cuando caes, te desplazas # pies de lado por cada # pies de caída y no recibes daño por caída.
+278	cuando fallas, te teletransportas # pies en una dirección al azar.
+279	dónde ha viajado el grupo.
+280	funciona y no se oxida bajo el agua.
+281	tú y el objeto compartís PG; se cura # PG cada vez que te curas.
+282	eres vulnerable al fuego mientras lo sostengas o lo vistas.
+283	fallas automáticamente una salvación de Fuerza.
+284	puedes respirar en cualquier entorno e ignorar el calor y el frío extremos.
+285	puedes arrojarlo (alcance indicado).
+286	no pueden derribarte ni empujarte.
+287	no puedes soltarlo ni ser desarmado, pero tampoco dejarlo hasta Levantar maldición.
+288	no se te puede mover contra tu voluntad y tienes ventaja en las salvaciones de Fuerza.
+289	cuentas como muerto viviente (inmune al veneno y a lo necrótico, no necesitas respirar), pero los conjuros de curación solo funcionan a medias.
+290	no envejeces, inmune al envejecimiento y a la ralentización mágicos.
+291	sueltas el arma con un # natural.
+292	no obtienes beneficio de los sueños de un descanso largo; desventaja en las pruebas y salvaciones de Sabiduría.
+293	sabes dónde está tu aliado vinculado.
+294	pierdes un nivel hasta Balmbalm (nivel #).
+295	debes volver a ponerle cuerda tras cada combate (# minuto).
+296	ves a través de las ilusiones a # pies o menos.
+297	recibes #d#
+298	te teletransportas junto a donde cae la flecha.
+299	tu CA no puede ser menor de #.
+300	tu modificador de característica de ataque
+301	tus críticos cuentan como impactos normales.
+302	tus impactos son críticos contra criaturas por debajo de #/# de sus PG.
+303	tu modificador de lanzamiento de conjuros en PG, y termina una condición (cegado, ensordecido, paralizado o envenenado).
+304	tu modificador de lanzamiento de conjuros en PG, y termina una condición (cegado, ensordecido, paralizado o envenenado); también termina una maldición o un nivel de cansancio.
+305	tu modificador de lanzamiento de conjuros en PG.
+306	tus conjuros desde él duran el doble. «+# CD Encantamiento»: +# a la CD de salvación de los conjuros de encantamiento.
+307	tus conjuros no necesitan componentes verbales ni somáticos.
+308	−# de Inestabilidad y +# Punto de Forja.
+309	−# de Inestabilidad en la forja.
+310	# (media #)
+311	# / # hasta el nivel #
+312	# truco (sin espacio).
+313	# conjuro diario (#.º).
+314	# resist. elem.
+315	# PG por +# CD
+316	# min
+317	# Fragmentos Estelares
+320	# cartas en la colección
+321	# monedas cada uno
+322	# monedas ahora
+323	# encargos cumplidos
+324	# de daño cada amanecer hasta que se quite
+325	quedan # días
+326	# eventos
+327	# forja
+328	# forjas
+329	# po
+330	# po y un favor
+331	# po base × #
+332	# po en reactivos raros
+333	# po por muesca y nivel de objeto
+334	# objetos forjados
+335	# objetos en la cámara
+336	# descansos largos
+337	# punto de suerte por descanso largo
+338	# puntos de suerte por descanso largo.
+339	# secciones del menú
+340	# min
+341	# de #
+342	# de # encontrados.
+343	# de # activados
+344	# en el tablón
+345	# o más vínculos de sinergia activos.
+346	# jugador
+347	# jugadores
+348	# de renombre, perdido de golpe
+349	# peticiones
+350	# fragmento: +# reactivo
+351	# puntos de habilidad libres
+352	# paso más
+353	# pasos más
+354	# turnos.
+355	# semana y #-# po en materiales
+356	# ganados, # perdidos
+357	#% de probabilidad de reflejar (máx. #/día)
+358	#% de fallo #/descanso, repite cualquier #/día
+359	#-#: uno de sus ocho materiales míticos
+360	#/día: ciega # asaltos (CD #).
+361	#/día: ciega a un atacante # asaltos (CD #).
+362	#/día: estallido (#d# de trueno, CD #).
+363	#/día: estalla al impactar (#d# de trueno).
+364	#/día: Squallbloom (nivel #) (#d# de trueno, CD #).
+365	#/día: un crítico contra ti pasa a ser normal.
+366	#/día: se repite un ataque contra ti.
+367	#/día: un ataque te atraviesa.
+368	#/día: te teletransportas # pies al ser impactado.
+369	#/descanso largo: lanza Restablecimiento mayor a través del objeto.
+370	#:#:# a. m.
+371	#d# ácido
+372	#d# frío al impactar
+373	#d# frío con crítico.
+374	#d# frío al impactar.
+375	#d# frío a ti
+376	#d# frío.
+377	#d# tipo de daño.
+378	#d# fuego
+379	#d# fuego con crítico
+380	#d# fuego al impactar.
+381	#d# fuego a ti
+382	#d# fuego.
+383	#d# fuerza
+384	#d# fuerza a ti mismo.
+385	#d# de daño de fuerza al portador.
+386	#d# fuerza a ti
+387	#d# fuerza a ti, atraído # pies
+388	#d# fuerza, desventaja en Fue., velocidad -# pies
+389	#d# de daño de agarre.
+390	#d# relámpago con crítico
+391	#d# relámpago con crítico.
+392	#d# relámpago a ti
+393	#d# relámpago.
+394	#d# necrótico al impactar.
+395	#d# necrótico a ti
+396	#d# necrótico/t
+397	#d# necrótico/t, desventaja en Fue., vulnerable al relámpago
+398	#d# perforante, carga
+399	#d# perforante.
+400	#d# perforante/t

@@ -1,0 +1,22 @@
+[
+[
+"^If (.+?) uses (.+?): (.+)$",
+"Si $1 usa $2: $3"
+],
+[
+"^(.+?) \\(#?(\\d+)(?:st|nd|rd|th) level\\)$",
+"$1 (nivel $2)"
+],
+[
+"^\\+(\\d+) to (.+) results\\.$",
+"+$1 a los resultados de $2."
+],
+[
+"^From (?:the |The )(.+)$",
+"Procede de: $1"
+],
+[
+"^From (House .+|Dirge Hill|Fortune Falls|Grimhollow|Serpent Vale)$",
+"Procede de: $1"
+]
+]

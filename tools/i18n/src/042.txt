@@ -1,0 +1,400 @@
+taught by a monster-hunter guild
+taught by a pilgrim of the dawn
+taught by a sea-witch for a promise
+taught by a serpent queen to her champion
+taught by a shadow-dancer for a secret
+taught by an old dragon's kobold smiths
+taught by an order of road wardens
+tempered in a monastery of silence
+tempered in the waters of a healing spring
+tempered inside a ring of holy fire
+tempered to perfection by a monk of order
+tempered up
+tempered while singing a giant to sleep
+test player
+the
+the first fragment (the material)
+the forge gains # Star Shards.
+the fourth fragment (the words)
+the item's true name, spoken once
+the last fragment (the price)
+the last rune of a forgotten alphabet
+the second fragment (the fire)
+the smith's dreams are poured into the metal
+the smith's home is the fuel
+the third fragment (the quench)
+then comes a
+this item cannot shatter at the Awakening.
+tiefling tightrope walker
+timed to the highest tide of a century
+to keep it as a file.
+torn from a demon's contract
+traded from a druid circle for a sapling
+traded from smugglers of the salt flats
+trial
+two
+undead
+villains.v#: # KB
+vs
+wants a
+weapon sticks to armor
+what it does on its own
+which essences the forge leans toward
+with a hidden curse
+won
+won by outrunning a legendary stag
+won from a slaad's gambling table
+woven from the lights over the northern ice
+written by the first judges
+written in blood in a lich's abandoned forge
+you are Restrained # round
+you cannot lie for # hour
+your next roll has Disadvantage
+− Dismiss
+−# Instability at the Awakening.
+−# day
+# Clear
+# Clouded
+# Flawless
+# Goals.
+# HP recovered at the start of each turn without any action required.
+# KB used (about #% of the browser's space)
+# KB used, about #% of what this browser allows (around # MB).
+# Prismatic.
+# Utility (#rd) #/Day.
+# Utility (#st) #/Day.
+# ancient methods: lost techniques that surface at a later step about # forging in # (This forging → Ancient methods).
+# arrows at different targets within # ft of each other.
+# automatic snapshots
+# books.
+# chapters with scenes to read aloud (or show on the TV), goals the forge checks by itself, and # endings.
+# coin is taken from you at the next long rest (into debt if you cannot pay)
+# creatures, #d# lightning each (DC # Dex half).
+# days left.
+# events.
+# forge relics, # legendary techniques, # legendary recipes and # expedition regions.
+# forging books.
+# gp for +# to one check.
+# items
+# items. "Show on TV" puts the museum on the table display, one item at a time.
+# legendary events (# new), and they can now strike by chance, about # forging in #.
+# legendary techniques: the forge's deepest secrets.
+# luck points per Long Rest; +# ft speed
+# luck points per Long Rest; +# spell save DC
+# luck points per Long Rest; +#d# to healing you give
+# luck points per Long Rest; Advantage on Charisma checks with nobles
+# luck points per Long Rest; inspire: give an ally +#d# once per Short Rest
+# luck points per Long Rest; wild surge on a crit (you may choose to keep it)
+# more Master techniques (# in all); each now gives +# at the Awakening, and the first eight got stronger powers.
+# more for Journeyman
+# mythic expedition finds, three times as many as before.
+# notches: worn, −# to attack and damage (or AC).
+# of # Fusions and # of # Paradoxes discovered.
+# of # special materials found.
+# or more (creatures of CR # and up): a
+# parts exist: # essence parts across # slots and # legendary ones.
+# planes, each with its own DCs, danger and planar power.
+# point for a Basic success at the anvil, # for Great, # for Legendary, # for a natural #.
+# renown, # Star Shards.
+# shards: +# to an essence (# left this forging)
+#) market materials, in snake order (#-#-#-#-#-#).
+#, but natural #s happen on a # or # and the forge starts at # Instability.
+#-# a common part (# essences).
+#-# a fine part (# essences).
+#-# trouble, #-# one shard, #-# two shards, #-# shards and an ancient material (a # may turn up a Last War relic).
+#-#: a little coin.
+#-#: nothing.
+#-#: one of the region's five materials (#-#, #-#, #-#, #, #).
+#-#: trouble, and a debuff for the forge (lost coin or a Star Shard, or a setback on your next forging).
+#-foot Darkvision that pierces even magical darkness.
+#-foot Fear aura.
+#-foot telepathy allows communication with any creature.
+#.# MB of about # MB (saves are packed: #.# MB unpacked)
+#/# sections
+#/day: a crit against you becomes a normal hit.
+#/day: flash of light, Blind # rnd (DC #).
+#/long rest on a hit: the target makes a DC # Con save or is frozen in stasis for # round (incapacitated, immune to all damage).
+#/long rest, after seeing a d# roll within # ft: flip it, so the result becomes # minus the roll.
+#/long rest, as a reaction: a guardian spirit gives you +# AC against one attack.
+#/long rest, as a reaction: cast Silence on a creature casting a spell; if the spell needs a voice it fails.
+#/long rest, cast Locate Creature without components.
+#/long rest, for # hour, a random mutation (d#): an extra arm (bonus action attack), gills and fins, armored hide (+# AC), or spring legs (triple jump).
+#/long rest, for # hour: grow a random beast feature (wings with # ft flight, gills, horns for +#d#, or claws for +#d#).
+#/long rest, for # minute: a # ft storm of water and sand; it is heavily obscured to others and enemies inside take #d# bludgeoning each turn.
+#/long rest, for # minute: advantage on Strength, Intelligence and Wisdom checks and saves, and your hits deal +#d# psychic.
+#/long rest, for # minute: allies within # ft have advantage on saves against fear and necrotic effects.
+#/long rest, for # minute: at the start of each of your turns, choose one creature you can see: it is slowed (as Slow) or you are hastened (no lethargy).
+#/long rest, for # minute: each enemy that starts its turn within # ft takes #d# radiant and #d# necrotic.
+#/long rest, for # minute: resistance to bludgeoning, piercing and slashing damage, but your speed drops by # ft.
+#/long rest, for # minute: you can move through creatures and objects, have resistance to all damage except force and radiant, and your hits deal +#d# necrotic.
+#/long rest, for # minute: your speed doubles, you cannot be knocked prone, and your hits push targets # ft and deal +#d# thunder.
+#/long rest, when a creature hits you, force it to reroll the attack.
+#/long rest, when a creature within # ft dies (you included), it returns to life with # HP.
+#/long rest, when you drop to # HP, you fight on as a spirit for # minute (immune to all damage but radiant), then return at half your HP.
+#/long rest, when you drop to # HP: erupt for #d# fire in # ft and return at half your maximum HP.
+#/long rest: a # ft sphere of crushing dark; creatures inside take #d# force (DC # Str half) and are pulled to its center.
+#/long rest: a # ft sphere of still, frozen air for # minute; creatures inside cannot speak and have half speed (DC # Con negates).
+#/long rest: a creature you hit is frightened of you for # minute (DC # Wis ends each turn).
+#/long rest: a creature you hit is haunted for # hour (disadvantage on Wisdom saves, and it cannot sleep).
+#/long rest: a creature you hit makes a DC # Int save or cannot target you for # minute.
+#/long rest: a creature you hit makes a DC # Wis save or acts at random (as Confusion) for # minute.
+#/long rest: a creature you hit makes a DC # Wis save or is stunned until the end of its next turn.
+#/long rest: a creature you touch is cured of every poison and disease, or a creature you hit takes #d# poison.
+#/long rest: a critical hit against you becomes a normal hit.
+#/long rest: a crown of flame for # minute; enemies that start their turn within # ft take #d# fire.
+#/long rest: a hit casts True Seeing on you.
+#/long rest: a hit poisons the target for # hour (DC # Con).
+#/long rest: a spectral beast companion (wolf or hawk) answers for # hour and acts on your initiative.
+#/long rest: a tidal surge, # ft line, #d# bludgeoning (DC # Str half).
+#/long rest: a wave knocks every creature within # ft prone (DC # Str).
+#/long rest: after a hit, take another full turn immediately (no reaction until it ends).
+#/long rest: after a roll fails, rewind and roll it again with advantage.
+#/long rest: allies within # ft regain #d# HP and end one condition.
+#/long rest: an arrow bursts as Thunderwave at #rd level on impact.
+#/long rest: an enemy you hit must obey a one-word command (DC # Wis).
+#/long rest: ask the DM one yes-or-no question about a choice you are about to make.
+#/long rest: become a beast of CR up to half your level for # hour, keeping concentration on your spells.
+#/long rest: become a living inferno for # minute (allies within # ft gain fire immunity).
+#/long rest: become a living shadow for # minute: resistance to all damage but radiant, move through creatures and objects, and teleport # ft between shadows as a bonus action.
+#/long rest: become completely undetectable to sound, scent and divination for # hour.
+#/long rest: become living flame for # minute: fly # ft, and each creature that starts its turn within # ft takes #d# fire.
+#/long rest: before you roll a d#, decide it shows #.
+#/long rest: bind a creature within # ft in planar chains for # hour: it cannot teleport, change shape or leave the plane, and it is restrained (DC # Cha negates; repeat the save every # minutes).
+#/long rest: breathe fire in a # ft cone (#d#, DC # Dex half).
+#/long rest: burst of sunfire, # ft radius, #d# fire
+#/long rest: call a spectral wolf pack (three wolves) for # minute.
+#/long rest: call down a falling star within # ft.
+#/long rest: cast Banishment (DC #) through the item.
+#/long rest: cast Banishment (DC +#) without a slot.
+#/long rest: cast Bestow Curse (DC #) without concentration.
+#/long rest: cast Bestow Curse at #th level, without concentration.
+#/long rest: cast Bless on yourself and two allies, without concentration, for # minute.
+#/long rest: cast Blight (DC #) through the item.
+#/long rest: cast Blight at #th level without a slot.
+#/long rest: cast Call Lightning (DC #) without concentration for # minute.
+#/long rest: cast Calm Emotions (DC #).
+#/long rest: cast Chain Lightning (DC #).
+#/long rest: cast Charm Monster (DC #) on a creature that can hear you.
+#/long rest: cast Circle of Death (DC #) through the item.
+#/long rest: cast Circle of Death without a slot.
+#/long rest: cast Cloudkill (DC #) without concentration.
+#/long rest: cast Cloudkill at #th level without a slot.
+#/long rest: cast Command (#rd level, DC #) through the item.
+#/long rest: cast Command (#th level) on every enemy within # ft that can see you.
+#/long rest: cast Command at #rd level on up to three creatures.
+#/long rest: cast Commune or Guardian of Faith through the item.
+#/long rest: cast Cone of Cold (DC #) through the item.
+#/long rest: cast Conjure Animals without a slot.
+#/long rest: cast Contagion (DC #) through the item.
+#/long rest: cast Control Water or Watery Sphere (DC #) through the item.
+#/long rest: cast Counterspell without a slot.
+#/long rest: cast Dawn (DC #) or Daylight through the item, no concentration.
+#/long rest: cast Dawn without a slot.
+#/long rest: cast Daylight centered on the blade.
+#/long rest: cast Dimension Door through the item, taking one willing ally.
+#/long rest: cast Dimensional Anchor-like binding: a creature you hit cannot teleport or change planes for # hour.
+#/long rest: cast Dispel Magic at #th level.
+#/long rest: cast Dominate Monster (DC #) through the item.
+#/long rest: cast Dominate Monster without a slot.
+#/long rest: cast Dominate Person (DC #) without concentration for # minute.
+#/long rest: cast Dominate Person (DC #); a creature that saves is restrained until the end of its next turn instead.
+#/long rest: cast Dominate Person without a slot.
+#/long rest: cast Dream or Mislead through the item.
+#/long rest: cast Dream through the item without components.
+#/long rest: cast Earthquake centered on a point within # ft; you choose which creatures it affects.
+#/long rest: cast Etherealness, or call # spirits for # minute that each attack once per round (+#, #d# radiant or necrotic).
+#/long rest: cast Find Familiar through the item; your familiar can deliver touch spells from # ft away.
+#/long rest: cast Fireball at #th level without a slot.
+#/long rest: cast Forcecage without a slot or components.
+#/long rest: cast Globe of Invulnerability without a slot.
+#/long rest: cast Greater Invisibility on yourself without concentration for # minute.
+#/long rest: cast Haste on yourself without concentration for # minute (no lethargy afterwards).
+#/long rest: cast Haste or Slow at #th level without a slot.
+#/long rest: cast Heal or Harm (DC #) through the item.
+#/long rest: cast Hold Monster (DC #) through the item without concentration.
+#/long rest: cast Hold Monster (DC #) through the item.
+#/long rest: cast Hypnotic Pattern (DC #) through the item.
+#/long rest: cast Legend Lore or Divination through the item.
+#/long rest: cast Lesser Restoration or Prayer of Healing through the item.
+#/long rest: cast Mass Cure Wounds through the item.
+#/long rest: cast Mass Cure Wounds without a slot.
+#/long rest: cast Mass Heal through the item, or Revivify on any number of creatures within # ft who died in the last minute.
+#/long rest: cast Mass Healing Word at #th level without a slot.
+#/long rest: cast Mass Healing Word or Hypnotic Pattern (DC #) through the item.
+#/long rest: cast Mass Suggestion (DC #) through the item.
+#/long rest: cast Mirage Arcane; you see through every illusion while it lasts.
+#/long rest: cast Mislead or Phantasmal Killer without a slot.
+#/long rest: cast Phantasmal Killer (DC #); it harms even creatures that see through illusions.
+#/long rest: cast Phantasmal Killer or Major Image (DC #) without concentration for # minute.
+#/long rest: cast Plant Growth or Goodberry through the item.
+#/long rest: cast Polymorph on a willing creature (no concentration, # minutes).
+#/long rest: cast Polymorph on yourself without concentration for # hour (beast forms only).
+#/long rest: cast Prismatic Spray (DC #) through the item.
+#/long rest: cast Raise Dead without material components, or Heal through the item.
+#/long rest: cast Scrying through the item without components.
+#/long rest: cast Shadow of Moil without a slot.
+#/long rest: cast Shatter at #th level through the blade.
+#/long rest: cast Silence at will for # minute and choose who can still speak inside it.
+#/long rest: cast Silence through the item without a spell slot.
+#/long rest: cast Silence; nothing can teleport into or out of it.
+#/long rest: cast Sleep at #th level through the item.
+#/long rest: cast Slow or Haste (one target, no concentration) for # minute.
+#/long rest: cast Speak with Dead and Spirit Guardians (at #th level) without slots.
+#/long rest: cast Speak with Dead or Spirit Guardians (DC #) through the item.
+#/long rest: cast Stoneskin on yourself without concentration for # hour.
+#/long rest: cast Storm Sphere or Chain Lightning (DC #) through the item.
+#/long rest: cast Storm Sphere without a slot.
+#/long rest: cast Suggestion (DC #) through the item; the target never knows it was charmed.
+#/long rest: cast Synaptic Static (DC #), and creatures that fail are also stunned until the end of their next turn.
+#/long rest: cast Teleport for yourself and up to two allies to a place you have seen.
+#/long rest: cast Tidal Wave or Control Water without a slot.
+#/long rest: cast Time Stop through the item, or rewind # seconds: one creature within # ft rerolls a roll it just made and you choose the result.
+#/long rest: cast Time Stop.
+#/long rest: cast True Seeing and Legend Lore without slots.
+#/long rest: cast True Seeing on yourself through the item.
+#/long rest: cast Tsunami (DC #) through the item, ending it whenever you choose.
+#/long rest: cast Wall of Fire (DC #) through the item without concentration for # minute.
+#/long rest: cast Wall of Ice without a slot.
+#/long rest: cast Wall of Sand or Erupting Earth without a slot.
+#/long rest: cast Wall of Stone without a slot.
+#/long rest: cast Wall of Stone.
+#/long rest: cast Zone of Truth (DC #).
+#/long rest: cast Zone of Truth (DC #); you know who passed or failed the save.
+#/long rest: cast Zone of Truth with no save in a # ft radius for # minutes.
+#/long rest: cast a known spell of #th level or lower without a slot.
+#/long rest: cast a random spell of #th level or lower of the DM's choice.
+#/long rest: cast any spell of #th level or lower that you know or have prepared without expending a spell slot.
+#/long rest: create a # ft sandstorm for # minute: heavily obscured, #d# slashing to enemies inside (DC # Con half).
+#/long rest: create a # ft sphere of eclipse for # minute.
+#/long rest: declare a creature guilty; your hits deal +#d# to it for # minute.
+#/long rest: declare one d# roll made within # ft (yours or another creature's) a natural # or a natural #, before or after it is rolled.
+#/long rest: declare the result of one d# rolled within # ft before it is rolled.
+#/long rest: erupt a # ft column of magma (#d# fire, DC # Dex half).
+#/long rest: every hostile creature within # ft that can hear makes a DC # Con save or is stunned for # round.
+#/long rest: everyone within # ft except you and your allies is slowed for # round (no save).
+#/long rest: everything within # ft falls silent for a round, then a thunderclap deals #d# thunder to your enemies there (DC # Con half).
+#/long rest: for # minute, a # ft sphere around you becomes a zone of law: enemies inside cannot teleport and have disadvantage on concentration saves.
+#/long rest: for # minute, gain +# AC and tremorsense # ft, and the ground within # ft of you is difficult terrain for enemies.
+#/long rest: for # minute, you cannot drop below # HP from weapon attacks.
+#/long rest: for one round, you and every ally within # ft treat every d# roll as a #.
+#/long rest: freeze a # ft sphere for # minute: difficult terrain, and enemies inside take #d# cold at the start of their turns (DC # Con half).
+#/long rest: freeze time around a creature you touch; it is incapacitated and immune to damage for # round (DC # Con negates).
+#/long rest: grow spectral wings for # minute (flying speed # ft).
+#/long rest: howl.
+#/long rest: ignite the blade for # minute (+#d# fire, bright light # ft).
+#/long rest: inscribe a spell of #rd level or lower into an arrow.
+#/long rest: loose a lightning arrow (Lightning Bolt, #d#, DC #).
+#/long rest: loose a volley that hits up to five targets before anyone else acts.
+#/long rest: mark a creature within # ft for doom for # minute: it cannot regain HP, and when it drops below half HP it must make a DC # Con save or drop to # HP.
+#/long rest: mark a creature.
+#/long rest: name a creature that harmed an innocent in your sight; your next hit against it deals +#d# radiant.
+#/long rest: name a creature you can see.
+#/long rest: name a creature; you learn its greatest fear and its next intended action.
+#/long rest: open a rift at a point within # ft for # minute: creatures within # ft of it are pulled # ft toward it at the start of their turns and take #d# force (DC # Str half, no pull).
+#/long rest: plants burst from the ground in a # ft radius (difficult terrain for enemies) and you regain #d# HP.
+#/long rest: raise a # ft blizzard around you for # minute.
+#/long rest: raise a # ft curtain of shimmering light.
+#/long rest: raise the bones of the desert dead as # skeletons that obey you for # hour.
+#/long rest: reflect a spell that targets only you back at its caster.
+#/long rest: regain one expended spell slot of #rd level or lower.
+#/long rest: reroll one attack roll, check or save and take either result (replaces the #/long rest).
+#/long rest: reroll one attack roll, check or save and take either result.
+#/long rest: reroll the whole world for a moment: choose a creature within # ft; it rolls on the Wild Magic Surge table twice and you choose which result happens to it.
+#/long rest: roll on the Wild Magic Surge table, or cast a random #nd-level spell of the DM's choice.
+#/long rest: see and hear what happened here up to a day ago, for # minute.
+#/long rest: sing for # minute: allies who hear you have advantage on attack rolls and saves, and enemies within # ft have disadvantage on concentration saves.
+#/long rest: speak with the voice of a sovereign for # minute: up to # creatures within # ft must obey one command each round (DC # Wis, repeating the save each turn).
+#/long rest: spend # HP per spell level instead of a spell slot (up to #rd level).
+#/long rest: step into nothing.
+#/long rest: summon a # ft rainstorm for # minute; fire spells inside deal half damage and allies have advantage on Perception.
+#/long rest: summon a spectral bear, eagle or wolf for # hour (as Summon Beast at #th level).
+#/long rest: take #d# damage to regain a spell slot of #rd level or lower.
+#/long rest: take an extra action on your turn.
+#/long rest: teleport # ft when you are hit.
+#/long rest: the ground in a # ft radius becomes sucking quicksand for # minute; enemies there are restrained (DC # Str ends).
+#/long rest: transform for # hour into a beast of CR # or lower, keeping your mental scores and the item.
+#/long rest: turn a creature within # ft to sand: #d# necrotic (DC # Con half); a creature reduced to # HP crumbles to dust.
+#/long rest: turn a failed attack roll, check or save into a success.
+#/long rest: turn a miss into a hit.
+#/long rest: when a creature succeeds on a save against your spell, it fails instead.
+#/long rest: when an enemy within # ft casts a spell, impose disadvantage on its attack roll or give your allies advantage on the save.
+#/long rest: when hit, the attacker makes a DC # Int save or takes #d# psychic.
+#/long rest: when you drop to # HP, the attacker takes #d# necrotic.
+#/long rest: when you finish a short rest, recover one spell slot of #nd level or lower.
+#/long rest: when you would be hit, rewind # seconds; the attack misses and you move # ft.
+#/long rest: when you would drop to # HP, instead blaze with light: drop to # HP and every enemy within # ft takes #d# radiant (DC # Con half).
+#/long rest: your next hit deals +#d# poison (DC # Con half) and the target is poisoned for # hour.
+#/long rest: your next hit is a critical hit.
+#/long rest: your song chills a # ft area; enemies inside have half speed for # minute (DC # Con negates).
+#/long rest: your spirit leaves your body for # minutes and travels invisibly up to # mile.
+#/short rest after you deal fire damage: pull every creature within # ft # ft toward you as the heat collapses.
+#/short rest, as a bonus action: Dash and Disengage, and gain #d# temporary HP.
+#/short rest, as a bonus action: become invisible while in dim light or darkness until you attack or enter bright light.
+#/short rest, as a bonus action: for # minute your unarmed strikes deal #d# slashing and you have advantage on Strength checks.
+#/short rest, as a bonus action: teleport up to # ft to a space you can see.
+#/short rest, as a reaction: phase partly out of reality and make an attack miss you.
+#/short rest, when a creature dies within # ft, regain a #st-level spell slot.
+#/short rest, when a creature would hit you, teleport # ft to a space you can see and the attack misses.
+#/short rest, when an ally within # ft is hit: take the damage instead, with resistance.
+#/short rest, when you are hit by an attack, roll a d#: on # or higher it misses instead.
+#/short rest: a # ft whirlwind of grit moves with you for # minute; ranged attacks against you have disadvantage.
+#/short rest: a creature you hit makes a DC # Str save or is restrained until the end of its next turn.
+#/short rest: a creature you hit sees things for # round and attacks a random creature (DC # Wis negates).
+#/short rest: a creature you poison acts randomly on its next turn (DC # Con negates).
+#/short rest: a gust of grit blinds a creature within # ft until the end of its next turn (DC # Con negates).
+#/short rest: a shot also casts Phantasmal Force (DC #).
+#/short rest: a wave crashes from the item, # ft cone, #d# bludgeoning and pushed # ft (DC # Str half, no push).
+#/short rest: a wild note; creatures within # ft make a DC # Wis save or use their reaction to move # ft in a random direction.
+#/short rest: allies within # ft who hear you regain #d# HP.
+#/short rest: as a bonus action, regain #d#
+#/short rest: become a living shadow for # minute (resistance to all nonmagical damage).
+#/short rest: become ethereal until the end of your next turn.
+#/short rest: become invisible until the end of your next turn after you hit.
+#/short rest: cast Bane (DC #) through the item for # minute, without concentration.
+#/short rest: cast Healing Word or Thunderwave (DC #) through the item.
+#/short rest: cast Mirror Image or Sleep (#rd level) through the item.
+#/short rest: cast Mirror Image without a slot.
+#/short rest: conjure a shadow double; until your next turn, attacks against you have a #% chance to hit it instead.
+#/short rest: delay your turn to any point in the round without losing actions.
+#/short rest: dissolve into sand when hit, taking half damage and moving # ft.
+#/short rest: fire into a # ft cube.
+#/short rest: flip a coin.
+#/short rest: hurl a loose object within # ft at a creature for #d# bludgeoning (DC # Dex half).
+#/short rest: loose a shot that bursts into a # ft sphere of sand; creatures inside are blinded until the end of their next turn (DC # Con negates).
+#/short rest: loose one shot that splits into #d#
+#/short rest: on a hit, spectral chains restrain the target until the end of its next turn (DC # Str negates).
+#/short rest: open a # ft gravity well for # round.
+#/short rest: regain #d#
+#/short rest: release a ball of lightning that bounces between #d#
+#/short rest: shadowy chains restrain a creature within # ft until the end of its next turn (DC # Str negates).
+#/short rest: speak telepathically with a creature within # ft for # minutes.
+#/short rest: the ground within # ft of you heaves; creatures there make a DC # Dex save or fall prone.
+#/short rest: three wisps float around you for # minutes; as a bonus action, one deals #d# fire to a creature you choose and vanishes.
+#/short rest: turn a critical hit against you into a normal hit.
+#/short rest: when an ally within # ft misses an attack, shout a correction; they reroll it.
+#/short rest: when you fail a Strength or Constitution save, use your Intelligence instead.
+#/short rest: whistle a tune; an ally within # ft may reroll one failed roll.
+#/short rest: wreathe yourself in flame for # minute (creatures that hit you in melee take #d# fire).
+#/short rest: your next hit deals +#d# necrotic, and you regain HP equal to that damage.
+#/short rest: your next hit poisons the target for # minute (DC # Con ends at the end of each turn).
+#: +# to checks.
+#: broken, its powers fail until repaired.
+#: next success climbs a tier.
+#D forge on the TV (a #D smithy with the item taking shape, in place of the flat anvil; drag to turn it)
+#D forge on the TV: a #D smithy where the item takes shape on the anvil, with hammer blows and sparks on every roll.
+#d# Cold/t, Speed # (Frozen) #rd, then Slow
+#d# Fire damage on attacks
+#d# Fire damage per turn to the wielder.
+#d# Fire, Burned, Oily (Vulnerability to Fire)
+#d# Fire/turn, Disadvantage Con Saves, Vulnerable Cold
+#d# Force dmg per #ft moved, Disadvantage Initiative
+#d# Force, -# max HP permanently until Greater Restoration
+#d# Force, Disadvantage on spell attack rolls, -# AC
+#d# Force/t, Disadvantage Magic Saves, Cannot Cast Spells
+#d# Force/turn, Cannot Cast Concentration, Disadvantage Int
+#d# Lgt on draw
+#d# Necrotic damage per turn, Blinded.
+#d# Necrotic damage per turn.
+#d# Necrotic to you, Frightened # hr
+#d# Necrotic/t, Disadvantage on attack rolls, Chains turn to dust if hit
+#d# Pierce bleed/turn, Vulnerability to Pierce, -# AC

@@ -1,0 +1,400 @@
+Quarterstaff (#d# bludgeoning)
+Quartz
+Quartz Crystal
+Quasit
+Quasit Wing
+Queen's Moonthread
+Quench
+Quench Bucket of the Deep
+Quench Event
+Quench Pool
+Quench flood
+Quench it in a holy spring.
+Quench the coals (−# heat)
+Quenched.
+Questions
+Questions, lines and veils before the first forging
+Quetzalcoatlus
+Queue (#)
+Quick Don
+Quick Learner
+Quick Silver
+Quick roll
+Quick start
+Quick-Release Latch
+Quickling
+Quickmetal Ingot
+Quicksand Tide
+Quicksilver
+Quicksilver Mind
+Quickthought
+Quiet Anvil
+Quiet Core
+Quiet Dead
+Quiet Glass
+Quiet Hum
+Quiet Scale
+Quiet Season
+Quill
+Quill Starreader
+Quill Starreader (Grandmaster)
+Quill's Token
+Quill, the Archivist
+Quipper
+Quori Dream-Glass Sight
+Quori Dream-Glass Sight (ancient technique)
+Quori Spirit Shard
+Quori Thought-Crown
+Quori Thought-Crown (ancient technique)
+Rabbit's Foot Charm
+Rabbit's Foot Iron
+Rabbit's Foot Iron (✤♔)
+Rabbit's Foot Mail
+Rabbit's Foot Nock
+Radiant +#d#
+Radiant Blaze
+Radiant Idol
+Radiant Light Arrows
+Radiant Polish
+Radiant Rune
+Radiant Seams
+Radiant Staff
+Radiant core
+Radiant, ✚ Balm
+Rag Weave
+Rage.
+Ragged
+Rahadin
+Rain
+Rain of Renewal
+Rainbow Bridge Shard
+Rainbow light.
+Rainwater Silver
+Raise an item to level #.
+Rakdos Lampooner
+Rakdos Performer
+Rakshasa
+Rakshasa Claw
+Rakshasa Heart
+Rakshasa Raja
+Rakshasa Rajah's Sigil
+Rakshasa Rajah's Sigil (ancient technique)
+Rally
+Ram Prow
+Rand Tele.
+Random
+Random #st slot.
+Random Cantrip.
+Random Teleport when hit, Incorporeal
+Random commission
+Random disasters are on (tap to turn off)
+Random event
+Range #/#
+Range #/#.
+Range +#
+Range +# feet.
+Range +#.
+Range +#ft
+Range -#
+Range -# feet.
+Range -#ft
+Range -#ft.
+Range Table
+Range x#.
+Range x#.#
+Range x#.#.
+Ranged (#)
+Ranged attacks against you have Disadvantage.
+Ranged weapon
+Rank perks (they stack)
+Ranks
+Rapid Fire
+Rapid Repeater
+Rapid Shot.
+Rapier
+Rapier (#d# piercing)
+Raptor Shot.
+Rare catastrophes the whole table must stop
+Rare recipes that guarantee part of a forging
+Rare.
+Rarity
+Rarity frames on item pictures
+Rash
+Rat
+Ratchet Buckles
+Rattle
+Rattle Case
+Rattles (Disadvantage Stealth).
+Rattles.
+Rattling
+Raven
+Raven Fletch
+Raven Quill
+Ray of Frost
+Ray of Frost +#d#.
+Ray of Sickness #/day
+Ray of Sickness arrow #/day
+Ray of Sickness reaction #/day
+Razerblast
+Re-glue the joint
+Reach #ft (Chains)
+Reach +# ft; your hits pull # ft.
+Reach +#ft
+Reach +#ft once per turn.
+Reach +#ft.
+Reach tier III in an essence.
+Reach.
+Reaching the connection service
+Reaction
+Reaction +# AC #/day
+Reaction attack #/day
+Read aloud
+Read the metal
+Read the recap
+Read thoughts.
+Reader of Skies
+Readied shots get +#d#
+Ready to begin
+Reagent Shelf
+Reagents
+Reagents (# left)
+Real weather
+Reality Weaver
+Reaper Bone
+Reaper Bone (✠∞)
+Reaper Bone Limb
+Reaper Bone Plate
+Reaper Skull
+Reaper's Edge Shard
+Reaper's Finger Bone
+Reaper's Shade
+Reaps what the world has finished with.
+Rebirth #/wk.
+Rebirth Arrow.
+Rebirth.
+Recall.
+Recap
+Recaps
+Recaps, highlights and awards
+Recaptured
+Recent forgings
+Recharge fire-based abilities.
+Recipe book
+Recipe hunts
+Reckless work adds only +# Instability.
+Recoil
+Recoils.
+Recorded from now on.
+Red Abishai
+Red Color
+Red Dragon Fang
+Red Dragon Heart
+Red Dragon Scale
+Red Dragon Wyrmling
+Red Moss
+Red Slaad
+Red Wind
+Redcap
+Redraw the Sky.
+Reed Pipe
+Reef Shark
+Reflect #d# Magic.
+Reflected
+Reflection Scale
+Reflective Carapace
+Reflexes (Uncanny Dodge)
+Reforge an heirloom into a new item.
+Reforge from pieces
+Refresh item charges on players' pages
+Refresh the charges on every player's items.
+Refuse a throne or a great reward.
+Regain # HP each turn while concentrating.
+Regain # HP/turn below half
+Regain # HP/turn below half HP.
+Regain # Slot/Short Rest.
+Regain #d# HP on Short Rest
+Regain #d# on Short Rest
+Regain #d# on kill
+Regain #st Slot/Short Rest
+Regain #st-level spell slot per Short Rest.
+Regain one #rd-level slot, #/Long Rest.
+Regain slot on #
+Regain slot on d#=#
+Regal
+Regal Bark
+Regal Fold
+Regal Ingot
+Regal Scale
+Regal Sceptre.
+Regalport (Lhazaar)
+Regen #
+Regen # HP/t.
+Regen #/Turn
+Regen #/Turn, Tree Stride
+Regen #/t
+Regen #/t, Immune Poison/Disease
+Regen #/t.
+Regen #/turn below half
+Regen #/turn below half HP
+Regen #/turn while wielded
+Regen #/turn, +# AC
+Regen #/turn, +#d#
+Regen #/turn.
+Regen +#.
+Regen String.
+Regen.
+Regenerate #/week
+Regenerates when cut
+Regenerating Hide
+Regenerating String.
+Regeneration #/Turn
+Regeneration #/hit.
+Regrows (Repair #/day).
+Regrows nicks.
+Regrows string #/rest
+Regrowth.
+Reigar
+Reinforced
+Rejected
+Rejected (Disadvantage Wis).
+Rejected (lose # slot)
+Rejected.
+Rejection (Disadvantage Wis)
+Rejects Bonds.
+Rejects You.
+Rekindles #/wk.
+Rekindles at # HP #/wk.
+Rekkenmark (Karrnath)
+Relaxed
+Relay
+Relentless Juggernaut
+Relentless Slasher
+Reliable
+Relics (#)
+Religion
+Reload as BA.
+Remedy Scale
+Remedy Shard
+Remembers an old battle
+Reminder to arm a villain
+Remorhaz
+Remorhaz Furnace Heart
+Remorhaz Plate
+Remove
+Remove # Instability
+Remove everything this forge keeps about one player
+Rename
+Renowned
+Repair
+Repair requests from phones and worn items
+Repairs
+Repairs #d# hull at dawn
+Repeater
+Repeater Gear
+Repeater Gear Wood Breakage
+Repeating Frame
+Replace a flask
+Report a problem
+Report a problem.
+Reputation
+Reputation locks
+Reputation locks on
+Requests
+Requests from people of the world
+Requests waiting
+Requiem
+Requiem Ebony
+Requiem Iron
+Requiem Iron (♪✠)
+Requiem Plate
+Requiem Score
+Reroll # attack roll per day
+Reroll # save/d
+Reroll # spell attack/d
+Reroll # spell damage die
+Reroll #/day
+Reroll #/day.
+Reroll #s.
+Reroll +#/day.
+Reroll a # on Performance
+Reroll a # once per day
+Reroll a failed save #/day.
+Reroll a natural # #/day.
+Reroll a natural # on attacks #/day.
+Reroll a natural # once per day
+Reroll a save #/day
+Reroll initiative once per day
+Reroll one attack per day.
+Reroll one damage die per turn.
+Reroll one failed save, #/rest.
+Reroll one failed save, #/rest; +# initiative
+Reroll one failed save, #/rest; resist bludgeoning
+Reroll one failed save, #/rest; resist slashing
+Reroll one save per day.
+Reroll one spell attack or save per day.
+Reroll one spell attack per day.
+Reroll the next check
+Reset
+Reset the forging in progress
+Resilient
+Resist # Ele.
+Resist # Element
+Resist # Element.
+Resist # Spell Level
+Resist # random
+Resist # random, Blink #/day
+Resist Acid
+Resist Acid and Fire
+Resist Acid/Fire
+Resist All Dmg
+Resist All, Sanctuary #/day
+Resist Bludg
+Resist Bludgeoning.
+Resist Cold
+Resist Cold and Lightning
+Resist Cold.
+Resist Ele.
+Resist Fire
+Resist Fire.
+Resist Force
+Resist Force and Radiant
+Resist Force.
+Resist Lightning
+Resist Lightning.
+Resist Necrotic
+Resist Necrotic and Psychic, phase #/day
+Resist Necrotic vs Fiends.
+Resist Necrotic, Spirit Guardians #/day
+Resist Necrotic.
+Resist Non-Mag Phys.
+Resist One Element
+Resist Pierce
+Resist Poison
+Resist Poison.
+Resist Psychic
+Resist Psychic.
+Resist Radiant
+Resist Radiant.
+Resist Thunder
+Resist Thunder.
+Resist Type.
+Resist a random element each dawn.
+Resist a random element each day
+Resist all damage from rams
+Resist bludgeoning
+Resist cold
+Resist falling damage once a day
+Resist fire
+Resist fire for the hull
+Resist force
+Resist heat
+Resist lightning
+Resist lightning # hit per day
+Resist necrotic
+Resist one damage type
+Resist one damage type of the dragon
+Resist one damage type, chosen at dawn
+Resist one dragon's element.
+Resist poison
+Resist poison and disease; +# ft speed
+Resist random element

@@ -1,0 +1,400 @@
+Mirrorwalk
+Missed shots teleport to become hits.
+Missed shots teleport to hit anyway.
+Mistmark (#st level) at will.
+Mistsight (#nd level; #th at level #) visions at each new session
+Misty Step and one #st-level spell once per day each.
+Mithral Filigree worked with sigil etching: their shared essence runs true.
+Mithral Wire worked with hollow body
+Mithral is impossibly light.
+Mithral is too soft for traditional riveting.
+Mithral's flexibility is its greatest strength.
+Mithral's greatest advantages are completely negated.
+Mithral's legendary lightness becomes a fatal weakness when water-quenched.
+Mithral's legendary lightness is completely negated by heavy riveting that adds massive weight.
+Mithral's legendary lightness, shaped with the ethereal Whisper Fold technique, creates armor that moves like silk.
+Mix a second material into the chosen material.
+Mixing adds # Instability.
+Molten molding at basic quality saturates the focus with fire energy.
+Molten molding at great quality fully saturates the focus with fire energy.
+Molten molding at legendary quality infuses the focus with permanent forge-fire.
+Moment Bark (◷▣✚)
+Momentblade / Hourglass Bow / Chronoplate / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus / Hourglass Focus
+Momentum builds twice as fast, but every failure costs # extra point.
+Monks who keep a fragment and test whoever asks.
+Moody and rhythmic.
+Moon Moss (◐✿)
+Moon-Blooded
+Moon-Silver Trim worked with warding shields: their shared essence runs true.
+Moonfawn Antler (✥☀✤)
+Moonflower Petals worked with holy infusion: their shared essence runs true.
+Moonmilk worked with dream needle
+Moonpetal Silver (◐✿)
+Moonpull Tidestone (≈◷▣)
+Moonstone (☀◐)
+More than # feet triggers dimensional resistance that causes Force damage.
+Moss From a Hero's Grave (✿❃✚)
+Mossguard (#nd level; #rd at level #) in fresh water.
+Mossmask (#st level) at will.
+Most come back with double or more in coin and materials; some barely break even; some are raided and lost.
+Most stages are followed by a d#
+Moteburst (#nd level; #th at level #) #/day.
+Mould Scale (❧)
+Mountain's Pulse
+Mountainbreaker / Siege Draw / Mountain's Mantle / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker / Earthspeaker
+Mournland Fragment worked with shadow binding: their shared essence runs true.
+Mouth of the Void (◉✠❥)
+Multiple targets can be dominated simultaneously.
+Mummy Lord's Wrap (✠⁂❧∞)
+Murkglow (cantrip) at will; once per day, Mistmark (#st level).
+Muse Dust (◈)
+Muse's Focus
+Must it die? ...Very well.
+Mute Crystal (∅☾◐)
+Muted (-# to damage rolls).
+Muted Striking
+My favorite.
+Mystic glyphs on leather create an unstable magical surface that catches and distorts light unpredictably.
+Mystic glyphs provide the reflective magical surface.
+Mythic (#-#, one of #): Astral Silver (✦◈⚒◉)
+Mythic (#-#, one of #): Blood Queen's Chalice (❥♔✠✿)
+Mythic (#-#, one of #): Codex Magica Page (◈✦◎▣◷)
+Mythic (#-#, one of #): Coven Cauldron Shard (✠◐※❧)
+Mythic (#-#, one of #): Demon Prince's Horn (※✠✹♔❥)
+Mythic (#-#, one of #): Elder Dragon Heart (✹♔✠◷✥)
+Mythic (#-#, one of #): Fire Giant's Forge Stone (✹◆⚒♔)
+Mythic (#-#, one of #): Giant King's Ring (◆♔⚒▣)
+Mythic (#-#, one of #): Grandmother Hag's Eye (✠◐◎※)
+Mythic (#-#, one of #): Heart of Winter (❄◷✠∅)
+Mythic (#-#, one of #): Heart of the Mountain Gem (◆✦☀♔▣)
+Mythic (#-#, one of #): Heart of the Mountain King (✹◆⚒♔)
+Mythic (#-#, one of #): Heart of the Ocean (≈✿✤♔❃)
+Mythic (#-#, one of #): Hive-Mind Fragment (◈◉♔∞)
+Mythic (#-#, one of #): Kraken's Crown Pearl (≈♔◈✥)
+Mythic (#-#, one of #): Lich's Phylactery Shard (✠❃◷✦)
+Mythic (#-#, one of #): Master Clock Spring (◷▣⚒◎)
+Mythic (#-#, one of #): Moon Queen's Tear (☀◐♔❃)
+Mythic (#-#, one of #): Queen's Moonthread (◐♔♪✤)
+Mythic (#-#, one of #): Salt King's Throne Shard (◎♔⁂▣)
+Mythic (#-#, one of #): Shadow King's Mantle Clasp (☾♔◉✠)
+Mythic (#-#, one of #): Shrine Heart of a Lost God (☀❃▣♔✿)
+Mythic (#-#, one of #): Storm Lord's Trident Tip (ϟ≈♔⚒)
+Mythic (#-#, one of #): Sun Pharaoh's Mask (♔☀⁂◷)
+Mythic (#-#, one of #): The True Mirror Shard (◎◈☀◷)
+Mythic (#-#, one of #): Thunder King's Heart (ϟ♔◆♪)
+Mythic (#-#, one of #): Thunderbird Heart (ϟ✥☀❃)
+Mythic (#-#, one of #): Treant Heartwood (✿⚒◆◷)
+Mythic (#-#, one of #): Warlord's Iron Crown (♔⚒▣✠)
+Mythic (#-#, one of #): World Vine Heart (✿✥◷✚)
+NPC smiths forge at the next anvil, live on the TV.
+NPC smiths forge for the party while it adventures
+NPC smiths forge for the party while it adventures.
+NPCs post bounties for monster parts, scaled to the campaign stage.
+Name the creature The forging was started over The forging was started over
+Name your table, pick the campaign stage and difficulty, set up menus and invite players
+Named setups
+Nameless Tombstone Chip (∅✠◆)
+Nat #: #d# Force Self.
+Nat #: Aged (you age #d# years)
+Nat #: Anemia: max HP -# until a Long Rest
+Nat #: Angry Spirit (attacks you)
+Nat #: Arcane Backlash: #d# Force to you
+Nat #: Arcane Feedback: #d# Force, Disadvantage on spell attack rolls, -# AC
+Nat #: Arrogance: Disadvantage on Persuasion today
+Nat #: Bad Luck (Nat # on #-#)
+Nat #: Bad Luck: Disadvantage on first save
+Nat #: Bad Luck: Nat # on #-#
+Nat #: Bad Omen (Disadvantage #st save)
+Nat #: Bad Omen: Disadvantage #st save
+Nat #: Bad Omen: Disadvantage on the first attack roll
+Nat #: Bald.
+Nat #: Bind: Speed #
+Nat #: Bites Back: #d# to you
+Nat #: Blight: the item eats # gp of metal each day
+Nat #: Blind #.
+Nat #: Blinded Glare.
+Nat #: Blinded.
+Nat #: Blurt: you cannot lie for # hour
+Nat #: Bog Rot: Poisoned # hr
+Nat #: Bound (Speed #)
+Nat #: Bound: you are Restrained # round
+Nat #: Breaks (Cosmetic).
+Nat #: Brittle Snap: #d# Pierce/turn, Vulnerability to Bludgeon, -# Speed
+Nat #: Brittle.
+Nat #: Broken Limb.
+Nat #: Broken Oath: Disadvantage Cha
+Nat #: Bruised (#d# to you)
+Nat #: Bruised: #d# to you
+Nat #: Burned #d#.
+Nat #: Burned (#d# Fire)
+Nat #: Burned (#d# to you)
+Nat #: Burned Alive: #d# Fire to you
+Nat #: Burned Hands: Disadvantage on attack rolls # hr
+Nat #: Burned Skin: #d# to you
+Nat #: Burned.
+Nat #: Burned: #d# Fire to you
+Nat #: Burning Doubt: Disadvantage Insight
+Nat #: Buzzing: Disadvantage Conc
+Nat #: Choking Ash: Disadvantage Con # hr
+Nat #: Consumed (Necro Dmg)
+Nat #: Consumed.
+Nat #: Corroded.
+Nat #: Corrupted.
+Nat #: Crumpled Frame: -# Speed, Heavy Encumbrance, -# AC
+Nat #: Crushed (Str Save Fail)
+Nat #: Crushed Joints: Paralyzed # turn, then -# Speed & Exhaustion
+Nat #: Cursed (Disadvantage All)
+Nat #: Deep Freeze: #d# Cold/t, Speed # (Frozen) #rd, then Slow
+Nat #: Devoured: Blind #hr
+Nat #: Disadvantage Saves.
+Nat #: Disadvantage Sleight.
+Nat #: Disadvantage on Initiative.
+Nat #: Disadvantage on attack rolls.
+Nat #: Discord: Disadvantage on Performance today
+Nat #: Divine Rebuke: #d# Radiant to you, Stunned # rnd
+Nat #: Dominance: Paralyzed #min
+Nat #: Drain # HP/t.
+Nat #: Drains # HP.
+Nat #: Dread (Frightened # rnd)
+Nat #: Dread: Frightened # rnd
+Nat #: Drop weapon.
+Nat #: Drowning Heart: #d# to you, can't breathe # rnd
+Nat #: Echoing Thoughts: Disadvantage Int
+Nat #: Eclipsed: Blinded # hr, #d# Necrotic
+Nat #: Enemy +# AC.
+Nat #: Entangling Thread: Speed #, Restrained, Disadvantage Dex Saves
+Nat #: Event Horizon: #d# Force to you, pulled #ft
+Nat #: Exhaust #.
+Nat #: Explosion (#d#)
+Nat #: Feral: must make a Wisdom saving throw to speak calmly
+Nat #: Fever: Poisoned # day
+Nat #: Fey Curse.
+Nat #: Flash Fire: #d# Fire, Burned, Oily (Vulnerability to Fire)
+Nat #: Flesh Fusion: Speed -#ft, Vulnerable Fire, Cannot Remove Armor
+Nat #: Fly #.
+Nat #: Fried (#d# Lightning)
+Nat #: Frostbite.
+Nat #: Frostbite: #d# Cold to you
+Nat #: Frostbite: -# ft speed today
+Nat #: Frostbitten: #d# Cold to you
+Nat #: Frostburn: #d# to you
+Nat #: Fumes: Unconscious
+Nat #: Fused to hand.
+Nat #: Glare (Blinded # rnd)
+Nat #: Glare: Blinded # rnd
+Nat #: Glare: Blinded # round
+Nat #: Glass Burst (#d# to you, Blinded # rnd)
+Nat #: Glass Burst: #d# to you, Blinded # rnd
+Nat #: Gold Fever: Disadvantage Wis
+Nat #: Grave Chill: #d# Necrotic to you
+Nat #: Grave Rot (#d# to you)
+Nat #: Grave Rot: #d# Necrotic to you
+Nat #: Grave Rot: #d# to you
+Nat #: Greed (Charmed by Gold)
+Nat #: Grit: Disadvantage on your next attack
+Nat #: Grows Wild: -#ft Speed
+Nat #: Hand slice.
+Nat #: Haunted: hear whispers, Disadvantage on Perception
+Nat #: Heavy Heart: -#ft Speed
+Nat #: Heavy: -# ft speed
+Nat #: Hollow: -# to saves today
+Nat #: Holy Fire: #d# Rad/t
+Nat #: Ill Omen: Disadvantage saves # hr
+Nat #: Ill omen: -# to all rolls for # hour
+Nat #: Infernal Backdraft: #d# Fire to you
+Nat #: Inferno: #d# Fire/t
+Nat #: Jagged: #d# Pierce/t
+Nat #: Jammed (lose a turn)
+Nat #: Jammed.
+Nat #: Jammed: lose a turn
+Nat #: Jinx: your next roll has Disadvantage
+Nat #: Lag: act last in the next initiative
+Nat #: Loose Scales: #d# Pierce bleed/turn, Vulnerability to Pierce, -# AC
+Nat #: Lose #d# HP/t.
+Nat #: Lost in Shadow (Blinded # rnd)
+Nat #: Lost in Shadow: Blinded # rnd
+Nat #: Lost in Stories: Disadvantage Int # hr
+Nat #: Magnetized: weapon sticks to armor
+Nat #: Mana Leak.
+Nat #: Mana Leak: #d# Force/turn, Cannot Cast Concentration, Disadvantage Int
+Nat #: Mana burn: lose your lowest spell slot
+Nat #: Migraine: Disadvantage on Intelligence saving throws today
+Nat #: Mind Seared: Stunned # rnd, #d# Psychic
+Nat #: Moonlight Burn.
+Nat #: Mute: cannot cast verbal spells for # round
+Nat #: Night Terror (Frightened # hr, #d# Psychic)
+Nat #: Night Terror: Frightened # hr, #d# Psychic
+Nat #: No Prof.
+Nat #: Numb: Disadvantage on Dex checks for # hour
+Nat #: Over-measured: -# to attack rolls
+Nat #: Overcooked: -# to attack rolls
+Nat #: Overprotective: Disadvantage on your own attacks # rnd
+Nat #: Overwhelmed: Stunned # rnd, #d# Psychic
+Nat #: Possessed: Attacks You
+Nat #: Pressure Crush: Restrained, #d# Force/turn, -# AC
+Nat #: Pretender: Disadvantage Persuasion
+Nat #: Pricked: #d# to you
+Nat #: Pricked: Poisoned # hr
+Nat #: Pull: Vulnerability to Force
+Nat #: Rand Tele.
+Nat #: Rash: # damage at each dawn until removed
+Nat #: Reflect: Enemies Advantage vs you
+Nat #: Restless: no benefit from your next Short Rest
+Nat #: Rift Scar: #d# Force dmg per #ft moved, Disadvantage Initiative
+Nat #: Rigid: cannot take reactions next round
+Nat #: Ringing Ears: Deaf # rnd
+Nat #: Ringing: Deafened #hr
+Nat #: Rivet Shrapnel: #d# Pierce to wearer, Stunned #rnd, -# AC
+Nat #: Rust Rot: #d# Necrotic/t, Disadvantage on attack rolls, Chains turn to dust if hit
+Nat #: Rust: -# AC today
+Nat #: Rusting Skin: #d# Necrotic/t, Disadvantage Str, Vulnerable Lightning
+Nat #: Sandblind: Blinded # rnd
+Nat #: Sap: lose #d# hit points
+Nat #: Scale Burn: #d# Fire to you
+Nat #: Scale Burn: #d# to you
+Nat #: Scorch: #d# fire to you
+Nat #: Scorched Nerves: #d# Fire/turn, Disadvantage Con Saves, Vulnerable Cold
+Nat #: Scorched: #d# Fire to you
+Nat #: Seized (Restrained # rnd)
+Nat #: Seized: Restrained # rnd
+Nat #: Self Pain.
+Nat #: Self-Doubt: Disadvantage Insight
+Nat #: Self-Poisoned (Poisoned # hr)
+Nat #: Self-Poisoned: Poisoned # hr
+Nat #: Self-Poisoned: Poisoned for # hour
+Nat #: Shade-bitten: Disadvantage on Perception today
+Nat #: Shattered (No Magic)
+Nat #: Shattered Lens: Blinded, #d# Radiant/t, Vulnerability to Force
+Nat #: Shocked (#d# to you)
+Nat #: Shocked: #d# Lightning to you
+Nat #: Shrieking Flame: Deaf # rnd
+Nat #: Shrieks (Deaf # rnd)
+Nat #: Shrieks: Deaf # rnd
+Nat #: Sleepwalker: Unconscious # rnd, #d# Psychic
+Nat #: Sliced (Bleeding)
+Nat #: Smite (Rad Dmg)
+Nat #: Smite: #d# Rad
+Nat #: Snags: -# to attack rolls
+Nat #: Snapped Spring: #d# to you
+Nat #: Snaps Back: #d# to you
+Nat #: Soul Nick: max HP -# until a Long Rest
+Nat #: Spilled (Speed #)
+Nat #: Spooked Prey: Disadvantage Perception
+Nat #: Spores: Poisoned # hr
+Nat #: Stage Fright: Disadvantage Cha
+Nat #: Star Burn: #d# Radiant to you
+Nat #: Star Burn: #d# Radiant to you, Blinded # rnd
+Nat #: Static: #d# lightning to you
+Nat #: Strangled (Speed #)
+Nat #: Strangulation: Stunned #rnd, Poisoned, #d# Acid/turn
+Nat #: Stung: Poisoned # hr
+Nat #: Stunned #t.
+Nat #: Suffocation: Speed -#ft, Disadvantage Con, #d# Necrotic/t
+Nat #: Sulfur Burn: #d# Fire to you
+Nat #: Tangle.
+Nat #: Tangled: Restrained # rnd
+Nat #: Terrified: Disadvantage on attack rolls
+Nat #: Tethered: Cannot move >#ft, Restrained, #d# Force if forced
+Nat #: The Void Looks Back
+Nat #: The Void Looks Back (Disadvantage saves)
+Nat #: The Void Looks Back: Disadvantage Saves # hr
+Nat #: The chain bites: Restrained # min, #d# to you
+Nat #: The chains seize: Restrained # min, #d# to you
+Nat #: The deep answers: #d# Necrotic to you, Frightened # hr
+Nat #: The limb whips back: #d# to you, Prone
+Nat #: The runes unmake you: #d# Force, -# max HP permanently until Greater Restoration
+Nat #: The script eats light: Blinded # rnd
+Nat #: The script reads you back: #d# Psychic, Frightened # hr
+Nat #: The tree rejects you: #d# to you, Restrained # rnd
+Nat #: The tree remembers you: #d# to you, Restrained # rnd
+Nat #: The vat explodes: #d# to you
+Nat #: Time Slip (lose a turn)
+Nat #: Time Slip: lose a turn
+Nat #: Time Slip: lose your next turn
+Nat #: Too Gentle: -# to damage rolls
+Nat #: Too Soft: -# AC
+Nat #: Torn: #d# to you
+Nat #: Undertow (#d# to you, Prone)
+Nat #: Undertow: #d# to you, Prone
+Nat #: Unholy: #d# Necrotic/t
+Nat #: Unlucky (Nat # on #-#)
+Nat #: Unlucky: Disadvantage #st save
+Nat #: Unlucky: Disadvantage on first save
+Nat #: Unlucky: Nat # on #-#
+Nat #: Unraveling Time: Speed Halved, -# AC/turn (min #), Vulnerable Psychic
+Nat #: Usurper's Curse (Disadvantage Cha # week)
+Nat #: Usurper's Curse: Disadvantage Cha # week
+Nat #: Usurper: Disadvantage Cha # day
+Nat #: Vampirism: -# Max HP
+Nat #: Void Implosion: #d# Force, Disadvantage Str, Speed -#ft
+Nat #: Void Touched (Necro Vulnerability to)
+Nat #: Vulnerability to Acid.
+Nat #: Vulnerability to Cold.
+Nat #: Vulnerability to Crits.
+Nat #: Vulnerability to Fire.
+Nat #: Vulnerability to Force.
+Nat #: Vulnerability to Slash.
+Nat #: Vulnerability to Thunder.
+Nat #: Waterlogged: Disadvantage on Dex checks
+Nat #: Wild Flux: #d# Force/t, Disadvantage Magic Saves, Cannot Cast Spells
+Nat #: Wild Surge on you
+Nat #: Wild Surge on you, #d# to you
+Nat #: Wild Surge.
+Nat #: Wild surge: roll on the surge table
+Nat #: Wound Too Tight: Stunned # rnd, #d# to you
+Nat #: Wrath: #d# Rad
+Nat #: Writer's Block: Disadvantage Cha
+Natural #s and #s are extreme.
+Natural #s happen on a # or #.
+Nebula Silk (✦☾◐)
+Nebulite's innate spell-absorption properties, guided by precision folding that creates a perfectly smooth reflective surface, turn the blade into a spell mirror.
+Nebulite's magic-absorbing properties feed the mind flayer soul's psionic power, creating a feedback loop.
+Nebulite's magic-absorbing properties, focused through a True Sight glyph, grant the wielder permanent sight into the invisible spectrum.
+Nebulite's spell-absorbing properties merge with the Mystic Glyph's reflective surface to create a near-impenetrable magical defense.
+Necrotic damage can't reduce your maximum HP.
+Necrotic energy corrupts sunwood's trapped sunlight, inverting it.
+Necrotic energy extinguishes sunsteel's solar radiance.
+Necrotic energy scourges the angel feather's divine essence.
+Necrotic pit at mythic quality creates a weapon of pure death.
+Necrotic quenching feeds it dark energy.
+Necrotic spells +# per die vs targets below half HP.
+Needs a Cannith enclave (Sharn, Korth, Fairhaven), Making, or House Cannith favor #
+Neighboring runes that form a known word grant a power.
+Neither should you.
+Nemesis item
+Nettle Ingot (ϡ)
+Never admits a failed strike.
+Never backed up to a file
+Never rusts; +# to damage against oozes and plants.
+Never.
+New challenges every week.
+New choices at the anvil
+New commission
+New forging (top bar) drops the forging in progress and starts a new item.
+New items need game days before their powers wake
+New tables start on Standard.
+Newest session first.
+Night Iron (☾⚒)
+Night Ore (☾∅)
+Night forge after # pm (candlelight and brighter embers)
+Nightbloom (◐☾)
+Nightfang / Ghostflight / Shroudmail / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night / Grimoire of Night
+Nightshade Root worked with shadow steep
+No DC bonus, no effect, wasted effort.
+No Stealth.
+No amount of force can break them.
+No auctions running.
+No backup yet.
+No concentration needed.
+No family lines yet.
+No force
+No forge event
+No item has reached its highest level yet (level #).
+No items forged yet.
+No items with a forge city yet.
+No link to show
+No moon is full.
+No one else can attune to it while you live, and when you are below half HP your hits deal +#d# damage.
+No one has heard them speak.
+No patron's leash +#
+No players are connected, so a call would wait.

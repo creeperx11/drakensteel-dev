@@ -1,0 +1,400 @@
+Desert Walker
+Desiccation
+Design
+Design Event
+Destroy.
+Detect Lies #/day
+Detect Mag.
+Detect Magic
+Detect Thoughts
+Detect Thoughts #/day
+Detect Thoughts #/day without a slot.
+Detect Thoughts at will on creatures you touch.
+Detect Thoughts at will.
+Detect the Flaw.
+Deva
+Deva Feather
+Deva's Halo Shard
+Deva's Heart
+Devil's Ledger
+Devour.
+Devoured
+Devourer
+Dew gathered where Thelanis touched Eberron
+Dex (Acrobatics)
+Dex (Sleight of Hand)
+Dex (Stealth)
+Dex (max #))
+Dex +#, Invis #/day
+Dex -#d#
+Dex AC Stock
+Dex to AC +#
+Dex to AC.
+Dex)
+Dexterity
+Dexterity +# and Invisibility #/Day
+Dexterity to AC +#
+Dhakaani Byeshk
+Dhakaani Duur'kala Chord
+Dhakaani Legion Lacing
+Dhakaani Legion Lacing (ancient technique)
+Dhakaani Perfection
+Dhakaani Thousand-Fold
+Dhakaani Thousand-Fold (ancient technique)
+Dhergoloth
+Diadem Ore
+Diamond
+Diamond Field
+Diamond Grindwheel
+Diamond Hard
+Dice
+Die of Unmaking
+Difficulty
+Diluted
+Dim
+Dim Light
+Dim.
+Dimension Door #/day
+Dimension Door when hit #/day
+Dimensional Archer
+Dimensional Tear
+Dimensional Weakening
+Dimetrodon
+Dims (No Light).
+Dims (lose # slot)
+Dims, no effect
+Dims.
+Dire Alpha
+Dire Troll
+Dire Wolf
+Dire Wolf Fang
+Dire Wolf Pelt
+Direct link
+Director cue bar
+Director mode
+Dirge (+#d# #/day).
+Dirge Bark
+Dirge Guard.
+Dirge Hill
+Dirge Pearl
+Dirge Shot.
+Disadvantage #st save
+Disadvantage Arcana
+Disadvantage Athl
+Disadvantage Athl.
+Disadvantage Athletics
+Disadvantage Attack
+Disadvantage Cha
+Disadvantage Cha # day
+Disadvantage Cha # week
+Disadvantage Con
+Disadvantage Con # hr
+Disadvantage Con Save
+Disadvantage Conc
+Disadvantage Concentration
+Disadvantage Dex Save
+Disadvantage Dex Save & Clumsy.
+Disadvantage Dmg
+Disadvantage Insight
+Disadvantage Int
+Disadvantage Int # hr
+Disadvantage Load
+Disadvantage Long
+Disadvantage Long Range
+Disadvantage Magic
+Disadvantage Perc
+Disadvantage Perc Light
+Disadvantage Perc.
+Disadvantage Perception
+Disadvantage Pers
+Disadvantage Pers.
+Disadvantage Persuasion
+Disadvantage Persuasion.
+Disadvantage Poison vs you
+Disadvantage Ranged vs you
+Disadvantage Saves
+Disadvantage Saves # hr
+Disadvantage Saves Spell
+Disadvantage Saves.
+Disadvantage Shapechange.
+Disadvantage Sleight.
+Disadvantage Spell.
+Disadvantage Stealth
+Disadvantage Stealth & Cursed
+Disadvantage Stealth & Jinxed
+Disadvantage Stealth & Poisoned.
+Disadvantage Stealth & Slow
+Disadvantage Stealth & Slow.
+Disadvantage Stealth.
+Disadvantage Str
+Disadvantage Wis
+Disadvantage escape.
+Disadvantage first attack
+Disadvantage hide.
+Disadvantage on Attacks.
+Disadvantage on Concentration.
+Disadvantage on Dex checks
+Disadvantage on Dex checks for # hour
+Disadvantage on Dexterity saving throws, Clumsy.
+Disadvantage on First Attack
+Disadvantage on Initiative
+Disadvantage on Initiative & Blind
+Disadvantage on Initiative, Blinded.
+Disadvantage on Initiative.
+Disadvantage on Intelligence saving throws today
+Disadvantage on Perception in light.
+Disadvantage on Perception today
+Disadvantage on Performance today
+Disadvantage on Persuasion today
+Disadvantage on Stealth, Cursed.
+Disadvantage on Stealth, Jinxed.
+Disadvantage on Stealth, Poisoned.
+Disadvantage on Stealth, Slowed.
+Disadvantage on Stealth.
+Disadvantage on all Attacks.
+Disadvantage on all Saving Throws.
+Disadvantage on attack rolls
+Disadvantage on attack rolls # hr
+Disadvantage on attack rolls & Rigidity
+Disadvantage on attack rolls.
+Disadvantage on first save
+Disadvantage on next # attacks.
+Disadvantage on the first attack roll
+Disadvantage on the first attack roll/turn
+Disadvantage on the first concentration check each day.
+Disadvantage on your next attack
+Disadvantage on your own attacks # rnd
+Disadvantage saves # hr
+Disappointed
+Disasters
+Disciplined Body
+Discord (Deaf # rnd)
+Discord bot
+Discord not set up
+Discord webhook
+Discord with Dream
+Discord with Mind
+Discord with Stone
+Discordant Choir
+Discovered by
+Discovery book
+Discovery codex (#)
+Disengage Bonus.
+Disintegrate (#/Month)
+Dispel Magic (#/Day)
+Dispel Magic reaction #/day
+Displacer Beast
+Displacer Hide
+Display
+Dissolve Magic.
+Dissolve Non-Mag.
+Dissolved
+Dissonant Whispers
+Distilling
+Distilling Event
+Distracted
+Dive into Khyber (Khyber shards, # days)
+Divination can't see the bearer
+Divine
+Divine Absolute Aegis
+Divine Aegis
+Divine Bond
+Divine Detection
+Divine Etching
+Divine Judgement
+Divine Right
+Divine Sight #/day
+Divine Spark
+Divine or better
+Divine trials
+Divinity
+Dizzy.
+Djinn's Lamp Shard
+Djinni
+Djinni Silk
+Djinni's Wish-Spark
+Dmg & Scourged
+Dmg/t
+Dmg/t & Cursed
+Dohwar
+Dohwar Trader
+Dolgaunt
+Dolgrim
+Dolurrh
+Dolurrh Grey-Ash
+Dominance
+Dominate #/day
+Dominate #/day.
+Dominate #/wk, Telepathy #ft
+Dominate Beast (#/Day)
+Dominate Monster #/week, +# Spell DC
+Dominate Person #/day
+Dominate Person #/rest.
+Don # Act
+Don +# min & Clumsy
+Don as Bonus Action
+Donning takes +# minute, Clumsy.
+Dons and doffs in # action.
+Doom Bell
+Doom Essence
+Doom Focus
+Doom Gut
+Doom Heart.
+Doom Lattice
+Doom Limb
+Doom Mail
+Doom Plate
+Doom Polish
+Doom Shell
+Doom Sigil
+Doom core
+Doomplate Hammering
+Doomwater Temper
+Doppel Heart
+Doppelganger
+Dormant
+Dormant synergy bonds still wake as Kindled (+#).
+Doses harm undead who touch them
+Doses never spoil
+Dotwork
+Doused (No magic).
+Doused Flames
+Doused.
+Dove Fletch
+Download a full backup
+Downtime work
+Dracolich
+Dracolich Phylactery Gem
+Draconian Dreadnought
+Draconian Foot Soldier
+Draconian Mage
+Draconian Mastermind
+Draconic Adaptive Shell
+Draconic Amplification
+Draconic Breath Immunity
+Draconic Element
+Draconic Guard
+Draconic Heart
+Draconic Prophecy Ward
+Draconic Prophecy Ward (ancient technique)
+Draconic Roar.
+Draconic Shape (Dragon Form)
+Draconic Soul
+Draconic Spirit
+Draegloth
+Draft Horse
+Dragon
+Dragon Aspect
+Dragon Blessed
+Dragon Blood
+Dragon Bone
+Dragon Bone Water Warping
+Dragon Chosen
+Dragon Eggshell
+Dragon Fear #/day
+Dragon Heartstone
+Dragon Hide (AC +# +Immune)
+Dragon Hunter
+Dragon Scale
+Dragon Scale Bezel
+Dragon Scale Chip
+Dragon Sighted
+Dragon Silk
+Dragon Soul
+Dragon Speaker
+Dragon Tortoise
+Dragon Turtle
+Dragon Turtle Fin
+Dragon Turtle Heart
+Dragon heist
+Dragon hoard heist
+Dragon of Despair
+Dragon's Breath #/day without a slot.
+Dragon's Breath arrow #/day
+Dragon's Curse.
+Dragon-Souled
+Dragon-Touched
+Dragonblood Ooze
+Dragonbone Golem
+Dragonborn of Bahamut
+Dragonborn of Sardior
+Dragonborn of Tiamat
+Dragonfang Cultist
+Dragonflesh Grafter
+Dragonhide Binding (lost technique)
+Dragonmark techniques
+Dragonmarked heirs
+Dragonmarks
+Dragonnel
+Dragonroost (Zilargo)
+Dragonscale
+Dragonscale (◆✹)
+Dragonscale Hammering
+Dragonshard Find.
+Dragonshards
+Dragonsoul Bonding
+Dragonsoul Cultist
+Dragonsoul Ember
+Dragonwing Cultist
+Drain # HP/t & Doomed
+Drain # HP/t.
+Drain Arrow.
+Drain Reprisal.
+Drains # HP per turn, Doomed.
+Drains # HP.
+Drains # HP/t.
+Drake Companion
+Drake Horn
+Drake Sinew
+Dravago
+Draw feels alive.
+Draw-Weight Rack
+Drawback
+Dread
+Dread (Frightened # rnd)
+Dread Aura #/day
+Dread Aura.
+Dread King Soul
+Dread Scuttler
+Dread Thought
+Dread Warrior
+Dread Whisper
+Dream #/week
+Dream Binding
+Dream Bottle
+Dream Cage
+Dream Carve
+Dream Cloth
+Dream Current
+Dream Eye
+Dream Focus
+Dream Gossamer
+Dream Heart
+Dream Infusion
+Dream Kiln
+Dream Lines
+Dream Mold
+Dream Needle
+Dream Pact
+Dream Painter
+Dream Plate
+Dream Script
+Dream Shell
+Dream Song
+Dream Spark
+Dream Vapour
+Dream Vigil
+Dream Ward.
+Dream Weave
+Dream core
+Dream items
+Dream once per Long Rest
+Dream visions
+Dream visions for everyone
+Dream-Drunk
+Dream-Spun Wire
+Dream-Woken
+Dreamcatcher
+Dreamcatcher Net
+Dreamer Focus.
+Dreamer's Heart

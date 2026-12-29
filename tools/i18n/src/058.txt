@@ -1,0 +1,400 @@
+The roots drag targets toward the caster for automatic grapples.
+The roots reach across the battlefield, healing allies passively.
+The rough surfaces cut and fray the silk, causing breakage on any bad roll.
+The roughness that would be a flaw in other materials becomes an advantage in ash.
+The rune carving fails completely.
+The runes are consumed by the void, leaving the armor non-magical.
+The runes are self-sustaining.
+The runes dissolve into meaningless scratches.
+The runes fade and flake away, taking their magical effects with them.
+The runes shift and rearrange to counter each specific spell automatically.
+The runes unmake you
+The runic script at mythic quality creates a permanent spell immunity ward.
+The runic script captures and dissipates the magical energy harmlessly.
+The rust penetrates the molecular structure, pitting the edge and throwing off the weapon's balance.
+The same energy lets the wielder step between positions like the wind.
+The same hour happens three times.
+The save is checked every time the forge opens, and damaged parts are repaired from your automatic backups.
+The scales activate their dormant breath immunity, extending it to the wearer.
+The scales become fully adaptive
+The scales crack rather than flex under impact, creating gaps that expose the wearer to piercing attacks.
+The scales rearrange their elemental alignment during the donning process, locking into a specific elemental resistance that becomes total immunity at this quality level.
+The schema is wrong
+The scope shatters at the first sign of stress.
+The screens glow with the main essence of the item being forged
+The script reads you back
+The season and the weather add +# to their essences in every forging that begins while they last.
+The second attack uses the same attack roll.
+The secret is for the DM only.
+The sellable edition now comes in three tiers in one file: Free (the anvil), Basic (all forges, markets, harvest, homebrew, session tools) and Full (everything).
+The sentient eye achieves total awareness.
+The sentient eye becomes the mind flayer soul's third eye
+The sentient eye in the hilt achieves full awareness.
+The sequel
+The serpent soul's venom reaches legendary potency.
+The serpent soul's venom transcends its physical form and becomes an environmental hazard.
+The seven-colored spray overwhelms all resistances.
+The shadows drag the caster toward the Shadow Plane.
+The shadows drag them toward the Shadow Plane permanently.
+The shaping process becomes torturous rather than productive.
+The shard box is empty.
+The shard that once held a titan's orders (mythic): once per day, command one construct for # minute.
+The silver becomes a fuel.
+The silver blackens and weeps dark fluid.
+The silver plating, applied with surgical precision folding, catches and focuses ambient light into each strike.
+The silver plating, when exposed to the blazing fold's heat, undergoes a chemical change that makes it highly reactive to fire.
+The simple etch at legendary quality creates surprisingly effective defensive runes that both harden the armor and disrupt incoming magic.
+The simple etch at mythic quality defies its name entirely.
+The simulacrum dust creates a perfect duplicate of anything it touches.
+The skin swells
+The sling becomes cumbersome, reducing mobility.
+The smith ages # years at once.
+The smith becomes mute; they can't cast spells with verbal components.
+The smith forgets their name
+The smith has # levels of exhaustion that can't be removed for # days.
+The smith has no shadow.
+The smith loses # level (or #d# max HP permanently if level #).
+The smith loses an eye
+The smith never dreams again and needs # more hours of rest each night.
+The smith permanently forgets their most precious memory (the DM chooses it with the player).
+The smith's closest relationship is broken forever; that person can no longer feel anything for them.
+The smith's family is cursed for seven generations (the DM decides how).
+The smith's home is destroyed and they can never settle in one place for long.
+The smith's maximum HP drops by # permanently.
+The socket can also be used for normal spellcasting.
+The sonic energy implodes violently, deafening and damaging the caster.
+The sonic tuning produces no sound.
+The soul fights back, and the collateral damage is the wielder's brain.
+The soul fold's spiritual channel is corrupted by the demon gut core.
+The soul remains bound to the weapon and provides other benefits, but the breath weapon
+The soul's predator vision catches every movement, every hidden threat.
+The spectral copies are translucent versions of the wielder that move and fight independently, confusing enemies and overwhelming defenses.
+The spectral threads have made the wearer part-undead, sharing in death's invulnerability to biological corruption.
+The speed fold reduces the weapon's effective weight to near-zero and imbues the wielder with enhanced reflexes.
+The speed fold transcends physical movement
+The spell is captured within the gem and harmlessly neutralized.
+The spirit actively heals the wielder as an act of gratitude for its host.
+The spirit also provides Magic Resistance from its supernatural awareness.
+The spirit bear soul fully manifests its ancient guardian power.
+The spirit bear soul grants the endurance of the ancient forest guardian.
+The spirit becomes hostile and attacks the wielder through the bow.
+The spirit becomes hostile, whispering threats and causing the armor to move on its own.
+The spirit bound during whittling turns hostile.
+The spirit departs.
+The spirit grants access to life-domain spells and auto-heals the caster.
+The spirit string's ghostly connection, amplified by soul engravings, creates a telepathic link between the wielder and the spirit within the bow.
+The spiritual bond also adds # maximum HP.
+The splinting at legendary quality eliminates every molecular weak point that a Critical Hit could exploit.
+The splints flicker between solid and semi-ethereal, creating unreliable protection.
+The standard-spear of Cyre's royal guard, cracked on the Day of Mourning
+The starlight within the metal goes dark, and the sudden loss of celestial awareness disorients the wearer.
+The steel pommel becomes a counterweight that transforms the weapon's defensive capability.
+The steel pommel concentrates seismic force into a single devastating impact.
+The still-warm core of a war titan (mythic): once per day, grow to Large for # minute with +#d# damage.
+The store key decides which.
+The string slips and vibrates excessively, making accurate shots nearly impossible.
+The string snaps under the force of critical-hit-level impacts.
+The strongest essences decide the item's powers; enough of two essences together can make a fusion.
+The strongest of all
+The structural failure is permanent.
+The suggestion embeds itself deeply in targets' subconscious minds.
+The sun goes dark at noon.
+The task, e.g. bring back a shard of the Chasm
+The team gives the check −# to +#.
+The team's average gives the check −# to +#.
+The teleport can be used every turn.
+The teleport is not movement
+The ten greatest items of the campaign, ranked by tier, level and deeds.
+The ten greatest items, as a wall on the TV
+The thieves' guild learns your name (the next theft against the party is more likely)
+The thirteen dragonmarked houses.
+The three are gone for good.
+The thunder stone's electromagnetic energy builds continuously, discharging as a Thunderwave when released and rebuilding rapidly from the ambient storm energy trapped in the metal.
+The tide always comes back.
+The time sand's temporal energy lets the caster briefly step outside the normal flow of time.
+The titan's slam creates massive shock points.
+The title you wear shows on players' pages and on the TV.
+The towers of Sharn rise on a manifest zone of Syrania, the Azure Sky
+The town changes with every item you forge.
+The toxicity itself acts as a defensive measure.
+The transformation is dramatic
+The tree rejects you
+The tree remembers you
+The twelve moons and 💎 dragonshard grading (Khorvaire)
+The type of gem determines the color of the spell's visual effect.
+The ultimate arcane enhancement.
+The ultimate defensive combination.
+The ultimate defensive stock.
+The ultimate detection ability.
+The ultimate precision damage ability.
+The vacuum freeze locks this anti-gravitational property in permanently.
+The vacuum freeze's dimensional void disrupts the Soul Sigil's telepathic interface.
+The vacuum freeze's dimensional void pulls at the runic script's magical energy like a black hole.
+The venom courses through the victim's body, locking muscles and shutting down nervous function.
+The void also provides Magic Resistance.
+The void continues to pull at nearby magical energy.
+The void fold carves a tunnel through reality inside the blade.
+The void fold creates a death-siphon.
+The void fold unravels the shadow weave's connection to visible light.
+The void fold's anti-reality properties conflict fundamentally with star metal's celestial nature.
+The void furnace's anti-reality energy destroys the angel feather's divine connection.
+The void is inescapable until dismissed.
+The void quench opens a permanent rift to the space between realities.
+The void quench taints angel steel's divine radiance, inverting its fundamental nature.
+The void quench transforms blood iron's life-draining property into a gravitational siphon.
+The void quench's reality-warping properties amplify the power fold's brute force into gravitational impact waves.
+The voids also weaken the armor's structural integrity, making Strength checks harder.
+The vulnerability applies to the wielder, not just the weapon.
+The wall lasts for # minute and cannot be extinguished.
+The war's fallen warforged titans still lie in the Mournland.
+The war-mace King Boranel carried at the Treaty of Thronehold, its head split
+The watch's gear and the guards' mood follow it.
+The water in the quench trough turns red overnight: an omen.
+The water quench perfectly settles the balanced fold's harmonious structure.
+The water quench saturates the weapon with life-giving water that constantly flows through its form.
+The water quench triggers this evolutionary memory in the material, hardening the blade and extending that protection to the wielder.
+The water's uniform cooling eliminates all internal stress, creating armor that is stronger than the sum of its parts.
+The water-quenched armor at legendary quality has been so perfectly tempered by water that it harmonizes with any liquid surface.
+The weapon always feels cool and slightly damp.
+The weapon becomes fire itself
+The weapon cannot be affected by cold because it IS cold incarnate
+The weapon is destroyed in the quenching process.
+The weapon is self-repairing
+The weapon weighs three times what it should.
+The weapon's primary advantage
+The wearer also gains the Protection fighting style
+The wearer becomes a living siege engine.
+The wearer becomes exceptionally difficult to hit with any magical attack.
+The wearer becomes the center of an impenetrable formation.
+The wearer breathes underwater, swims as fast as they walk on land, and once per week can summon a devastating Tsunami that sweeps across the battlefield.
+The wearer can barely move.
+The wearer can blink between positions at will as a bonus action, leaving a trail of fading starlight.
+The wearer can cast Sacred Flame as a cantrip through the armor's divine conduit.
+The wearer can creep through shadows as easily as if they wore nothing at all.
+The wearer can release stored divine energy as a Cure Wounds spell, the armor glowing with holy light as it mends injuries.
+The wearer can speak with all plants and animals as if they shared a language.
+The wearer can step through walls, creatures, and obstacles.
+The wearer can strip it off just as fast to escape a grapple, then don it again before their next turn.
+The wearer can then cast the stored spell using the original spell slot level and save DC.
+The wearer can walk across lava as if it were stone.
+The wearer can walk on lava as if it were solid stone, completely immune to both acid and fire.
+The wearer can't control when the glyphs activate, creating random flashes and shadows that ruin stealth.
+The wearer cannot be knocked down because tectonic force anchors them.
+The wearer chooses one spell level and gains resistance to ALL spells of that level.
+The wearer flickers in and out of existence.
+The wearer flows through combat like smoke.
+The wearer gains +# Intelligence from the spirit's knowledge.
+The wearer gains Evasion against all area effects.
+The wearer has resistance to every single damage type
+The wearer hovers # foot off the ground at all times and can fly at will.
+The wearer is completely immune to Charm, Fear, and any form of mental possession.
+The wearer is completely immune to all poisons.
+The wearer is constantly poisoned by this necrotic seepage and the dark stains make stealth impossible.
+The wearer is immune to that damage type.
+The wearer loses one character level and is marked as Damned.
+The wearer moves as if the armor doesn't exist
+The wearer rises into the air, the void pockets lifting them effortlessly.
+The wearer slides through enemies, grapples, and restraints as if they were made of air.
+The wearer takes ongoing fire damage and is vulnerable to all fire.
+The wearer's mind is their own, forever.
+The weight distribution is wrong, causing constant physical exhaustion.
+The welds have nothing to hold together.
+The wet leather presses against the wearer's skin, making breathing difficult and movement restricted.
+The whisper fold creates impossibly thin, flexible plates.
+The whisper-folded plates shift and ripple at the moment of impact, creating an afterimage that makes the wearer appear to be in a slightly different position.
+The whole party forges one artifact over several sessions.
+The whole table tries to lift a curse together.
+The whole town dreams of your forge, and in the morning they all knock on your door.
+The wielder always has Advantage because the pack is always with them, even when no wolf is visible.
+The wielder becomes Frightened by the demon's influence.
+The wielder becomes an unshakeable force of nature
+The wielder becomes immune to ALL elemental damage
+The wielder can Fly through void-space and Banish creatures back to their home plane.
+The wielder can Misty Step at will with no limit.
+The wielder can add their Dexterity modifier to AC and gains +# speed.
+The wielder can also use Telekinesis at will, but ONLY on the weapon itself, calling it to hand from any distance, directing its strikes mentally, or spinning it as a shield.
+The wielder can become Ethereal, pass through walls, and arrows carry devastating necrotic damage.
+The wielder can cast Dominate Monster at will with no limit, placing any creature under their complete mental control.
+The wielder can see any creature's HP, AC, ability scores, resistances, vulnerabilities, and special abilities just by looking at them.
+The wielder can shift between the Material and Ethereal Planes at will as an action.
+The wielder can teleport, Banish creatures, and arrows deal devastating Force damage.
+The wielder carries themselves with undeniable authority that even magical fear cannot override.
+The wielder doesn't flap or float
+The wielder gains +# AC from the reinforced crossbow body.
+The wielder gains Darkvision and arrows carry necrotic damage.
+The wielder gains Haste every turn, attacking with supernatural speed and +# damage per shot.
+The wielder hovers # feet in the air, held aloft by starlight.
+The wielder is immune because they ARE the fire.
+The wielder is immune to Blindness because they see through the crystal's refracted light spectrum.
+The wielder is immune to Fire.
+The wielder is immune to all spells
+The wielder moves faster because the weapon isn't dragged by gravity.
+The wielder moves in absolute silence and can see in any level of darkness as if it were dim light.
+The wielder reacts before anyone else in combat.
+The wielder sees two timelines overlaid
+The wielder simply cannot die
+The wielder themselves is immune to all fear effects.
+The wielder transforms into a full Adult Dragon with #ft fly speed, a devastating breath weapon, immunity to their element, and all the physical might of a dragon.
+The wielder's eyes become golden and birdlike.
+The wielder's eyes glow solid gold.
+The wielder's eyes glow with soft golden light while the aura is active.
+The wielder's eyes take on a golden bear-like quality in combat.
+The wielder's mind expands to encompass a telepathic network of dominated creatures.
+The wind whispers to you
+The wings are real, spectral feathers that beat with divine light.
+The winner gains fame.
+The wolf howl echoes in the wielder's mind during combat, and phantom wolves seem to run at the edges of vision.
+The wolf pack soul doesn't just grant Pack Tactics
+The wolf pack soul reaches its apex
+The wood absorbs and grounds the magical energy like a living insulator.
+The wood becomes dry and highly flammable, doubling all fire damage taken.
+The wood burns from within, reducing AC by # and threatening structural integrity.
+The wood can't support the plate configuration, and the wearer's body bears the load.
+The wood chars and smolders continuously.
+The wood doesn't burn because it IS burning, eternally, from within.
+The wood doesn't just survive
+The wood screams faintly when burning.
+The work is going well.
+The world also moves on when you start a new session.
+The world's own immune system protects the wearer.
+The wyrm scale hilt provides draconic protection.
+The wyrm scale hilt recognizes the dragon soul within and creates a barrier derived from dragon-scale biology.
+The wyrm scale hilt transforms the wielder into a half-dragon.
+The 😐 button shows the forge's mood.
+Their attacks falter as holy light sears their necrotic essence.
+Their blades speak instead.
+Their blood runs to your door.
+Their phone keeps its own copy until they clear it.
+Their shop is in Hatheril.
+Their shop is in Port Krez.
+Their shop is in Sharn.
+Their shop is in Starilaskur.
+Their strikes falter, their claws slide off at wrong angles, and their necrotic energy is disrupted by the silver's purity.
+Theirs.
+Then crash.
+Then cut.
+Then fight.
+Then join with your table code, as a phone does.
+Then sleep.
+Then sting.
+Then strike.
+There are no gaps, no flaws, no angles of vulnerability.
+There is so much nothing between the stars.
+These rules keep items in line with the campaign.
+They appear when players own items whose essences fuse, or when three players share an essence.
+They appear when two players carry items whose main essences are opposed (Flame and Frost, Radiant and Shadow…).
+They are already dying.
+They are drawn from the item's strongest essences.
+They are kept by the forge.
+They are not leaving.
+They are permanently invisible and cannot be detected by any means
+They are saved with your backups and work with Setups.
+They are still breathing.
+They are switched off
+They avoid only the anvil.
+They become stiff as wood and brittle as glass.
+They become truly invisible
+They can fight from ceilings, ambush from walls, and move in three dimensions without flying.
+They can flicker in and out of visibility at will.
+They can summon and control storms at will, controlling weather across miles of terrain with absolute authority.
+They can walk up walls, cling to ceilings, and fight from impossible angles.
+They change the DCs, the heat window and the Awakening, and give finished items traits like Starlantern (cantrip) or Heavy. ⚗ Alloy mixes two materials.
+They do not.
+They don't just break down doors
+They exist as a ghost in the world, striking from nowhere and vanishing before the scream.
+They form when both parts are in your build.
+They gain #-foot telepathy
+They grapple and constrict on the wearer's command, moving with their own intelligence.
+They have no flaws.
+They open packs and see their collection on their phones.
+They punch through armor like paper.
+They remember
+They see every player's items, the bench, the log and requests, and can give coin, give item xp and post notes.
+They see only the names, not what each one does.
+They see the table display (the anvil, the rolls, the reveals) and can send reactions, but can't roll, buy or forge.
+They spend them on their phone (Renown tab) on seven branches of eight skills, far more than they can ever fill; each node needs the one before it.
+They take effect when you start a new session.
+They turn up in the ashes of legendary events (a third of the time an item survives one), or the DM can award them as treasure.
+They use the same materials, methods, essences and Awakening tiers as your players' items.
+Think first.
+Thirty essences in fifteen opposed pairs.
+This costs no action.
+This is catastrophic against bludgeoning weapons
+This is how you reach a Signature on purpose.
+This is the only risk-column entry that produces a beneficial result.
+This isn't normal fire
+This list is for the DM only.
+This means the wearer can put on full plate in the middle of combat.
+This one dies today.
+This triggers automatically up to # times per day.
+This water heals the wielder at # HP per turn and creates a protective barrier that deflects blows.
+This weapon scores critical hits on #-#.
+This works on any targeted spell, regardless of level.
+Thorn Throne Splinter (♔ϡ✿※)
+Thorn Trim worked with beast weave
+Thorn of the Summer Queen (✿♔ϡ)
+Thornheart / Hunter's Kin / Barkskin Heart / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit / Verdant Conduit
+Thornqueen's Thorn (♔ϡ)
+Thought Thread (◈)
+Thought is solid
+Thought-Crown
+Three Great rolls in a row unlock a Finishing Blow. 🌟 About one step in # is a golden masterwork moment. ✦ Some techniques hide a secret step.
+Three are in the Tavern each forging, chosen by chance; anyone who trusts you (# hearts or more) always comes too.
+Three awards give a player the title "Hero of the Table".
+Three new smiths every time you open this.
+Three smithing traditions.
+Three smiths share one item.
+Three times per Long Rest, reroll any d# roll you make or one made against you within # ft.
+Three times per day, complete invisibility.
+Three times per long rest, reroll any d# you roll and keep either result.
+Three trials that lift an item past its highest level
+Thresholds
+Throne Bark (♔)
+Throne Shard (♔▣)
+Thunder Copper Coil worked with ballista mount: their shared essence runs true.
+Thunder Crystal (ϟ≈)
+Thunder Glass (ϟ✦※)
+Thunder Oak worked with tidewood steam
+Thunder damage from it ignores resistance.
+Thunder shakes the shutters.
+Thunder stone at legendary quality makes the caster a Storm King.
+Thunder stone tempering at mythic quality bonds the wearer to the storm itself.
+Thunder stone tempering embeds electromagnetic energy in the metal.
+Thunderbird Feather (ϟ✥✦)
+Thunderstone (ϟ♪)
+Thunderstrike / Stormcaller / Tempest Mail / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus / Tempest Focus
+Tick Dust (◷)
+Tick a button to hide it; nothing is deleted, and you can show everything again at any time.
+Tick unclaimed items from the Armory (up to #).
+Tick ⚙ Warforged component at "What are we making?".
+Tide Brass (≈▣)
+Tide-Proof Seals worked with tide binding
+Tidebane (#st level) at will; once per long rest, a marked creature at # HP or less drops to #.
+Tidecaller Coral (≈◷✿✚)
+Tideglass worked with tide rhythm
+Tidelord
+Tidemother's Scale (≈✿✚❃)
+Tidewall Quench
+Tidier menus
+Tier III is a Signature power unique to each forge
+Time Stop once per Long Rest; +# AC against the first hit each round
+Time Stop once per Long Rest; counterspell once per Short Rest
+Time Stop once per Long Rest; detect Thoughts at will
+Time Stop once per Long Rest; dust devil: #d# bludgeoning, #/rest
+Time Stop once per Long Rest; regain one #rd-level slot, #/Long Rest
+Time Stop once per Long Rest; reroll one failed save, #/rest
+Time Stop once per Long Rest; see through illusions within # ft
+Time Stop once per Long Rest; stoneskin once per Long Rest
+Time Stop transcends normal magic entirely.
+Time bends around it
+Timeless Ice (◷❄✦)
+Timeslip Blossom (◷◐✿)
+Timeweave Thread (◷✦◐◎)
+Titan Anvil
+Titan Hide
+Titan's Mark
+Titan's supernatural vitality channeled through the focus.
+Titan-Rooted
+Titles the whole table earns together.
+To keep the forge challenging, every technique DC is raised by stage: Novice +#, Apprentice +#, Journeyman +#, Adept +#, Veteran +#, Expert +#, Master +#, Grandmaster +#, Legend +#, Mythic +#.
+Toadstone (ϡ✤)

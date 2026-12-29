@@ -1,0 +1,400 @@
+Allies within # ft have advantage on saves against being frightened.
+Allies within # ft have advantage on their next attack; enemies make a DC # Wis save or are frightened for # round.
+Allies within # ft of you who stand next to another ally get +# to attack rolls.
+Allies within # ft regain # extra HP from any healing.
+Allies within # ft who can hear you add #d# to saves.
+Allies within # ft who can hear you gain +# to saves against being frightened.
+Allies within # ft who can hear you have advantage on saves against being charmed or frightened.
+Allies within #ft immune to Fear.
+Also
+Also delete the items they own (otherwise the items stay in the Armory with no owner)
+Also show the # buttons I used last (🕘)
+Always Crit #.
+Always grow.
+Always have Advantage on attack rolls.
+Always warm to the touch; sheds dim light when you are angry.
+Amber worked with clock dial
+An Aundairian war-wizard's lance that fell from a burning airship
+An NPC smith forges at the next anvil, live on the TV
+An NPC smith matches the stake and puts up its own prize.
+An ancient wyrm lands outside and breathes on the anvil, curious what you will make.
+An anvil that fell from the sky and rings when struck by starlight.
+An enemy smith arms your villains as the campaign goes on.
+An event makes some items wanted for # in-game days: forgings of that kind earn bonus coin and renown.
+An item at its highest level can face three trials in a row (DC #, #, #; d#
+An item awakened from a Critical forge on a low roll (natural # or less), or carrying a Paradox, may wake cursed.
+An item in the vault is safe from thieves and rumors, but it cannot be used until it comes out.
+An item of the upper half of the tiers, with no broken risks.
+An item whose echoes have all woken is
+An item you forge for a friend can share one power with an item of theirs
+An item's fame grows with its rank, its deeds, prophecies, legendary techniques and repairs.
+An old battlefield where a smith-king was buried with his tools.
+An old enchanter who reads the stars before every cut.
+An old golem in the corner seems to help
+An old master stops to give advice
+An older item can be
+An opening cinematic on the TV with the players' names (🎬 TV intro).
+An oracle finishes her life's prophecy while sitting by your quench barrel.
+An uploaded image stays in this browser and your cloud save.
+Ancient Arrowheads (⚒✠)
+Ancient Heartwood
+Ancient Vellum (◈◷)
+Ancient forge sites for the party to discover.
+Ancient materials are mythic.
+Ancient techniques work like lost techniques (a scroll adds one to its forge's technique steps for one forging).
+Angel feather at legendary quality grants divine flight once per day and the ultimate healing power of Mass Heal once per month.
+Angel feather at legendary quality grants permanent angelic flight.
+Angel feather at mythic quality creates a bow of pure divine power.
+Angel tears at legendary quality channel pure divine healing power.
+Anger melts.
+Anglerlight Lantern (≈☀✤)
+Another +# at the Awakening, but every item you forge gains a dark quirk
+Another adventuring party works the same city.
+Anti-Magic aura suppresses magic in the area.
+Antimagic Cone suppresses all spells in its area.
+Antimagic Gaze
+Antimagic hush
+Anvil Bark (⚒)
+Any breath weapon
+Any cantrips granted by the armor can be cast infinitely.
+Any creature can wear it regardless of Strength score
+Any creature hit by the blade is Paralyzed with no saving throw
+Any creature may step through.
+Any creature that starts its turn in the aura takes #d# Poison damage.
+Any creature that touches the armor with bare skin must make a Constitution saving throw or take #d# Poison damage and become Poisoned for # minute.
+Any critical hit has a chance to pop rivets and suddenly reduce AC as the armor's integrity fails at the rivet lines.
+Any enemy within # feet is Slowed by the biting cold that seeps into their bones.
+Any failure resets it.
+Any fire damage dealt to the wielder is doubled, and the blade itself can ignite if exposed to open flame.
+Any fire damage is doubled, and the -# AC reflects the compromised structure.
+Any foe within # feet of the blade is partially Blinded by the refracted light.
+Any holy or radiant properties are permanently stripped from the weapon.
+Any magical damage the gems would have provided is lost.
+Any shapechanger struck by this blade must save or die as the silver purifies the impurity of their transformed state from their body.
+Any single hit dealing less than # damage is completely negated
+Any single item
+Any spark causes immediate ignition with fire vulnerability.
+Any spell that would target the wielder is instead reflected back at the caster with full effect.
+Any spell the wielder knows can be cast at will with no limit, no spell slots, no restriction.
+Any targeted spell has a #% chance of being reflected back at the caster with full effect.
+Any targeted spell that hits the wielder bounces off the blade and returns to the caster with full effect.
+Anyone with the code can join, so share it only with your table.
+Applied together, they tear the armor apart at the molecular level.
+Applies to the next check you roll.
+Approve a bounty to show it on every phone; when someone finishes it, pick who and they earn # renown.
+Approve does the same as Do it under Requests.
+Approved lines become deeds on the item, so they count toward its titles and Echoes.
+Aquamarine worked with tide cradle
+Arbiter's Edge / True Line / Aegis of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law / Codex of Law
+Arcane Feedback
+Arcane flux at legendary quality creates a weapon that fires raw arcane force.
+Arcane flux's wild energy is tamed by nebulite's absorption properties, creating a stable arcane shield around the wielder that deflects incoming attacks.
+Arcane flux's wild energy, struck by hammer shaping, detonates in an uncontrolled magical explosion that shatters the weapon.
+Arcane plate channels magic through its structure.
+Arcane plate provides the physical structure for magical defense, while the Mystic Glyph creates the reflective surface.
+Arcanix floats over a zone of Thelanis, the Faerie Court
+Arcchain (#nd level; #rd at level #) on crit.
+Armor only
+Armor reaches Rare, Very Rare and Legendary as early as the other forges, with D&D armor bonuses (+# Rare, +# Very Rare, +# Legendary).
+Armor said to be woven from the space between stars.
+Arrows actively correct their path mid-flight, gaining the Seeking property.
+Arrows are Ethereal in flight.
+Arrows are Ethereal.
+Arrows are Invisible in flight.
+Arrows become Ethereal in flight.
+Arrows become Ethereal.
+Arrows carry concentrated solar fire and the bow itself illuminates the area.
+Arrows carry supernatural cold that slows targets on impact.
+Arrows corrode armor on impact, but the wielder also becomes vulnerable to acid.
+Arrows curve unpredictably
+Arrows dissolve armor and flesh on impact, dealing devastating acid damage.
+Arrows gain Seeking property.
+Arrows pass through Trace (cover).
+Arrows shift partially ethereal during flight, passing through cover.
+Arrows teleport on miss to hit.
+Arrows teleport to hit on miss.
+Articulated tempering optimizes the armor's joints for maximum movement.
+As Volatile, plus a random surge of ±#d# on the Awakening.
+As an action, the wearer can Trample, moving through enemies and dealing bludgeoning damage while knocking them Prone.
+As the Freedom of Movement spell, always on: difficult terrain does not slow you, and magic cannot reduce your speed, paralyze or restrain you.
+As the metal cools it starts to whisper, in a language older than the forge.
+Ash (-# to attack rolls).
+Ash of a Phoenix worked with flame sleeve
+Ash of the Fifth Phoenix (✹✿◷)
+Ashfall Bloom
+Ashglass Shard (✹◆)
+Ashstorm
+Asks about every strange material.
+Astral Bone (❃✦)
+Astral Driftmetal (✦◷◉)
+Astral Moonsilver (☀◐)
+Astral Whale Ambergris (✦✚◐)
+Astral diamond's crystalline perfection, enhanced by laser cutting precision, creates a focus that finds critical moments in spell casting.
+Astral silk at legendary quality grants short-range flight and makes arrows ethereal in flight, passing through physical barriers.
+Astral silk at mythic quality grants permanent flight, ethereal arrows, and the ability to teleport # feet once per day through the Astral Plane.
+Astral silk fletching on an astral silk bowstring creates a permanent dimensional shortcut.
+Astral silk is weightless and ethereal.
+Astral strings at legendary quality create a permanent ethereal bridge.
+At # / # / # / # / # an essence unlocks tier I / II / III / IV / V.
+At # flames you are on a
+At # hearts their help also adds # of their essence.
+At # their goods are cheaper, at # they send a gift, at −# they refuse to deal with you.
+At # they help twice per forging.
+At #, #, # and # xp they reach levels # to #, each unlocking a new power from the item's dominant essence.
+At +#ft reach, the wielder can strike from beyond most creatures' melee range.
+At Forging skill rank # (Journeyman) a player chooses a specialization on their phone (Renown tab).
+At awakening
+At dawn, a drowned city rises from the bay and its bells ring for the first time in a thousand years.
+At hunger # it starves and turns on its bearer.
+At the Awakening they roll a d# and add their points; if your total is higher, you win +# renown and # coin.
+At the end of the night
+At the end of the session players vote on their phones; the winners appear on the TV.
+At the end, hold the finale contest.
+At the material step, spend # shards for +# to an essence (twice per forging) or # shard for an extra reagent (once per forging).
+At the start of a fight, allies within # ft who can hear you gain temporary HP equal to your level.
+At the start of each of your turns below half HP, regain # HP.
+At the start of each of your turns in combat, you may teleport # ft in a random direction.
+At the start of each of your turns, gain resistance to a random damage type until your next turn.
+At the start of each of your turns, you and one ally within # ft regain #d# HP.
+At the start of each session every connected player gets a dream on their phone.
+At will, you can jam or open a nonmagical lock or mechanism you touch (as a DC # lock).
+Attack of Opportunity on any creature that approaches within reach.
+Attackers Disadvantage on saves, #d# reprisal at # HP
+Attackers have disadvantage on their first attack against you each fight.
+Attacks don't just miss
+Attacks miss on #+ #/rest, reroll #/day
+Attacks phase through armor.
+Attacks you make while hidden deal +#d# necrotic.
+Atur, the City of Night, sits on a zone of Mabar, the Endless Night
+Aura +# saves, Command #/day, +# AC
+Aura +# to All Saves: All friendly creatures within the aura (including the wearer) gain +# to all saving throws.
+Aura +# to all saves.
+Aurora Glass (❄☀)
+Aurora Polishing
+Aurora Prism (❄☀✦◐)
+Aurora Veil (✦☀♪)
+Aurora-Lit
+Auto Crit #-#.
+Automatic snapshots of this browser (a new one is taken at every Quick start).
+Automatically trigger Rebirth on dropping to # HP.
+Automaton Heart (▣◈)
+Average of the last #
+Awaken an item in the top third of its tiers.
+Awakening +#
+Awakening natural # shatters the item; natural # adds +#.
+Back it up now and then.
+Back up from the Armory, keep automatic snapshots, and on the Claude page use ☁ Cloud save to keep it in your Claude account and restore it on any device.
+Badges under each name show the bonds it would form.
+Badly, for them.
+Balance pass
+Ballad Tempering
+Balm gains +# on every success, and a failure drops your momentum by one step instead of all the way.
+Balmwood worked with heartbeat drum
+Balor's Still-Burning Heart (✹✠※)
+Balor's Whip-Link (✹∞ϟ※)
+Bane, no concentration, #/rest; +#d# necrotic on your spells
+Bane, no concentration, #/rest; +#d# thunder on your spells
+Bane, no concentration, #/rest; hold Person once per Long Rest
+Bane, no concentration, #/rest; inspire: give an ally +#d# once per Short Rest
+Banish a creature # round on a failed save, #/rest
+Banish once per day.
+Banishment #/day.
+Banned methods
+Banshee's Silver Comb (❃♪✠)
+Bard's Blade / Singing Arrow / Choir Mail / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus / Muse's Focus
+Bargain with an essence spirit
+Bargainer's Fold
+Basalt Bark (◆)
+Basalt Shard (◆✹)
+Bastionshell (#nd level; #rd at level #) #/day.
+Bastionshell (#nd level; #rd at level #) once per Long Rest; when you roll on a wild magic table, roll twice and choose.
+Battle Rag worked with twill weave
+Be gentle with the ghosts.
+Be patient.
+Be struck by lightning, natural or magical, while holding the item.
+Beacon Glass (☀ϟ)
+Bearers count as friends of House Cannith; +# to checks with the house.
+Bearers count as friends of House Deneith; +# to checks with the house.
+Bearers count as friends of House Ghallanda; +# to checks with the house.
+Bearers count as friends of House Jorasco; +# to checks with the house.
+Bearers count as friends of House Kundarak; +# to checks with the house.
+Bearers count as friends of House Lyrandar; +# to checks with the house.
+Bearers count as friends of House Medani; +# to checks with the house.
+Bearers count as friends of House Orien; +# to checks with the house.
+Bearers count as friends of House Phiarlan; +# to checks with the house.
+Bearers count as friends of House Sivis; +# to checks with the house.
+Bearers count as friends of House Tharashk; +# to checks with the house.
+Bearers count as friends of House Thuranni; +# to checks with the house.
+Bearers count as friends of House Vadalis; +# to checks with the house.
+Beast Heart worked with clay shaping
+Beast, ❥ Flesh, ✿ Life
+Beasts and celestials are friendly to you unless you harm them.
+Beasts are friendly to you.
+Beasts howl and the iron drinks the light.
+Beasts whose CR is at most half your level obey your one-word commands.
+Beat a rival for +# renown and # coin.
+Beat the DC for Basic, by # for Great, by # for Legendary.
+Beat the target and the whole party gets +# at their next Awakening.
+Beating the DC by #: also +#.
+Become invisible and ethereal for # minute (ends early if you attack).
+Bedrock Shard (◆♔)
+Bedrock Shard (◆⚒)
+Before a hard check, the smith can bargain with one: +# to the next check now, and a favour owed.
+Before a shard goes into the forge, the smith studies its veins: an Intelligence (Investigation) check.
+Before the first forging, ask the table these questions and agree on lines and veils (topics to leave out).
+Before the session, the players take turns picking materials from a shared pool of (# × players
+Before the work begins, seal a prediction of what the Awakening will bring.
+Before you begin, pledge to one of twenty forge spirits (or none).
+Beginner view
+Beginner view, 🧭 setup wizard and 🧪 demo campaign.
+Beginning the forging reads the sky (d#).
+Behind the forge the old spring has frozen solid overnight, clear as glass.
+Bell of the Deep
+Bell of the Last Rite (♪❃▣)
+Bellbronze Casting
+Bellows-driven air feeds the wooden lining's tendency to rot.
+Benches let you forge several items at once; ▶ lets the bench's owner keep forging on their own.
+Bent (-# to attack rolls).
+Best for a first campaign or a quick session.
+Best result
+Bestow Curse +# DC.
+Better items hold more parts; swap them on finished items from the phone.
+Better results give more.
+Big saves are packed when browser storage gets full, and a second copy is kept in the browser (🩺 Health check can restore it)
+Bile Bark (ϡ✥)
+Bile Bark (ϡ❧)
+Bind a creature with spectral chains (Restrained # min), #/rest; +#d# poison on your spells
+Bind a creature with spectral chains (Restrained # min), #/rest; +#d# thunder on your spells
+Bind a creature with spectral chains (Restrained # min), #/rest; Advantage on saves vs confusion
+Bind a creature with spectral chains (Restrained # min), #/rest; enemies you hit take -# to their next save
+Bind a creature with spectral chains (Restrained # min), #/rest; resist slashing
+Bind yourself to an ally
+Binds a spirit
+Binds a spirit into the item
+Binds magic into matter
+Black Dragon Scale (❧ϡ♔☾)
+Black Pearl worked with curse runes
+Black crags between the Wastes and the Reaches, full of ruined watchtowers.
+Black veins spread through the cellar stones.
+Blank Scale (◉✦▣)
+Blank Thread (◉※)
+Blank Thread (◉◎)
+Bleaches (-# to damage rolls).
+Bleed for it.
+Blessed Quench
+Blessing
+Blight Dust (❧❥)
+Blight once per Short Rest; banish a creature # round on a failed save, #/rest
+Blight once per Short Rest; enemies you hit take -# to their next save
+Blight once per Short Rest; regrow a lost finger or eye over a week
+Blight once per Short Rest; speak with Dead once per Long Rest
+Blightfang / Blightstring / Fungal Carapace / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight / Grimoire of Blight
+Blind Seer's Pearl (◎∅◈)
+Blind a creature on a Critical Hit until the end of its next turn.
+Blinds foes within #ft (Disadvantage on attacks vs wielder).
+Blindsight # ft underwater, and advantage on attacks against bleeding creatures.
+Blink once per turn.
+Blood Reed (❥✿)
+Blood Shard (❥)
+Blood moon (+# Flesh, +# Doom)
+Blood tempering at mythic quality grants full vampiric power.
+Blood tempering infuses the armor with vital life energy.
+Blood tempering's vampiric energy taints the divine bond.
+Blood-red, from the earth: the magic of living things.
+Bloodletter / Blood Arrows / Living Carapace / Blood Focus / Blood Focus / Blood Focus / Blood Focus / Blood Focus / Blood Focus / Blood Focus / Blood Focus / Blood Focus
+Bloodmoon Quench
+Bloodsoaked Soil (❥✠)
+Bloom Scale (✿☀)
+Bludgeon tempering compounds this by creating stress fractures throughout the bone matrix.
+Blunt and earnest.
+Bog Heart (≈❥)
+Bog Iron (❧⚒)
+Bog Iron Hull worked with ballista mount
+Bolt Pearl (ϟ≈)
+Bonds are the named synergies and risks from the glossaries, plus the short "Condition: Effect" notes in the tables.
+Bonds form when two parts of your build belong together.
+Bone Bark (❥✠)
+Bone Flute worked with skull body
+Bone Heart worked with bone carving
+Bone Pole worked with skull and bones
+Bone Saint's Relic (❃☀✿✠)
+Bone Salt (✠✚)
+Bone Throne Splinter (✠♔∞❃)
+Bone armor is inherently weak to bludgeoning.
+Bone of the Sleeping Volcano (✹◆◷✠)
+Bone sculpting at basic quality channels death energy.
+Bone sculpting at great quality channels death energy into the focus.
+Bone sculpting at legendary quality channels death energy into the focus.
+Bone sculpting at mythic quality creates a death touch that instantly kills on a failed Constitution saving throw.
+Bone vanes at legendary quality create razor-sharp bone edges that tear flesh catastrophically.
+Bone vanes at mythic quality create bone arrowheads so sharp they can decapitate on a Critical Hit of #-#.
+Bone vanes on a bone sling create a resonance that amplifies impact force.
+Bonebinding, Blood Quench, Spirit of the Hunt
+Bonebloom (❧✿)
+Bonus Action additional attack.
+Bonuses are capped (+# by default; change it in DM tools).
+Bonuses count when they own the item being forged.
+Bookworm Silk (◈∅)
+Borrowed Second
+Both are found on expeditions (a natural # can uncover them) or handed out from 🎁 Hand out.
+Both attacks can critically hit independently.
+Both essences of one fusion gain +# for this forging.
+Bottled Djinn Breath (ϟ✦⁂)
+Bottled Fey Laughter (♪※◐)
+Bottled Last Breath (❃◷✿)
+Bound (-# to attack rolls).
+Bound (-# to damage rolls).
+Bound Soul
+Bound together.
+Bows strung with her own braided gut.
+Brass Bell worked with hollow body
+Brass Cog (▣⚒)
+Brass Glass (▣◷)
+Brass Heart worked with patient will
+Brass Scarab (⁂▣)
+Breaker of Chains
+Breaks (-# to attack rolls).
+Breath weapon #d# (#/rest).
+Breath weapon #d# elemental damage in a #ft cone.
+Breathe water, swim # ft.
+Breathe water.
+Breathe.
+Brew an antidote for a poison that nearly killed you.
+Brew potions, oils and arrows yourself: play one crafting game.
+Briar Vine (✿ϡ)
+Bright light # ft at will.
+Bright light within # ft of you dims to dim light.
+Brilliant and vain.
+Brimshard (✹✠)
+Brimstone Edge
+Brine Crystal (≈✤)
+Brine Dust (≈◐)
+Brine Dust (≈♪)
+Brittle (Breaks on #)
+Brittle Snap
+Broken.
+Bronze Plating worked with ballista mount
+Bronzewood is living wood.
+Bronzewood's living grain merges with the Wooden Lining core to create a truly living armor.
+Bronzewood's organic nature interferes with Simple Etch's crude magical circuits.
+Browser storage used
+Brutal property.
+Brute
+Build a small construct for a player.
+Burn #d# Fire damage per turn on hit targets.
+Burning quenching feeds and recharges it.
+Burns #d#/turn on hit.
+Burns (-# to damage rolls).
+Burrow speed # ft through earth (not stone).
+But the death energy makes the wielder vulnerable to radiant damage.
+Buyers pay more for items with the essences they love.
+By morning, three claimants want your blade.
+CURSE
+Calculating and polite.
+Call Lightning, no concentration, #/day; +# AC against the first hit each round
+Call Lightning, no concentration, #/day; +#d# fire on spells; ignite on a crit
+Call Lightning, no concentration, #/day; control Water once per Long Rest
+Call Lightning, no concentration, #/day; invisible for # round after you are hit, #/rest
+Call Lightning, no concentration, #/day; lucky: # luck points per Long Rest
+Call Lightning, no concentration, #/day; maximise one spell, #/Long Rest
+Call Lightning, no concentration, #/day; stoneskin once per Long Rest

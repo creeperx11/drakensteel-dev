@@ -1,0 +1,400 @@
+You regain the HP shown when the condition happens (on a hit, a crit, a kill, below half HP, on a short rest).
+You see where each shot lands.
+You take the damage shown once, or each turn if it says /t. "Lose #d# Int": your Intelligence drops by #d# until a long rest.
+You take the fire damage shown (#d# Fire/t = at the start of each of your turns while holding it; otherwise once, when the step fails).
+You turn invisible and leave an illusory double you can see through, for # hour.
+You turn raw materials into a finished object up to a #-ft cube (no magic items).
+Your Bag holds what you own.
+Your Forging skill grows twice as fast
+Your Star Altar uses cost # shard less (never below #)
+Your Star Shards are used at the Star Altar card.
+Your aim sways with your breathing.
+Your attacks with this item score a critical hit on a roll of # or #. "Crit #-# vs Objects" works only against objects and structures.
+Your character's name
+Your commission pays half again as much renown this forging.
+Your first renown of each session
+Your forgings start # Instability cooler.
+Your forgings start with one more reagent.
+Your guild winning the guild war
+Your hits deal +#d# cold, and a creature that takes this cold damage cannot take reactions until its next turn.
+Your hits set the target burning
+Your items
+Your items and settings live in this browser.
+Your legend burns brighter
+Your legend inspires the table
+Your maximum HP drops by the amount shown until a long rest.
+Your momentum jumps to Hot Streak (+# to checks) right away.
+Your natural #s on called checks leave you a Star Shard
+Your next technique cannot end below a Basic Success (a natural # still fails).
+Your own rolls below go to the table too.
+Your patron's boon can be invoked once more this forging.
+Your renown
+Your results decide how strong the item becomes.
+Your rival's work slips
+Your roll card
+Your shots deal psychic damage instead (Thoughtseeker: and ignore cover against creatures you can sense with telepathy).
+Your smithing style
+Your spirit and up to # companions travel the planes while your bodies rest safely.
+Yrlag
+Zarash'ak
+Zolanberg
+a #-ft-radius cloud for # minute; creatures in it are blinded and take #d# slashing at the start of their turns.
+a bonus to the roll, but more Instability.
+a burrowing speed.
+a chain essence that did not bond.
+a creature that hits you takes #d# psychic.
+a creature that hits you with a metal weapon has it lose # from its damage until repaired.
+a crit against a creature under #/# HP.
+a flying speed (the number shown, or equal to your speed).
+a material, then several technique steps, a few random events, then the Awakening, where the item is born.
+a natural # counts as a plain failure.
+a permanent flying speed that lets you hover.
+a rune is dented, -# to its bonus.
+a thrown weapon flies back to your hand after the attack.
+action
+advantage on (or the bonus shown to) your first attack each fight.
+advantage on Intimidation.
+advantage on Persuasion and Intimidation; allies within # ft can't be frightened.
+advantage on Stealth while it is sheathed.
+advantage on Stealth, and once per day become invisible in dim light or darkness until you attack.
+advantage on saves against spells.
+advantage to escape grapples, nets and restraints.
+allies within # ft get +# on saves against fear and charm.
+allies within # ft of the target gain advantage on their next attack.
+allies within # ft regain # HP at the start of their turn if they have at least #.
+an ally within # ft regains #d# HP.
+as Loreomen (#nd level) on a creature you hit.
+as Sagegaze (#th level).
+as Sageglimpse (#rd level) and Eyegaze (#st level).
+as Seerglimpse (#st level).
+as Sparkdart (cantrip).
+as Tidebane (#st level) once per day.
+as Veilshroud (#nd level) once per day.
+as the Squalllash (#rd level) spell.
+as written.
+at the start of each turn, choose a damage type to resist.
+attackers that hit you take #d# psychic.
+attacking with it does not reveal your position if you were hidden.
+auto-clip
+blinded # round.
+bonus action
+breaks on a natural #.
+breathe underwater for the time shown.
+breathe water, #-ft swim speed, Thornring (#th level) once per week.
+can't be damaged as an object.
+cast Balmbalm (#th level) #/d.
+cast Sagereading (#st level) or Runereading (#st level) whenever you like.
+cast Sigilblessing (#rd level) on yourself #/d.
+cast Sigilblessing (#rd level) once per short rest.
+cast Sparkdart (cantrip) (or the lightning spell shown) for free once per turn.
+cast that spell without a slot.
+charmed by gold or by the fey until Remove Curse.
+choose the damage type of each shot's extra damage.
+creatures that end their turn within # ft take #d# cold / fire.
+creatures that hit you in melee take the damage shown.
+creatures within # ft can't breathe or speak (no verbal spells).
+creatures you entangle have disadvantage to escape.
+critical hits against you count as normal hits.
+d# mode
+deafened # round.
+deafened permanently until healed.
+disadvantage on Athletics.
+disadvantage on Charisma checks.
+disadvantage on Concentration saves.
+disadvantage on Dex saves.
+disadvantage on Persuasion.
+disadvantage on Stealth (Bald: no Stealth bonus, or -# range on a bow, as shown).
+disadvantage on Stealth.
+disadvantage on attack rolls with it until it accepts you (the DM decides, usually after a deed it approves of).
+disadvantage on saving throws, as shown.
+disadvantage on your first attack each fight (or on reloading).
+disadvantage on your first save each day.
+dragons are hostile to you.
+each dawn, roll a random damage type you resist that day.
+each time you cast, roll on that table.
+every ally of your choice.
+every smith gets +# (instead of +#) while you are connected
+every smith gets +# to forge checks while you are connected
+fixes itself after a long rest.
+fly # ft, +# AC and a Breath Weapon (a #-ft cone of the item's element, damage shown, Dex save half, recharge #-#).
+good for two-weapon fighting.
+heal #d# on a kill.
+heal #d# when a creature within # ft dies.
+if the roll fails, roll again and keep the new roll.
+ignore # points of AC once per day.
+ignore cover and walls, and can hit ethereal targets.
+ignore heat and thirst, resist fire.
+illusions within # ft can't fool you.
+immune to charm and mind-reading.
+immune to cold.
+immune to disease, resist necrotic.
+immune to poison, advantage against grapples.
+immune to sleep and nightmares, advantage on Wisdom saves.
+instead of damage, the target regains the HP shown.
+invisible at night.
+invisible until you attack.
+it appears in your Bag, and only forgings made for you can use it.
+it cannot form item bonds or kindred resonance.
+it lands as a Legendary, whatever the die says (a natural # stays a natural #).
+it loses one enchant slot.
+it refuses anyone who broke a sworn oath.
+it stays on when you Wild Shape or polymorph and keeps its AC bonus.
+it vanishes to a random pocket nearby once per day.
+knocked prone (and takes the damage shown).
+know where living creatures are within the range shown.
+leap up to # ft, and you take no falling damage this turn.
+learn Smith skills on your Renown tab, like Thrifty (+# reagent) or Master's Eye (+# at the Awakening).
+long range doubles.
+lose # HP at the start of each of your turns while attuned.
+lose the HP shown each turn while holding it.
+loses # enchant slot.
+magic like Eyeglimpse (#nd level) or Truesight does not reveal you.
+make one extra ranged attack as a bonus action (once per day for Extra Shot).
+melee attackers take #d# lightning.
+melee attackers take #d# poison.
+move through enemies' spaces.
+must crawl or spend half its speed to stand; melee attacks against it have advantage.
+no Stealth bonus, or disadvantage on Stealth, as shown.
+no change.
+no disadvantage at long range and advantage on Perception to spot targets.
+no disadvantage at long range and ignore half cover; Homing also gives the bonus shown.
+no disadvantage at long range, and they ignore half and three-quarters cover.
+no noise, advantage on Stealth.
+no noise; cast Veilveil (#nd level) #/d and you are invisible while you don't move (Hushmail).
+nobody can make you drop it against your will.
+nobody in it can cast spells that need speech, and everyone in it is deafened.
+on #
+on a good roll you roll with advantage.
+on a hit, lightning jumps to a second creature within # ft for half the damage.
+on a hit, you gain #d# temporary HP.
+on a kill, gain the max HP bonus shown until a long rest.
+on a natural # it jams until you use an action.
+on a natural # the item's spirit attacks you instead (take the weapon's damage).
+on a natural # you drop it.
+on a natural # you must attack the nearest creature.
+on a natural # you teleport #d# x # ft in a random direction.
+once per day you go first in the first round.
+once per day, +# AC until your next turn as a reaction.
+once per day, a #-ft line of light, #d# radiant (Dex save half).
+once per day, a creature automatically fails a save against you.
+once per day, a hit passes through you (no damage).
+once per day, a hit stops the target (speed #) for # round.
+once per day, a spell repeats on the next turn for free.
+once per day, an attack that ignores armor (target AC #).
+once per day, ask the item's spirit one question about the area; the DM answers truthfully.
+once per day, cast a second spell as a bonus action.
+once per day, everything in a #-ft line takes #d# and falls prone (Str save).
+once per day, make an attack that hits you miss.
+once per day, make one ranged attack against every creature in a #-ft radius you can see.
+once per day, take two turns in a row.
+once per long rest, drop to # HP instead of #.
+once per rest, reroll a failed save.
+once per week, Con save or petrified (as a basilisk).
+once per week, Int save or the target is trapped in an illusion for # minute (incapacitated).
+once, a check automatically succeeds.
+one #st-level utility spell once per day.
+one attack roll against up to three creatures within # ft of each other.
+one level.
+one shot per action.
+permanent -# Cha until Balmbalm (#th level).
+permanently hasted (no lost turn).
+player page
+point your phone at your real d# and it tries to read the number (you always confirm it)
+poisoned until a long rest.
+proficiency bonus) or falls prone.
+prone (Str save).
+pull the target # ft toward you.
+push # ft.
+radiant aura, undead have disadvantage attacking you.
+radiant, necrotic, bludgeoning, piercing.
+range halved, or -# damage, as shown.
+range reduced as shown.
+reaction
+reflect one ray or ranged spell per day.
+regain #d# HP at the start of each turn while below half HP, and you resist poison.
+regain #d# HP at the start of each turn while below half HP.
+reloading it takes a bonus action.
+reloading takes an action.
+resist cold; melee attackers take #d# cold and lose # ft speed.
+resist fire and cold; melee attackers take #d# fire.
+resist fire; melee attackers take #d# fire.
+resist lightning and thunder.
+resist lightning; attackers that hit you in melee take #d# lightning.
+resist necrotic, and undead attacks against you have disadvantage.
+resist thunder and lightning; melee attackers take #d# thunder.
+restrained # round.
+restrained (Str save ends).
+roll with advantage (two d#, keep the higher).
+see Fear Aura.
+see into the Ethereal Plane.
+see invisible creatures within the range shown.
+self.
+speed #, attacks against it have advantage, its attacks and Dex saves have disadvantage.
+squeeze through #-inch gaps and immune to acid.
+stand on water for # minute once per day.
+steadier, cools the forge.
+swim speed, breathe water, resist acid.
+t = once on each of your turns. rnd = round (# seconds, until the start of your next turn).
+t, /turn, rnd
+teleport up to # ft to a space you can see.
+teleport, as the spell, at night.
+that step simply added nothing to the item.
+the DM can impose one short-term madness when it awakens.
+the bonus shown only while you are under half HP.
+the damage shown to everything within # ft.
+the disadvantage or -# shown until a long rest (Usurper's: # week).
+the essence refuses the material, disadvantage as shown.
+the extra damage applies only while you are hidden.
+the focus stops working and you take the psychic damage shown.
+the forging failed completely; the item is useless.
+the item takes the radiant or necrotic damage shown and loses # slot.
+the item works as a plain, non-magical item.
+the metal glows (bright light # ft) and deals +#d# fire.
+the minigame is one difficulty easier.
+the next attack on the target has advantage.
+the omen is read again.
+the penalty shown, and if no penalty is shown, the item breaks on a natural #.
+the penalty shown, or the named power is lost ("Cracks (No Telepathy)").
+the save DC of its fear effect.
+the shot passes through walls up to # ft thick.
+the speed loss shown.
+the string never breaks and repairs itself.
+the target is slowed for # round.
+the weapon ignores the Loading property.
+the weapon makes its own ammunition.
+they lose # points.
+this shot automatically hits and crits.
+touch.
+touching it poisons you (Con save DC #).
+unconscious for # round.
+use Str or Dex.
+vorpal, keen, slow, rusts...
+vulnerable to fire.
+vulnerable to necrotic / fire.
+walk through walls (ending a turn inside one deals #d# force).
+watch the runes light up, then tap them in the same order.
+when hit, teleport #d# x # ft randomly.
+when you fall, you drift # ft sideways for every # ft down and take no falling damage.
+when you miss, you teleport # ft in a random direction.
+where the party has traveled.
+works and doesn't rust underwater.
+you and the item share HP; it heals # HP each time you heal.
+you are vulnerable to fire while you hold or wear it.
+you automatically fail one Strength save.
+you can breathe in any environment and ignore extreme heat and cold.
+you can throw it (range shown).
+you can't be knocked prone or pushed.
+you can't drop it or be disarmed, but can't put it down either until Remove Curse.
+you cannot be moved against your will and have advantage on Strength saves.
+you count as undead (immune to poison and necrotic, no need to breathe), but healing spells only half-work.
+you don't age, immune to magical ageing and slowing.
+you drop the weapon on a natural #.
+you get no benefit from a long rest's dreams; disadvantage on Wisdom checks and saves.
+you know where your bonded ally is.
+you lose one level until Balmbalm (#th level).
+you must restring it after each fight (# minute).
+you see through illusions within # ft.
+you take #d#
+you teleport next to where the arrow lands.
+your AC can't be lower than #.
+your attack ability modifier
+your critical hits count as normal hits.
+your hits crit against creatures under #/# of their HP.
+your spellcasting modifier HP, and one condition ends (blinded, deafened, paralyzed or poisoned).
+your spellcasting modifier HP, and one condition ends (blinded, deafened, paralyzed or poisoned); one curse or exhaustion level also ends.
+your spellcasting modifier HP.
+your spells from it last twice as long. "+# DC Enchantment": +# to the save DC of enchantment spells.
+your spells need no verbal or somatic parts.
+−# Instability and +# Forge Point.
+−# Instability on the forge.
+# (average #)
+# / # to level #
+# Cantrip (no slot).
+# Daily Spell (#th).
+# Ele Resist.
+# HP for +# DC
+# Min
+# Star Shards
+# Zarantyr
+# Zarantyr # YK
+# cards in the set
+# coin each
+# coin now
+# commissions fulfilled
+# damage at each dawn until removed
+# days left
+# events
+# forging
+# forgings
+# gp
+# gp and a favour
+# gp base × #
+# gp of rare reagents
+# gp per notch per item level
+# items forged
+# items in the vault
+# long rests
+# luck point per Long Rest
+# luck points per Long Rest.
+# menu sections
+# min
+# of #
+# of # found.
+# of # on
+# on the board
+# or more active synergy bonds.
+# player
+# players
+# renown, lost at once
+# requests
+# shard: +# reagent
+# skill points free
+# step up
+# steps up
+# turns.
+# week and #-# gp of materials
+# won, # lost
+#% chance Reflect (max #/day)
+#% miss #/rest, reroll any #/day
+#-#: one of its eight mythic materials
+#/day: Blind # rnd (DC #).
+#/day: Blind an attacker # rnd (DC #).
+#/day: Shatter (#d# Thunder, DC #).
+#/day: Shatter on impact (#d# Thunder).
+#/day: Squallbloom (#nd level) (#d# Thunder, DC #).
+#/day: a crit against you becomes normal.
+#/day: an attack against you is rerolled.
+#/day: an attack passes through you.
+#/day: teleport #ft when hit.
+#/long rest: cast Greater Restoration through the item.
+#:#:# AM
+#d# Acid
+#d# Cold Hit
+#d# Cold on crit.
+#d# Cold on hit.
+#d# Cold to you
+#d# Cold.
+#d# Dmg type.
+#d# Fire
+#d# Fire on crit
+#d# Fire on hit.
+#d# Fire to you
+#d# Fire.
+#d# Force
+#d# Force Self.
+#d# Force damage to wielder.
+#d# Force to you
+#d# Force to you, pulled #ft
+#d# Force, Disadvantage Str, Speed -#ft
+#d# Grapple dmg.
+#d# Lightning on crit
+#d# Lightning on crit.
+#d# Lightning to you
+#d# Lightning.
+#d# Necrotic on hit.
+#d# Necrotic to you
+#d# Necrotic/t
+#d# Necrotic/t, Disadvantage Str, Vulnerable Lightning
+#d# Pierce Load
+#d# Pierce.
+#d# Pierce/t

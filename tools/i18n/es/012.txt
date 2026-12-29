@@ -1,0 +1,384 @@
+1	Madera de bálsamo
+2	Tambor de madera de bálsamo
+4	Ascua de balor
+5	Latigazo de balor
+6	Estertor de muerte del balor
+7	Corazón aún ardiente del balor
+8	Eslabón del látigo del balor
+9	Campo de bandas
+12	Bandido
+13	Capitán bandido
+14	Escondite de bandidos
+15	Perdición #/día
+16	Perdición #/día.
+17	Perdición +# CD
+18	Perdición de los rivales
+19	Perdición a los atacantes #/día
+20	Perdición, sin concentración, #/descanso.
+21	Perdición, sin concentración, #/descanso; visión en la oscuridad # pies
+22	Perdición, sin concentración, #/descanso; resistes lo cortante
+23	Desterrar
+24	Desterrar #/día
+25	Desterrado
+26	Destierro #/día
+27	Destierro +# CD
+28	Brasas cubiertas
+29	Estandarte
+30	Estandarte (#)
+31	Portaestandarte
+32	Forja de estandartes
+33	Banshee
+34	Peine de banshee
+35	Cabello de banshee
+36	Cuerda de cabello de banshee
+37	Seda de banshee
+38	Plata de banshee
+39	Plata de banshee (✠❃)
+40	Último grito de la banshee
+41	Último lamento de la banshee
+42	Peine de plata de la banshee
+44	Atrancar las puertas
+45	Diablo espinoso
+46	Bardo
+47	Hoja del bardo.
+48	Vino del bardo
+49	Trato
+51	Bariaur errante
+52	Piel robliza #/día.
+53	Corazón de piel robliza.
+55	Bruja baroviana
+56	Barracones
+58	Protección del túmulo
+59	Corteza de basalto
+60	Núcleo de basalto
+61	Núcleo de basalto (◆✹)
+62	Miembro de basalto
+63	Orbe de basalto
+64	Placas de basalto
+65	Esquirla de basalto
+66	Material base
+67	Base antes del d#
+68	Puntuación base antes del d#
+69	Básico
+70	Éxito básico
+71	Éxito básico
+72	Basilisco
+73	Bilis de basilisco
+74	Ojo de basilisco
+75	Orbe de ojo de basilisco
+76	Piel de basilisco
+77	Cuerno de basilisco
+78	Ojo del rey basilisco
+79	Escama de basilisco
+80	Escama de basilisco (◆✥)
+81	Bastión de cadenas.
+82	Bastión.
+83	Bastionshell (nivel #; nivel # a nivel #) Perro
+84	Murciélago
+85	Emplumado de murciélago
+86	Trasgo batiri
+87	Honores de batalla
+88	Himno de batalla
+89	Juramento de batalla
+90	Trapo de batalla
+91	Tejido de batalla
+92	Curtido en batalla
+93	Hacha de batalla
+94	Hacha de batalla (#d# cortante)
+95	Ángel de la fuerza de batalla
+97	Recibe honores en una corte real.
+98	Queda poseído y lucha por volver.
+99	Faro
+100	Vidrio de faro
+101	Fortaleza del oso
+102	Diablo barbudo
+103	Atadura de bestia
+104	Sangre de bestia
+105	Baño de sangre de bestia
+106	Vínculo de bestia
+107	Llamada de la bestia
+108	Llamada de las bestias
+109	Emblema de bestia
+110	Arnés de bestia
+111	Cabeza de bestia
+112	Corazón de bestia
+113	Infusión de bestia
+114	Entramado de bestia
+115	Malla de bestia
+116	Marcas de bestia
+117	Pulido de bestia
+118	Retrato de bestia
+119	Rito de bestia
+120	Runa de bestia
+121	Escritura de bestia
+122	Sentido de bestia #/día
+123	Forma de bestia
+124	Caparazón de bestia
+125	Habla de bestia
+126	Tótem de bestia
+127	Protección de bestia
+128	Tejido de bestia
+129	Bestia y Vida ganan +# en cada éxito.
+130	Bestia y Piedra ganan +# en cada éxito.
+131	Núcleo de bestia
+132	La forma de bestia conserva los conjuros
+133	Bestia de la tierra
+134	Bestia, ✿ Vida
+135	Temple de sangre de bestia
+136	Atado a la bestia
+137	Vence a un herrero rival.
+138	Vence a los herreros rivales # veces.
+140	Se vuelve pesado, causa cansancio.
+141	Deja de ser mágico, desventaja en pruebas de Conocimiento Arcano.
+142	Deja de ser mágico, desventaja en pruebas de Inteligencia.
+143	Deja de ser mágico, succión del Vacío.
+144	Esquirla de lecho rocoso
+145	Lecho rocoso.
+146	Antes de la noche
+147	Hazte amigo de una bestia salvaje sin magia.
+148	Empieza antes una forja (elige un material).
+149	Empieza antes una forja (elige un material).
+150	Empezar el duelo
+151	Empezar la gran obra
+152	Empezar el espectáculo
+153	Vista de principiante (solo las herramientas básicas)
+154	Al empezar se lee el presagio en el cielo (d#).
+156	Anillo de behir
+157	Corazón de behir
+158	Escama de behir
+159	Contemplador
+160	Ojo de contemplador
+161	Lente de contemplador
+162	Contemplador zombi
+165	Cuerpo de campana
+166	Bronce de campana
+167	Bronce de campana (♪⚒)
+168	Placas de bronce de campana
+169	Vara de bronce de campana
+170	Borde de campana
+171	Campana del pavor
+172	Campana del último rito
+173	Catástrofe del fuego del fuelle
+174	Podredumbre del fuego del fuelle
+175	Torre de fuelles
+176	Fuelle del viento del oeste
+177	Niebla helada del fuelle
+178	Banco #
+179	Bancos y jugadores
+180	Se dobla (alcance -#).
+181	Armazón doblado
+182	Doblado.
+184	Enloquecido.
+185	Berserker
+186	Mejor uso de los elementos
+187	Espíritu bestial
+188	Apuéstalo todo y gana.
+189	Engaste de bisel
+190	Envoltura de bisel
+191	Saga bheur
+192	Piezas más grandes
+193	Corteza de bilis
+194	Atar
+195	Ata a un enemigo que se te escapó una vez.
+196	Venda la herida y sigue adelante
+197	Atadura
+198	Evento de atadura
+199	Vara de atadura.
+200	Lanza de ataduras
+202	Devuelve el mordisco
+203	Negro
+204	Abishai negro
+205	Oso negro
+206	Colmillo de dragón negro
+207	Escama de dragón negro
+208	Dragón negro recién nacido
+209	Guardia de la Tierra Negra
+210	Sacerdote de la Tierra Negra
+211	Filo negro
+212	Vidrio negro
+213	Agujero negro (#/mes)
+214	Corazón de agujero negro
+215	Hielo negro
+216	Temple de loto negro
+217	Perla negra
+218	Pudin negro
+219	Núcleo de pudin negro
+220	Cuerda negra.
+221	Tentáculos negros (#/día)
+222	Trueno negro
+223	Caballero negro
+224	Hombre cuchilla
+225	En blanco
+226	Escama en blanco
+227	Hilo en blanco
+228	Blasfemia (daño rad.)
+229	Llameante
+230	Acabado llameante
+231	Se decolora.
+232	Te hace sangrar (#d#)
+233	Bendición #/día
+234	Bendición #/día.
+235	Bendito
+236	Ampolla bendita
+237	Fortuna bendita
+238	Marchitar #/día
+239	Marchitar +#d#
+240	Flecha marchita.
+241	Polvo de la plaga
+242	Flecha marchita #/día
+243	Marchitar una vez por descanso corto.
+244	Marchitar una vez por descanso corto; +# pies de velocidad
+245	Reacción de Marchitar #/día
+246	Colmillo de la plaga.
+247	Injerto de raíz de plaga
+248	Arraigado en la plaga
+249	Marchita, aguja
+250	Cuerda de la plaga.
+251	Cegar
+252	Cegar #.
+253	Cegar #/día
+254	Cegar #/día.
+255	Cegar # h
+256	Perla del vidente ciego
+257	Ciega a un enemigo con arena # asalto, #/descanso
+258	Ciega con un crítico
+259	Ciega con un crítico #/día
+260	Ciega con un crítico de conjuro
+261	Cegado # h, #d# necrótico
+262	Cegado # asaltos
+263	Cegado # asalto
+264	Cegado y daño/t.
+265	Cegado (lanzador)
+266	Cegado (refracción)
+267	Destello cegador.
+268	Cegado, #d# radiante/t, vulnerabilidad a la fuerza
+269	Cegado, daño continuo por turno.
+270	Cegado.
+271	Destello cegador
+272	Disparo cegador.
+273	Destello cegador #/día
+274	Ceguera #/día
+275	Flecha de ceguera #/día
+276	Vista ciega # pies.
+277	Vista ciega # pies
+278	Intermitencia #/día
+279	Intermitencia #/día sin espacio.
+280	Intermitencia #/día, Invisibilidad #/día
+281	Intermitencia #/día, resistencias al azar
+282	Intermitencia #/día.
+283	Intermitencia #/t
+284	Intermitencia (#/día)
+285	Arquero intermitente
+286	Flecha intermitente.
+287	Perro intermitente
+288	Tormenta intermitente
+289	Caminante intermitente
+290	Intermitencia en la arena #/día
+291	Extraño de anillas ampollosas
+292	Señor de la ventisca
+293	Hinchado (pesado)
+294	Sangre
+295	Flecha de sangre #/día (+#d#)
+296	Flechas de sangre.
+297	Atadura de sangre
+298	Vínculo de sangre
+299	Orden de sangre
+300	Condena del drenaje de sangre
+301	Vampiro bebedor de sangre
+302	Tinte de sangre
+303	Canalizador de sangre.
+304	Frenesí sangriento
+305	Halcón de sangre
+306	Infusión de sangre
+307	Tinta de sangre
+308	Hierro de sangre
+309	Hierro de sangre (☾❥)
+310	Horno de sangre
+311	Entramado de sangre
+312	Magia de sangre
+313	Mezcla de sangre
+314	Luna de sangre
+315	Temple de luna de sangre
+316	Culata de sangre
+317	Juramento de sangre
+318	Marioneta de sangre
+319	Cáliz de la reina de sangre
+320	Temple de sangre
+321	Junco de sangre
+322	Runa de sangre
+323	Sacrificio de sangre
+324	Esquirla de sangre
+325	Infusión en sangre
+326	Temple de sangre
+327	Barniz de sangre
+328	Luna de sangre
+329	Sangre en el yunque
+330	Sangre en el campo
+331	Precio de sangre
+332	Atado por sangre
+333	Bajo la luna de sangre
+334	Divinidad manchada de sangre
+335	Sed de sangre
+336	Diezmado en sangre
+337	Temple de vínculo de sangre
+338	Gigante de la refriega sangrienta
+339	Sangrador.
+340	Linaje
+341	Raíz de sangre
+342	Tierra empapada de sangre
+343	Acero de sangre
+344	Acero de sangre (❥ϡ)
+345	Placas de acero de sangre
+346	Heliotropo
+347	Piedra de afilar de heliotropo
+348	Reliquia del santo sanguinario
+349	Ala de sangre
+350	Escama en flor
+351	Infusión de flor
+352	Cerbatana (# perforante)
+353	Línea rota
+354	Contundente
+355	Fragmentación contundente
+356	Vulnerabilidad a lo contundente
+357	Abishai azul
+358	Corazón de dragón azul
+359	Cuerno de dragón azul
+360	Escama de dragón azul
+361	Dragón azul recién nacido
+362	Slaad azul
+363	Planos
+364	Velocidad borrosa
+365	Soltarlo
+366	Jabalí
+367	Garfios de abordaje
+368	Garfios de abordaje, lanzarredes
+370	Señor bodak
+371	Corazón de ciénaga
+372	Hierro de ciénaga
+373	Hierro de ciénaga (☾❧)
+374	Casco de hierro de ciénaga
+375	Malla de hierro de ciénaga
+376	Farol de ciénaga
+377	Podredumbre de ciénaga
+378	Tejo de ciénaga
+380	Se desborda
+381	Audaz +# CD
+382	Tatuaje negro audaz
+383	Tatuaje negro audaz, mezcla de arena, mezcla de canción
+384	Perla de rayo
+385	Escarabajo bombardero
+386	Vínculo cortado
+387	Vínculos de metal
+388	Vínculos que aún podría formar en etapas posteriores
+389	Forjavínculos
+390	Hueso
+391	Hueso (honda)
+392	Hueso (◆)
+393	Erosión ácida del hueso
+394	Corteza de hueso
+395	Armazón de jaula de hueso
+396	Talla de hueso
+397	Amuleto de hueso
+398	Coleccionista de huesos
+399	Diablo óseo
+400	Flauta de hueso

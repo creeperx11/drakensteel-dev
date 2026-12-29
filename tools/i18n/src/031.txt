@@ -1,0 +1,400 @@
+Resist slashing
+Resist that element
+Resist.
+Resistance to All Damage
+Resistance to Force damage.
+Resistance to acid.
+Resistance to bludgeoning.
+Resistance to cold.
+Resistance to cold; Advantage on Survival in snow.
+Resistance to fire while in water.
+Resistance to fire.
+Resistance to force.
+Resistance to lightning.
+Resistance to necrotic.
+Resistance to non-magical physical damage.
+Resistance to one damage type chosen at dawn.
+Resistance to piercing damage from natural weapons.
+Resistance to poison damage.
+Resistance to poison.
+Resistance to poison; your hits ignore poison resistance.
+Resistance to radiant and necrotic.
+Resistant
+Resonance
+Resonant
+Resonant Chord.
+Resonant Weave
+Respected
+Rest
+Rest a day after each item
+Restless (-# to Initiative).
+Restless (Disadvantage Wis).
+Restless.
+Restore a backup
+Restore from the second copy
+Restore last night
+Restrain on Hit
+Restrain.
+Restrained # rnd
+Restrained #t.
+Restrained on crit
+Restrained, #d# Force/turn, -# AC
+Restrained.
+Result
+Results
+Results of checks (# recorded)
+Retired legendary items
+Retriever
+Returned Drifter
+Returned Palamnite
+Returned Sentry
+Returning Arrow
+Returning.
+Reveal
+Reveal a line through an item now
+Revealed (Disadvantage Stealth).
+Revenant
+Reverie Ore
+Revivify #/wk
+Revivify #/wk without diamond.
+Revivify on yourself #/week, +#d# Fire
+Revivify once per Long Rest.
+Revivify once per Long Rest; +# ft speed
+Reward
+Reward # coin
+Reward, e.g.
+Rewards
+Rework the piece
+Rhaan
+Rheklor (Darguun)
+Rhino Charge
+Rhinoceros
+Rhukaan Draal (Darguun)
+Rictavio
+Ride your momentum into the Zone.
+Riding Horse
+Riedran Crysteel
+Rift Focus.
+Rift Salt
+Riftcleaver.
+Riftglass
+Riftwind
+Rigged Game
+Rigging
+Rigging Event
+Rigging cannot be cut
+Right now
+Right on Time
+Rigid
+Rigid (Disadvantage Concentration)
+Rigid.
+Rilmani
+Rime Axe Shard
+Rime Blade Fragment
+Rime Edge
+Rime Hulk
+Rime Mail
+Rime Script
+Rime Shard
+Rime Shell.
+Rime Steel
+Rime Steel (❄◐)
+Rime Steel Plate
+Rimed Bellows
+Rimeguard.
+Rimeheart Ice
+Rimes over, no effect
+Rimes the air
+Rimewater Quench
+Rimewood
+Ring Mail (#)
+Ring Shard of the Deep King
+Ring of Siberys Dust
+Ringing
+Rings a warning before any ambush
+Rings like a bell when struck.
+Rings on hit
+Riot Crystal
+Riptide Edge
+Riptide Limb
+Riptide.
+Rise at # HP once per Long Rest
+Risia
+Risian Heart-Ice
+Risk
+Risk (optional)
+Risks can be contained.
+Ritual Binding
+Ritual Mastery
+Rival
+Rival party
+Rival shops
+Rival smith (forge against someone)
+Rival smiths
+Rival smiths sell materials where they are
+Rival smiths' shops
+Rivals
+Rivet Ingot
+Rivet Ore
+Rivet Press
+Riveted
+Riveted Aquatic Mastery
+Riveted Lock
+Riveted Restriction
+Riveted Seams
+Riveted Seams Burden
+Riveted Thunder Defense
+Riveted Titan's Weakness
+Rivets Bracing
+Roads
+Roc
+Roc Feather
+Roc Heart
+Roc Talon
+Roc Windfeather
+Roll # natural #s at the forge.
+Roll a city event
+Roll a d# here
+Roll a different forecast
+Roll a hoard
+Roll a natural # on a technique.
+Roll a random Legendary buff.
+Roll a random Legendary effect from any stage.
+Roll a treasure hoard for this level
+Roll d#
+Roll d# on
+Roll for me
+Roll it (+#)
+Roll it as usual
+Roll some loot
+Roll the Awakening
+Roll the d# for this event
+Roll the d# for this step
+Roll the loot
+Roll the weather
+Roll treasure built from forge materials
+Roll twice, keep the better; +# Instability after
+Rolled when you begin
+Roof collapse
+Room levels
+Rooms are built once and last for good.
+Root
+Root Steep
+Root Telepathy
+Root Weave
+Root-Grown Fibers
+Rootbound
+Rootbound Weave
+Rooted
+Rootkin
+Rope Prow
+Roper
+Rose Cut
+Rosewood Neck
+Rot Core
+Rot Edge
+Rot Fletch
+Rot Focus
+Rot Heart
+Rot Lattice
+Rot Polish
+Rot Rune
+Rot Script
+Rot Troll
+Rot Ward.
+Rot and Bloom
+Rot core
+Rot in the Hold
+Rot spreads
+Rotcap Spore Pouch
+Rotiron
+Rots.
+Rotten
+Rotten Hollow
+Rotting Sinew
+Rough
+Rough Carve
+Rough Carve Silk Breakage
+Rough Hammer
+Rough Hammer Shattering
+Route planner
+Royal
+Royal Anthem
+Royal Barge Frame
+Royal Decree
+Royal Fletch
+Royal Guard.
+Royal Limb
+Royal Longbow.
+Royal Purple
+Royal Seal
+Royal Velvet
+Royal court
+Royal court (stately)
+Ruby
+Rug of Smothering
+Rug of Smothering Core
+Rug of Smothering Gear
+Rug of Smothering's Plating
+Ruin Ore
+Ruin Scale
+Ruin-Song Hammering
+Ruin-Sung
+Ruined
+Rule
+Rule cards
+Ruled Lines
+Rules the tides.
+Rumors
+Rune
+Rune Carving
+Rune Compass
+Rune Cut
+Rune Library
+Rune Precision
+Rune Precision Water Rust
+Rune cipher
+Rune inscription
+Rune-Cast
+Rune-Covenanted
+Rune-Quench
+Rune-Quenched
+Runecraft
+Runecraft, Beastbound and Clockwork
+Runed
+Runed Scope
+Runed Scope Glass Shattering
+Runelord's Covenant
+Runes
+Runes Event
+Runes Methods
+Runes Without Fear
+Runes of Power
+Runes of Unmaking
+Runesmith
+Runestone
+Runic
+Runic Colossus
+Runic Script
+Runic Void Collapse
+Runners Frame
+Running a forging
+Runs by moonlight without lanterns
+Rust Feeler
+Rust Monster
+Rust Monster Antenna
+Rust Monster Heart
+Rust string.
+Rust-Bite
+Rust.
+Rusted Mantis
+Rusted.
+Rusting Decay
+Rusting Skin
+Rusting.
+Rusts (-# Hit).
+Rusts (lose # slot)
+Rusts.
+Rusty Joint
+Rusty Joints
+Rusty.
+Saber Fang
+Saber-Toothed Tiger
+Sabertooth King's Fang
+Sabertooth Whisker
+Sacred Flame
+Sacred Flame #/day
+Sacred Flame (#/Day)
+Sacred Geometry
+Sacred Resin
+Sacred Silver Ward
+Sacred Statue
+Sacred Stone Monk
+Sacrifices of memory, years of life or bonds
+Safe −# DC
+Safety blueprint
+Sage
+Sage Ingot
+Sahkil, Tormented
+Sahuagin
+Sahuagin Baron
+Sails toward what the captain wants most
+Saint's Bloom
+Saint's Edge
+Saint's Figurehead
+Saint's File
+Saint's Heart
+Saint's Last Breath
+Saint's Shroud
+Saint-Lit
+Salamander
+Salamander Fire Snake
+Salamander Heart
+Salamander King's Core
+Salamander Scale
+Salt Brine
+Salt Crown of the Deep
+Salt King's Throne Shard
+Salt-Cured
+Saltglass Portholes
+Saltmarsh Curing
+Salty
+Salvage run (# coin)
+Salve Pearl
+Sanctified Salve
+Sanctuary #/day
+Sand Blaster
+Sand Cast
+Sand Heart
+Sand Infusion
+Sand Mix
+Sand Mold
+Sand Needle
+Sand Ochre
+Sand Polish
+Sand Pressing
+Sand Rune
+Sand Shaping
+Sand Steep
+Sand core
+Sand-Skimmer Runners
+Sand-Sled Frame
+Sandbox
+Sandglass Mail.
+Sandglass Rattle
+Sandglass Spirit
+Sandshaper Focus.
+Sandstorm #/day
+Sandstorm Bow.
+Sandstorm Cloud #/day
+Sandstorm arrow #/day
+Sandwood Limb
+Sandworm Maw
+Sap Boils (Range -#).
+Sap Dust
+Sap Shard
+Sap Thread
+Sapphire
+Sapphire Dragon
+Sapphire Dragon Wyrmling
+Sapphire Lines
+Sarlonan Dream-Jade
+Satyr
+Satyr Reveler
+Satyr Thornbearer
+Save DCs
+Save a backup of the forge first
+Save and copy for Discord
+Save as PDF
+Save as a document
+Save as a file
+Save as a page
+Save check
+Save one now
+Save someone from drowning.
+Save someone in the last second.
+Save the chronicle
+Save the wiki page
+Save your forge to the cloud
+Saving
+Saving and moving

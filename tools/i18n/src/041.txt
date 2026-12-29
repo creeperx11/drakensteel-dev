@@ -1,0 +1,400 @@
+Zoom in
+Zoom out
+Zuggtmoy
+a Fail adds # Instability.
+a Gift
+a Scar
+a bet on the next check
+a liquid metal that hides from light
+a perfectionist who scraps half their work.
+a spark stolen from a god's forge
+a technique no one may say aloud
+a technique that erases what it touches
+a vein that moved when the miners slept
+a wanderer who does not speak
+a weapon that cuts memories
+aberration
+act last in the next initiative
+airship
+all damage becomes Necrotic only.
+all magical properties lost.
+all material properties lost.
+allies +# AC
+allies +# AC within #ft
+allies +# to attack rolls
+allies +# vs Fear
+allies +# vs Fear.
+allies within #ft +# AC
+any Aether Engraving
+any Aether Heating
+any Flame Heating
+any Flame Tempering
+any Frost Heating
+any Frost Shape
+any Frost Shaping
+any Great+ Infuse
+any Great+ Lattice/Infuse
+any Great+ Shape
+any Iron Core
+any Iron Joining
+any Iron Shaping
+any Iron Tempering
+any Life Material
+any Radiant Engraving
+any Radiant Fletching
+any Shadow Fletching
+any Shadow Tempering
+any Stone Joining
+any Stone Shaping
+any Stone Tempering
+any Storm Shaping
+any Void Tempering
+any essence
+anywhere
+armory.v#: # KB
+arrows find hidden foes
+arrows sprout Entangle
+as printed
+as strong as a mythic material.
+at
+at the forge
+attackers Bane #/day
+attackers take #d# Necrotic
+auto
+backup, recap, next session
+beast
+bellows-keeper of forty winters
+bound with the blood of a wolf king
+bound with the sinews of a giant
+breath weapon disabled.
+bronze that breathes like a sleeping animal
+built from threads of raw magic
+burned into a cliff by the first fire-smiths
+burned onto the smith by the fey huntmaster
+burns, injuries, a smithy on fire
+by Ambassador Veyne
+by Anonymous
+by Archivist Pell
+by Astronomer Quell
+by Every great smith
+by Grandmaster Vel
+by Guildmistress Coyle
+by Hesk the Slow
+by Huntress Kael
+by Lapidary Sorn
+by Lawgiver Mareth
+by Magister Dov
+by Master Orla Brack
+by Mother Teshra
+by Old Mag of the Deep
+by Sister Ilvane
+by The Choir of Ash
+by The Sleeping Smith
+by The Twelve of Saltmere
+by Tobbin Gearwhistle
+by Unknown
+by Unknown, very old
+by Wren of the Long Wood
+cannot cast verbal spells for # round
+cannot read, and hides it.
+cannot take reactions next round
+carried out of a city as it fell
+carved on the spine of a fallen titan
+cast while a hymn shook the temple
+cast without words always
+catch(function(){toast('Could not open that pack',true)})">Open
+celestial
+challenges: they won #, you won #
+cheerful and nosy.
+cities, travel and the market
+code: # KB
+coin
+connecting
+construct
+copied from a dwarven war-engine plan
+copied from a meteor-iron smith's journal
+copied from an astronomer's lost charts
+copied from runes inside a glacier cave
+copper that crawls toward lightning
+crits on #-#; +#d# slashing; unbreakable.
+crowned by a storm giant's lightning
+curious
+d# (blank = roll)
+days
+deeply superstitious.
+dragon
+dragonborn glassmaker
+dreamed by a smith who never woke
+dredged from the deepest trench
+drop weapon
+drowsy halfling illusionist
+dwarf grinder
+dwarf master smith
+elemental
+elven bard
+elven fletcher
+enclaves: Fairhaven, Thaliost
+enclaves: Gatherhold
+enclaves: Karrlakton, Korth
+enclaves: Korranberg
+enclaves: Korunda Gate
+enclaves: Passage
+enclaves: Regalport
+enclaves: Sharn, Korth, Fairhaven
+enclaves: Stormhome, Sharn
+enclaves: Varna
+enclaves: Vathirond
+enclaves: Wroat
+enclaves: Zarash'ak, Graywall
+event
+every item fits its campaign stage.
+extra cantrip each turn
+extra shot #/turn
+extra shot every turn
+fey
+fiend
+file:///home/user/test/Player.html?tablet
+fire effects suppressed.
+folded in ash a phoenix left behind
+folded so the metal is always slightly different
+folded with an hourhand of the world clock
+folded with blood willingly given
+for example
+forge
+forge a sentient item.
+forge gazette
+forge item
+forge party
+forge roll
+forge status
+forge, awaken <number
+forge, close: close the open panel
+forge, new customer
+forge, next
+forge, next: go to the next step
+forge, open armory
+forge, open books
+forge, open campaign
+forge, open mine
+forge, open planes
+forge, open team
+forge, open world / town
+forge, roll <number>: strike with that d#
+forge, roll fifteen
+forge, stop listening
+forge, undo: take back the last choice
+forged at the root of a mountain
+forged by a jailer of gods
+forged only when the moon turns red
+forged so two fates are linked
+forged to the sound of a funeral bell
+forged while time stood still
+forged with fire that burns liars
+forging supplies
+forging: # KB
+forgings recorded
+found carved on a ruined arena wall
+found in a book that should not exist
+found on a scroll in a lightning-struck tower
+from a banshee, laid to rest
+from a basilisk's lair
+from a beholder
+from a demon of the Abyss
+from a destroyed iron golem
+from a destroyed lich
+from a displacer beast
+from a dragon's chest
+from a fire salamander
+from a frost giant
+from a meteor crater
+from a mind flayer
+from a pegasus, freely given
+from a phoenix's nest
+from a storm roc
+from a unicorn, freely given
+from a wyvern
+from a yeti
+from an ancient treant
+from an owlbear
+from the Tarrasque itself
+from the deep sea
+full
+gain # reagents.
+giant
+gilded with gold from a crowned king's ring
+given by a village whose forge you saved
+gnome alchemist
+gnome horologist
+gnome thaumaturge
+gnome tinker
+goblin slag-skimmer
+gp
+grafted from a root that ate a forest
+gravedigger and bone-setter
+grim
+ground in a storm of glass sand
+ground with powdered night
+grown from a cutting of the first tree
+grown from the smith's own flesh
+half-elf medium
+half-orc
+half-orc bowyer
+halfling apprentice
+halve your Instability (round down).
+hammered in the dark between stars
+hammered on a cloud, by the sky itself
+healthy (save version #)
+hear whispers, Disadvantage on Perception
+helps anywhere
+https://discord.com/api/webhooks
+human sailor
+humanoid
+ignore all cover
+in use
+inlaid with metal from a sky-ship's keel
+iron grown inside an ancient tree
+is being blackmailed by a noble.
+is searching for a lost apprentice.
+items forged
+jovial
+kind
+know the exact time
+later #
+later #★ #
+learned from a bard who forged instruments
+learned from a choir of smith-priests
+learned from a gaoler-smith
+learned from a hall-of-mirrors artisan
+learned from a healer who saved a city
+learned from a herald of the end
+learned from a lighthouse keeper
+learned from a medium who speaks to ancestors
+learned from a merchant prince's jeweller
+learned from a sage of the night library
+learned from a sky-ship's storm-smith
+learned from a smith who went mad
+learned from a storm giant's court smith
+learned from a vow-keeper who never broke one
+learned from an oracle who could not lie
+learned from desert nomads who never get lost
+learned from rangers who hunt in packs
+learned from sky-sailors who survived the great storm
+learned in a moment that never happened
+left in an empty throne room
+level #
+lightning rail
+link, QR code and steps
+lose #d# Intelligence permanently.
+lose #d# hit points
+lose a turn
+lose your lowest spell slot
+lose your next turn
+lost
+max HP -# until a Long Rest
+metal tempered with the smith's own lifespan
+metal that grows from a dead god's bones
+method, effect, essence...
+min
+mirrorSeeded: # KB
+momentum resets
+monstrosity
+move through allies.
+myconid elder
+name, material, method, effect...
+natural #s
+never snaps.
+no account
+no benefit from your next Short Rest
+no items yet
+no other change.
+no perk yet
+nobody
+none
+not enough data yet
+not recorded
+not set (open a town on the map)
+not started
+nowhere set
+object Object
+object Object] in hand
+of the Black Anvil
+of the Moonless Smithy
+of the Mountain Gate
+of the White Forge
+off (tap to turn on)
+ogre striker
+on
+on the road
+one eye is given to the forge
+only while it is spring
+ooze
+or
+owned
+paid in blood at every hammer stroke
+parties: # KB
+performed in a tomb of a plague king
+performed on an empty throne
+performed only during an eclipse
+pick strength instead
+plant
+price list
+prices ×#
+prime part
+proud
+quenched in a lake that never thaws
+quenched in a whirlpool
+quenched in black lotus nectar
+quenched in the blood of a slain titan
+quenched in the fire of spirits
+raises the rarity limit by
+random
+random condition # rnd.
+rarity limit rises by one
+regain # HP each turn.
+regrows if broken
+remove # Instability.
+renown
+renown: # KB
+reroll # die
+resist cold
+resist fire
+retired royal armorer
+returns to hand.
+road
+roll and the d#
+roll it yourself
+roll on the surge table
+rooms, workers, upkeep
+roster, generator, hired smiths and apprentices
+runecarver of the old tongue
+scavenger with a good eye
+session: # KB
+sets the strength and the scaling
+shattered
+ship
+silent monastic
+silver that ebbs and flows with the moon
+specialist: Bellows
+specialist: Grindstone
+specialist: Polish
+spend Star Shards on rare effects
+spend coin on forge upgrades
+spring, clear
+steel tempered with a dreaming mind
+step #
+step # of #
+stolen from a necromancer's workbook
+stolen from a thieves' guild master-forger
+stubborn
+summoned beasts +# to attack rolls
+sung by a choir as their city fell
+sung by dwarves breaking a mountain open
+sworn before a council of ancient kings
+sworn to every ancestor of the smith
+sworn under the oldest tree in the world
+target Frightened (DC #).
+target Restrained # rnd.
+target Slowed # rnd.
+taught by a choir of dead sages
+taught by a hedge-witch for a favour
+taught by a monastery of silent smiths

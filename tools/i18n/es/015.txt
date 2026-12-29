@@ -1,0 +1,384 @@
+1	Seda del núcleo
+2	El núcleo se rompe.
+3	El núcleo se destroza.
+4	Aceite de coronación
+5	Flor cadáver
+6	Corroer
+7	Brazo corroído.
+8	Corroído (-# impacto).
+9	Corroído.
+10	Se corroe.
+11	Filo corrosivo
+12	Andanada corrosiva
+13	Corromper
+14	Corrupto (solo necrótico).
+15	Corrupto.
+16	Corrompe.
+18	Cósmico
+19	Horror cósmico
+20	Alcance cósmico
+22	Pluma de couatl
+23	Escama de couatl
+24	Corazón prismático del couatl
+25	Contador
+26	Contrarresta conjuros verbales #/día
+27	Contraconjuro
+28	Contraconjuro #/día
+29	Contraconjuro +# #/día
+30	Contraconjuro +# contra conjuros verbales.
+31	Contraconjuro una vez por descanso corto.
+32	Contrapeso
+33	Cuenta como mágico
+34	Cortesano
+35	Esquirla del caldero del aquelarre
+36	Cangrejo
+37	Agrietado
+38	Viga agrietada
+39	Campana agrietada (sin trueno).
+40	Frasco agrietado
+41	Cola agrietada
+42	Lente agrietada
+43	Piedra agrietada
+44	Agrietado.
+45	Crepita, sin efecto
+46	Grietas y -# CA
+47	Grietas (sin Telepatía).
+48	Grietas (pierde # espacio)
+49	Se agrieta con un # natural.
+50	Grietas.
+51	Minijuegos de artesanía.
+52	Oficios artesanos
+53	Gato de risco
+54	Escama de risco
+56	Rata craneal
+57	Garra reptante
+58	Cruje (desventaja en Sigilo).
+59	Cruje.
+60	Arrugado
+61	Crear
+62	Crear o destruir agua
+63	Esquema de creación.
+64	Bendición de la creación
+65	Criatura (p. ej.
+66	Las criaturas que te agarran reciben #d# perforante cada turno.
+67	Las criaturas que te tocan reciben #d# de fuego.
+68	Las criaturas a las que impactas en la oscuridad reciben +#d# necrótico.
+70	Núcleo carmesí
+71	Filo carmesí
+72	Corazón carmesí
+73	Crítico
+74	Crítico #-# contra objetos.
+75	Crítico #-#, dote Afortunado #/día
+76	Crítico #-#, repite cualquier tirada #/día
+77	Crítico #-#.
+78	Crítico #.
+79	Inmunidad a críticos.
+80	Crítico con #-# (conjuros)
+81	Crítico con #-# (conjuros).
+82	Crítico
+83	Inmunidad a críticos
+84	Culata crítica
+85	Los críticos contra ti pasan a ser impactos normales
+86	Críticos con #-#.
+87	Éxito crítico
+88	Críticos normales
+89	Los críticos contra ti pasan a ser impactos #/día
+90	Los críticos ciegan
+91	Los críticos ignoran la cobertura.
+92	Cocodrilo
+93	Culata torcida
+94	Mano cruzada
+95	Cruza un desierto a pie.
+96	Encrucijada
+97	Encrucijada y encargos
+98	Cofa
+99	Cofa, bodega de carga, cocina de galera
+100	Montura de corona
+101	Canalizador de corona
+102	Fragmento de corona
+103	Ribete de oro de corona
+104	Guarda de corona
+105	Corazón de corona
+106	Infusión de corona
+107	Tinta de corona
+108	Unión de corona
+109	Entramado de corona
+110	Runa de corona
+111	Azafrán de corona
+112	Engaste de corona
+113	Alambique de corona
+114	Hilo de corona
+115	Núcleo de corona
+116	Corona de fuego
+117	Corona de escarcha
+118	Corona de humo vivo
+119	Corona de astas salvajes
+120	Corona del rey ahogado
+121	Corona del noveno foso
+122	Corona de los reyes del cielo
+123	Corona del rey de la tormenta
+124	Don de la corona
+125	Teca real de la corona
+126	Coronado en la corte
+127	Regalo del rey sin corona
+128	Emplumado de pluma real
+129	Crisol
+130	Se desmorona, sin efecto
+131	Se desmorona.
+132	Armazón aplastado
+133	Aplastar.
+134	Aplastado (falla salvación de Fue.)
+135	Fuerza aplastante
+136	Sacerdote de la ola aplastante
+137	Saqueador de la ola aplastante
+138	Peso aplastante
+139	Hierro de cripta
+140	Cristal
+141	Cristal (◆)
+142	Hoja de cristal
+143	Núcleo de cristal
+144	Dragón de cristal
+145	Escama de dragón de cristal
+146	Dragón de cristal recién nacido
+147	Fractura de cristal
+148	Geoda de cristal
+149	Cultivo de cristal
+150	Corazón de cristal
+151	Estallido del martillo del corazón de cristal
+152	Lente de cristal
+153	Estallido de cristal
+154	Vial de cristal
+155	El cristal se destroza.
+156	Maná cristalizado
+157	Molde de cristacero
+161	Núcleo de cubo
+162	Jalea de cubo
+163	Barra de señales oculta (toca para mostrar)
+164	Fanático de culto
+165	Sectario
+166	Cuajado
+167	Curar heridas
+168	Curar heridas #/día
+169	Curar heridas (#/día)
+170	Curar heridas +#d#.
+171	Flecha de Curar heridas #/día
+172	Curar heridas por flecha #/día
+173	Curar heridas gratis #/día
+174	Curar heridas.
+175	Cura una dolencia menor una vez al día
+176	Cura una dolencia menor una vez al día
+177	Voluntad curiosa
+178	Runas de maldición
+179	Nacido de una maldición
+180	Tejedor de maldiciones
+181	Maldición.
+182	Maldito (desventaja en todo)
+183	Maldito (desventaja en salvaciones)
+184	Maldito (desventaja en salvaciones).
+185	Moneda maldita
+186	Ébano maldito
+187	Oro maldito (✠※)
+188	Placas de oro maldito
+189	Chatarra maldita
+190	Chatarra maldita o mejor
+191	Artefactos malditos (una forja de purificación) (#)
+192	Encargo maldito
+193	Objetos malditos o corruptos
+194	Maldito.
+195	Maldiciones
+196	Clientes
+197	Cortar
+198	Corte
+199	Evento de corte
+200	Cíclope
+201	Lente de cíclope
+202	Rareza de D&D (# reglas)
+203	Límites de rareza de D&D
+204	Límites de rareza de D&D: activados
+205	CD
+206	CD #
+207	CD #: éxito #%, Excelente #%, Legendario #%
+208	CD #–#
+209	CD I
+210	CD I (media #)
+211	Listas de CD
+212	CD +#
+213	PJ del DM
+214	Código del DM
+215	Página del DM
+216	Pantalla del DM
+217	Tableta del DM
+218	Herramientas del DM
+220	Daanvi, el Orden Perfecto
+221	Cántico de Daashor
+224	Mestizo daelkyr
+225	Daga
+226	Daga (#d# perforante)
+228	Umbral de daño #.
+229	El daño por debajo de # no rompe la concentración
+230	Los dados de daño sacan al menos #.
+231	Luces danzantes
+232	Luces danzantes a voluntad.
+235	Oscuras (Sombra, Perdición, Ponzoña...)
+236	Pacto oscuro
+237	Caballero de la marea oscura
+238	Pactos oscuros con un precio
+239	Se oscurece, sin efecto
+240	Hijo de la oscuridad
+241	Anciano hijo de la oscuridad
+242	Manto oscuro
+243	Oscuridad #/día
+244	Oscuridad #/día sin espacio.
+245	La oscuridad lo oculta por completo
+246	Oscuridad o Luz del día #/día
+247	Visión osc.
+248	Visión en la oscuridad
+249	Visión en la oscuridad # pies
+250	Visión en la oscuridad # pies (o +# pies).
+251	Visión en la oscuridad # pies.
+252	Visión en la oscuridad # pies
+253	Visión en la oscuridad # pies mientras lo sostienes.
+254	Visión en la oscuridad # pies.
+255	Visión en la oscuridad a través de oscuridad mágica # pies.
+256	Visión en la oscuridad.
+257	Madera oscura
+258	Armazón de madera oscura
+259	Laminado pesado de madera oscura
+260	Dardo (#d# perforante)
+261	Bono al correr.
+262	Fecha en Khorvaire
+263	Alba
+264	Perla de rocío del alba
+265	Filo del alba
+266	Canalizador del alba
+267	Horno del alba
+268	Entramado del alba
+269	Malla del alba
+270	Mena del alba
+271	Placas del alba
+272	Caparazón del alba
+273	Protección del alba
+274	Miembro curvado al alba
+275	Hoja del alba.
+276	Horneado al alba
+277	Luz del alba.
+278	Canto del alba
+279	Día
+280	Luz del día #/día
+281	Luz del día #/día.
+282	Luz del día (#/día)
+283	Deslumbrado.
+284	Aire muerto
+285	Cristal de aire muerto
+286	Placas de aire muerto
+287	Acero de aire muerto
+288	Acero de aire muerto (∅♔)
+289	Tejo de aire muerto
+290	Pensamiento de un dios muerto
+291	Madera muerta (sin magia)
+292	Madera muerta (pierde # espacio)
+293	Madera muerta.
+294	Mecanismo de ojo certero.
+295	Sordo
+296	Sordo # h
+297	Sordo # asaltos
+298	Ensordece a los enemigos (# asaltos)
+299	Ensordecido
+300	Ensordecido # h
+301	Ensordecido # h
+302	Ensordecido (permanente)
+303	Ensordecido.
+304	Perro de la muerte
+305	Segador gigante de la muerte
+306	Amortajado gigante de la muerte
+307	Agarre mortal
+308	Horno de la muerte
+309	Beso de la muerte
+310	Campana del toque de difuntos
+311	Caballero de la muerte
+312	Anillo del señor de la muerte
+313	Marca de muerte
+314	Máscara mortuoria del señor de la plaga
+315	Slaad de la muerte
+316	Tirano de la muerte
+317	Filo de la muerte
+318	Toque de difuntos
+319	Forja del toque de difuntos
+320	Toque de difuntos.
+321	Doblado a muerto
+322	Inmortal
+323	Temple inmortal
+324	Brujo de la muerte
+325	Cerebro brujo de la muerte
+326	Tumulario brujo de la muerte
+327	Dic. #
+328	Lingote de descomposición
+329	Esquirla de descomposición
+330	# de diciembre
+331	Engaño
+332	Decorado
+333	Dedicar a
+334	Profundo
+335	Corteza profunda
+336	Entramado de cristal profundo
+337	Escama de dragón profundo
+338	Dragón profundo recién nacido
+339	Congelación profunda
+340	Gnomo de las profundidades
+341	Lingote profundo
+342	Tanque de temple profundo
+343	Vástago profundo
+344	Mar profundo
+345	Mar profundo (❄≈)
+346	Inmersión en el mar profundo
+347	Esquirla profunda
+348	Estudio profundo
+349	Expediciones profundas (# monedas, el DM tira d#)
+350	Temple de fuego profundo
+351	Hierro profundo
+352	Sentido profundo
+353	Hielo del pleno invierno
+354	Ciervo
+355	Existencias por defecto
+356	Existencias por defecto (sin configuración con nombre)
+357	Derrota a una criatura inmune al fuego.
+358	Defensa
+359	Rotura de la defensa
+360	Deinonico
+362	Delicado
+363	Talla delicada
+364	Exige comida.
+365	Semidiós
+366	Semiliche
+367	Campaña de demostración
+369	Demonio
+370	Cadenas demoníacas
+371	Tripa de demonio
+372	Drenaje del grabado divino de la tripa de demonio
+373	Cuerno de demonio
+374	Icor de demonio
+375	Arco del señor demonio
+376	Canal necrótico demoníaco
+377	Cuerno del príncipe demonio
+378	Cuerno del príncipe demonio
+379	Seda demoníaca
+380	Seda de la reina araña demoníaca
+381	Cuerno del demonio
+382	Aura tóxica demoníaca
+383	Desmoralizar
+384	Acero baluarte de Deneith
+385	Denso
+386	Núcleo de madera densa
+387	Abollado
+388	Abolla la runa
+390	Sabio derro
+391	Leche de cactus del desierto
+392	Colmillo del desierto
+393	Entramado del desierto
+394	Lino del desierto
+395	Malla del desierto.
+396	Ocre del desierto
+397	Cristal de rosa del desierto
+398	Reloj de arena del desierto
+399	Sol del desierto
+400	Horno del sol del desierto

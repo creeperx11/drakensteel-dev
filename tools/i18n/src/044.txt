@@ -1,0 +1,400 @@
+A barefoot stranger heals the burns on every smith in the room and asks to watch.
+A bead of blood rolls toward the glowing metal.
+A blade that holds the first light of the world.
+A blasted land where the Ashbound and Carrion Tribes guard the prisons of overlords.
+A book that writes itself, page by page, as its reader becomes a master.
+A breath weapon rounds out the draconic arsenal.
+A burning angel crashes through the roof and asks you to forge from its broken sword.
+A burning wound in the Mournland where the Mourning may have begun.
+A calm lake in Breland's heartland, fished by fey-touched villages.
+A calm, cloudless night.
+A carefully carved stock provides the perfect surface for warding sigils.
+A cavern of living stone.
+A ceremony on the TV for everything since the last finale: Item of the Season, Smith of the Season, Moment of the Season and Most Cursed.
+A child brings a strange stone
+A city festival with stalls, a guest smith and a contest
+A clear lake on the Droaam border where Silver Flame pilgrims and harpies meet.
+A coal that has burned since the planes were young
+A coil from a titan's arm cannon
+A cold voice offers help.
+A complete failure of spiritual binding.
+A constant #d# fire damage aura surrounds the caster at all times, burning anything adjacent.
+A constant Sunburst aura radiates from the blade, damaging enemies each turn.
+A coterminous plane adds +# of its essence to every forging, and +# more in its manifest zones.
+A creature below half its HP that you hit loses # ft of speed and cannot take reactions until your next turn.
+A creature grappling you takes #d# piercing at the start of each of its turns.
+A creature that hits you has disadvantage on its next saving throw.
+A creature that hits you in melee takes #d# piercing damage.
+A creature that hits you with a bite or drinks your blood takes #d# poison.
+A creature with # HP or fewer that you hit makes a DC # Con save or drops to # HP.
+A creature you crit falls prone and cannot stand up until the end of its next turn.
+A creature you deal fire damage to is marked: you know where it is for # hour.
+A creature you deal lightning damage to has disadvantage on its next attack roll.
+A creature you grapple cannot cast spells with somatic components.
+A creature you grapple takes #d# necrotic at the start of each of its turns.
+A creature you hit cannot move more than # ft away from you until the start of your next turn.
+A creature you hit cannot regain HP until the start of your next turn.
+A creature you hit has its magical benefits suppressed until the end of its next turn (DC # Con negates).
+A creature you kill with fire damage bursts: #d# fire to every creature within # ft.
+A creature you poison cannot speak or cast verbal spells while poisoned.
+A creature you reduce to # HP cannot be raised by magic below #th level.
+A critical hit's impact force can shatter the crossbow.
+A crowned ghost walks in, sits on the coal box and gives orders no one can refuse.
+A cyclopean forge in the jungles of Xen'drik, built by the giants before their fall.
+A dead lake at the Mournland's edge, its water grey with ash from the Mourning.
+A deck of poker-size cards (# × # mm) for every material and technique of a forge, with DCs for your current campaign stage, for playing in person without screens.
+A deep bay off Darguun where ships vanish and old Dhakaani wrecks lie.
+A different Awakening scene for each tier on the TV
+A door to a prison between worlds opens in the forge wall.
+A drowned dwarven forge-hall, its fires still burning underwater.
+A drunk thinks it's a bakery.
+A dry, precise book on measurement, tolerances and discipline.
+A failed attempt at bone sculpting.
+A failed stage raises the alarm; three alarms and the dragon wakes.
+A failed technique costs no points, but adds # more Instability.
+A failure drops your momentum by one step instead of all the way to Cold.
+A failure leaves a harmless scar, and a natural # loses the essence.
+A famous bard collapses in your doorway and plays one final song while you work.
+A famous bard watches and writes a song
+A favour still unpaid at the Awakening costs −# on it.
+A fear aura makes enemies hesitate.
+A festival day
+A festival in the city for # market days: a mythic material on a festival stall each day, a guest smith who gives each player +# on one check, and a contest for the best item forged during the festival (# coin and # renown).
+A fey forge reached only through a manifest zone of Thelanis.
+A figure in a wet cloak watches from the doorway, then drops a tarnished coin into your quench bucket. "For luck," they say, and are gone.
+A first and last rune that match (with a different one between) echo the first word.
+A forbidden book on bargains with the void.
+A forge built for hands thirty feet tall, cold for an age.
+A forge built into the ribcage of a dead dragon.
+A forge built on the back of a sleeping demon.
+A forge creature that reacts to the rolls
+A forge duel is best of three rounds.
+A forge in a glade that only exists at night.
+A forge left in the Mournland, still burning with the dead-grey mist.
+A forge of the old goblin empire, where daashor smiths worked adamantine.
+A forge on a cloud of light, watched by angels who judge every blow.
+A forge on a floating rock in an endless sky.
+A forge roll (d#
+A forge under a lake; the fragment is in the quench pool.
+A foul bay off the Shadow Marches where Daelkyr cults whisper.
+A free action
+A fresh forging begins at the Weapon forge.
+A friend can be called on once a session for +# to a check.
+A gamble
+A giant smith with burning arms borrows your hammer and gives it back warmer.
+A giant's footprint fills the square.
+A gift of Brother Hollis, the Bell-Ringer.
+A gift of Ember-Saint Calla.
+A gift of Gorran Deepdelve, the Mountain King.
+A gift of Grizzla, the Wild Huntress.
+A gift of House Cannith, the Mark of Making.
+A gift of House Deneith, the Mark of Sentinel.
+A gift of House Ghallanda, the Mark of Hospitality.
+A gift of House Jorasco, the Mark of Healing.
+A gift of House Kundarak, the Mark of Warding.
+A gift of House Lyrandar, the Mark of Storm.
+A gift of House Medani, the Mark of Detection.
+A gift of House Orien, the Mark of Passage.
+A gift of House Phiarlan, the Mark of Shadow.
+A gift of House Sivis, the Mark of Scribing.
+A gift of House Tharashk, the Mark of Finding.
+A gift of House Thuranni, the Mark of Shadow.
+A gift of House Vadalis, the Mark of Handling.
+A gift of Kethra, the Star-Eater.
+A gift of Marrow, the Gambler.
+A gift of Mother Moss.
+A gift of Nyx, the Velvet Thief.
+A gift of Old Tom Bellwether, Shepherd of Sparks.
+A gift of Oona, the Tidecaller.
+A gift of Quill, the Archivist.
+A gift of Seraphel, the Dawn Warden.
+A gift of Sister Thessaly, the Weaver.
+A gift of The Cartographer.
+A gift of The Echo Queen.
+A gift of The Hollow Choir.
+A gift of The Pale Banker.
+A gift of The Rust Prophet.
+A gift of Vulkar, the Ashen Smith.
+A gift of Ysolde, the Frost Widow.
+A gnome's collection of failed experiments, each one funnier than the last.
+A god notices.
+A gold ↑ means it would unlock a Resonance tier.
+A great joint still twitching
+A great smith's honest list of every ruined piece and why.
+A grey shape leans over your shoulder, the forge's first master.
+A hammer duet needs two players connected Suggestions off
+A hammer duet needs two players connected Suggestions off Unknown materials are off
+A hammer strikes for every roll and sparks fly in the essence's color: a shower of gold on a natural #, smoke on a natural #.
+A hammer that broke Thaliost's gates three times, handle splintered
+A herald asks whose banner it is.
+A hidden creation forge of House Cannith, sealed since the Day of Mourning.
+A hidden flaw
+A home city shows on the map, and arriving there earns +# reputation.
+A hooded figure asks what you are making.
+A hot, broken desert between Valenar and the Talenta Plains, crossed by halfling caravans.
+A house agent asks questions.
+A house-made material.
+A hymnal
+A large second-screen view for a tablet beside you
+A lidless eye from the Realm of Madness, still watching
+A lighthouse whose flame was lit by a legendary smith.
+A link from the chain that holds a god.
+A link from the chains that bind an overlord
+A living background that glows with Instability, smoke on failures, a shake on natural #s, sparks in the item's essence colours, and items that glow by tier.
+A lone standing stone in the Whisper Woods that murmurs in voices no one can place.
+A long rest refreshes charges on players' pages and lets curses grow.
+A lost technique for the Arcane Focus forge.
+A lost technique for the Armor forge.
+A lost technique for the Ranged forge.
+A lost technique for the Weapon forge.
+A mace hit deals double damage and can shatter entire sections.
+A marked player gets their house's technique at every technique step of their own forging (or one they share as duo partner), once per forging.
+A master of steel who forges at night and sleeps at noon.
+A mediocre result from a flawed gem.
+A merchant offers to buy the finished item before it is done (twice its value).
+A miner's diary of the deep places, mostly about what not to dig into.
+A monthly leaderboard of forges.
+A mountain shaped like a crown; the fragment is at its peak.
+A multi-session event
+A mysterious buyer offers a huge reward for a dark item.
+A mysterious stranger watches all day and leaves without a word.
+A name banner unrolls on the TV when an item is named
+A named person of the city the forge is in, with a deadline in world days and +# city reputation on delivery.
+A natural # also leaves a Star Shard.
+A natural # counts as a plain failure, and failures cost only -#.
+A natural # on a technique check also gives +# Forge Points.
+A natural # on a technique chips off one Star Shard; a shattered item leaves three.
+A natural # on a technique counts as a natural #.
+A natural # with a forge item on D&D Beyond adds a notch of wear
+A natural # with a forge item on D&D Beyond adds a notch of wear; players ask for repairs from their phone (🔨 Repairs).
+A natural #: they fumble (+# Instability).
+A negative amount takes coin back.
+A new Collection menu
+A new NPC smith in one click
+A new bench is lit.
+A new one is drawn when you start a session.
+A new one is picked when you start a session.
+A new town takes its nation's usual essences and a road to the nearest town, and works for travel, city stock and everything else.
+A newspaper written from the past week
+A noble's servant orders a copy of the item.
+A one-page guide that explains the forge to your players, with the join code.
+A pale, quiet forest north of Thaliost, fought over by Aundair and Thrane.
+A patron demands an item carrying two essences within # sessions.
+A permanent #-foot Fear Aura surrounds the wearer, causing enemies to become Frightened if they fail a Wisdom saving throw.
+A pickpocket in the crowd
+A plain guide for beginners
+A plain of fused glass from a fallen star.
+A plank is cut short
+A plate from a fallen warforged titan
+A player pledges to one, and earns standing each time they forge (more if they use its essences).
+A player's finds only show for their own forgings; you can always use any of them. 🎁 Hand out gives any special material to the vault or a player.
+A practical handbook for arcane foci
+A priest blesses the forge
+A printable guide that explains the forge to your players
+A printable handout that explains the forge to your players (Learn).
+A printed book of the items
+A promise is a promise.
+A quick setup for a new table.
+A rare positive interaction
+A ready-made campaign about running a forge, for you to run at the table.
+A red dragon's scales would make the wielder vulnerable to fire.
+A remote plane's zones give nothing.
+A rival adventuring party competing for materials and bounties
+A rival forge answers the party's Heroic or better items with a villain item
+A rival healer sniffs at your door.
+A roguelike delve for materials, shown on the TV.
+A rough score per player
+A ruler protects.
+A salvage run costs # coin: d# # trouble, #–# nothing, #–# a titan part, #–# a mythic titan part.
+A sand dune rolls up the road, stops at your door and speaks.
+A scrolling news banner along the bottom of the TV: market stock, rival news, Gazette headlines, streaks, rivalries, festivals, caravans and the latest history.
+A seed you never planted splits the floor and grows a sapling through the roof in an hour.
+A setup is a named list of what this forge has in stock.
+A shady market that opens only when you say so.
+A shard of the glass rain from the Day of Mourning
+A ship of fog drops anchor in the harbour and its dead crew comes ashore to buy nails.
+A sickness sweeps the city.
+A simulation of #,# forgings showed two things: the newer bonuses stacked too high, and a Novice smith could wake an item as strong as a Mythic one.
+A single page built from the forge's history: the smiths (rank, specialization, story, signature), every item with its powers, retired legends, discovered alloys and the full chronicle.
+A skin changes the whole forge
+A slideshow of tonight
+A slideshow of tonight for the TV or Discord
+A smaller forge hides menus and switches off the extra rules; nothing is lost.
+A smaller forge hides menus and switches off the extra rules; nothing you made is lost, and you can change it any time.
+A smith shop for this city, in one click
+A smith swears a vow.
+A sonic cantrip that deals #d# Thunder damage and deafens the target.
+A spell name with a use count ("Misty Step #/d") casts that spell from the item with no spell slot, using your spell save DC and attack bonus (DC # and +# if you have none). "At will" = no limit. "Random Cantrip": each dawn, roll a random cantrip the item knows that day. "Recharge" = regain the use on a d# roll of #-# at the start of your turn.
+A spell that is too strong for now says the level where it grows (switch in ⚙ All settings).
+A spirit lives in it and speaks for it
+A stand-in player on this screen.
+A star falls into the quench barrel, still burning.
+A strange, beautiful book claiming that metals breathe and dream.
+A stray cat adopts the smithy
+A sudden storm puts out the forge
+A symbiont bonds to an item and its bearer: strong powers, a hunger, and whispers from below.
+A synergy is as strong as its weaker half
+A technique adds # on a Basic success, # on a Great, # on a Legendary, # on a natural #; a failed one adds nothing.
+A temple bell at the bottom of a sea cave.
+A tiny fire spirit lives in the item.
+A torn flag from an old war
+A towering warrior walks in, sets down an axe, and dares you to make something better.
+A traveling tinker sells a rare tool
+A traveller opens a velvet roll
+A traveller's guide to the forges of other planes.
+A tremor cracks the anvil
+A trophy adds +# to each of its essences on top of the usual # (+# with the Trophy Case), and is used up.
+A village child peers over the half-door. "Will it keep people safe?
+A village, forest or valley vanishes from the world.
+A villain secretly orders an item from the party's forge through a hooded buyer.
+A visible green mist clings to the blade and spreads # feet in all directions.
+A watch-only link for friends away from the table
+A whirlpool of stars opens over the chimney and pulls the smoke upward forever.
+A written page for every item each smith forged, ready to print
+A yew wooden nock perfectly matches the yew bow's resonance frequency, transferring maximum energy to the arrow and adding piercing force.
+Absorb # Spell/Day: The spell has no effect.
+Absorb #st-level spell once per day.
+Absorb #th-level spell once per day.
+Abyss Dust (◉※)
+Abyss Dust (◉◎)
+Abyss Glass (◉)
+Abyss Iron (⚒✠❥)
+Abyssal Chaos Glass (※◉✤)
+Abyssal Codex Ink (≈◈◎◉)
+Abyssal Coral (≈✿◆)
+Abyssal Grip
+Abyssal Ooze Core (❧ϡ※❥)
+Accord Quench
+Acid Immunity.
+Acid bath at legendary quality saturates the weapon with supernatural acid.
+Acid quenching partially dissolves the chitin's surface, creating pitting and structural weakness.
+Acid slides off the heat-treated surface without effect.
+Adamantine Plates worked with iron binding: their shared essence runs true.
+Adamantine is the hardest known material.
+Adamantine is the heaviest forging material.
+Adamantine splinting creates joints and edges harder than anything in the mortal world.
+Add a town from your map (# added)
+Add one above, or forge for any foe of a challenge rating.
+Add things from your own campaign
+Additionally, #d# of any incoming damage is reflected back at the attacker, the scales literally bouncing force back.
+Additionally, once per round as a Reaction, add another +# AC against a single attack
+Adheres to any surface.
+Advantage on Charisma (Deception) checks.
+Advantage on Charisma (Persuasion) and Intimidation checks against creatures that can see the item.
+Advantage on Charisma checks.
+Advantage on Constitution saves.
+Advantage on Dexterity (Stealth) checks.
+Advantage on Intelligence (History and Investigation) checks.
+Advantage on Intelligence checks.
+Advantage on Perception at long range.
+Advantage on Perception checks that rely on smell; resistance to cold.
+Advantage on Perception that relies on sight or smell.
+Advantage on Perception that relies on smell or hearing.
+Advantage on Performance and Persuasion.
+Advantage on Performance checks.
+Advantage on Performance; once per day, Squallbloom (#nd level).
+Advantage on Persuasion checks with merchants, and it sells for twice its worth.
+Advantage on Sleight of Hand checks to plant or pour something.
+Advantage on Sleight of Hand checks.
+Advantage on Stealth checks while it is on you, and it makes no sound.
+Advantage on Stealth checks.
+Advantage on Stealth in dim light, and your first hit from hiding in each fight deals +#d#.
+Advantage on Strength checks and saves.
+Advantage on Strength checks to lift, shove or grapple.
+Advantage on Strength saves.
+Advantage on Wisdom (Perception) checks that rely on hearing.
+Advantage on Wisdom saves.
+Advantage on all Charisma checks.
+Advantage on attacks against a creature that has one of your allies within # ft of it.
+Advantage on attacks against creatures that are below half HP.
+Advantage on attacks against creatures that lied to you today.
+Advantage on attacks when an ally is within # ft of the target.
+Advantage on checks to disarm, to shove, and to resist being disarmed.
+Advantage on checks to hear things that sneak up on you.
+Advantage on checks to spot lies once per day.
+Advantage on death saves, and allies within # ft get +# to theirs.
+Advantage on gambling checks, and you always notice cheating.
+Advantage on grapple checks, and creatures you grapple cannot teleport.
+Advantage on grapples and on escaping them, and your grapples deal #d# slashing at the start of each of your turns.
+Advantage on saves against being Charmed or Frightened.
+Advantage on saves against being charmed or frightened while you carry it.
+Advantage on saves against being charmed or frightened.
+Advantage on saves against being charmed.
+Advantage on saves against being knocked Prone or pushed.
+Advantage on saves against being knocked prone or pushed.
+Advantage on saves against spells with verbal components.
+Advantage on saves and checks against being knocked prone or moved against your will.
+Advantage on saves to keep hold of the item
+Advantage on saves vs sleep and illusions; +# spell save DC
+Advantage on saves vs sleep and illusions; +#d# radiant vs fiends and undead
+Advantage on saves vs sleep and illusions; Advantage on Wisdom saving throws vs charm
+Advantage on saves vs sleep and illusions; banish a creature # round on a failed save, #/rest
+Advantage on saves vs sleep and illusions; inspire: give an ally +#d# once per Short Rest
+Advantage on saves vs sleep and illusions; lesser Restoration once per Long Rest
+Advantage on saves vs sleep and illusions; speak with Dead once per Long Rest
+Advantage on saves vs sleep and illusions; swim speed equal to walking speed
+Advantage on saving throws against spells of #rd level or lower.
+Aegis Vow
+Aether gains +# on every success.
+Aether, ☀ Radiant
+After a fight, +# xp to the items that were used.
+After a fight, pick the monster and a player rolls a d# plus half its challenge rating.
+After a forging, let the players vote between three names on their phones.
+After an enemy dies near you, +# AC # rnd.
+After each long rest without drawing blood with it, you have disadvantage on Wisdom saves until you do.
+After resolving, undo ALL damage taken during those turns.
+After striking, the arrow teleports back to the wielder's quiver.
+After you cast a spell or use this item, your next hit deals +#d# lightning.
+After you move at least # ft on your turn, your next fire damage deals +#d#.
+Afterwards the item sleeps until dawn and you gain one level of exhaustion.
+Against dragons specifically, the +# AC comes from the scales recognizing draconic attack patterns and guiding the wielder's defenses.
+Aged (-# to damage rolls).
+Ah.
+Aim for a challenge rating around #-# for a hard fight.
+Alchemical silver quench hypercharges silvered material's anti-shapechanger properties.
+Alchemical soak at mythic quality creates a perfect alchemical matrix that grants Force immunity and the ability to Counterspell once per day.
+Alchemical soak creates volatile chemical compounds that detonate when struck by hammer shaping.
+Alchemical soaking at legendary quality creates a force-absorbing matrix that can neutralize a low-level spell and convert it to kinetic energy.
+Alchemical tempering infuses the glyphs with additional reactive power.
+All acid damage is permanently lost from the weapon.
+All allies within # feet are immune to the Frightened condition.
+All creatures in a #-foot sphere are violently pulled to the center point, slammed Prone, and crushed by gravitational force.
+All creatures in the push path are knocked Prone.
+All critical hits deal maximum damage.
+All crits deal max dice.
+All damage ignores resistance because gravity doesn't care about elemental resistance.
+All damage ignores resistance because the blade's attacks don't fully exist in the material plane until after they've passed through the target's defenses.
+All finds, harvests and parts now use the # rules wording.
+All illusions within # feet shatter like broken mirrors.
+All magical properties are lost.
+All necrotic damage properties are permanently lost.
+All radiant damage is permanently lost.
+All spell durations from this lattice are doubled automatically.
+Allies +# vs Willyoke (#nd level; #rd at level #).
+Allies in your light regain # HP at the start of their turns.
+Allies near it heal # extra HP from healing
+Allies smaller than you gain +# to hit while within # ft of you.
+Allies who carry nothing of the smith's are protected by it: +# AC to every ally within # ft.
+Allies within # feet add # to their saving throws.
+Allies within # ft add #d# to attacks once per turn (Leadership).
+Allies within # ft add #d# to their saving throws.
+Allies within # ft add +# to death saving throws.
+Allies within # ft add +# to saves against charm.
+Allies within # ft add +# to saves and can't be frightened.
+Allies within # ft add +#d# to attack rolls and saves while you are conscious.
+Allies within # ft add +#d# to attack rolls.
+Allies within # ft can breathe water and swim at your speed.
+Allies within # ft can't be charmed or frightened.
+Allies within # ft gain +# AC and resistance to necrotic damage.
+Allies within # ft gain +# to attack rolls while you hold this bow.
+Allies within # ft gain +# to attack rolls.
+Allies within # ft gain +# to saves; +#d# to healing you give
+Allies within # ft gain +# to saves; Advantage on Wisdom saving throws vs charm
+Allies within # ft gain +# to saves; Advantage on saves vs confusion
+Allies within # ft gain +# to saves; dream once per Long Rest
+Allies within # ft gain +# to saves; lesser Restoration once per Long Rest
+Allies within # ft gain +# to saves; lucky: # luck point per Long Rest
+Allies within # ft gain +# to saves; speak with Dead once per Long Rest
+Allies within # ft gain resistance to cold, and enemies there have difficult terrain.
+Allies within # ft get +# to death saves.
+Allies within # ft have Advantage on saves against fear.

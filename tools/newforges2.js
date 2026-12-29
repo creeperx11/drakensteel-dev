@@ -1,4 +1,4 @@
-// Five more forges (Batch V2): Vehicle, Warforged Parts (setting only), Golem Heart, Potion Still and Banner.
+// Five more forges (Batch V2): Vehicle, /*@EB{*/Warforged Parts (setting only), /*}@EB*/Golem Heart, Potion Still and Banner.
 // Same shape as newforges.js: [name, passive, 'essence,essence'] materials; per step [name, 'Ability (Skill)', DC, 'essence,essence'];
 // events [name, text, focus change]. Checks use normal skills only.
 const V_MAT = [
@@ -29,7 +29,7 @@ const V_EV = [['Cracked Beam', 'A beam splits: -1 to the next check.', -1], ['Se
   ['Stolen Tools', 'Someone took the good chisels. The DM notes a rumor.', 0], ['Harbor Master', 'Inspection delays you: no other change.', 0], ['Lucky Coin', 'A coin under the mast: +2 focus.', 2], ['Storm Damage', 'A storm hits the yard: -1 focus.', -1],
   ['Master Shipwright', 'An old builder stops to help: +1 focus.', 1], ['Wrong Measure', 'A plank is cut short: -1 to the next check.', -1], ['Launch Crowd', 'A crowd gathers: +1 renown.', 0], ['Christening Wine', 'The hull drinks it in: +1 focus.', 1]];
 
-const W_MAT = [
+/*@EB{*/const W_MAT = [
   ['Darkwood Frame', 'Weighs half as much', 'life,order'], ['Mithral Plates', 'Stealth without disadvantage', 'aether,silence'], ['Adamantine Plates', 'Critical hits against you become normal hits', 'stone,iron'],
   ['Cannith Alloy', '+1 to Constitution saves', 'iron,order'], ['Root-Grown Fibers', 'Heals 1 HP each short rest', 'life,beast'], ['Siberys Shard', '+1 spell attack', 'aether,radiant'],
   ['Khyber Shard', 'Can bind a minor spirit', 'void,shadow'], ['Eberron Dragonshard', 'Resist one damage type, chosen at dawn', 'luck,chaos'], ['Riedran Crysteel', 'Immune to charm while worn', 'mind,truth'],
@@ -56,7 +56,7 @@ const W_TECH = {
 const W_EV = [['Rejection', 'The body rejects the part: -1 to the next check.', -1], ['Perfect Fit', 'It clicks into place: +1 focus.', 1], ['Old Memory', 'The part stirs a memory of the war: -1 focus.', -1], ['Steady Bearer', 'Advantage on the next check.', 1],
   ['House Agent', 'A house agent asks questions. The DM notes a rumor.', 0], ['Spare Parts', 'You salvage a part worth 10 gp.', 0], ['Spark of Self', 'The bearer feels more themselves: +2 focus.', 2], ['Seized Joint', 'A joint locks up: -1 focus.', -1],
   ['Kind Artificer', 'A wandering artificer helps: +1 focus.', 1], ['Misread Schema', 'The schema is wrong: -1 to the next check.', -1], ['Forge-Kin Visit', 'Another warforged comes to watch: +1 renown.', 0], ['Quiet Hum', 'The part hums in tune: +1 focus.', 1]];
-
+/*}@EB*/
 const G_MAT = [
   ['Clay Heart', 'The construct heals 1d6 when it rests in mud', 'stone,life'], ['Iron Chamber', '+1 AC for the construct', 'iron,stone'], ['Brass Heart', 'It never rusts or tires', 'iron,time'],
   ['Crystal Core', 'It can store one message to speak later', 'truth,aether'], ['Ember Heart', 'Its fists burn: +1d4 fire', 'flame,iron'], ['Frost Heart', 'Its touch slows: -10 ft speed on a hit', 'frost,stone'],
@@ -143,7 +143,7 @@ const B_EV = [['Loose Thread', 'A thread runs: -1 to the next check.', -1], ['Go
 
 module.exports = {
   vehicle: { title: 'Vehicle', points: 'Momentum', nouns: ['Airship', 'War Wagon', 'Siege Engine', 'Longboat'], icon: '⛵', mat: V_MAT, tech: V_TECH, ev: V_EV },
-  warforged: { title: 'Warforged Parts', points: 'Integration', nouns: ['Arm', 'Plating', 'Core', 'Integrated Blade'], icon: '🤖', mat: W_MAT, tech: W_TECH, ev: W_EV, bound: true, eb: true },
+  /*@EB{*/warforged: { title: 'Warforged Parts', points: 'Integration', nouns: ['Arm', 'Plating', 'Core', 'Integrated Blade'], icon: '🤖', mat: W_MAT, tech: W_TECH, ev: W_EV, bound: true, eb: true },/*}@EB*/
   golem: { title: 'Golem Heart', points: 'Pulse', nouns: ['Heart', 'Core', 'Engine', 'Spark'], icon: '🫀', mat: G_MAT, tech: G_TECH, ev: G_EV },
   still: { title: 'Potion Still', points: 'Potency', nouns: ['Elixir', 'Tonic', 'Draught', 'Philter'], icon: '⚗', mat: P_MAT, tech: P_TECH, ev: P_EV },
   banner: { title: 'Banner', points: 'Valor', nouns: ['Banner', 'Standard', 'Pennant', 'Gonfalon'], icon: '🚩', mat: B_MAT, tech: B_TECH, ev: B_EV },

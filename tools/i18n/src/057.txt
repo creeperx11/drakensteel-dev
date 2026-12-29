@@ -1,0 +1,400 @@
+The caster's somatic components are eliminated entirely, freeing hands for other tasks.
+The chain bites
+The chains automatically activate to protect the caster when hit, dealing fire damage to attackers.
+The chains become fully sentient predators that extend up to # feet.
+The chains can't move properly, and any significant impact shatters links.
+The chains lash out with predatory speed, striking at enemies who get too close.
+The chains rattle when charm magic approaches, and tighten protectively when sleep magic tries to take hold.
+The chains seize
+The chimney is full of nests, the anvil is rusted, and a note on the door says only: "Make it sing again.
+The city celebrates a victory
+The clouds part.
+The coal bed tempering scorches it from within, creating internal char that weakens the structure and makes it supremely vulnerable to fire.
+The coals sigh and dim.
+The codex lists all # forge spells, grouped by element (Fire, Frost, Storm, Nature and more), with their full text.
+The cold forge achieves true absolute zero at mythic quality.
+The cold iron's inherent resistance to magic turns inward, suppressing all magical properties of the armor.
+The cold steel's inherent cryogenic properties merge with the frost quench to achieve absolute zero within the blade.
+The cold-forged joints release a burst of supernatural cold on impact, flash-freezing the attacker's weapon, clothing, or appendage to the armor's surface.
+The collapse lasts only an instant but leaves a visible distortion in the air.
+The combination creates a fighting style where the weapon flows around attacks like water around stones.
+The combination creates a stable magical core that radiates protective energy through the armor.
+The combination creates armor riddled with micro-fractures that could shatter at any moment.
+The combination creates armor that fits like a second skin
+The combination creates mirror-bright reflective surfaces on the armor that deflect both physical and magical attacks for +# AC.
+The conflict creates a spiritual wound in the wearer.
+The conflict creates dimensional dissonance that makes the blade impossible to aim.
+The conflict deals ongoing damage as light and dark war within the weapon.
+The conflict reduces the string's effectiveness, costing # AC.
+The conflict tears at the wielder's soul, causing permanent level drain.
+The conflicting energies cancel all healing magic on the wielder.
+The conflicting energies create visual static that impairs perception in any illuminated area.
+The conflicting energies tear at each other, making the armor vulnerable to radiant damage and dealing ongoing radiant damage to the wearer.
+The consequences come later in the campaign, when you least expect them.
+The constant airflow accelerates decomposition while drying the wood to extreme flammability.
+The constant divine pressure drives it mad.
+The constant thunderous vibration deafens the wearer and creates harmonic weakness to thunder damage.
+The construct heals #d# when it rests in mud
+The copies are incorporeal, last for # minute, and deal half damage.
+The core is destroyed and all its magical properties are lost.
+The core is destroyed and must be replaced.
+The core of the forge
+The corrosion is permanent.
+The corrosion isn't visible at a glance, but every swing reveals the damage
+The cracking also throws off the armor's weight distribution.
+The crafter must make a Wisdom saving throw against their own greed or be permanently Charmed by the gold.
+The crew can breathe under water for # minute
+The crude runes disrupt the void iron's properties, collapsing its partial existence in other dimensions.
+The crystal blade becomes a focusing lens for the owl spirit's otherworldly sight.
+The crystal blade finish becomes a prism of pure magical light.
+The crystal blade finish refracts light into prismatic destruction.
+The crystal finish disrupts void metal's dimensional stability.
+The crystal finish emits constant refracted light that penetrates the shadow weave's darkness.
+The crystal geode's natural prism structure, enhanced by sonic tuning, refracts spell energy into rainbow effects.
+The crystal heart's magical focus, amplified by nebulite's absorption properties, creates a powerful arcane shield that adds +# AC.
+The curse isn't obvious
+The dark is where I keep my friends.
+The darkness doesn't just dim the light
+The darkness-made-solid catches fire and is destroyed.
+The dashed line is the expected amount
+The dead are watching.
+The deep answers
+The deep-mined mountains of the Mror Holds, riddled with dwarf delves.
+The defensive fold creates a momentary perfect guard
+The defensive fold creates angular stress points in cold steel that compromise its structural integrity.
+The defensive fold transforms the blade into a wall of steel.
+The delicate fletching is destroyed immediately.
+The demon gut's infernal presence corrupts the Hunter's Mark, turning it into a mark of prey.
+The demon gut's infernal willpower, focused through blood-fletched arrows that carry the demon's authority, lets the wielder Command a creature once per day.
+The dice are still rolled and shown on phones and the TV as usual, but each step lands on the result you set here.
+The dice still show.
+The dimensional contradiction makes the wearer's movements jerky and unpredictable.
+The dimensional thinning is so extreme that the wearer can teleport short distances as a Bonus Action, stepping between folds of reality.
+The distortion lasts only for that first strike before the plates settle.
+The divine bond at legendary quality maintains a permanent connection to divine power that can be activated as a Bonus Action.
+The divine bond at mythic quality transforms the wearer into a divine avatar.
+The divine energy also burns the shadow-infused runes.
+The divine power and blood magic create a cursed hybrid that undermines the wearer.
+The divine power counteracts the blood magic so thoroughly that the wearer cannot be healed by any means.
+The divine power suppresses the dragon scale's resistances entirely and the conflicting energies terrify the wearer.
+The divine presence within the metal actively deflects harm.
+The dominant essence adds +# / +# / +# at awakening.
+The dousing is permanent.
+The dragon soul fully takes over.
+The dragon soul reaches full expression.
+The dragon soul resonates with its own scale material, creating a feedback loop that amplifies elemental damage through the blade.
+The drinker can see in darkness for # hour
+The drinker can't be lied to for # minute
+The drinker's skin hardens
+The drinker's speed is +# ft for # minute
+The duplicate has the same properties as the original.
+The eagle eye soul grants mastery of the sky and absolute awareness.
+The eagle eye soul grants the ultimate predator's awareness.
+The echo fold captures a snapshot of the wielder's state in temporal memory.
+The echo fold shatters causality.
+The edge is invisible
+The edge is invisible and seems to cut light itself.
+The effect is dramatic
+The effect stacks if hit multiple times.
+The elemental core's essence saturates the focus with elemental energy.
+The ending depends on the town and the choices the forge made.
+The energy leaks constantly, creating a permanent humming vibration that deafens the wearer and disrupts the armor's structural integrity.
+The essence bind traps void timber's dimensional energy in a stable magical core.
+The etched circuits achieve arcane sophistication that grants +# to the Spell DC of all armor effects.
+The ethereal glass's inherent connection to the Ethereal Plane merges with the Phase Silk core's dimensional flexibility.
+The event floods the work with two essences (+# each) and adds # Instability (great power is dangerous).
+The expanded crit range (#-#) represents the eagle's ability to spot and exploit the tiniest vulnerability from above.
+The expanded critical range (#-#) means one in five strikes is lethal.
+The explosion damages the smith and the weapon.
+The extreme heat shatters the ethereal glass into useless fragments.
+The extreme precision extends the Critical Hit range to #-#, making one in ten shots devastating.
+The eye follows movement independently and occasionally blinks.
+The eye glows with an all-knowing light.
+The eye reads the surface thoughts of any creature the wielder can see.
+The fading continues over time until no runes remain.
+The fear is supernatural
+The feather blackens and corrupts, dealing necrotic damage to the wearer as the divine and necrotic energies war within the armor.
+The feather provides the celestial connection; the holy water provides the consecration.
+The fey energy is dampened, reducing the core's effectiveness by # AC.
+The fey strand's wild magic, channeled through shadow feathers that carry darkness, creates arrows imbued with fey necromancy that drain life dramatically.
+The field plate projects a defensive aura that strengthens all nearby allies.
+The field plate's interlocking design creates perfect coverage with no gaps.
+The finished item spins in #D, and players can turn their own items in #D on their phones.
+The fire cannot be extinguished by normal means because it's the wood's own life force burning.
+The fire is self-sustaining
+The fire is the same fire that forged the blade
+The fire quench creates a self-sustaining nuclear reaction within the blade.
+The fire quench doesn't temper it
+The fire quench fans infernal iron's hellfire into an unquenchable blaze.
+The first critical hit creates a cascade fracture through the cold-forged joints.
+The first finished item that matches is claimed automatically, and its maker wins the reward.
+The first is free, a second costs a reagent.
+The first natural # each forging counts as a failure instead.
+The first significant impact triggers a cascading fracture that destroys the weapon.
+The first solid impact causes a chain-reaction fracture that destroys the blade completely
+The first step
+The first time anyone finds a combo it is written here; every item that has it gets its power.
+The first time each day you heal a creature, it also gains #d# temporary HP.
+The first time you drop to # HP each day, drop to # instead.
+The fletching is destroyed before it can even be used.
+The focus adapts its elemental resistance to any damage type once per turn, always having the right resistance ready.
+The focus automatically heals the nearest ally each turn and can cast Mass Heal once per encounter.
+The focus becomes a beacon of sunlight that deals Sunburst damage and dispels darkness.
+The focus becomes a conduit for that element's power.
+The focus becomes a soul-eating artifact.
+The focus becomes immune to all breaking, disarming, and destructive effects.
+The focus becomes inert deadwood with no magic.
+The focus can see in magical and natural darkness equally well.
+The focus cannot be repaired and must be reforged from scratch.
+The focus carries the raw power of a titan's heart, enhancing physical power beyond mortal limits.
+The focus disrupts magical sensing, detection, and targeting within its range.
+The focus enhances the caster's physical might with giant's might.
+The focus gains a breath weapon dealing #d# elemental damage in a #-foot cone.
+The focus is completely silent, making it useless for sonic casting.
+The focus recharges its own spell slots.
+The fold concentrates such immense force into the blade that each strike creates a localized earthquake.
+The force damage comes from reality itself tearing at the point of impact.
+The forest recognizes them as one of its own children.
+The forge asks open-meteo.com for the weather there (only the town name is sent) and the anvil feels it: rain helps quenching, frost helps frost techniques, heat makes heating harder, storms help storm techniques and allow storm rituals.
+The forge burns hotter to keep it out.
+The forge fire turns green.
+The forge has counted which menu buttons you use since today.
+The forge only acts on what follows the word forge.
+The forge remembers the last # changes made on this page this session: gifts, purchases, deleted items, renown, coin and more.
+The forge roll (d#
+The forge starts at # Instability.
+The forge stays Serene up to # Instability.
+The forge stays Serene up to # more Instability.
+The forge suggests a moment (each new combat round has a # in # chance while combat is running, if turned on); you confirm it, and it plays on the TV and the bearer's phone.
+The forge times every forging.
+The forge tracks their progress from the items they own; they see it on their page.
+The forge works in one city at a time.
+The forge's colours follow the in-game season (also on the TV and phones)
+The forge's conditions for the next session, known in advance so players can plan.
+The forge's deepest secrets
+The forge's deepest secrets.
+The forge's sign on the TV, decorated by forge level
+The forged items go into the Armory unclaimed: hand them out, or put them to a 🗳 Loot vote.
+The forges of the Mror Holds draw on Fernia, the Sea of Fire
+The forging was started over The forging was started over The forging was started over
+The foundational shaping method.
+The frost containment prevents the wild magic from destabilizing, converting it to pure defense.
+The frost quench achieves deep cryogenic tempering that makes the blade supernaturally cold.
+The frost quench at legendary quality creates such extreme cold within the armor that fire simply cannot affect it.
+The frost quench at mythic quality creates a permanent aura of supernatural cold.
+The frost quench pushes it to absolute zero
+The frost quench reaches true absolute zero
+The frost quench's extreme cold, combined with bellows-driven air circulation, creates a temperature differential so extreme that every impact generates instant fog.
+The frozen vanes melt and the fletching is lost, requiring complete replacement.
+The full forging experience
+The full text is in the Chronicle.
+The fumes make you dizzy
+The gears mesh flawlessly, adding a +# AC bonus from the perfectly balanced, mechanically-assisted aim.
+The gears rust and seize, and the mechanism eventually fails entirely.
+The gem and potentially the focus are destroyed.
+The gem becomes a micro-prismatic core that refracts and disperses incoming energy, spreading impacts across the entire armor surface for +# AC.
+The gem blazes with stored arcane power that never dims.
+The gem catches and focuses ambient light, illuminating the focus and its surroundings.
+The gem focuses the rune's force magic into a concentrated beam on impact.
+The gem fractures under laser cutting's precision, releasing all stored energy in a violent explosion.
+The gem glows briefly with the absorbed spell's energy before dimming back to normal.
+The gem has a hidden flaw
+The gem is imperfect and unfocused.
+The gem nock provides a crystalline focus that the simple sight engravings can channel into a protective field, adding AC.
+The gem pulses with stored magical energy.
+The gem socket becomes a bottomless well of magical energy.
+The gem socket becomes a fully functional arcane focus that can channel any level # spell once per day.
+The ghost rivets at mythic quality fully manifest the bound ghost's vampiric power.
+The ghost rivets make the armor partially ghost-like at all times.
+The ghost soul doesn't just make the blade incorporeal
+The ghost soul inhabits the bone material, turning it into a conduit for pure negative energy.
+The ghost soul makes the blade partially incorporeal.
+The ghost soul's incorporeal nature seeps into the bone material, making it partially ethereal.
+The glass shatters on any solid impact.
+The glass shatters under the weight and force.
+The glyph burns away, losing all its effects.
+The glyphs glow faintly when absorbing magic.
+The gold glows visibly whenever an illusion is nearby
+The gold inlay achieves perfect magical isolation.
+The gold inlay channels ambient magic into a protective ward.
+The gold inlay glows with a golden barrier that shimmers when spells approach.
+The gold is cursed —— the crafter with an overwhelming desire to keep it.
+The grafted spirit is overwhelmed by the demon gut's corruption.
+The gravity fold bends spacetime around the blade.
+The gravity fold creates a micro black hole that briefly destabilizes local spacetime.
+The great lake of Aundair, ringed by towers and old Galifar ruins under the water.
+The ground cracks and buckles.
+The ground cracks in a #-foot radius.
+The ground rolls.
+The ground within # ft of you is difficult terrain for enemies.
+The guild inspector demands to see your license (Persuasion DC # or pay # gp).
+The hammer falls without a ring.
+The hammer slips and opens your palm.
+The hammer-hands walked out
+The harbor boils.
+The harmonious structure generates residual force energy that manifests as additional damage on every strike
+The harvest now has #,# monsters: the Monster Manuals, Monsters of the Multiverse, Fizban's, Bigby's, Ravenloft, Theros, Ravnica, Spelljammer, Planescape, Wildemount, Strixhaven, Eberron and the adventure books.
+The heart of the Eldeen Reaches, home to the Great Druid and awakened trees.
+The heat gauge and 🌦 forge conditions are in ⚙ All settings (off until you switch them on).
+The heat weld reaches primordial temperatures that transform the armor's relationship with heat entirely.
+The heat welding at legendary quality creates a thermal bond so perfect that the armor shares the heat's nature.
+The highlighted band is where a d# can land from here.
+The hilt feels warm, like touching a living creature.
+The holy water quench creates a permanent divine presence.
+The holy water quench infuses cold iron's innate fey-bane properties with divine light.
+The holy water tempering at legendary quality creates a permanent consecration field that strengthens resolve and deflects harmful magic.
+The hover ability means the wielder can fight from the air without needing to maintain flight movement.
+The hull ignores the first # damage each day
+The ice is supernaturally durable and requires significant force to break.
+The identical molecular structures amplify each other's vibrations.
+The illumination is brighter and the radiant damage is devastating.
+The inlay seems to pulse with stored magical energy.
+The ironwood shaft drives the steel tip through anything with unstoppable force.
+The item can extend into a # ft chain as a bonus action, for grapples and climbing.
+The item cannot be broken by non-magical means, and you have resistance to the first hit you take in each fight.
+The item cannot be harmed by heat.
+The item cannot rust or be broken by nonmagical means.
+The item deals full damage to incorporeal creatures and flies back to your hand from # ft.
+The item earns double coin, and the Awakening gets +#.
+The item fully repairs itself every dawn.
+The item holds a fragment of its smith's soul.
+The item is the bane of that creature type: +#d# damage against it, and the creature has disadvantage on saves against the item's powers. "Bane #/d" is the Bane spell, once per day.
+The item lands in the Armory and on the player's page.
+The item museum shows everything the table has forged and can run on the TV. 🧑‍🏭 Smith profiles, and smith titles on the TV during a forging.
+The item never breaks or misfires on a natural #.
+The item never breaks, and you get +# to rolls to resist being disarmed or shoved.
+The item never tarnishes and is worth twice its price.
+The item resists the player item's damage, has advantage against its powers and blunts its hits once a day.
+The item speaks with its smith's voice and can cast one spell each day as a #th-level caster (DM chooses with the player).
+The item's bonus to attacks or AC increases by # (max +#).
+The kind of place decides which essences turn up.
+The king dies in the night.
+The lamp is the clock
+The laser cuts through the focus and the caster.
+The laser cutting beam slices through the caster's hands and the focus, dealing damage and creating bleeding wounds.
+The laser-aligned edge finds gaps in defenses, granting +# to attack rolls.
+The last roll wakes the item
+The last roll.
+The lattice channels infinite electrical energy, releasing Chain Lightning once per day as a free action.
+The law courts of Korth stand on Daanvi, the Perfect Order
+The league works on your forge website (the Cloudflare address), not from a file or the Claude page.
+The leather pads enhance the wearer's natural agility to superhuman levels and can absorb light at a moment's notice.
+The leather seems to have tiny tendrils that grip the wielder's hand.
+The leather straps, enhanced by precision tempering, create a perfectly fitted armor system that adapts to the wearer's movements.
+The leather wrap creates an unbreakable telekinetic bond between wielder and weapon.
+The leather wrap fuses with the wielder's grip on a molecular level.
+The ledger whispers
+The lightning quench electrifies the speed fold's motion energy, transforming raw speed into electromagnetic levitation.
+The lightning quench embeds electromagnetic energy in the blade's molecular structure.
+The lightning quench turns the weapon into a living storm.
+The limbs warp catastrophically, losing # feet of range.
+The lining rots from within and any fire damage is doubled.
+The link stays on this device only; anyone who has it can post in that channel, so keep it to yourself.
+The lion's roar soul projects absolute dominance.
+The lion's roar soul projects an aura of absolute dominance that extends # feet in all directions.
+The living chains, bound with leather straps that carry protective enchantments, create a network of interlocking metal that actively resists mental intrusion.
+The living core strengthens the entire armor structure, granting +# AC.
+The living sap channels soul energy into each arrow, making the projectiles sharper than physics should allow.
+The living wood is still alive.
+The long scope, made from nebulite's magic-absorbing crystal, converts ambient magical energy into visual information, granting darkvision.
+The lowest and highest check DC in this forge at the stage and difficulty you picked
+The magic glue at mythic quality fuses the armor to the wearer's very soul.
+The material adds # of each of its essences.
+The material crumbles to dry, brittle coral-like substance with none of its original properties.
+The material fights against the rivets, creating constant dimensional strain that manifests as physical weight and exhaustion.
+The material table has # materials, plus whatever is in the Vault: legendary trophies, expedition finds, monster parts and patron tokens.
+The mechanism strips, jams permanently, or breaks apart.
+The metal becomes thin and weak, losing # AC and making the wearer feel physically diminished.
+The metal's melting point sets how wide the band is.
+The mind flayer soul achieves total psychic supremacy.
+The mind flayer soul establishes a telepathic link with the wielder.
+The mines are dry
+The molten metal burns through the caster's flesh.
+The molten metal deforms the focus's shape.
+The moon rises red.
+The moons move on one step each session.
+The most votes wins (ties are broken at random).
+The mountain behind the town has a heartbeat today, and it matches your hammer.
+The mountain is never in a hurry.
+The nebulite absorbs ambient magic, the mind flayer converts it to psychic energy, and the psychic energy makes the nebulite absorb more.
+The nebulite absorbs the mind flayer's own psychic energy and dissipates it.
+The nebulite's magic-absorbing properties create a catastrophic feedback loop with the mind flayer soul.
+The necrotic pit at legendary quality channels death energy into each arrow, draining life from targets and transferring it to the wielder.
+The necrotic pit taints the silver plating with death energy.
+The necrotic pit's death energy feeds directly through the demon gut core string, creating arrows that drain life from everything they touch.
+The necrotic pit's death energy violently rejects the angel feather's divine healing properties.
+The new item inherits one power from the old one's essence and its name lives on.
+The next event at this forging is ignored.
+The oak staff's natural grain, carved with rune-carving techniques, achieves absolute structural integrity.
+The oath-sword of the last king of united Galifar, snapped in two
+The obsidian and crystal vibrate at incompatible frequencies when struck.
+The obsidian edge achieves a sharpness that violates the laws of physics.
+The obsidian edge achieves molecular-level sharpness that borders on reality-warping.
+The ocean rises into a wall outside the window and stays there, humming.
+The oil actively guides attacks away from the wearer, sliding weapons off at glancing angles.
+The oil actively leaches stored magical energy.
+The oil creates a boundary layer that selectively interacts with matter.
+The oil quench creates a frictionless surface that defies physics.
+The oil saturates every surface and the bellows provide constant oxygen.
+The oil slake at mythic quality creates a permanent frictionless dimensional barrier.
+The oil slake coats nebulite's spell-absorbing surface with a film that blocks magical absorption.
+The oil slake creates a frictionless, self-lubricating surface.
+The oil slake saturates every joint and seam with frictionless lubricant.
+The oil-slaked surface is so frictionless that no restriction can hold the wearer.
+The old smiths who write magic into metal.
+The omen is read when you begin forging (d#).
+The owl spirit soul achieves perfect transcendence.
+The owl spirit soul grants the gifts of the night hunter.
+The owl spirit's supernatural perception merges with angel steel's divine nature.
+The owner pays # gp plus # per tier.
+The pages are cold.
+The paradox resolves cleanly without side effects.
+The parry represents a perfect deflection that redirects incoming force entirely.
+The part stirs a memory of the war
+The party learns a rune each time a forging has three or more Great Successes (or the DM gives one as treasure).
+The party's base.
+The phase silk at legendary quality allows full ethereal traversal.
+The phoenix and the fire quench resonate perfectly, granting complete fire immunity.
+The phoenix soul achieves true immortality within the blade.
+The phoenix soul's eternal flame merges with the living wood's biological processes.
+The phoenix soul's legendary power is resurrection.
+The phones and the TV follow it.
+The phylactery binds a fragment of a lich's soul to the focus.
+The pieces don't separate
+The plan starts when you begin the next session and lasts that session.
+The plane of darkness, hungry for the light of other worlds.
+The plates can shift to deflect area effects.
+The player who took it earns the coin and renown; the item goes to the buyer.
+The players have their own rules guide (📖 Rules on their page); it is the second half of this list.
+The poison renews each dawn, seeping from the soaked metal like sweat.
+The precise geometry translates into both power and stability for the wielder.
+The pressure pushes back
+The price
+The prismatic refraction also adds +# AC as incoming attacks are split and scattered by the gem's light.
+The properties blend (some pairs make something better than both, like copper and tin into bronze).
+The protective fields flicker and fail at random moments.
+The protective runes integrate into the bow's grip and frame, granting defensive magic.
+The purer the shard, the more of its essences pour into the current forging (Clouded +# each, Clear +#, Flawless +#, Prismatic +#).
+The quench disrupts the molecular bonds that give mithral its strength-to-weight ratio, leaving it soft as pure aluminum.
+The quench-pools overflow
+The radiance is so intense that evil creatures flinch from the blade's mere presence.
+The rain comes in sideways.
+The range reduction reflects the loss of aerodynamic efficiency.
+The rarest materials and gamble methods need city standing
+The rarest materials in the game are found only this way; what they find goes to your trophy vault and appears at the material step like any trophy.
+The reach fold extends the blade's effective range through extended tang construction and a flexible striking technique.
+The regeneration continues until the wearer is at full hit points, then maintains the armor's integrity.
+The result is a bow that fires concentrated solar flares as arrows.
+The result is armor that crackles with static electricity
+The result is armor that exists in two planes simultaneously.
+The result is armor that feels custom-made, granting +# AC.
+The resulting armor is so heavy it causes physical exhaustion just to wear.
+The resulting crossbow is unbalanced and slows the wielder.
+The resulting edge is thinner than a single cell.
+The resulting spiritual fallout creates a cursed armor that constantly leaks necrotic energy.
+The rivets alone weigh more than the mithral.
+The rivets are so perfectly engineered that they click into place with supernatural precision in a fraction of a second.
+The rivets are so supernaturally perfect that the armor assembles itself around the wearer in an instant.
+The rivets lock the whisper-thin plates in positions that create gaps and weak points.
+The rivets pull through the mithral under stress, creating loose plates that clank and drag.
+The rock moves when you aren't looking.

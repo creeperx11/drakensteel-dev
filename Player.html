@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "71be863dd12b", api: null };
+  var S = { build: "fc0d6859cc1c", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -5801,6 +5801,15 @@ function v5Read(){var c=v5Frame(),m=document.getElementById('v5Msg');if(!c){m.te
 function v5Ocr(c){if(typeof window.V5OCR==='function')return Promise.resolve(window.V5OCR(c));if(!('TextDetector' in window))return Promise.resolve(0);try{return new TextDetector().detect(c).then(function(R){var best=0,area=0;(R||[]).forEach(function(r){var t=String(r.rawValue||'').replace(/[oO]/g,'0').replace(/[lI|]/g,'1').replace(/[^0-9]/g,'');var n=+t;if(!t||n<1||n>20)return;var b=r.boundingBox||{},a=(b.width||1)*(b.height||1);if(a>area){area=a;best=n}});return best},function(){return 0})}catch(e){return Promise.resolve(0)}}
 function v5Use(n){n=Math.max(1,Math.min(20,Math.floor(+n||0)));if(!n)return;v5CamClose();var mod=num((document.getElementById('cMod')||{}).value,-50,50);PL.v5cam={nat:n,guess:V5C.sug||0};PL.extNat={nat:n,mod:mod};try{plAnswer()}finally{PL.extNat=null;setTimeout(function(){PL.v5cam=null},50)}}
 (function(){var o=plSend;plSend=function(m){try{if(PL.v5cam&&m&&typeof m==='object'&&m.nat===PL.v5cam.nat){m.cam=1;if(PL.v5cam.guess&&PL.v5cam.guess!==m.nat)m.camfix=PL.v5cam.guess}}catch(e){}return o.apply(this,arguments)}})();
+
+// ======== Batch V6: languages. GrandForge.es.html is this page with a translation layer on top ========
+var GFL={es:'Español',en:'English'};
+function gfLangNow(){return window.GF_LANG||'en'}
+function gfLangUrl(to){var u=location.href.split('#'),q=u[0].split('?'),p=q[0].replace(/(GrandForge|Player)(\.[a-z]{2})?(\.html)?$/,function(m,n,l,h){return n+(to==='en'?'':'.'+to)+(h||'')});var s=(q[1]||'').split('&').filter(function(x){return x&&!/^lang=/.test(x)}).join('&');return p+(s?'?'+s:'')+(u[1]!=null?'#'+u[1]:'')}
+function gfLangGo(to){try{localStorage.setItem('grandforge.lang',to)}catch(e){}location.href=gfLangUrl(to)}
+function gfLang(){gfLangGo(gfLangNow()==='en'?'es':'en')}
+(function(){try{var want=(/[?&]lang=([a-z]{2})/.exec(location.search)||[])[1]||(/^https?:$/.test(location.protocol)?localStorage.getItem('grandforge.lang'):null);if(want&&GFL[want]&&want!==gfLangNow()&&/(GrandForge|Player)(\.[a-z]{2})?(\.html)?$/.test(location.pathname)){if(/[?&]lang=/.test(location.search))localStorage.setItem('grandforge.lang',want);location.replace(gfLangUrl(want))}}catch(e){}})();
+(function(){var o=dispHtml;dispHtml=function(){return o.apply(this,arguments)+'<div class="fl" style="margin-top:12px">🌐 Language / Idioma</div><div class="row" style="gap:6px" data-notr>'+['en','es'].map(function(l){return'<button class="b'+(gfLangNow()===l?' pr':'')+'" onclick="gfLangGo(\''+l+'\')">'+GFL[l]+'</button>'}).join('')+'</div>'}})();
 
 // ======== Batch U3 on phones and the TV ========
 (function(){var pi=parseItem;parseItem=function(o,id){var it=pi.apply(this,arguments);try{if(it&&o){if(o.epi)it.epi=str(o.epi,60);if(o.wear)it.wear=num(o.wear,0,5);if(Array.isArray(o.cur))it.cur=[str(o.cur[0],60),str(o.cur[1],300)]}}catch(e){}return it}})();

@@ -1,0 +1,394 @@
+1	Canalizador del caos
+2	Glifo del caos
+3	Corazón del caos
+4	Tinta del caos
+5	Entramado del caos
+6	Malla del caos
+7	Hongo del caos
+8	Placas del caos
+9	Escritura del caos
+10	Costuras del caos
+11	Remolino del caos
+12	Tempestad del caos
+13	Plumas del caos
+14	Núcleo del caos
+15	Fusión del corazón del caos
+16	Corazón del caos
+17	Miembro de madera del caos
+18	Capítulo #: aparece un rival
+19	Capítulo #: más allá del mundo
+20	Capítulo #: trae a la mesa
+21	Capítulo #: a las profundidades
+22	Capítulo #: objetos que crecen
+23	Capítulo #: mantenlo a salvo
+24	Capítulo #: la elección
+25	Capítulo #: la forja fría
+26	Capítulo #: el primer cliente
+27	Capítulo #: la primera forja
+28	Capítulo #: la obra maestra
+29	Capítulo #: el mundo alrededor de la forja
+30	Capítulo #: tu primera forja
+31	Berserker de chardalyn
+32	Dragón de chardalyn
+33	Cargado
+34	Cargas
+35	Cargas que le quedan a cada jugador
+36	Carisma
+37	Hechizar #/día
+38	Hechizar #/día (CD #).
+39	Hechizar #/día.
+40	Flecha hechizante #/día.
+41	Polvo de encanto
+42	Hechizar persona #/día
+43	Hechizar persona (#/día)
+44	Hechizar persona +# CD.
+45	Vida encantada
+46	Caparazón encantado.
+47	Hechiza a las bestias que lo oyen
+48	Hechiza serpientes
+49	Flor del osario
+50	Sala de cartas
+52	Prueba
+53	Comprobar la salvación
+54	Consultar el tiempo
+55	Total de la prueba
+56	Pruebas
+57	Los niños vienen a ver el corazón
+58	Escalofrío
+59	Helado.
+60	Quimera
+61	Sangre de quimera
+62	Triple corazón de la quimera
+63	Tintinea cuando se acerca el peligro
+64	Tintineante
+65	Eslabones tintineantes
+66	Quitina
+67	Forma sigilosa de quitina
+69	Elecciones
+70	Cristal del coro
+71	Vidrio del coro
+72	Vidrio del coro (♪✦)
+73	Placas de vidrio del coro
+74	Corazón del coro
+75	Entramado del coro
+76	Malla del coro.
+77	Placas del coro
+78	Runa del coro
+79	Caparazón del coro
+80	Ceniza asfixiante
+82	Elige un
+83	Elige qué forjar
+84	Coro
+85	Corazón del coro
+86	Temple del coro
+87	Cantado por el coro
+88	Vino de bautizo
+89	Gran sierpe cromática
+90	Emplumado cronal
+91	Canalizador cronal
+92	Corazón cronal.
+93	Entramado cronal
+94	Miembro cronal
+95	Aceite cronal
+96	Hoja cronal
+97	Cronomancia
+98	Placas cronales.
+100	Pinza de chuul
+101	Corazón de chuul
+102	Tentáculo de chuul
+104	Campana de ceniza
+105	Mole de ceniza
+106	Mena de ceniza
+107	Sal de ceniza
+108	Colmillo de sierpe de ceniza
+109	Cinabrio
+110	Círculo de muerte #/día
+111	Fallos de circuitos
+112	Ciudades y reputación
+113	Ciudad
+114	Eventos de la ciudad
+115	Repiquetea
+116	Claridad
+117	Perla de claridad
+118	Choca.
+119	Forja clásica
+120	Mena de garra
+121	Escama de garra
+122	Pata de garra
+123	Gólem de arcilla
+124	Corazón de arcilla
+125	Modelado de arcilla
+126	Acabado limpio
+127	Limpiar
+128	Ritual de purificación
+129	Borrar
+130	Color claro
+131	Ojos claros
+132	Vista clara
+133	Cielo despejado
+134	Vista despejada
+135	Cielos despejados
+136	Borrar el plan
+137	Borrar el guion
+138	Borrar los objetos, hallazgos y bolsa del jugador de prueba
+139	Texto más claro, y teclado y lector de pantalla en todas partes.
+140	Haz clic para cambiar.
+142	Velocidad de trepar
+143	Garras trepadoras
+144	Velocidad de trepar igual a tu velocidad.
+145	Mantarraya
+146	Ojo de mantarraya
+147	Zarcillo de mantarraya
+148	Coral cerebral de la mantarraya
+149	Esfera de reloj
+150	Esfera de reloj
+151	Aguja de reloj
+152	Chispa de reloj
+153	Reloj detenido
+154	Emplumado de pluma de relojería
+155	Miembro de resorte de reloj
+156	Relojería
+157	Arcano de relojería
+158	Astrolabio de relojería
+159	Explorador de bronce de relojería
+160	Caja de relojería
+161	Dragón de relojería
+162	Remate de relojería
+163	Montura de relojería
+164	Engranajes de relojería
+165	Celeridad de relojería
+166	Corazón de relojería
+167	Válvula del corazón de relojería
+168	Horror de relojería
+169	Sabueso de relojería
+170	Llaves de relojería
+171	Entramado de relojería
+172	Miembro de relojería
+173	Montura de relojería
+174	Ballestero de roble de relojería
+175	Aceite de relojería
+176	Paletas de relojería
+177	Placas de relojería
+178	Erudito de relojería
+179	Engaste de relojería
+180	Alma de relojería
+181	Acero de relojería
+182	Acero de relojería (▣◷)
+183	Defensor de piedra de relojería
+184	Oxidación de la madera de relojería
+185	Taller de relojería
+186	Cerrar este banco
+187	Tela
+188	Mano de tela
+189	Tejido de tela
+190	Tela tejida con el cielo azul de Syrania
+191	Corteza de nube
+192	Fragmento de castillo de nubes
+193	Polvo de nube
+194	Gigante de las nubes
+195	Gigante de las nubes jugador del destino
+196	Uña de gigante de las nubes
+197	Gigante de las nubes del aire maligno
+198	Corona del gigante de las nubes
+199	Corazón onírico del gigante de las nubes
+200	Sello del gigante de las nubes
+201	Cuarzo de nube
+202	Seda de nube
+203	Varita de nube
+204	Guardado en la nube
+205	Guardado en la nube sin configurar
+206	Nublado (desventaja en Perspicacia)
+207	Nublado (sin bono).
+208	Nublado.
+209	Nube aniquiladora #/día
+210	Nubes, sin efecto
+211	Velas de seda de nube
+212	Hilo de seda de nube
+213	Nublado
+214	Nublado.
+215	Trébol
+216	Ceniza de trébol
+217	Amuleto de trébol
+218	Oro de trébol
+219	Oro de trébol (✤☀)
+220	Malla de trébol
+221	Escama de trébol
+222	Temple de trébol
+223	Hilo de trébol
+224	Peso de trébol
+225	Garrote
+226	Garrote (#d# contundente)
+227	Apelmazado (desventaja en concentración)
+228	Apelmazado.
+229	Torpe
+230	Torpe.
+231	Tosco.
+232	Agarre férreo
+233	Lecho de carbón
+234	Vulnerabilidad al fuego del lecho de carbón
+235	Polvo de carbón
+236	Fusión del pino escarchado por polvo de carbón
+237	Chispa de carbón
+238	Cocatriz
+239	Códice
+240	Canalizador del códice
+241	Entramado del códice
+242	Página del Codex Magica
+243	Códice de la ley
+244	Códice de la ley.
+245	Clavo del ataúd del primer rey
+246	Engranaje de la torre del reloj
+247	Montura de espiral
+248	Serpiente enroscada
+249	Engaste de espiral
+250	Moneda
+251	Moneda del viejo rey
+252	Frío
+253	Sangre fría
+254	Compresa fría
+255	Forja fría
+256	Hierro frío
+257	Hierro frío (⚒❄)
+258	Ensamblaje de hierro frío
+259	Remaches de hierro frío
+260	Torques de hierro frío
+261	Lógica fría
+262	Temple en frío
+263	Estallido del vidrio por el temple en frío
+264	Determinación fría
+265	Punto frío
+266	Acero frío
+267	Acero frío (❄)
+268	Infusión en frío
+269	Toque frío (desventaja en Con.)
+270	Forjado en frío
+271	Derrumbado.
+272	Daño colateral.
+273	Colecciona cada objeto como carta
+274	Reúne polvo de gemas por valor de # po.
+275	Piezas reunidas
+276	Cartas de objetos coleccionables
+277	Colección
+278	Libro de colección
+279	Colección → Leyendas
+280	Colección → Materiales
+281	Colección → Métodos
+282	Colección → Resumen
+283	Rociada de color #/día.
+284	Rociada de color (#/día)
+285	Rociada de color +#d# PG.
+286	Flecha de rociada de color.
+287	Núcleo del coloso
+288	Coloso de Akros
+289	Combinaciones encontradas hasta ahora
+290	Arco cometa.
+291	Bolsa de polvo de cometa
+292	Corazón de cometa
+293	Cometa en lo alto
+294	Persona cometa
+295	Cómodo
+296	A continuación
+297	Orden imperiosa #/día
+298	Orden imperiosa #/día.
+299	Orden imperiosa +# objetivo
+300	Flecha de orden imperiosa #/día
+301	Orden imperiosa una vez por descanso corto.
+302	Orden imperiosa una vez al día
+303	Órdenes
+304	Tablón de encargos
+305	Encargos
+306	Común o mejor
+307	Común.
+308	Plebeyo
+309	Comunión con la naturaleza #/día
+310	Compañeros
+311	Los compañeros ganan # px extra por descanso largo
+312	Comparar objetos
+313	Obligar
+314	Duelo obligado #/día
+315	Críticos compuestos
+316	Curva compuesta
+317	Rotura de la madera de curva compuesta
+318	Con. (Constitución)
+319	Con. +#
+320	Salvación de Con. o paralizado.
+321	Ventaja en concentración
+322	Afinado de caracola
+323	Condición
+324	Conductor
+325	Cono
+326	Cono de frío #/día, inmune al frío
+327	Cono de frío #/día, inmune al frío.
+328	Cono de frío +#d#
+329	Cono de frío.
+330	Confirmar
+331	Confundido
+332	Confusión # min
+333	Confusión +# CD
+334	Conjurar +# bestia
+335	Conjurar animales #/día
+336	Conjurar animales #/día gratis
+337	Conjurar animales +# bestia
+338	Conjurar seres del bosque #/día
+339	Conectar Discord (opcional)
+340	Conexión
+341	Conexión, guardado, Discord, almacenamiento y problemas (Alt+H)
+342	Hoja consagrada
+343	Consagración
+344	Evento de consagración
+345	Constitución
+346	Serpiente constrictora
+347	Constructo
+348	Espíritu constructo
+349	Compañeros constructo
+350	Errores de construcción
+351	Consumido (#d# necro.)
+352	Contagio #/día
+353	Contagio #/semana
+354	Contagio leve (desventaja en Con.) #/día
+355	Contenido
+356	Contenido
+357	Contrato del día
+358	Controlar el agua #/día
+359	Controlar el agua (a voluntad)
+360	Controlar el agua una vez por descanso largo.
+361	Controlar el agua una vez por descanso largo; +# iniciativa
+362	Controlar el agua una vez por descanso largo; resistes lo contundente
+363	Convergencia
+364	Enfriar la forja
+365	Runa refrigerante
+366	Bobina de cobre
+367	Dragón de cobre recién nacido
+368	Hervidor de cobre
+369	Espina de cobre
+370	Alambre de cobre
+371	Copiar
+372	Copiar JSON
+373	Copiar un informe del problema
+374	Copiar como documento
+375	Copiar como nueva configuración
+376	Copiar como texto de paquete
+377	Copiar para Discord
+378	Copiar resumen
+379	Copiar el resumen al portapapeles
+380	Copiar este grupo
+381	Coral
+382	Égida de coral.
+383	Hueso de coral
+384	Perla de coral
+385	Recurvo de coral
+386	Escama de coral
+387	Escritura de coral
+388	Hilo de coral
+389	Varita de coral
+390	Núcleo
+391	Ángel del núcleo
+392	Demonio del núcleo
+393	Evento del núcleo
+394	Gema del núcleo
+395	Infusión del núcleo
+396	Inestabilidad del núcleo
+397	Evento de inestabilidad del núcleo
+398	Métodos básicos
+399	Molde del núcleo
+400	Reacciones del núcleo

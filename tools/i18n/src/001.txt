@@ -1,0 +1,400 @@
+# (failure) to # (natural #): Basic #, Great #, Legendary #
+# Daily Spell
+# HP, and one condition ends (blinded, deafened, paralyzed or poisoned); one curse or exhaustion level also ends.
+# and #
+# coin
+# coin off every supply in the shop (never below #)
+# for showing up to forge
+# for the owner of the week's best item
+# ft.
+# necrotic damage, half on a success.
+# or more, by how strong it is
+# points
+# pt
+# pts
+# renown
+# rnd
+# shards
+# to Apprentice
+# turns in a row.
+#% is the normal level; use up to #% for a quiet room.
+#% mutes that channel only.
+#% or better is Perfect (+#), #% +#, #% +#.
+#). "Melee attackers take X": automatic, no reaction.
+#-ft-radius burst within # ft: Constitution save, #d# cold damage, half on a success.
+#-ft-radius burst within # ft: Constitution save, #d# necrotic damage, half on a success.
+#-ft-radius burst within # ft: Dexterity save, #d# fire damage, half on a success.
+#-ft-radius burst within # ft: Dexterity save, #d# force damage, half on a success.
+#-ft-radius burst within # ft: Dexterity save, #d# radiant damage, half on a success.
+#-ft-radius burst within # ft: Dexterity save, #d# thunder damage, half on a success.
+#-ft-radius burst within # ft: Strength save, #d# bludgeoning damage, half on a success.
+#-ft-radius burst within # ft: Wisdom save, #d# psychic damage, half on a success.
+#/d, #/d, #/wk
+#/day
+#/rest
+#/turn
+#d# Fire/t
+#d# Necro/t
+#d# at the start of your turns until healed.
+#d# fire at the start of each of its turns until it or an ally uses an action to put it out.
+#d# fire at the start of each of its turns until it uses an action to put it out.
+#d# fire in a #-ft radius around the target (Dex save half).
+#d# force to you on a natural #.
+#d# necrotic (Con save half).
+#d# necrotic at the start of each of your turns while attuned.
+#d# to you
+#d# to you and blinded # round.
+#nd-level abjuration
+#nd-level conjuration
+#nd-level divination
+#nd-level enchantment
+#nd-level evocation
+#nd-level illusion
+#nd-level necromancy
+#nd-level transmutation
+#rd-level abjuration
+#rd-level conjuration
+#rd-level divination
+#rd-level enchantment
+#rd-level evocation
+#rd-level illusion
+#rd-level necromancy
+#rd-level transmutation
+#st-level abjuration
+#st-level conjuration
+#st-level divination
+#st-level enchantment
+#st-level evocation
+#st-level illusion
+#st-level necromancy
+#st-level transmutation
+#th-level abjuration
+#th-level conjuration
+#th-level divination
+#th-level enchantment
+#th-level evocation
+#th-level illusion
+#th-level necromancy
+#th-level transmutation
+(optional)
++# (instead of +#) to every check the forge calls you for
++# (instead of +#) to the Awakening when you roll it
++# AC (as shown) and advantage on Stealth in dim light.
++# AC and Stonenova (#rd level) once per day.
++# AC and immunity to one dragon's element.
++# AC until the start of your next turn.
++# AC while an ally is within # ft of you.
++# AC": the item counts as an artifact (it cannot be destroyed by normal means) and gives the bonus shown.
++# AC, and you cannot be pushed or knocked prone.
++# AC, resist all damage once per day for # minute.
++# AC.
++# Forge Points.
++# Momentum.
++# Slot: one extra spell slot of that level (or your highest, as shown) per long rest.
++# Strength (max #).
++# at the Awakening of your forgings.
++# ft reach.
++# ft speed or double thrown range, as shown, and no Strength requirement.
++# initiative and two turns in the first round.
++# initiative.
++# instead.
++# or advantage as shown.
++# point for each technique that has already succeeded in this forging (up to +#).
++# points to the forge.
++# reagent for this forging.
++# to an essence of your choice in the current forging.
++# to an essence of your choice, any time during a forging.
++# to every check the forge calls you for
++# to every essence the item already has.
++# to every technique check you make
++# to every technique check you make and +# to the Awakening of your items
++# to the Awakening when you roll it
++# to the forging's strongest essence.
++# to the next check.
++# to the roll.
++# to this forging's Awakening total.
++# to this forging's Awakening.
++# to your minigame result.
++# to your minigame results on your own checks.
++# to your style's essence at the start of your forgings.
++#d# Elemental
++#d# cold and the target is slowed.
++#d# damage (or as shown) against Large or bigger creatures, and they have disadvantage on saves against being knocked prone by you.
++#d# damage against giants and gargantuan creatures, and your shots ignore their resistance to non-magical damage.
++#d# fire and Ignite.
++#d# instead.
++#d# necrotic on hits, and cast Withermark (#th level) (or Bonewane (#st level)) the number of times shown.
++#d# once per day.
++#d# poison and poisoned # minute (Con save ends).
++#d# psychic and the target has disadvantage on its next save.
++#d# radiant against shapechangers.
++#d# thunder and an ally within # ft gets a d# Inspiration.
++#d# thunder and the target is pushed # ft.
+-# AC (or disadvantage, as shown).
+-# AC, or it loses one enchant slot, as shown.
+-# AC.
+-# Str until a long rest.
+-# damage (or -# AC on armor, or the number shown). "Weak: Vuln Acid": the item is easily eaten by acid.
+-# damage.
+-# ft speed while you carry or wear it, or less range, as shown.
+-# ft speed.
+-# initiative (or disadvantage on initiative).
+-# initiative, or disadvantage on Wisdom, as shown.
+-# to attack rolls (Buckles: -# AC).
+-# to attack rolls (or as shown).
+-# to attack rolls (or damage, as shown) until a smith cleans it.
+-# to attack rolls (or the number shown).
+-# to attack rolls for a weapon, -# AC for armor, -# spell DC for a focus.
+-# to hit (or -# AC on armor, as shown).
+-# to hit at long range.
+-#ft Speed
+-#ft Speed on hit
+A #-ft cage of force within # ft for # hour; nothing passes through it, even by teleport.
+A #-ft cloud within # ft for # minutes (concentration): Constitution save, #d# poison damage each turn, half on a success.
+A #-ft cube of sticky threads within # ft for # hour (concentration): Dexterity save or restrained.
+A #-ft dome of force shelters you for # hours; creatures and weather can't pass.
+A #-ft field within # ft for # minute (concentration).
+A #-ft illusion with sound, smell and heat for # minutes (concentration).
+A #-ft sphere of bright light for # hour; it ends magical darkness of #rd level or lower.
+A #-ft sphere of magical darkness, mist or silence for # minutes (concentration).
+A #-ft wall or ring within # ft for # minute (concentration).
+A Halo Arrow does +#d# radiant and makes the target glow for # minute, so it cannot become invisible.
+A Perfect makes two; nothing landed spoils the batch.
+A bracket gives the exact rule, and the word before it is just the name. "Rusts (-# Hit)" means -# to attack rolls; "Heavy (Str Req #)" means you need Strength #.
+A broken item does nothing until it is reforged. "Shattered" is a step that broke: the penalty shown, often "No Magic".
+A check you roll
+A clean, quick stroke scores best.
+A crack
+A creature that enters it or starts its turn there makes a Constitution save: #d# cold damage, half on a success; the area is difficult terrain.
+A creature that enters it or starts its turn there makes a Constitution save: #d# necrotic damage, half on a success.
+A creature that enters it or starts its turn there makes a Dexterity save: #d# fire damage, half on a success.
+A creature that enters it or starts its turn there makes a Dexterity save: #d# force damage, half on a success.
+A creature that enters it or starts its turn there makes a Dexterity save: #d# radiant damage, half on a success.
+A creature that enters it or starts its turn there makes a Dexterity save: #d# thunder damage, half on a success.
+A creature that enters it or starts its turn there makes a Strength save: #d# bludgeoning damage, half on a success; the area is difficult terrain.
+A creature that enters it or starts its turn there makes a Wisdom save: #d# psychic damage, half on a success.
+A creature that is immune to slashing damage, has no head, or has legendary actions instead takes an extra #d# slashing damage. "Vorpal #-#" works on a # or #.
+A creature that succeeds is immune for # hours.
+A creature with # HP or fewer within # ft dies.
+A creature within # ft regains #d#
+A creature you hit loses that much speed until the start of your next turn.
+A d# roll of # or # counts as a natural # for the time shown (until a long rest if not), or disadvantage on your first save, as shown.
+A door, chest or window is sealed with a lock only you and those you name can open.
+A feast for # creatures: cured of poison and fear, +#d# maximum HP for # hours.
+A flat bonus to the roll named ("+# Initiative", "+# Saves" to all saving throws, "+# Death Saves"). "Adv" = advantage on it. "+# Stats" = +# to every ability score (max #).
+A flaw
+A forge step that went wrong.
+A free Star Shard at every long rest
+A free Star Shard at the first forging of each session
+A hand can help with a check
+A layer of steel slides back and forth above the stack.
+A mote of magic circles the focus.
+A natural # can open a Masterwork moment: win one last hard game and the item rises a tier.
+A natural # is always the best result; a natural # is a disaster unless something protects you.
+A new Forging skill rank
+A pattern of links lights up, then fades.
+A pattern of strikes appears.
+A plate slides back and forth over its outline.
+A random gem for the forge's gem box, to socket into an item.
+A random trophy material goes into the forge's vault.
+A season pass level
+A sigil glows above six others.
+A slowed creature has half speed, -# to AC and Dexterity saves, and cannot take reactions, until the end of its next turn (or for the time shown). "Slow on crit": your critical hits slow the target. "Enemies Slowed": enemies within # ft of you start their turns slowed.
+A small illusion of sound or image for # minute.
+A spark of magic drifts around the circle.
+A spell name with a use count ("Windleap (#nd level) #/d") casts that spell from the item with no spell slot, using your spell save DC and attack bonus (DC # and +# if you have none). "At will" = no limit. "Random Cantrip": each dawn, roll a random cantrip the item knows that day. "Recharge" = regain the use on a d# roll of #-# at the start of your turn.
+A spirit appears within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# bludgeoning damage.
+A spirit appears within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# force damage.
+A spirit appears within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# necrotic damage.
+A spirit appears within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# psychic damage.
+A spirit appears within # ft and serve you for # hour (concentration): AC #, # HP each; each hit deals #d# radiant damage.
+A style gives a bonus to items of that essence.
+A wheel of feathers spins around the shaft.
+Aa Display
+Ability scores and their checks.
+Absorb
+Absorb #st
+Absorb #st #/d": once per day, when a #st-level spell targets you, you can use your reaction to cancel it and store # charge, adding #d# to your next hit. "Absorb soul on crit": a creature killed by your critical hit cannot be raised for # days.
+Absorb soul
+Abyssal Arrow
+Abyssal Rage
+Achievements (# of #)
+Acid ate the surface
+Act first
+Adaptation
+Adaptive
+Adderport
+Adult Dragon
+Adult Form
+Adult Form / Dragon Form
+Adv
+Adv / Disadv
+Advantage
+Advantage on an attack if an ally is within # ft of the target (Pack Shot: for ranged attacks, an ally within # ft of the target).
+Advantage on an attack roll if an ally who is not incapacitated is within # ft of the target.
+Advantage on attacks against creatures at half their hit points or fewer.
+Advantage on saves against poison for # hour.
+Advantage on saving throws against spells and other magic.
+Aegis
+Aegis of Dawn
+Aegis of Law
+Aegisguard
+Aegismantle
+Aether
+Aetherbreak
+Aetherchange
+Aetherundoing
+Aetherunravel
+Aged
+Aged (you age
+Ageless Shell
+Alerts on this phone
+Align the Plates
+All mean the magic went in weaker than planned: -# damage (or the number shown).
+Allergy / Sickened / Mercury
+Allies within # ft of you get +# AC.
+Alloy Sums
+Alpha
+Alpha / Pack
+Alpha Soul summons a dire wolf ally once per day for # hour.
+Also ends one poison on you.
+Altar
+Alter Reality
+Alter Reality, Godhood, God-Tier, Infinity: mythic results; the DM decides what the item can do, starting from one Wish per year.
+Always
+An aura around you of the size shown. "+#d# Rad.
+An event or Awakening you roll
+An item you keep
+And +# to its attack rolls.
+Angry Spirit
+Antitoxin
+Any damage die that rolls below the number shown counts as that number ("Min #": a # counts as #).
+Any essence
+Any mode puts symbols on every roll result (✖✖ natural #, ✖ failure, ✔ success, ✔✔ great, ★ legendary, ✦ natural #), switches results to colors you can tell apart (orange for bad, blue for good), and marks essences with their symbol.
+Any rarity
+Apprentice (#).
+Approaches
+Aquatic Mastery
+Arc Shot
+Arcane
+Arcane Backlash
+Arcane Focus
+Arcane Focus forge
+Arcanix
+Arcbreak
+Arcchain
+Arcsurge
+Arcturn
+Arcundoing
+Arcunravel
+Arcwall
+Arcwork
+Ardev
+Armor
+Armor forge
+Armor powers
+Armor that normally gives disadvantage on Stealth (or another penalty shown) no longer does.
+Armor-piercing
+Arrogance
+Artifact
+Artisan (#).
+Aruldusk
+As a bonus action, give an ally within # ft a d# (or the die shown) to add to one attack, check or save in the next # minutes.
+As a bonus action, step into the Ethereal Plane until the start of your next turn: you can pass through creatures and objects and cannot be targeted from the material world.
+As a bonus action, teleport up to # ft to a space you can see.
+As the Bulwarkmantle (#th level) spell, always on: difficult terrain does not slow you, and magic cannot reduce your speed, paralyze or restrain you.
+Ascendant (#).
+Ascension
+Ash
+Ashburst
+Ashdart
+Ashfield
+Ask the forge for an item
+Ask the forge for an item from your Items tab.
+Askelios
+Astral (#).
+At the end the forge adds up everything (points, essences, bonds, reagents and bonuses) and rolls a d#.
+At the start of each of your turns, choose one damage type (acid, cold, fire, lightning or thunder): you resist it until your next turn.
+Athandra
+Athl
+Atk or Hit = attack rolls made with the item.
+Atk, Hit, Dmg
+Atk/Dmg
+Attack, Stealth, Fireball damage
+Attackers -#
+Attackers below
+Attacking does not end it, but creatures can still guess your square by sound.
+Atur
+Aura #ft
+Aura #ft": enemies that start their turn in it take #d# radiant.
+Aura / Holy Aura
+Aura of Life
+Auto Crit #-#: rolls of #-# are crits.
+Auto-reflect MM
+Autumn
+Avatar
+Avatar of the Bear
+BA
+Backlash on the wielder
+Bad Beat
+Bad Luck
+Bad Omen
+Bad Omen / Bad Beat
+Bag
+Bag of Live Embers
+Balance Beam
+Balance the Blade
+Balance the Load
+Bald
+Balm
+Balmbalm
+Balmrally
+Balmrekindle
+Balmreturn
+Balmsong
+Bane (Fey Bane, Were Bane...)
+Barkskin Heart
+Bastion / Bulwark
+Bastionmask
+Bastionshell
+Be part of a party relic.
+Beast
+Beast Sense
+Beasts are friendly to you unless attacked.
+Beat the DC for a Basic success, beat it by # for a Great success, by # for a Legendary one.
+Beating a ghost smith
+Behead on #
+Bellows
+Below half HP
+Bent
+Berserk
+Bet on someone else's forging (Rough or Solid pays #×, Masterpiece #×).
+Black Hole
+Black Hole / Gravity Well
+Black String
+Bleeding
+Bleeds you
+Blend red, green and blue essence (each slider is labelled) until your vial matches the gold-rimmed one, then Lock it.
+Blight
+Blinded for # round.
+Blinding
+Blink
+Blink #/d
+Blood Arrow
+Blood Focus
+Blows fly in from the left or right.
+Blue-yellow
+Bonding Chalk
+Bonds
+Bonecall
+Bonenova
+Bonewane
+Bonus Action
+Bonus Action. "Load BA" means reloading takes a bonus action instead of your action.
+Bonus action
+Boons and powers
+Bound Heart
+Brain Damage
+Brainy
+Break
+Breaks

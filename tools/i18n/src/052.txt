@@ -1,0 +1,400 @@
+No repair requests.
+No rivalries yet.
+No smiths yet.
+No stealth while drawn.
+No synergies yet.
+No tricks.
+No villains yet.
+No warforged components yet.
+Nobody ever sees.
+Nobody has heard of the forge yet.
+Nobody saw.
+Nod Crystal (◐)
+Nod Dust (◐✿∞)
+Nomad Star Compass (◎⁂✤)
+Non-magical shields struck by this weapon crack and shatter on impact
+Non-magical weapons still connect, but the force is absorbed by the riveted matrix before it reaches the wearer.
+Nonmagical metal weapons that hit you corrode (-# to damage, cumulative).
+North Star Shard (❄☀◎◷)
+Not everyone needs to die today.
+Not that.
+Not yet.
+Nothing about your players.
+Nothing can hold them.
+Nothing here yet.
+Nothing is hidden from this scope.
+Nothing saved yet.
+Now and then (# in # technique checks) disaster strikes the forge.
+Now!
+Null Pearl (◉)
+Oasis Heart (✿≈⁂✚)
+Oathkeeper
+Objects in the area are similarly affected.
+Obsidian Glass (✹☾)
+Obsidian Heart of the Peak (◆✹✠)
+Obsidian fractures at the molecular level into a mono-molecular edge.
+Obsidian's razor-sharp edges, focused by laser-cut precision, create arrows that cut through anything.
+Oil me tonight.
+Oil of Ages (◷✚)
+Oil-coated armor exposed to bellows-driven air is a catastrophe waiting to happen.
+Old history beyond the last # entries is trimmed automatically when the save gets large.
+Omen Fletch
+On Critical Hit, open a rift to banish the target (Wisdom saving throw negates, #/rest).
+On Critical Hit, pull target #ft and restrain (Strength saving throw to escape).
+On D&D Beyond, open a magic item, select its name, type line and description, copy, and paste here.
+On a # or higher, it becomes a natural #.
+On a Critical Hit the target is Restrained by ice until the end of its next turn.
+On a Critical Hit, a target below # HP must make a DC # Constitution saving throw or drop to # HP.
+On a Critical Hit, the pommel's concentrated mass delivers a concussive shock that stuns the target.
+On a Critical Hit, the rift yawns wide and attempts to banish the target entirely.
+On a Critical Hit, the singularity activates
+On a crit the target is encased in ice (restrained; DC # Str check to break free).
+On a critical hit the target is restrained by ice, and every creature within # ft of it takes #d# cold.
+On a critical hit, deal an extra #d# damage and the target makes a DC # Con save or is stunned until the end of its next turn.
+On a critical hit, it passes through necks like they aren't there.
+On a critical hit, or #/short rest on any hit, a Large or smaller target is knocked prone (DC # Str save).
+On a hit, the target is blinded until the start of your next turn (DC # Con negates, once per target per turn).
+On a nat #, the blade passes through the target like they aren't there.
+On a natural # with it, you take #d# force damage.
+On a natural #, roll a d#: # gives an extra attack.
+On a natural #, roll on the wild magic table and pick the better of two results.
+On a phone, switch between the phone layout and the full desktop layout
+On each hit, roll a d#: # +#d# fire, # +#d# cold, # +#d# lightning, # the target is teleported # ft to a space you choose.
+On each kill, the handle steals #d# Maximum HP from the victim and adds it to the wielder permanently, up to +# additional Max HP.
+On every new moon it hums a stranger's name.
+On hit, electricity leaps to up to # additional targets within # feet, dealing half damage to each.
+On hit, frost crystals form on the target's joints and armor, potentially locking them in place.
+On hit, the acid eats into non-magical armor, reducing the target's AC by # for # minute.
+On hit, the blade can dissolve one magic item the target is wearing or carrying (DC # Dexterity saving throw negates).
+On kill, steal #d# Max HP permanently (cap +#).
+On market days they may buy up materials and claim bounties before you.
+On metals that fell from the sky, and how to listen to them.
+On offer (bought into the vault with the forge's coin: #)
+On phones
+On reading heat by colour, and why the hasty smith ruins good steel.
+On the #st, the leading guild wins the city's favor: its members get +# at the Awakening for the whole month.
+On the forge's own website the owner can turn them on; until then, copy the error from the red box at the bottom of the page and send it to whoever runs the forge.
+On this page there is no server, so share it as pack text to paste instead (on the forge's own website you also get a short share code).
+Once a day add #d# or subtract #d# (your choice after the roll)
+Once a day an ally near it rerolls a #
+Once a day turn any roll into a natural #; allies within # ft gain +# to saves
+Once a day turn any roll into a natural #; command once per Short Rest
+Once a day turn any roll into a natural #; maximise one spell, #/Long Rest
+Once a day turn any roll into a natural #; regain one #rd-level slot, #/Long Rest
+Once a day turn any roll into a natural #; revivify once per Long Rest
+Once a day turn any roll into a natural #; wild Shape (CR #) once per Long Rest
+Once a player has used a technique # times, they can make it their signature and give it a name (on their phone, Renown tab, or here).
+Once a season, everyone forges for a judged contest.
+Once a table has seen one, it is recorded here.
+Once per Long Rest, Aetherundoing (#nd level, DC #; #th at level #).
+Once per Long Rest, Animate Trees: two treants fight for you for # minute.
+Once per Long Rest, Animate Trees: two trees fight beside you for # minute.
+Once per Long Rest, Arcchain (#nd level, DC #; #rd at level #) without concentration.
+Once per Long Rest, Arcundoing (#nd level, DC #) that also deals #d# poison to creatures caught in it.
+Once per Long Rest, Arcundoing (#nd level, DC #); webs never hold you.
+Once per Long Rest, Arcunravel (#nd level, DC #; #th at level #) shaped as a cage of light.
+Once per Long Rest, Balmbalm (#nd level; #th at level #).
+Once per Long Rest, Balmrekindle (#nd level; #rd at level #) on a creature dead up to # day.
+Once per Long Rest, Balmrekindle (#nd level; #rd at level #) on a creature dead up to # minute, with no material component.
+Once per Long Rest, Balmrekindle (#nd level; #rd at level #) without components.
+Once per Long Rest, Balmsong (#nd level; #th at level #).
+Once per Long Rest, Bastionmask (#nd level).
+Once per Long Rest, Bastionshell (#nd level; #rd at level #) for # minute.
+Once per Long Rest, Battle Cry: allies within # ft have Advantage on attacks for # round.
+Once per Long Rest, Berserk: two attacks a turn and +#d# damage for # minute.
+Once per Long Rest, Bonecall (#nd level; #rd at level #) on up to four bodies without casting time; they serve for # hour.
+Once per Long Rest, Bulwarkmantle (#nd level; #th at level #).
+Once per Long Rest, Bulwarkrally (#nd level; #th at level #) on yourself for # hour.
+Once per Long Rest, Bulwarkrally-lite: Advantage on attacks for # minute.
+Once per Long Rest, Cinderspear (#nd level; #th at level #).
+Once per Long Rest, Driftleap (#nd level; #th at level #) for # minute.
+Once per Long Rest, Driftleap (#nd level; #th at level #) for # minutes.
+Once per Long Rest, Duskwane (#nd level, DC #; #th at level #).
+Once per Long Rest, Emberlash (#nd level, DC #; #th at level #).
+Once per Long Rest, Erupt: #d# fire in a # ft radius within # ft (DC # Dex half).
+Once per Long Rest, Eyereading (#nd level; #th at level #) without components.
+Once per Long Rest, Fly # ft for # hour and see clearly # mile away.
+Once per Long Rest, Foldcrossing (#nd level; #th at level #) and Driftleap (#nd level; #th at level #).
+Once per Long Rest, Foldstep (#nd level; #th at level #) lite: send your senses up to # mile away for # minutes.
+Once per Long Rest, Foldway (#nd level) on up to three creatures.
+Once per Long Rest, Frightful Presence (DC #, # ft) and you cannot be Frightened.
+Once per Long Rest, Gateleap (#nd level; #th at level #) within # ft to another ring of mushrooms or flowers you have seen.
+Once per Long Rest, Gatestride (#nd level; #rd at level #) and Windstep (#nd level; #rd at level #) at # ft for # hour.
+Once per Long Rest, Gleamrally (#st level) on up to five allies.
+Once per Long Rest, Gleamsurge (#nd level; #th at level #) for # minute.
+Once per Long Rest, Gleamsurge (#nd level; #th at level #).
+Once per Long Rest, Healing Touch: #d#+# and cure all poison and disease, and Dispel Evil.
+Once per Long Rest, Kilnfield (#nd level, DC #; #th at level #) and Foldcrossing (#nd level; #th at level #) to the Plane of Fire.
+Once per Long Rest, Kilnfield (#nd level, DC #; #th at level #) from the item.
+Once per Long Rest, Kilnfield (#nd level, DC #; #th at level #).
+Once per Long Rest, Kilnnova (#nd level, DC #; #rd at level #) that you can shape to exclude up to three creatures.
+Once per Long Rest, Loreomen (#nd level) without concentration.
+Once per Long Rest, Loresight (#nd level; #rd at level #).
+Once per Long Rest, Lullbind (#nd level, DC #; #th at level #).
+Once per Long Rest, Lullhush (#nd level; #th at level #).
+Once per Long Rest, Lullyoke (#nd level, DC #; #th at level #) on any creature.
+Once per Long Rest, Mendsong (#nd level; #th at level #) on yourself.
+Once per Long Rest, Mind Blast: # ft cone, #d# psychic and Stunned for # round (DC # Int).
+Once per Long Rest, Mistsight (#nd level, DC #; #th at level #) on any creature you have met.
+Once per Long Rest, Mistsight (#nd level; #th at level #) or Balmbalm (#nd level; #th at level #).
+Once per Long Rest, Mornlash (#nd level; #th at level #); the target glows and attacks against it have Advantage for # minute.
+Once per Long Rest, Mossfield (#nd level; #th at level #).
+Once per Long Rest, Moteburst (#nd level, DC #; #th at level #) in a # ft cone.
+Once per Long Rest, Moteburst (#nd level, DC #; #th at level #).
+Once per Long Rest, Motechange (#nd level) with no concentration.
+Once per Long Rest, Murkshroud (#nd level) that even magical sight cannot pierce; you can see through it.
+Once per Long Rest, Murkveil (#nd level; #th at level #) on yourself for # minute.
+Once per Long Rest, Pathcrossing (#nd level; #th at level #) to any circle you have seen (no material cost).
+Once per Long Rest, Pyrenova (#nd level; #th at level #) or Willbind (#nd level, DC #; #th at level #).
+Once per Long Rest, Pyreshell (#nd level; #th at level #) for # minutes.
+Once per Long Rest, Pyreshell (#nd level; #th at level #) for # minutes; when you die, explode for #d# fire (DC # Dex half).
+Once per Long Rest, Reveriechain (#st level) up to five creatures (DC #).
+Once per Long Rest, Reveriechain (#st level, DC #) on up to five creatures.
+Once per Long Rest, Reveriechain (#st level, DC #).
+Once per Long Rest, Reveriehush (#nd level, DC #; #th at level #) without concentration for # minute.
+Once per Long Rest, Reveriesnare (#nd level, DC #; #th at level #) in a # ft sphere of black ink.
+Once per Long Rest, Reverieyoke (#nd level, DC #; #th at level #).
+Once per Long Rest, Reverieyoke (#nd level; #th at level #) three times (DC #).
+Once per Long Rest, Rotbane (#nd level, DC #; #rd at level #) and see through the eye anywhere.
+Once per Long Rest, Rotbane (#nd level, DC #; #rd at level #) with no concentration for # minute.
+Once per Long Rest, Rotbane (#nd level, DC #; #rd at level #) without concentration for # hour.
+Once per Long Rest, Rotlash (#nd level; #rd at level #) without concentration for # minute.
+Once per Long Rest, Rotlash (#nd level; #th at level #).
+Once per Long Rest, Runeomen (#nd level; #th at level #) without components.
+Once per Long Rest, Sagegaze (#nd level; #th at level #).
+Once per Long Rest, Salverekindle (#nd level; #th at level #) without components.
+Once per Long Rest, Seergaze (#nd level; #rd at level #) on any corpse, which answers truthfully.
+Once per Long Rest, Seergaze (#nd level; #rd at level #).
+Once per Long Rest, Seerreading (#nd level, DC #; #th at level #).
+Once per Long Rest, Shadeshroud (#nd level; #th at level #).
+Once per Long Rest, Sigilblessing (#nd level; #rd at level #) on yourself with no concentration; you act first in combat.
+Once per Long Rest, Sigilblessing (#nd level; #rd at level #) on yourself without concentration.
+Once per Long Rest, Sleetwall (#nd level, DC #; #th at level #).
+Once per Long Rest, Sleetwall (#nd level; #th at level #), and a creature with cold resistance obeys you for # minute (DC # Wis).
+Once per Long Rest, Sparkburst (#st level, DC #).
+Once per Long Rest, Sparklash (#nd level, DC #; #th at level #).
+Once per Long Rest, Squallring (#nd level, DC #; #th at level #) without concentration for # minute.
+Once per Long Rest, Squallring (#nd level; #th at level #); you are unharmed by it.
+Once per Long Rest, Starbloom (#nd level; #th at level #).
+Once per Long Rest, Starguard (#st level).
+Once per Long Rest, Stonebloom (#nd level; #th at level #) (small, # ft) or Mendbalm (#nd level; #th at level #) on an ally.
+Once per Long Rest, Stonenova (#nd level; #rd at level #) and Thunderwall (#nd level; #rd at level #) together.
+Once per Long Rest, Sunbloom (#nd level, DC #; #th at level #).
+Once per Long Rest, Sunchain (#nd level, DC #; #th at level #).
+Once per Long Rest, Sunwall (#nd level) without concentration for # minute that deals cold instead of radiant.
+Once per Long Rest, Sunwall (#nd level; #th at level #) without concentration.
+Once per Long Rest, Thornfield (#nd level; #th at level #).
+Once per Long Rest, Thrallchain (#st level) on up to three creatures (DC # Wis).
+Once per Long Rest, Thrallhush (#nd level) with no concentration.
+Once per Long Rest, Thrallsnare (#nd level, DC #; #rd at level #) made of sound; deaf creatures are immune.
+Once per Long Rest, Thunderfield (#nd level; #th at level #): creatures in # ft take #d# and are flung # ft (DC # Str).
+Once per Long Rest, Thunderring (#nd level) in four directions at once (DC # Str).
+Once per Long Rest, Thunderwall (#nd level; #rd at level #) without concentration for # minutes.
+Once per Long Rest, Thunderwall (#nd level; #th at level #) without concentration.
+Once per Long Rest, Tidebeckon (#nd level; #rd at level #) without concentration for # minute.
+Once per Long Rest, Tidebeckon (#nd level; #th at level #).
+Once per Long Rest, Tidefield (#nd level; #th at level #), and Thunderwall (#nd level; #th at level #) with no concentration.
+Once per Long Rest, Tidewall (#nd level, DC #; #th at level #).
+Once per Long Rest, Tidewall (#nd level; #th at level #).
+Once per Long Rest, Toll: every enemy within # ft makes a DC # Wisdom saving throw or is Frightened for # minute.
+Once per Long Rest, Vitalmend (#nd level) and #d# healing on one creature.
+Once per Long Rest, Vitalsong (#nd level; #th at level #).
+Once per Long Rest, Wardguard (#nd level; #th at level #) without concentration.
+Once per Long Rest, Weaveshift (#nd level, DC #; #th at level #) without concentration for # minute.
+Once per Long Rest, Whelm: up to two creatures engulfed and Restrained (DC # Str), #d# each turn.
+Once per Long Rest, Whisperbind (#st level) on three creatures (DC #).
+Once per Long Rest, Whisperchain (#nd level; #th at level #) lite: a creature must obey one command for # hour (DC # Wis).
+Once per Long Rest, Whisperhush (#nd level; #th at level #) on a sea creature (DC #).
+Once per Long Rest, Willbind (#nd level, DC #; #th at level #) as ice grows over the target.
+Once per Long Rest, Willbind (#nd level, DC #; #th at level #) on a creature that is in water or touching the ground.
+Once per Long Rest, Willbind (#nd level, DC #; #th at level #); the held creature takes #d# fire each turn.
+Once per Long Rest, Willchain (#nd level, DC #) as ice binds the target.
+Once per Long Rest, Willnova (#nd level, DC #; #th at level #).
+Once per Long Rest, Willsnare (#nd level, DC #; #th at level #) on any sea creature.
+Once per Long Rest, Willsnare (#nd level, DC #; #th at level #).
+Once per Long Rest, Willsnare (#nd level; #th at level #) on a reptile or snake (DC #).
+Once per Long Rest, Willyoke (#nd level, DC #; #rd at level #) as a wave of cold dread.
+Once per Long Rest, Willyoke (#nd level, DC #; #rd at level #).
+Once per Long Rest, Windcrossing (#nd level; #th at level #) for # hour on you alone.
+Once per Long Rest, Windstep (#nd level; #rd at level #) for # minutes on you or an ally.
+Once per Long Rest, Windstride (#nd level; #th at level #) up to # ft, or Foldcrossing (#nd level; #th at level #) yourself.
+Once per Long Rest, Witherwane (#nd level, DC #; #th at level #).
+Once per Long Rest, a # ft area of total silence and stillness: creatures inside are slowed (DC # Wis).
+Once per Long Rest, a # ft blizzard for # minute: heavily obscured, #d# cold to creatures starting a turn inside (you are immune).
+Once per Long Rest, a # ft cloud of ink (heavily obscured) that deals #d# lightning to creatures inside.
+Once per Long Rest, a # ft cone of blinding light: #d# radiant and Blinded (DC # Con).
+Once per Long Rest, a # ft cone of scalding steam: #d# fire (DC # Con half).
+Once per Long Rest, a # ft cone where magic is suppressed for # round.
+Once per Long Rest, a # ft hurricane: #d# bludgeoning, pushed # ft (DC # Str).
+Once per Long Rest, a # ft sphere of nothing for # round: everything inside takes #d# force (DC # Dex half).
+Once per Long Rest, a # ft sphere of true night: enemies inside are Blinded (DC # Con), you see through it.
+Once per Long Rest, a # ft whirlpool pulls creatures within # ft toward it and Restrains them (DC # Str).
+Once per Long Rest, a # ft whirlpool: creatures are pulled # ft and take #d# bludgeoning (DC # Str half).
+Once per Long Rest, a #d# fire breath (# ft cone, DC # Dex half).
+Once per Long Rest, a #d# psychic breath (# ft cone, DC # Wis half).
+Once per Long Rest, a #d# x # radiant beam (# ft line, DC # Dex half).
+Once per Long Rest, a blinding gaze (DC # Con) and Balmreturn (#nd level; #th at level #) without components.
+Once per Long Rest, a breath weapon of that type (# ft cone, #d#, DC #).
+Once per Long Rest, a crashing wave: #d# bludgeoning in a # ft line (DC # Str half, knocked Prone on a fail).
+Once per Long Rest, a creature that lied to you today is Restrained by golden chains (DC #).
+Once per Long Rest, a creature you hit cannot regain HP for # minute (DC # Con negates).
+Once per Long Rest, a creature you hit forgets its own name for # minute (Disadvantage on Wisdom and Charisma saving throws).
+Once per Long Rest, a creature you hit is Poisoned for # minute (DC # Con).
+Once per Long Rest, a creature you hit is swallowed by darkness: Blinded and #d# necrotic each turn for # minute (DC # Con ends).
+Once per Long Rest, a creature you hit takes #d# poison and is Poisoned for # minute (DC # Con half and not Poisoned).
+Once per Long Rest, a crushing hug: #d# bludgeoning and Grappled (DC #).
+Once per Long Rest, a gaze that petrifies a creature for # minute (DC # Con).
+Once per Long Rest, a hit can sever a creature's link to another plane (it is banished, DC # Cha).
+Once per Long Rest, a hit deals +#d# damage and you regain half of it.
+Once per Long Rest, a hit deals +#d# thunder and knocks the target Prone.
+Once per Long Rest, a hit that would drop you to # HP leaves you at # HP.
+Once per Long Rest, a lightning line (#d#, # ft, DC # Dex half).
+Once per Long Rest, a lightning line: #d# (DC # Dex half).
+Once per Long Rest, a psychic blast deals #d# psychic in a # ft cone (DC # Int half, Stunned on a fail).
+Once per Long Rest, a psychic gale deals #d# psychic in a # ft cone (DC # Int half).
+Once per Long Rest, a shriek deals #d# thunder in a # ft cone (DC # Con half).
+Once per Long Rest, a wail deals #d# psychic to creatures within # ft (DC # Wis half).
+Once per Long Rest, a wail drops creatures to # HP (DC # Con, #d# psychic on a success).
+Once per Long Rest, a weapon you touch becomes magical and deals +#d# fire for # hour.
+Once per Long Rest, a web of fiendish silk Restrains every enemy within # ft (DC # Dex).
+Once per Long Rest, after an enemy succeeds on a save, it must reroll and use the lower result.
+Once per Long Rest, allies within # ft gain +# AC for # minute.
+Once per Long Rest, an #d# cold breath (# ft cone, DC # Con half).
+Once per Long Rest, an acid line (# ft, #d#, DC # Dex half).
+Once per Long Rest, an acid line (#d#, # ft, DC # Dex half).
+Once per Long Rest, an avalanche: #d# cold in a # ft line (DC # Dex half).
+Once per Long Rest, an eruption: #d# fire in a # ft radius (DC # Dex half).
+Once per Long Rest, an hour of rest passes for you in a single minute.
+Once per Long Rest, animate two trees as allies for # minute.
+Once per Long Rest, ask the DM one question about the past or the future; the answer is true.
+Once per Long Rest, ask the DM one yes-or-no question and get a true answer.
+Once per Long Rest, become a dire wolf for # hour (as Weaveshift (#nd level; #th at level #) on yourself).
+Once per Long Rest, become a dire wolf for # hour (as Weaveshift (#nd level; #th at level #), self).
+Once per Long Rest, become a perfect copy of a creature you can see for # hour.
+Once per Long Rest, become fire for # minute: #d# fire to creatures you pass through.
+Once per Long Rest, become immune to all damage until the end of your next turn.
+Once per Long Rest, become incorporeal for # minute: move through creatures and objects, resistance to all damage except force and radiant.
+Once per Long Rest, become invisible for # hour or cast Frostbloom (#nd level, DC #; #th at level #).
+Once per Long Rest, become invisible for # minute and Consume Life on a creature at # HP.
+Once per Long Rest, become invisible for # minute.
+Once per Long Rest, become invisible for # minutes.
+Once per Long Rest, become invisible in darkness until you attack.
+Once per Long Rest, become invisible until you attack (# minute).
+Once per Long Rest, become smoke for # minute: resistance to nonmagical damage and you can pass through #-inch gaps.
+Once per Long Rest, blow it: fiends of CR # or lower within # ft must serve you for # hour.
+Once per Long Rest, call a falling star: #d# radiant in a # ft radius within # ft (DC # Dex half).
+Once per Long Rest, cast Aetherundoing (#nd level, DC #; #th at level #) without a slot.
+Once per Long Rest, cast Banishment (DC #) without a slot.
+Once per Long Rest, cast Whisperyoke (#st level) without a slot.
+Once per Long Rest, cast any #th-level wizard spell without a slot.
+Once per Long Rest, cast any spell of #th level or lower without a slot (the DM may set a price).
+Once per Long Rest, cast any spell of #th level or lower without a slot.
+Once per Long Rest, charge # ft and knock a target Prone (DC # Str).
+Once per Long Rest, choose fire breath (#d#, DC #) or weakening breath (Disadvantage on Strength for # minute).
+Once per Long Rest, cold breath: #d# in a # ft cone (DC # Con half).
+Once per Long Rest, command the weather within a mile.
+Once per Long Rest, command up to three creatures that live underground (Command, DC #).
+Once per Long Rest, creatures of your choice within # ft are Charmed by shimmering light for # minute (DC # Wis).
+Once per Long Rest, creatures that see the light are Charmed by you for # minute (DC # Wis).
+Once per Long Rest, deal #d# necrotic to a creature within # ft and regain that much HP (DC # Con half).
+Once per Long Rest, drain the coin for #d# healing and Advantage on all saves for # minute.
+Once per Long Rest, encase an ally at # HP in ice: they are stable and take no damage for # round.
+Once per Long Rest, end one condition on yourself as a Reaction.
+Once per Long Rest, end the Frightened condition on yourself.
+Once per Long Rest, engulf a creature: Restrained and #d# acid each turn (DC # Dex).
+Once per Long Rest, every ally within # ft gains #d# temporary HP and a # ft fly speed for # minute.
+Once per Long Rest, fire breath (#d#, # ft cone, DC # Dex half) and two attacks.
+Once per Long Rest, fire breath: #d# in a # ft cone (DC # Dex half).
+Once per Long Rest, fly # ft and breathe water for # hour.
+Once per Long Rest, fly # ft and deal #d# thunder to each creature you pass over (DC # Con half).
+Once per Long Rest, fly # ft for # hour and grapple a Huge creature in flight.
+Once per Long Rest, fly # ft for # minutes.
+Once per Long Rest, fly # ft for # minutes; while flying, your first hit each turn deals +#d# radiant.
+Once per Long Rest, freeze a creature in place (DC # Con) for # round.
+Once per Long Rest, freeze time around a creature: it is Paralyzed for # round (DC # Con).
+Once per Long Rest, gain # temporary HP and Advantage on Strength checks for # minute.
+Once per Long Rest, gain # temporary HP.
+Once per Long Rest, grow to Large size for # minute (as Motechange (#nd level)) and gain a fly speed of # ft.
+Once per Long Rest, jump three times as far for # minute.
+Once per Long Rest, paralyzing breath: a # ft cone, DC # Con or Paralyzed for # minute.
+Once per Long Rest, petrify a creature that sees you (DC # Con, Restrained then stone).
+Once per Long Rest, poison breath (#d#, # ft, DC # Con).
+Once per Long Rest, poison breath: #d# in a # ft cone (DC # Con half).
+Once per Long Rest, push or pull every creature within # ft # ft (DC # Str negates).
+Once per Long Rest, rage for # minute: +# damage, resistance to bludgeoning, piercing and slashing.
+Once per Long Rest, raise a fallen humanoid as a zombie that obeys you.
+Once per Long Rest, raise three ghouls that obey you for # hour.
+Once per Long Rest, raise two dead creatures as fungal zombies under your control for # hour.
+Once per Long Rest, raise two zombies that follow you for # hour.
+Once per Long Rest, reroll a failed saving throw.
+Once per Long Rest, reroll any d# and add a d#.
+Once per Long Rest, reroll any one d# and keep either result.
+Once per Long Rest, revive a creature that died this round with # HP.
+Once per Long Rest, rewind six seconds: undo one attack or save that just happened.
+Once per Long Rest, ring it: creatures of your choice within # ft take #d# thunder and catch fire (#d# fire each turn, DC # Dex ends).
+Once per Long Rest, roar: Frightened, then Deafened, then Stunned (DC # Wis) in sequence.
+Once per Long Rest, roll a d# at dawn and keep the result; you may replace any d# roll with it that day.
+Once per Long Rest, see one future moment: reroll any roll in the next minute.
+Once per Long Rest, set the item ablaze for # minute: +#d# fire.
+Once per Long Rest, speak with a dead creature for # minute.
+Once per Long Rest, stabilise a dying creature by touch as a Bonus Action.
+Once per Long Rest, steam breath: #d# in a # ft cone (DC # Con half).
+Once per Long Rest, step into a shadow and out of another within # ft.
+Once per Long Rest, step through shadows to a point up to # ft away.
+Once per Long Rest, summon a griffon mount that serves for # hours.
+Once per Long Rest, summon six spectral soldiers for # minute (as Gleamhost (#nd level), each).
+Once per Long Rest, summon three shadows that obey you for # minute.
+Once per Long Rest, swallow a Medium creature: it is Blinded and Restrained, #d# acid each turn (DC # Str to escape).
+Once per Long Rest, take an extra full turn right after this one.
+Once per Long Rest, take an extra reaction this round.
+Once per Long Rest, teleport # ft and make an attack.
+Once per Long Rest, teleport # ft as a Bonus Action.
+Once per Long Rest, tentacles erupt: up to # creatures Restrained (DC # Str) and #d# bludgeoning each turn.
+Once per Long Rest, the ground in a # ft radius becomes difficult terrain and creatures there fall Prone (DC # Dex).
+Once per Long Rest, the target burns for #d# at the start of each of its turns for # minute (DC # Con ends it).
+Once per Long Rest, trap a dying creature's soul and ask it three questions before it moves on.
+Once per Long Rest, undead within # ft are Turned (DC # Wis) as the bell tolls underwater.
+Once per Long Rest, undead within # ft are destroyed if they have # HP or fewer, otherwise Turned (DC # Wis).
+Once per Long Rest, when an ally within # ft dies, they return to life with # HP at the end of your next turn.
+Once per Long Rest, when reduced to # HP you drop to # instead.
+Once per Long Rest, when you drop to # HP you rise with half your HP and deal #d# fire to creatures within # ft.
+Once per Long Rest, when you drop to # HP, rise at full HP.
+Once per Long Rest, when you drop to # HP, you drop to # HP instead and turn invisible until the end of your next turn.
+Once per Long Rest, when you would die, you return at half HP # minute later.
+Once per Long Rest, wreathe the item in flame: +#d# fire for # minute.
+Once per Long Rest, you and a willing creature step into the Ethereal Plane for # minute.
+Once per Long Rest, you and an ally fly # ft for # minutes.
+Once per Long Rest, you can squeeze through any gap # inch wide for # minute.
+Once per Long Rest, your armor fights on its own: a spiritual weapon for # minute.
+Once per Long Rest, your body burns: #d# fire to creatures within # ft each turn for # minute.
+Once per Short Rest, Advantage on one attack roll.
+Once per Short Rest, Arcundoing (#nd level, DC #); webs never hold you.
+Once per Short Rest, Disengage or Hide as a Bonus Action.
+Once per Short Rest, Windleap (#nd level) leaving a trail of harmless sparks.
+Once per Short Rest, a charge that deals +#d#.
+Once per Short Rest, a creature that sees you makes a DC # Constitution saving throw or is paralysed for # round.
+Once per Short Rest, a creature you hit is Paralyzed until the end of its next turn (DC # Con negates).
+Once per Short Rest, a diving strike deals +#d# damage and knocks the target Prone.
+Once per Short Rest, a hit paralyzes a non-elf for # round (DC # Con).
+Once per Short Rest, a hit restrains the target (DC # Str).
+Once per Short Rest, a leap: creatures where you land are knocked Prone and take #d# (DC # Str).
+Once per Short Rest, an undead of CR # or lower obeys a one-word command (DC # Wis).
+Once per Short Rest, cold breath: #d# in a # ft cone (DC # Dex half).
+Once per Short Rest, fire breath: #d# in a # ft cone (DC # Dex half).
+Once per Short Rest, fire one of three eye rays: sleep, slow or #d# force (DC #).
+Once per Short Rest, fire three spikes (#d# each, # ft).
+Once per Short Rest, gore: #d# piercing and knocked back # ft and Prone.
+Once per Short Rest, hurl a rock: #d# bludgeoning, # ft.
+Once per Short Rest, step into one tree and out of another within # ft.
+Once per Short Rest, turn a missed attack into a hit.
+Once per campaign, during a forging, the forge can call on each legend: +# at the Awakening and +# to its essence.
+Once per creature per day, you know when a creature within # ft lies to you.
+Once per day each, the wearer can fly through void-space and teleport # feet by briefly stepping out of reality entirely.
+Once per day, Aggressive: move up to your speed toward an enemy as a Bonus Action.
+Once per day, Arcchain (#nd level, DC #; #rd at level #).
+Once per day, Bastionshell (#nd level; #rd at level #) for # minute.
+Once per day, Gloamveil (#st level) and Mistshroud (cantrip).
+Once per day, Mistshroud (cantrip) of a larger size.
+Once per day, Mistsight (#nd level; #th at level #).
+Once per day, Mossmask (#st level) or Windleap (#nd level).
+Once per day, Moteunravel (#nd level; #rd at level #).

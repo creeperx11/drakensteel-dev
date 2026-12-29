@@ -8,7 +8,8 @@ const site = process.argv[2]; if (!site) { console.error('usage: split-site.js <
 function split(page, dir, min) {
   const file = path.join(site, page), out = path.join(site, dir);
   fs.mkdirSync(out, { recursive: true });
-  for (const f of fs.readdirSync(out)) if (/^[a-f0-9]{16}\.js$/.test(f)) fs.unlinkSync(path.join(out, f));
+  if (!split.cleared[dir]) { split.cleared[dir] = 1; for (const f of fs.readdirSync(out)) if (/^[a-f0-9]{16}\.js$/.test(f)) fs.unlinkSync(path.join(out, f)); }
+  if (!fs.existsSync(file)) return;
   let html = fs.readFileSync(file, 'utf8'), n = 0, bytes = 0;
   html = html.replace(/<script>([\s\S]*?)<\/script>/g, (all, js) => {
     if (js.length < min) return all;
@@ -19,5 +20,8 @@ function split(page, dir, min) {
   fs.writeFileSync(file, html);
   console.log(page + ': ' + n + ' scripts (' + Math.round(bytes / 1024) + ' KB) moved to /' + dir + '/; page now ' + Math.round(Buffer.byteLength(html) / 1024) + ' KB');
 }
+split.cleared = {};
 split('GrandForge.html', 'dm', 30000);
 split('Player.html', 'p', 30000);
+// translated pages share the same hashed files where their scripts are the same
+fs.readdirSync(site).filter(f => /^(GrandForge|Player)\.[a-z]{2}\.html$/.test(f)).forEach(f => split(f, /^GrandForge/.test(f) ? 'dm' : 'p', 30000));

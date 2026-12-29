@@ -1,0 +1,400 @@
+Call Lightning, no concentration, #/day; turn undead as a #th-level cleric, #/rest
+Call a player for each check from the call panel, or roll yourself.
+Call an ancestor to advise you each dawn; Advantage on saves vs sleep and illusions
+Call an ancestor to advise you each dawn; cast one spell with no verbal parts each turn
+Call an ancestor to advise you each dawn; command once per Short Rest
+Call an ancestor to advise you each dawn; counterspell once per Short Rest
+Call an ancestor to advise you each dawn; invisible for # round after you are hit, #/rest
+Call an ancestor to advise you each dawn; revivify once per Long Rest
+Call an ancestor to advise you each dawn; take one extra action, #/Long Rest
+Call an ancestor to advise you each dawn; turn undead as a #th-level cleric, #/rest
+Call down a rare legendary event on this forging
+Call one now on the current technique step: the table decides to push through (essences count double, +# Instability) or wait it out.
+Call rolls to it, give it finds, let it choose materials.
+Calls stay open when you switch benches; a roll from another bench waits there until you open it.
+Calm and watchful.
+Calm days
+Campaign arc planner, 🧭 session zero (answered on phones) and 📥 D&D Beyond item import (Before the night)
+Campaign stage # (up to level #): the # Dungeon Master's Guide suggests items up to Uncommon.
+Campaign stage, checks, cap and players in one go
+Can absorb spells up to #th level and grants +# AC from the magical shielding.
+Can be thrown as a poison instead (DC #)
+Can copy creatures, objects, or spells.
+Candor Crystal (◎)
+Candor Glass (◎◈)
+Cannith's Masterwork
+Cannot be Frightened.
+Cannot be disarmed against your will and never rusts or dulls.
+Cannot be disarmed by any means.
+Cannot be disarmed or knocked Prone; bane, no concentration, #/rest
+Cannot be disarmed or knocked Prone; bind a creature with spectral chains (Restrained # min), #/rest
+Cannot be disarmed or knocked Prone; cast one spell with no verbal parts each turn
+Cannot be disarmed or knocked Prone; command once per Short Rest
+Cannot be disarmed or knocked Prone; lightning Bolt once per Short Rest
+Cannot be disarmed or knocked Prone; reroll one failed save, #/rest
+Cannot be disarmed or knocked Prone; see through illusions within # ft
+Cannot be disarmed or knocked Prone; stoneskin once per Long Rest
+Cannot be disarmed or knocked Prone; take one extra action, #/Long Rest
+Cannot be disarmed or knocked Prone; wild Shape (CR #) once per Long Rest
+Cannot be held, disarmed, sundered, or affected by any physical force from the Material Plane.
+Cannot be rusted by any means.
+Cannot be surprised.
+Cannot move >#ft, Restrained, #d# Force if forced
+Cannot move more than #ft, Restrained, Force damage if forced.
+Cannot reach the connection service (#.peerjs.com): check the internet, or try another network or browser.
+Canopy Silk (✿ϟ)
+Cantrip multiple enemies at once if they're close together.
+Captain Mara Vell wants a Vehicle item, Rare or bet
+Captain Mara Vell wants a Vehicle item, Rare or better
+Captain Mara Vell wants a Vehicle item, Rare or better (# coin, # renown)
+Careful work has no roll penalty.
+Carries a dragonmark's spark
+Carry it a week without using it in anger.
+Carry the item through deep caves or under a mountain for a full day.
+Carrying capacity doubled; Advantage on saves against being knocked Prone.
+Carving star metal disrupts its cosmic alignment, creating a constant low-level dissonance that breaks the wielder's concentration on spells.
+Cast Cure Wounds (#nd level) #/long rest.
+Cast Disintegrate once per rest.
+Cast Etherealness once per day, or Misty Step at will, as shown.
+Cast Fireball at will.
+Cast Speak with Dead at will, once per corpse.
+Cast Thunderwave (DC #) #/short rest.
+Cast Wall of Fire once per day.
+Cast one #th-level spell once per day.
+Cast one spell per day without a slot; Advantage on saves vs sleep and illusions
+Cast one spell per day without a slot; counterspell once per Short Rest
+Cast one spell per day without a slot; detect Thoughts at will
+Cast one spell per day without a slot; lightning Bolt once per Short Rest
+Cast one spell per day without a slot; lucky: # luck points per Long Rest
+Cast one spell per day without a slot; maximise one spell, #/Long Rest
+Cast one spell per day without a slot; reroll one failed save, #/rest
+Cast one spell per day without a slot; see through illusions within # ft
+Cast one spell per day without a slot; turn undead as a #th-level cleric, #/rest
+Cast one spell with no verbal parts each turn.
+Cast one spell with no verbal parts each turn; Advantage on Wisdom saving throws vs charm
+Cast one spell with no verbal parts each turn; banish a creature # round on a failed save, #/rest
+Cast one spell with no verbal parts each turn; darkvision # ft
+Cast one spell with no verbal parts each turn; speak with Dead once per Long Rest
+Cast one spell with no verbal parts each turn; zone of Truth once per Long Rest
+Castle fortifications crumble before them.
+Categories with no nominees are skipped.
+Cauldron Iron (❧✹)
+Celestial Wings
+Chain From the Celestial Gate (∞☀▣)
+Chain of Seven Sins (∞✠◈)
+Chain of the First Anchor (≈∞⚒)
+Chainblade / Grappling Bow / Bastion of Chains / Binding Rod / Binding Rod / Binding Rod / Binding Rod / Binding Rod / Binding Rod / Binding Rod / Binding Rod / Binding Rod
+Chained Angel's Halo (☀∞✠❃▣)
+Chains to # nearby targets for half damage.
+Chainweave relies on flexible chain links.
+Challenge a rival at the material step.
+Challenge them to compare your best item with their reputation.
+Champions want blades
+Chance Dust (✤)
+Chance Glass (✤✥)
+Chance Thread (✤≈◎)
+Chaos Mushroom worked with luck infusion
+Charisma DC # or the city watch arrives.
+Charm Dust (✤)
+Charnel Bloom (❧❥✿ϡ)
+Check the internet connection; the page retries by itself.
+Checks # easier, #% less Instability, #% more renown and coin.
+Checks # harder, #% more Instability, #% less renown and coin.
+Cheerful and reckless.
+Chilling Roar
+Chitin is organic material.
+Chitin's natural camouflaging properties, held by supple leather straps that conform to the body's contours, create armor that moves and bends like a second skin.
+Choir Fire
+Choir Forging
+Chokes (-# to damage rolls).
+Choose a material.
+Choose a technique.
+Choose any material at the material step instead of rolling.
+Choose how big the forge is for this table.
+Choose it before the first step.
+Choose one of two options.
+Choose what to prepare and the forge does it in one go, then gives you a prep sheet to copy or print.
+Chorus Fletch
+Cinder Bell (✹♪✠)
+Cinder Edge
+Cinder Ore (✹)
+Cinderwyrm Fang (✹✥ϡ✠)
+Clarity Pearl (◎)
+Clashes (-# to attack rolls).
+Claw Ore (✥✤❃)
+Claw Scale (✥)
+Clay Heart worked with clay shaping
+Clean work pours more essence in.
+Cleansed (-# to damage rolls).
+Clears only the forging in progress if the forge gets stuck
+Clears the session recap, rolls new weather, opens a new market day, and posts two commissions from the current city.
+Click one here or on the map (⛰ layer) to read it and explore it.
+Clockwork Keys worked with hollow body
+Clockwork Setting worked with clock dial
+Clockwork at legendary quality creates a self-winding mechanism that grants True Sight, periodic Haste, and +# AC from mechanical precision.
+Clockwork at mythic quality creates a self-sustaining perpetual motion engine.
+Close your eyes.
+Cloud Bark (✦◉)
+Cloud Dust (✦)
+Cloud Giant's Crown (♔ϟ✦◈)
+Cloud Giant's Signet (✦♔ϟ)
+Cloud Quartz (ϟ◐)
+Cloud Silk (ϟ◐)
+Cloud Silk worked with storm weave
+Cloud save works on the forge's Claude page (claude.ai).
+Clouded (-# to attack rolls).
+Cloudsilk Thread (✦✚◐)
+Clover Scale (✤✥)
+Clover Thread (✤)
+Clumped (-# to damage rolls).
+Coal dust at legendary quality creates self-igniting fletching.
+Coal dust at mythic quality creates self-igniting arrows so powerful they explode like Fireballs.
+Coal dust's heat-generating properties melt frostpine's frozen surface.
+Coffin Nail of the First King (∞✠♔)
+Coin comes from every forging (more for higher tiers), from fulfilled commissions and from beating rivals.
+Cold Aura (Slow), Cone of Cold #/day
+Cold Iron Jointing worked with iron binding: their shared essence runs true.
+Cold Iron Rivets worked with iron bracing
+Cold Iron Torc worked with prong setting
+Cold forge joining eliminates all flexibility, creating rigid joints that can't absorb impact.
+Cold forging combined with frost quenching achieves true absolute zero within the armor's structure.
+Cold iron
+Cold iron already exists at supernaturally low temperatures.
+Cold iron already hurts fey because it exists outside the natural order.
+Cold iron is inherently brittle.
+Cold quench at mythic quality achieves absolute zero.
+Cold quenching at legendary quality achieves deep cryogenic saturation.
+Cold quenching frostpine pushes its cryogenic properties to absolute zero.
+Cold snap
+Color Spray
+Colors no one has a name for dance over the anvil.
+Colossus Core (◆▣⚒☀)
+Colours are too bright and time runs strangely.
+Combined with Brutal, critical hits punch through anything.
+Combined with the Brutal property, critical hits deal devastating extra damage.
+Combined, the armor moves like water
+Combined, they create an almost seamless defensive shell.
+Combining them creates armor that is simultaneously trying to be ethereal and solid.
+Combo chains
+Comet Heart (✦✹◷※)
+Coming-up events on the calendar, 🏗 room levels for the smithy, 🎓 apprentice story beats with choices, and a 📱 DM tablet view for a second screen.
+Command #/day, allies +# to attack rolls
+Command #/day, allies +# to attack rolls within #ft
+Command once per Short Rest; +#d# radiant vs fiends and undead
+Command once per Short Rest; Advantage on saves vs confusion
+Command once per Short Rest; inspire: give an ally +#d# once per Short Rest
+Command once per Short Rest; lucky: # luck point per Long Rest
+Command once per Short Rest; speak with Dead once per Long Rest
+Command once per Short Rest; zone of Truth once per Long Rest
+Commission board (take a job for bonus renown)
+Commission posted
+Commission posted 📜 A new contract is on every phone
+Common parts are cheap, fine parts better, prime parts dear, and tougher monsters fetch more.
+Complete a verse for a boon on every party item; reveal all # lines and the Prophecy names the party.
+Complete immunity to all breath weapons
+Complete immunity to poison and disease.
+Complete mastery over shadow.
+Completing a group (a region's finds, the relics, the titan parts…) pays the forge # coin plus # per material in it.
+Compound curve at mythic quality achieves mechanical transcendence.
+Compound curving at legendary quality achieves mechanical perfection.
+Compound curving requires materials that can handle extreme tension.
+Compound curving steel creates the most mechanically efficient crossbow possible.
+Con modifier HP as a bonus action.
+Cone of Cold once per Long Rest; +# AC against the first hit each round
+Cone of Cold once per Long Rest; cast one spell with no verbal parts each turn
+Cone of Cold once per Long Rest; control Water once per Long Rest
+Cone of Cold once per Long Rest; counterspell once per Short Rest
+Cone of Cold once per Long Rest; greater Restoration once per Long Rest
+Cone of Cold once per Long Rest; lightning Bolt once per Short Rest
+Cone of Cold once per Long Rest; reroll one failed save, #/rest
+Cone of Cold once per Long Rest; stoneskin once per Long Rest
+Cone of Cold once per Long Rest; take one extra action, #/Long Rest
+Cone of Cold once per day.
+Conjure Animals #/day, Wild Shape keeps concentration
+Connect players (or forge an item for someone) to pledge them.
+Consecutive successes.
+Constitution saving throw or paralysed # round, #/day; bane, no concentration, #/rest
+Constitution saving throw or paralysed # round, #/day; bind a creature with spectral chains (Restrained # min), #/rest
+Constitution saving throw or paralysed # round, #/day; invisible for # round after you are hit, #/rest
+Constitution saving throw or paralysed # round, #/day; see through illusions within # ft
+Constitution saving throw or paralysed # round, #/day; wild Shape (CR #) once per Long Rest
+Control Water once per Long Rest; +# spell save DC
+Control Water once per Long Rest; +#d# thunder on your spells
+Control Water once per Long Rest; +#d# to healing you give
+Control Water once per Long Rest; inspire: give an ally +#d# once per Short Rest
+Control Water once per Long Rest; lesser Restoration once per Long Rest
+Control Water once per Long Rest; lucky: # luck point per Long Rest
+Control Water once per Long Rest; slow a foe # ft on a hit (once per turn)
+Control Weather once per day.
+Cooled (-# to damage rolls).
+Copper Coil worked with prong setting
+Copper wire at legendary quality creates a permanent lightning conduit.
+Copy any item into a D&D Beyond homebrew magic item. 🜏 Reveal a hidden curse at the right moment, on the owner's phone and the TV.
+Coral Bone (≈◆)
+Coral Pearl (≈✤)
+Coral Scale (≈❃)
+Coral Script (≈◎)
+Coral Thread (≈)
+Count down roll calls on the TV and nudge the player
+Countdown to the next session on the TV and phones
+Counterspell at will.
+Counterspell once per Short Rest; silence once per Short Rest
+Counterspell once per Short Rest; speak with Dead once per Long Rest
+Counterspell once per day.
+Cracked (-# to damage rolls).
+Cracked molds
+Cracks (-# to attack rolls).
+Cracks (-# to damage rolls).
+Cracks close.
+Cracks spider-web through every gem, destroying their ability to channel or store magical energy.
+Crag Scale (◆♔)
+Crag Scale (◆⚒)
+Creation forge
+Creatures below half HP take +#d# more.
+Creatures can tell that what you say is true when you choose.
+Creatures can't lie in your presence (DC # Cha).
+Creatures cannot cast spells with a verbal component within # ft of you unless you allow it.
+Creatures immune to poison are only resistant to your poison.
+Creatures inside cannot cast spells with a verbal component.
+Creatures inside pass a DC # Str save or are pulled to the center and restrained.
+Creatures killed by the item cannot be raised for # day.
+Creatures never wake from natural sleep because of noise you make.
+Creatures of light treat them as a fiend.
+Creatures of your choice that can see the item have disadvantage on saves against being charmed by you.
+Creatures passing through take #d# cold and are blinded until their next turn (DC # Con negates).
+Creatures restrained by you have disadvantage on saves to escape.
+Creatures slowed by you have disadvantage on Dex saves.
+Creatures smaller than you need a DC # check to escape your grapple.
+Creatures that enter or start their turn in the aura must make a Wisdom saving throw or be Frightened.
+Creatures that fail a save against your cold effects are also paralyzed until the end of their next turn.
+Creatures that get close feel their muscles weakening.
+Creatures that hit you in melee have Disadvantage on their next attack roll as the item drags at them.
+Creatures that hit you in melee lose # ft of speed until their next turn.
+Creatures that hit you in melee take #d# necrotic and cannot regain HP until their next turn.
+Creatures that hit you in melee take #d# piercing and are Poisoned until the end of their next turn.
+Creatures that hit you in melee take #d# piercing.
+Creatures that hit you in melee take #d# poison.
+Creatures that lie within # ft of you have Disadvantage on their next attack.
+Creatures that lie within # ft of you take #d# radiant.
+Creatures that start their turn within # ft of you have disadvantage on saves against being frightened.
+Creatures that survive the ocean's crushing depths develop incredible resilience.
+Creatures within # feet of the impact point must make a Strength saving throw or be knocked Prone.
+Creatures within # ft of you are Poisoned while you choose.
+Creatures within # ft of you cannot become invisible.
+Creatures within # ft of you cannot cast spells with verbal components.
+Creatures within # ft of you cannot teleport or become ethereal.
+Creatures within # ft start their turn Poisoned (DC # Con).
+Creatures within cannot cast verbal spells.
+Creatures within range are pulled toward the center by crushing gravitational force that they cannot escape.
+Creatures within take #d# Force/turn.
+Creatures you deal cold damage to have -# AC until your next turn.
+Creatures you deal fire damage to cannot regain HP until the start of your next turn.
+Creatures you deal fire damage to have disadvantage on their next Int, Wis or Cha save before your next turn.
+Creatures you deal thunder damage to are deafened and blinded until the end of their next turn (DC # Con negates).
+Creatures you have grappled before cannot escape you on their first try.
+Creatures you have slowed take +#d# cold the next time you hit them.
+Creatures you hit can't cast spells with verbal components until your next turn.
+Creatures you hit can't regain HP until the start of your next turn.
+Creatures you hit cannot be invisible until your next turn.
+Creatures you hit cannot call out until your next turn.
+Creatures you hit cannot regain HP for # minute.
+Creatures you hit cannot regain HP until the start of your next turn and take #d# necrotic at the start of their turns until they spend an action to scrape the rot away.
+Creatures you hit cannot speak or cast spells with verbal components until the end of their next turn (DC # Con negates).
+Creatures you hit have their speed halved until your next turn.
+Creatures you hit on snow or ice fall prone (DC # Str negates).
+Creatures you kill rise as zombies under your command for # hour; bane, no concentration, #/rest
+Creatures you kill rise as zombies under your command for # hour; counterspell once per Short Rest
+Creatures you kill rise as zombies under your command for # hour; resist poison and disease
+Creatures you kill rise as zombies under your command for # hour; spirit Guardians once per Long Rest
+Creatures you kill rise as zombies under your command for # hour; wild Shape (CR #) once per Long Rest
+Creatures you put to sleep cannot be woken except by you or a Wish.
+Creatures you reduce to # HP can't be stabilised by magic until your next turn.
+Crimson Heart (❥✿ϡ※◷)
+Critical hits against slowed or restrained creatures deal maximum dice.
+Critical hits against the wearer are treated as normal hits.
+Critical hits against you become normal hits.
+Critical hits bypass all defensive layers entirely.
+Critical hits ignore all cover.
+Critical hits knock the target prone.
+Critical impacts trigger cascade fractures through these fault lines.
+Critical impacts trigger resonance fracture in the string.
+Criticals on #-#.
+Cross frozen water or a glacier on foot, carrying the item.
+Cross to another plane, or through a portal, carrying the item.
+Crowds and coin
+Crown Edge
+Crown Gold Trim worked with wild tuning
+Crown Ink worked with tribal bands
+Crown of Hoarfrost (❄♔◈)
+Crown of Living Smoke (✹☾♔)
+Crown of Wild Antlers (✥♔✿ϟ)
+Crown of the Ninth Pit (♔✠▣✹)
+Crown of the Sand King (⁂♔◆▣)
+Crown of the Storm King (ϟ♔▣✠)
+Crushed Joints
+Crypt Iron (✠⚒)
+Crystal Dragon Scale (☀✦◆◐)
+Crystal heart at legendary quality becomes a perfect arcane amplifier, boosting the Spell DC of all weapon effects by # and absorbing low-level spells.
+Crystal heart at mythic quality becomes the ultimate arcane focus.
+Crystal lens at legendary quality achieves perfect optical clarity.
+Crystal-on-crystal construction creates harmonic resonance fracture points.
+Crystalized mana's stored spell energy is released passively each rest.
+Ctrl+K now finds materials, monsters, harvests, item parts, books and rules too; every window has a ? that explains it.
+Cunning
+Cured (-# to damage rolls).
+Cursed (-# to attack rolls).
+Customers tell you more
+Cyclops Lens (◈◎)
+DC # Constitution saving throw or Restrained for # turn.
+DCs -#
+DCs rise more slowly than characters improve, so smiths get better at the forge as they level: an average technique fails about #% of the time for a new character and about #% at Mythic.
+Daily Spell.
+Damage below # never breaks your concentration.
+Damage dealt is real.
+Damage from this blade comes from outside the multiverse's normal physics
+Damage received is erased as if it never happened.
+Dark blue-black, from the deep: binding power.
+Dark tendrils visibly pull from the corpse into the wielder.
+Darkvision # feet (or +# feet if you have it), and you can't be surprised while awake.
+Darkvision # feet.
+Darkvision # ft (or +# ft if you already have it).
+Darkvision # ft, immune to being Frightened.
+Darkvision cannot see you.
+Darkwood Frame worked with lost-wax casting: their shared essence runs true.
+Darkwood's supernatural lightness, channeled through a spirit-infused string, makes the bow an extension of the wielder's body.
+Dash as a Bonus Action.
+Dawn Dew Pearl (✚☀✿)
+Dawnblade / Sunshot / Aegis of Dawn / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal / Sun-Seal
+Daylight and Sunbeam once per Long Rest; +#d# fire on spells; ignite on a crit
+Daylight and Sunbeam once per Long Rest; Advantage on saves vs sleep and illusions
+Daylight and Sunbeam once per Long Rest; allies within # ft gain +# to saves
+Daylight and Sunbeam once per Long Rest; command once per Short Rest
+Daylight and Sunbeam once per Long Rest; greater Restoration once per Long Rest
+Daylight and Sunbeam once per Long Rest; lucky: # luck points per Long Rest
+Daylight and Sunbeam once per Long Rest; regain one #rd-level slot, #/Long Rest
+Daylight and Sunbeam once per Long Rest; reroll one failed save, #/rest
+Daylight and Sunbeam once per Long Rest; revivify once per Long Rest
+Daylight and Sunbeam once per Long Rest; see through illusions within # ft
+Daylight and Sunbeam once per Long Rest; spirit Guardians once per Long Rest
+Days pass here, with travel, and with the calendar.
+Dead God's Thought (◈❃◎✠✦)
+Deadwater
+Death Knell Bell (✠♪❃∅)
+Death Lord's Ring (✠♔❃∞❧)
+Death Mask of the Plague Lord (❧✠◈)
+Death Wail
+Deathknell / Fated Arrow / Grave Plate / Book of Endings / Book of Endings / Book of Endings / Book of Endings / Book of Endings / Book of Endings / Book of Endings / Book of Endings / Book of Endings
+Deathless Pact
+Deathless Volley
+Decay Ingot (❧❥)
+Decay Shard (❧ϡ♔)
+Decide the result of each step for a story moment; the dice still show
+Decide what happens before it happens, for a story moment.
+Decipher a script or rune nobody else could read.
+Dedicate a forging to a god, forge at midnight, under a full moon or in a storm, or let the real weather where you play affect the anvil.
+Deep Bark (≈)
+Deep Crystal Lattice (◈◆◎)
+Deep Dragon Scale (◉◈☾✥)
+Deep Ingot (≈)
+Deep Shard (≈❃)
+Deep cracks form throughout the metal.

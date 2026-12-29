@@ -1,0 +1,400 @@
+Mute.
+Myconid Adult
+Myconid Sovereign
+Myconid Sprout
+Mystic Glyph
+Mythic
+Mythic (#-#, one of #)
+Mythic Campaign
+Mythic expedition materials (#)
+Mythic materials
+Mythic moments
+Mythic work
+Mythic.
+Mythmaker
+Mythsmith
+Mythsmith.
+NPC smith generator
+NPC smith on TV
+NPC smiths
+NPCs post bounties for monster parts
+Nabassu
+Nagpa
+Nalfeshnee
+Name Glyph
+Name every item yourself
+Name it
+Name of Command
+Name of the great work (e.g.
+Name the creature
+Name the creature The forging was started over
+Name your table
+Name-Bound
+Nameless Tombstone Chip
+Naming ceremony
+Narwhal Tusk
+Narzugon
+Nat # on #-#
+Nat # on saves: heal #d#.
+Nat #: +#d# Dmg.
+Nat #: -# Max HP.
+Nat #: Aged (Speed Halved)
+Nat #: Allergy (Poisoned)
+Nat #: Angry Spirit
+Nat #: Arcane Backlash
+Nat #: Arrogance
+Nat #: Arrogance: Disadvantage Insight
+Nat #: Bad Luck
+Nat #: Bald (No Stealth)
+Nat #: Berserk.
+Nat #: Bleeds you (#d#)
+Nat #: Bleeds you: #d#
+Nat #: Blinded (Caster)
+Nat #: Blinded (Refraction)
+Nat #: Bound (Restrained)
+Nat #: Bruised
+Nat #: Burn #d#.
+Nat #: Burned
+Nat #: Burning (#d#/turn)
+Nat #: Burst (#d# Thunder)
+Nat #: Clanks
+Nat #: Clanks: Disadvantage Stealth
+Nat #: Cloudy.
+Nat #: Consumed (#d# Necro)
+Nat #: Corrupts.
+Nat #: Crush.
+Nat #: Curse.
+Nat #: Cursed (Disadvantage Saves)
+Nat #: Deaf
+Nat #: Deaf # hr
+Nat #: Deafened # hr
+Nat #: Deafened (Perm)
+Nat #: Deafened.
+Nat #: Demands food.
+Nat #: Disadvantage Perc.
+Nat #: Disadvantage Spell.
+Nat #: Disadvantage Stealth.
+Nat #: Disappointed: Disadvantage Wis
+Nat #: Dragon's Curse.
+Nat #: Drop on #.
+Nat #: Drowned (Speed #)
+Nat #: Echoes (Disadvantage Concentration)
+Nat #: Echoes: Disadvantage Concentration
+Nat #: Feral
+Nat #: Feral (Disadvantage Cha)
+Nat #: Feral: Disadvantage Cha
+Nat #: Frostbite
+Nat #: Glare
+Nat #: Grave Chill
+Nat #: Grave Rot
+Nat #: Greasy (Drop)
+Nat #: Greedy.
+Nat #: Haunted
+Nat #: Haunted (Disadvantage Wis)
+Nat #: Haunted: Disadvantage Wis
+Nat #: Heavy
+Nat #: Heavy Heart
+Nat #: Heavy.
+Nat #: Hunted.
+Nat #: Imploded (Force Dmg)
+Nat #: Itches: Disadvantage Stealth
+Nat #: Jam.
+Nat #: Jammed
+Nat #: Lone.
+Nat #: Lose #d# Int.
+Nat #: Lose all magic.
+Nat #: Lost (No Teleport)
+Nat #: Lost in Shadow
+Nat #: Loud.
+Nat #: Madness.
+Nat #: Migraine
+Nat #: Migraine (Disadvantage Int)
+Nat #: Migraine: Disadvantage Int
+Nat #: Mind Flayer (Stunned)
+Nat #: Moonstruck: Disadvantage Wis
+Nat #: Mute # hr
+Nat #: Night Terror
+Nat #: Night-Blind: Disadvantage Perception
+Nat #: Oathbreaker: Disadvantage Cha
+Nat #: Over-healed: Disadvantage Con
+Nat #: Over-measured: -# AC
+Nat #: Overgrowth
+Nat #: Overgrowth (-#ft Speed)
+Nat #: Overgrowth: -#ft Speed
+Nat #: Penance: Disadvantage Wis
+Nat #: Poisoned (Mercury)
+Nat #: Poisoned.
+Nat #: Possessed (Attacks Allies)
+Nat #: Possessed (Disadvantage Wis)
+Nat #: Possessed.
+Nat #: Possessed: Disadvantage Wis
+Nat #: Pranked: drop weapon
+Nat #: Pretender
+Nat #: Pretender: Disadvantage Cha
+Nat #: Restrained #t.
+Nat #: Restrained.
+Nat #: Rigid
+Nat #: Rigid (Disadvantage Concentration)
+Nat #: Rigid: -# AC
+Nat #: Sandblind
+Nat #: Seized
+Nat #: Self-Doubt
+Nat #: Self-Doubt (Disadvantage Insight)
+Nat #: Self-Judged (Disadvantage Saves)
+Nat #: Self-Judged: Disadvantage Saves
+Nat #: Self-Poisoned
+Nat #: Shatter.
+Nat #: Shattered.
+Nat #: Shatters.
+Nat #: Shocked
+Nat #: Shrieks
+Nat #: Silence.
+Nat #: Sin (Disadvantage Cha)
+Nat #: Sleep (Unconscious)
+Nat #: Slow -#ft.
+Nat #: Smite.
+Nat #: Snags: -#ft
+Nat #: Splinters
+Nat #: Spores
+Nat #: Startled: Disadvantage Perception
+Nat #: Sundered.
+Nat #: Thorns (#d#/turn)
+Nat #: Time Slip
+Nat #: Too Gentle
+Nat #: Too Soft
+Nat #: Undertow
+Nat #: Undertow: Prone
+Nat #: Unlucky
+Nat #: Usurped: Disadvantage Cha
+Nat #: Usurper
+Nat #: Weeping (Blinded)
+Nat #: Wrong (Random Target)
+Nat #: shoot again.
+Nation colors
+Natural #
+Natural Talent
+Natural d# (#-#)
+Nature's Guard
+Nebula Silk
+Nebulite
+Nebulite (✦)
+Nebulite Arcane Shield
+Nebulite Crystal Focus
+Nebulite Darkvision
+Nebulite Feather Rustle
+Neck Tuning
+Necrichor
+Necro Cantrip
+Necro Pit
+Necromancer
+Necrotic Angel Rejection
+Necrotic Cantrip
+Necrotic Flesh
+Necrotic Pit
+Necrotic Pit Blindness
+Necrotic Pit Corruption
+Necrotic Quench Desecration
+Necrotic Quench Scourging
+Necrotic Shadow Enhancement
+Necrotic spells ignore resistance #/day.
+Need only # hours of sleep
+Needlework
+Needlework Event
+Neh-thalggu
+Neogi
+Neogi Hatchling
+Neogi Master
+Neogi Void Hunter
+Neothelid
+Nergaliid
+Net Launcher
+Nets anything that tries to board
+Nettle Ingot
+Neutral
+Neutralized (No Poison)
+Neutralized (No Poison).
+Neutralized.
+Never Disadvantage
+Never Finished
+Never breaks; +# to Athletics when climbing.
+Never brilliant, never ruined.
+Never dulls.
+Never late
+Never lie about your work
+Never quench in water
+Never rusts.
+Never rusts; +# damage against constructs.
+Never sell your work
+Never surprised in plate.
+Never surprised.
+Never warps in water.
+New Cyre (Breland)
+New bounty
+New code
+New forge?
+New forging
+New gossip
+New market day
+New market day (prices follow demand)
+New party
+New rivals
+New season
+New setup name, e.g.
+New villain name
+News
+Newthrone (Q'barra)
+Next
+Next chapter
+Next session
+Next session countdown
+Next session's forge conditions, known in advance
+Next session's forge plan
+Next step, once this one is done
+Niern (Eldeen Reaches)
+Night
+Night Fletch
+Night Focus
+Night Hag
+Night Hag Heartstone
+Night Hag Heartstone (Pure)
+Night Iron
+Night Iron (☾❧)
+Night Iron Mail
+Night Kiln
+Night Lattice
+Night Mail
+Night Ore
+Night Owl Spirit
+Night Pearl
+Night Plate
+Night Scavver
+Night Squall
+Night Terror (Frightened # hr, #d# Psychic)
+Night Vigil
+Night Ward
+Night market
+Night-Blind
+Nightbloom
+Nightfang.
+Nightglass Grinding
+Nightglassed
+Nightkiln
+Nightmare
+Nightmare Drake
+Nightmare Edge
+Nightmare Mane
+Nightmare Polish
+Nightmare Rune
+Nightmare Shepherd
+Nightmare's Ethereal Heart
+Nightmares (Disadvantage Wis).
+Nightmares.
+Nightshade Ink
+Nightshade Root
+Nightstalker
+Nightveil Specter
+Nightwalker
+Nightwing
+Nightwood
+Nightwood Bend
+Nilbog
+Nine Lives
+Nine Muses Spirit
+No AC Disadvantage Disengage Bonus.
+No Acid
+No Acid damage.
+No Breath.
+No Cold
+No Cold damage.
+No Cold dmg
+No Concentration Req
+No Disadvantage Stealth
+No Disadvantage Stealth.
+No Disadvantage at long range
+No Disarm.
+No Dmg Bonus
+No Effect & Weakened
+No Exh
+No Exhaustion
+No Heal & Withered
+No Invis & Burned
+No Invisibility, Burned.
+No Magic & Cracked
+No Magic Dmg
+No Necro
+No Necrotic damage.
+No Prof.
+No Rad
+No Radiant damage.
+No Somatic Comp
+No Somatic Component.
+No Stealth
+No Stealth Disadvantage
+No Stealth Disadvantage from wearing armor.
+No Stealth bonus.
+No Str Req
+No Str Req.
+No Str requirement.
+No Suffocate.
+No aesthetic value.
+No answers yet.
+No apprentices yet.
+No blueprints yet.
+No boon.
+No bounties yet.
+No cap
+No co-DM code yet.
+No commissions yet.
+No companions yet.
+No creature
+No cues yet.
+No cursed items in the Armory.
+No data yet.
+No dream items yet.
+No effect
+No effect, Weakened.
+No effect.
+No event right now.
+No gems yet.
+No god
+No healing for target, +#d# Necrotic
+No healing, Withered.
+No item bounties yet.
+No item has reached its highest level yet.
+No item has reached level # yet.
+No item in the Armory fits yet.
+No item is famous yet.
+No item of Legendary rank or better yet.
+No items in the Armory yet.
+No items with essence yet.
+No items yet.
+No legends waiting.
+No magic fire
+No magical damage, Cracked.
+No magical healing.
+No members yet.
+No modifiers.
+No monster parts in the vault.
+No moves yet.
+No music
+No oaths sworn yet.
+No one at the table yet
+No one bears it
+No one ever heard their wearer coming.
+No one yet
+No owned items with an essence yet.
+No owned items yet.
+No parts collected yet.
+No penalty underwater.
+No perk yet.
+No players
+No players connected yet
+No players connected yet.
+No players connected.
+No players yet.
+No points yet.
+No problems on this page
+No problems reported by phones
+No regen
+No requests yet.
+No shop in this city yet.

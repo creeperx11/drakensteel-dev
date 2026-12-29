@@ -1,0 +1,323 @@
+1	La Gran Peña
+2	El Mercado
+4	El Temple
+5	El Vacío devuelve la mirada
+6	El yunque
+7	La armadura cambia contigo
+8	La armadura se cura a sí misma y a ti
+9	La hoja se enfría pasando por sus colores.
+10	Los modos de color también cambian los colores de toda la página, incluidas las imágenes de objetos y los minijuegos, para que rojos y verdes se distingan.
+11	La criatura a la que impactas sufre la penalización indicada hasta el inicio de tu siguiente turno (o en su siguiente salvación).
+12	El daño ignora la resistencia (y la inmunidad, si se indica). «Ignora +# CA de escudos»: el bono del escudo del objetivo no cuenta. «Ignora cobertura»: la cobertura media y de tres cuartos no dan bono al objetivo.
+13	El ataque extra por combatir con dos armas ligeras forma parte de tu acción de Atacar, así que no gasta tu acción adicional.
+14	El daño extra indicado es mitad fuego y mitad necrótico, así que la resistencia al fuego solo reduce una parte.
+15	La primera Inestabilidad que gane cada uno de tus objetos se ignora
+16	La forja
+17	La forja en un minuto
+18	La forja está de viaje.
+19	La forja sigue Serena hasta # de Inestabilidad más en esta forja.
+20	La portada de la Gaceta del Yunque
+21	El objeto despierta un nivel más alto (salvo que se destroce).
+22	El objeto despierta con un Eco más (si alcanza el tercer nivel).
+23	El objeto despierta con un Eco más, y uno de sus Ecos ya está despierto.
+24	El objeto se rompe cuando se indica (con un # natural, o de inmediato).
+25	El objeto puede lanzar un conjuro una vez al día, sin espacio de conjuro.
+26	El objeto puede prenderse fuego
+27	El objeto puede tener cuatro Fusiones en vez de tres.
+28	El objeto puede tener cuatro Fusiones, y cada Fusión solo necesita # y #.
+29	El objeto no puede romperse, doblarse ni oxidarse por medios normales.
+30	El objeto te consume
+31	El objeto se alimenta de ti
+32	El objeto lucha contra tu puntería
+33	El objeto gana el poder distintivo de su esencia más fuerte, incluso por debajo del nivel III.
+34	El objeto da luz (brillante en el radio indicado y tenue en otro tanto), o brilla débilmente cuando las criaturas nombradas están a # pies o menos, para avisarte.
+35	El objeto es un personaje con la Inteligencia indicada, su propia personalidad y objetivos, y puede hablar con su portador (por Telepatía si se indica).
+36	Ese paso arruina el objeto
+37	El objeto es la perdición de ese tipo de criatura: +#d# de daño contra ella, y la criatura tiene desventaja en las salvaciones contra los poderes del objeto. «Bonewane (nivel #) #/d» es el conjuro Perdición, una vez al día.
+38	El objeto no hace ningún ruido.
+39	El objeto repara sus daños durante la noche. «Reparar #/d»: una vez al día puede deshacer un resultado Quebradizo, Agrietado o roto.
+40	El objeto emite luz brillante # pies; los muertos vivientes e infernales dentro tienen desventaja en los ataques contra ti.
+41	El objeto casi no pesa nada
+42	Todo el daño extra del objeto pasa a ser necrótico, o -# CA en armaduras, según se indica.
+43	El nivel del objeto.
+44	La última técnica fallida de esta forja se convierte en un éxito Básico.
+45	Las letras de una palabra de poder están revueltas.
+46	La magia entró más débil de lo previsto
+47	El mercado (# suministros)
+48	Cuanta más esencia de un tipo reúne un objeto, más fuertes son sus poderes: niveles I a V con #, #, #, # y #.
+49	La siguiente tirada de evento obtiene +#, llevándola hacia los buenos resultados.
+50	La siguiente tirada de evento se hace dos veces; cuenta el mejor resultado.
+51	La siguiente técnica fallida no cuesta puntos y añade menos Inestabilidad.
+52	El siguiente ayudante al que pidas ayuda con +# y no puede pifiarla.
+53	El siguiente minijuego es un paso más fácil.
+54	El siguiente # natural en una prueba cuenta solo como un fallo.
+55	El número que muestra el propio d#, antes de cualquier bono. «Se destroza con un # natural» solo ocurre cuando el dado muestra #.
+56	El presagio se vuelve a leer y anula el anterior.
+57	El resto es solo para interpretar, sin efecto en las reglas.
+58	La forma no está bien
+59	El herrero o el portador recibe una vez el daño indicado cuando el paso sale mal.
+60	El acero brilla más caliente y más frío.
+61	Las tablas muestran qué vínculos formaría una elección.
+62	El objetivo se prende fuego
+63	El objetivo se mueve y tu flecha tarda en llegar.
+64	Las técnicas usadas en los objetos forjados para ti dan forma a tu estilo (Forjatormentas, Forjaescarchas...).
+65	El total decide el nivel del objeto, de chatarra a leyenda.
+66	La visita de dos minutos
+67	El arma impacta con normalidad a criaturas incorpóreas y etéreas e ignora su resistencia.
+68	El viento desvía la flecha.
+69	La pieza rueda por una viga que se inclina.
+70	Tema
+71	Son conjuros de D&D (Guía de Xanathar para todo).
+72	No son poderes.
+73	No tienen efecto en las reglas
+74	Funcionan una vez al día salvo que el objeto diga otra cosa.
+75	Ladrón
+76	El objeto de esta forja no puede destrozarse en el Despertar.
+77	El objeto de esta forja no puede despertar maldito.
+78	El objeto de esta forja da # monedas más cuando se termina.
+79	Este objeto no puede destrozarse ni despertar maldito.
+83	Protección del pensamiento
+84	Buscapensamientos
+91	Tres virotes que apresan al impactar (CD # Fue.).
+92	Tres glifos.
+93	Tres cargas.
+94	Tres patrones.
+95	Tres runas.
+96	Tres series.
+97	Tres disparos.
+98	Tres correas no paran de soltarse.
+99	Tres andanadas.
+100	Tres muros.
+101	Tres palabras.
+102	Ahorrador
+103	Corazón del trono
+105	Arrojadiza
+106	Trueno
+107	Flecha de trueno
+108	Represalia de trueno
+109	Protección contra el trueno
+116	Márcalo antes de jugar.
+117	Flecha de marea
+118	Maremoto
+119	Marea
+124	Tidefield (nivel #) una vez al día.
+127	Aprieta las correas
+128	Inclina a izquierda y derecha para mantenerlo en el centro dorado mientras las ráfagas lo empujan.
+129	Tiempo
+130	Desliz temporal
+131	Tejedor del tiempo
+132	El tiempo se detiene
+133	Titán (#).
+134	Del titán
+135	Demasiado pesado
+136	Demasiado blando
+137	Demasiado apretado es tan malo como demasiado flojo.
+138	Derribar
+139	Desgarrado
+140	Desgarrado / Magullado
+141	Toque
+142	Toca a una criatura que murió en los últimos # días: vuelve a la vida con # PG.
+143	Toca a una criatura que murió en los últimos # años: vuelve a la vida con todos sus PG.
+144	Toca a una criatura que murió en el último minuto: vuelve a la vida con # PG.
+145	Tocado por el destino
+146	Tóxico
+147	Flecha tóxica
+148	Malla tóxica
+149	Traza el glifo
+151	Arrollar
+152	Arrollar (derribado)
+153	Disparo arrollador
+154	Translúcido
+155	Viaje
+157	Caza de trofeos
+158	Vuelo verdadero
+159	Línea verdadera
+160	Verdad
+161	Protección de la verdad
+162	Prueba cualquier juego de artesanía.
+163	Tsunami
+164	Afina la cuerda
+165	Da la vuelta a dos hebillas a la vez y encuentra todas las parejas en el menor número de intentos.
+166	Gira la tensión hasta que tu cuerda vibre como la onda dorada y fíjala.
+167	Tañe
+168	Martillo gemelo
+169	Dos Fragmentos Estelares para la forja.
+170	Dos circuitos.
+171	Dos constelaciones.
+172	Dos esencias juntas pueden formar una Fusión; las esencias opuestas chocan en Discordia o en una Paradoja.
+173	Dos asaltos
+174	Dos espíritus aparecen a # pies o menos y te sirven durante # hora (concentración): CA #, # PG cada uno; cada impacto hace #d# de daño contundente.
+175	Dos espíritus aparecen a # pies o menos y te sirven durante # hora (concentración): CA #, # PG cada uno; cada impacto hace #d# de daño psíquico.
+176	A dos manos
+177	Escribe el código de mesa que te dio tu DM.
+179	Irrompible
+180	Irrompible / Indestructible
+181	Esquiva asombrosa.
+182	Infrecuente
+183	Inconsciente
+184	Inconsciente / Sonámbulo
+185	Los muertos vivientes y constructos no dan curación.
+186	Resaca
+187	Indetectable
+188	Deshacer
+189	Desigual
+190	Inaudible
+191	Inaudible / Flecha susurrante
+192	Desafortunado
+193	Desafortunado / Mala suerte
+194	Deshacer
+195	Deshecho
+196	Rebelde
+197	Rebelde / Inestable
+198	Ordena la palabra
+199	Sin curar
+200	Sin curar, Desigual, Bamboleante, Desalineado: -# para impactar (o -# Percepción, según se indica). «La mira se destroza»: la mira se rompió, sin bono de alcance.
+201	Inestable
+202	Hasta # objetos
+203	Hasta # criaturas obtienen # PG temporales al inicio de cada uno de sus turnos y no pueden ser asustadas, durante # minuto.
+204	Hasta # criaturas a # pies o menos suman #d# a sus tiradas de ataque y salvaciones durante # minuto (concentración).
+205	Hasta # criaturas a # pies o menos recuperan #d#
+206	Hasta # criaturas a # pies o menos: salvación de Carisma o desterradas a un semiplano inofensivo durante # minuto (concentración).
+207	Hasta # criaturas a # pies o menos: salvación de Carisma o restan #d# a sus ataques y salvaciones durante # minuto.
+208	Hasta # criaturas a # pies o menos: salvación de Destreza o hechizadas durante # horas, siguiendo tus sugerencias razonables.
+209	Hasta # criaturas a # pies o menos: salvación de Destreza o asustadas durante # minuto.
+210	Hasta # criaturas a # pies o menos: salvación de Fuerza o hechizadas o confundidas durante # minuto (cualquier criatura).
+211	Hasta # criaturas a # pies o menos: salvación de Sabiduría o hechizadas durante # horas, siguiendo tus sugerencias razonables.
+212	Hasta # criaturas a # pies o menos: salvación de Sabiduría o hechizadas o confundidas durante # minuto (cualquier criatura).
+213	Hasta # criaturas a # pies o menos: salvación de Sabiduría o asustadas durante # minuto.
+214	Hasta # criaturas a # pies o menos: salvación de Sabiduría o paralizadas durante # minuto (cualquier criatura).
+215	Hasta # criaturas a # pies o menos: salvación de Sabiduría o aturdidas durante # minuto (# PG o menos).
+217	Usar
+218	Usa dados como #d#+# o #d#+#d#
+219	Usa el tipo de daño de su esencia dominante (fuego para Llama, frío para Escarcha, relámpago para Tormenta, etc.); el DM decide si no está claro.
+220	Usa la penalización escrita al lado (-# Atq., -# CA, Desv., pierde # espacio, Vuln. fuego...).
+221	Usa tu reacción al ser impactado
+222	Usa ⤓ Guardar una copia en cualquier objeto, o ☁ Guardado en la nube en la página de Claude (si el DM compartió la forja contigo como Colaborador), para tenerlos a salvo y pasarlos a otro dispositivo.
+223	Usos según se indica.
+224	Usos por día (se recuperan al amanecer o tras un descanso largo), por semana o por descanso. «Bastionshell (nivel #) #/d» significa que puedes usar Bastionshell (nivel #) una vez y otra vez tras un descanso largo.
+225	Usos por día según se indica.
+226	Usurpador
+227	Utilidad
+228	Vacío
+237	Ponzoña
+238	Versátil
+239	Versátil (d#): usa el dado mayor a dos manos.
+240	Muy raro
+241	Muy difícil
+242	Muy raro
+243	Enojar
+248	Vacío
+249	Succión del vacío
+250	Tocado por el vacío / Aceitoso
+251	Andanada
+252	Andanada / Dispersar / Disparo extra / Disparo rápido
+253	Ritmo de andanada
+254	Vorpal
+255	Vorpal #
+256	Vorpal #-#
+258	Vuln. = recibes el doble. «Vuln. fuego» significa que tú (o el objeto, si lo dice) recibes el doble de daño de fuego.
+259	Vuln. fuego
+260	Vulnerable
+262	Lamento
+263	Flecha del lamento
+264	Esperar # segundos antes de enviar una tirada, para poder deshacerla
+265	Espera a ¡DISPARA! y toca lo más rápido que puedas.
+266	Esperando a que el DM encienda la forja.
+267	Carillón del despertar
+268	Andar por paredes
+269	Andar por paredes / Atravesar muros
+271	Protector
+272	Pasta de protección
+273	Runa de protección
+275	Protecciones en armaduras
+277	Combado
+278	Combado / Doblado / Hebillas
+279	Se comba
+280	Mira cómo disparan los arqueros con un ritmo y toca el mismo ritmo.
+281	Entró agua en el metal
+282	Anegado
+283	Estanco / Impermeable
+284	Caparazón de olas
+285	Debilitado
+286	Debilitado, Se marchita, Pálido, Romo
+287	Versiones más débiles del conjuro, una vez al día salvo que se indique: Duskwane leve = envenenado y desventaja en las salvaciones de Con. durante # minuto; Starfield leve = radio de # pies, #d# por turno; Glacierburst leve = #d# de frío en un radio de # pies; Ironmantle leve = inmune a hechizos y a que te lean la mente durante # hora; Mossmask (nivel #) al impactar = un impacto crea una nube de niebla de # pies; Cono de frío = Frostbloom (nivel #); Nube de tormenta de arena = ver Squallring (nivel #) / Tormenta de arena; Cono antimagia = un cono de # pies donde la magia deja de funcionar durante # asalto.
+288	Arma
+289	Forja de armas
+290	Maestrías con armas (# reglas)
+291	Propiedades de armas
+300	Llanto / Refracción
+301	Llora
+302	Llora, Cruje, Revelado, Calvo
+303	Ingrávido
+304	Ingrávido / Peso pluma
+305	Perdición de licántropos/fantasmas
+306	¿Qué quieres? p. ej. una espada larga de fuego
+307	¿Para qué es?
+308	Qué hacen en la mesa las palabras de habilidad cortas de los objetos forjados.
+309	Lo que encuentras es tuyo
+310	Lo que te da tu rango
+311	Cuando una forja es tuya, solo tú tiras por ella, y el DM puede dejarte seguir forjando por tu cuenta: cada paso llega en cuanto terminas el anterior.
+312	Cuando un ataque cuerpo a cuerpo vaya a impactarte, usa tu reacción para sumar +# a la CA contra él.
+313	Cuando un conjuro o ataque mágico te hace daño, el lanzador recibe el daño indicado (una vez por turno).
+314	Cuando una palabra aparece sin paréntesis, usa la regla de este códice.
+315	Cuando se termina un objeto en la forja, puedes guardarlo aquí (o el DM se lo da a tu personaje).
+316	Cuando levanta la cabeza (rojo: quieto), no te muevas.
+317	Cuando el DM te llama, aparece aquí.
+318	Cuando el DM te manda a una expedición o a cosechar un monstruo, tiras el d#.
+319	Cuando la forja te llama, aparece una carta en tu página: elige, tira o juega un breve minijuego de artesanía.
+320	Cuando la forja te llama, la carta de arriba muestra qué hacer.
+321	Cuando caes a # PG, todo lo que esté a # pies o menos recibe #d# necrótico.
+322	Cuando caes a # PG, en su lugar recuperas puntos de golpe (Se reaviva: la mitad de tus PG máximos; Renacer: todos) y estallas en llamas (Renacer añade un Kilnnova (nivel #) centrado en ti).
+323	Cuando impactas a una criatura, una cadena espectral la ata a ti: no puede alejarse más de ti hasta el final de su siguiente turno (una salvación de Fuerza CD # la termina antes).
+324	Cuando impactas con un ataque cuerpo a cuerpo, puedes hacer otro ataque contra una segunda criatura a # pies o menos de la primera, también a tu alcance.
+325	Cuando impactas, recuperas puntos de golpe iguales al daño extra indicado («Robo de vida #d#»: haces #d# necrótico extra y te curas #d#). «Drenaje de vida #/d» funciona una vez al día por #d#.
+326	Cuando haces un crítico, tira un dado de daño de arma más y súmalo.
+327	Piedra de afilar
+328	Aceite de afilar
+329	Flecha susurrante
+330	Susurrar secretos
+337	Whisperyoke (nivel #): salvación de Sabiduría CD # o se duerme durante # minuto (despierta si recibe daño).
+338	Magia salvaje
+339	Magia salvaje +#: cuando lanzas un conjuro, tira un d#; con #-# (en vez de #) tiras en la tabla de Oleada de magia salvaje.
+340	Oleada de magia salvaje
+341	Oleada salvaje
+342	Oleada salvaje con crítico
+343	Piel salvaje
+350	Gana un duelo de forja.
+353	Windleap (nivel #) y un conjuro de nivel # una vez al día cada uno.
+357	Invierno
+358	Protección invernal
+359	Mordisco del invierno
+360	Salvación de Sabiduría o la criatura queda maldita durante # minuto: tus ataques le hacen #d# de daño necrótico extra y tiene desventaja en las salvaciones de una característica.
+361	Deseo
+362	Sin paréntesis, el objeto no da nada de ese paso.
+363	Sin número
+365	Marchito
+369	Se marchita
+372	Protección del testigo
+373	Bamboleante
+374	Calcula cuánto metal necesita la receta y elige la respuesta antes de que se enfríen las brasas.
+375	Taller
+376	Rompemundos
+377	Forjamundos (#).
+379	Cráneo de guiverno
+381	Amarillento
+382	Envejeces los años indicados.
+383	Tú y hasta # criaturas os trasladáis a cualquier lugar que conozcas de este plano, o a otro plano.
+384	Siempre eres invisible.
+385	Eres invisible durante # minuto, incluso cuando atacas o lanzas conjuros (concentración).
+386	Eres invisible hasta el inicio de tu siguiente turno.
+387	Estás envenenado (desventaja en ataques y pruebas) durante el tiempo indicado.
+388	Puedes contratar ayudantes cuando una forja para ti está en su primer paso (al elegir el material).
+389	Puedes usar la acción de Retirarse como acción adicional.
+390	Puedes andar sobre lava y suelo ardiente sin sufrir daño.
+391	No puedes terminar la sintonización hasta que se quite la maldición (Levantar maldición).
+392	No puedes recuperar puntos de golpe mientras estés sintonizado (Marchito: además tus PG máximos bajan # hasta que termine la maldición).
+393	Ganas un punto por cada objeto forjado para ti (dos por uno fuerte).
+394	Ganas un fragmento cuando sacas un # natural en una prueba pedida; una Bolsa de polvo de estrellas del Taller da dos, y el DM puede concederlos.
+395	Inscribes un glifo que activa un efecto elegido cuando una criatura pasa por él (salvación contra la CD del objeto).
+396	Sabes dónde está una criatura u objeto que conoces, a #.# pies o menos, o haces al DM una pregunta sobre los próximos # días.
+397	Pierdes #d# de Inteligencia permanentemente (Balmbalm (nivel #) la restaura).
+398	Pierdes tu siguiente turno.
+399	Haces # bayas (cada una cura # PG) o un trozo de material simple del tamaño de un puño.
+400	Haces un objeto simple de hasta un cubo de # pies de materia sombría; dura # hora por nivel de este conjuro.

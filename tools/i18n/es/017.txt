@@ -1,0 +1,382 @@
+1	Pluma del soñador
+2	Pliegue de fuego onírico
+3	Vidrio onírico
+4	Corazón soñador
+5	Voluntad soñadora
+6	Temple sin sueños
+7	Martilleo de placas oníricas
+8	Junco onírico
+9	Talla de junco onírico
+10	Sueños y visiones del futuro
+12	Sueños de acero
+13	Gambesón de seda onírica
+14	Alambre de seda onírica
+15	Alambre de seda onírica (◈∅)
+16	Caminante de sueños
+17	Temple de agua onírica
+18	Lienzo de tejido onírico
+19	Plata tejida en sueños
+21	Drider
+22	Seco (sin propiedades).
+23	Sangre de dragón seca
+24	Se seca.
+25	Sargento instructor
+26	Patio de instrucción
+28	Lo sueltas con #.
+29	Suelta el arma.
+30	Drow
+31	Aracnomante drow
+32	Guerrero de élite drow
+33	Consorte favorito drow
+34	Capitán de casa drow
+35	Inquisidor drow
+36	Mago drow
+37	Madre matrona drow
+38	Sacerdotisa drow
+39	Hoja sombría drow
+40	Ahogado (velocidad #)
+41	Lágrima del dios ahogado
+42	Campana del templo ahogado
+43	Ahogado.
+44	Adormece, sin efecto
+45	Druida
+46	Druidismo
+47	Parche de tambor de gigante
+48	Parche de tambor de yak
+49	Dríade
+50	Rama de dríade
+51	Hoja de dríade
+52	Duramen de la dríade
+53	Duelo
+54	Filo del duelista
+55	Los duelos necesitan jugadores conectados.
+56	Duergar
+57	Déspota duergar
+58	Martillador duergar
+59	Hierro duergar
+61	Maestro mental duergar
+62	Gritón duergar
+63	Hoja de alma duergar
+64	Guardia de piedra duergar
+65	Señor de la guerra duergar
+67	Cuota # po.
+68	Duque Aldric de la Marca del Norte
+69	Destello apagado.
+70	Cuerda apagada.
+71	Romo.
+73	Se apaga (sin luz).
+74	Se apaga.
+75	Duna
+76	Canalizador de la duna
+77	Miembro de la duna
+78	Líneas de la duna
+79	Patrón de la duna
+80	Temple de la duna
+81	Esquirla de la duna
+82	Alma de la duna
+83	Puntadas de la duna
+84	Protección de la duna
+85	Caminado por las dunas
+86	Hoja de la duna.
+87	Mazmorra
+88	Mazmorra (grave e inquietante)
+89	Nombre de la mazmorra
+91	Duplicación
+92	Duradero
+93	Ocaso
+94	Saga del ocaso
+95	Esquirla del ocaso
+96	Velado por el ocaso
+97	Mercurio del ocaso
+98	Laca del velo del ocaso
+99	Remolino de polvo
+100	Vidrio de polvo
+101	Mefítico de polvo
+102	Aguja de polvo
+103	Remolino de polvo
+104	Polvo de los siglos
+105	Polvo de gemas
+106	Endecha enana
+107	Fortaleza enana
+108	Acero enano
+109	Salón enano
+111	Teñido
+112	Evento de teñido
+114	MÁS FÁCIL
+115	Cada dosis tiene un efecto extra al azar
+116	Cada dosis cura #d# extra
+117	Cada dosis recupera un espacio de conjuro de nivel #
+118	Cada uno da
+119	Cada viaje tira un evento de viaje.
+120	Cada eslabón es un juramento cumplido.
+121	El aprendiz de cada jugador
+122	La biografía de forja de cada jugador
+123	El movimiento de cada jugador una vez por forja
+124	Las chispas de cada jugador en su propio color
+125	Águila
+126	Mira de ojo de águila
+127	Pluma de águila
+128	Ojo del señor águila
+129	Garra de águila
+130	Cumbre del águila
+131	Gana renombre forjando para desbloquear ventajas.
+132	Gánate la plena confianza de un ayudante de forja.
+133	Tierra
+134	Elemental de la tierra
+135	Núcleo de elemental de la tierra
+136	Mirmidón elemental de la tierra
+137	Guijarro de elemental de la tierra
+138	Temblor de tierra #/día sin espacio.
+139	Flecha de Temblor de tierra #/día
+140	Geoda del corazón de la tierra
+141	Hierro del corazón de la tierra
+142	Hierro del corazón de la tierra (◆⁂)
+143	Placas del corazón de la tierra
+144	Corazón de la madre tierra
+145	Terremoto #/semana
+146	Golpe sísmico
+147	Raíz de tierra
+148	Hablante de la tierra.
+149	Vidrio de alivio
+150	Escama de alivio
+151	Más fácil, pero −# en el Despertar
+152	Lo más fácil
+153	Devorador del conocimiento
+154	Mengua, sin efecto
+157	Fragmento de dragón de Eberron ×#
+159	Eberron → Historia
+161	Fragmentos de dragón de Eberron, Khyber y Siberys
+162	Diapasón de ébano
+163	Eco
+164	Cuarzo del eco
+165	Sombra del eco
+166	Esquirla del eco
+167	Piedra del eco
+168	Hilo del eco
+169	Eco del poder
+170	Eco del pasado
+171	Afinado de golpe de eco
+172	Golpeado por el eco
+173	Ecos (desventaja en concentración)
+174	Ecos.
+175	Resonante
+176	Pliegue resonante
+177	Pensamientos resonantes
+178	Eclipse
+179	Nacido del eclipse
+180	Eclipsado
+181	Hierro ectoplásmico
+182	Hierro ectoplásmico (❃◷)
+183	Vial de ectoplasma
+184	Tejido de ectoplasma
+185	Filo de la revelación.
+186	Filo de la verdad
+187	Escama del edicto
+188	Efecto
+189	Efrit
+190	Latón de efrit
+191	Esquirla de cimitarra de efrit
+192	Corazón de latón de la ciudad del efrit
+193	Eidolón
+195	Cerebro anciano (Explosión mental)
+196	Dragón cerebro anciano
+197	Corazón de dragón anciano
+198	Canalizador anciano
+199	Corazón anciano
+200	Tinta de kraken anciano
+201	Duramen de roble anciano
+202	Oblex anciano
+203	Tempestad anciana
+204	Duramen de ent anciano
+205	Polvo de vampiro anciano
+206	Cañón sobrenatural
+207	Alambre de electro
+208	Elemental
+209	Ataduras elementales
+210	Vínculo elemental
+211	Núcleo elemental
+212	Infundido de elemento
+213	Plano Elemental del Aire
+214	Plano Elemental de la Tierra
+215	Plano Elemental del Fuego
+216	Plano Elemental del Agua
+217	Alma elemental
+218	Alma elemental.
+219	Espíritu elemental
+220	Vómito elemental
+221	Debilidad elemental
+222	Elefante
+223	Alce
+224	Sauce élfico
+225	Forja lunar élfica
+226	Bruñido de ascuas
+227	Núcleo de ascuas
+228	Resplandor de ascuas
+229	Corazón de ascuas
+230	Mena de corazón de ascuas
+231	Lingote de ascuas
+232	Entramado de ascuas
+233	Malla de ascuas
+234	Pulido de ascuas
+235	Diadema de la reina de las ascuas
+236	Remaches de ascuas
+237	Vara de ascuas
+238	Runa de ascuas
+239	Escama de ascuas
+240	Escritura de ascuas
+241	Esquirla de ascuas
+242	Caparazón de ascuas.
+243	Escudo de ascuas
+244	Acero de ascuas
+245	Acero de ascuas (✹◐)
+246	Placas de acero de ascuas
+247	Temple de ascuas
+248	Tallado con ascuas
+249	Alambre de ascuas
+250	Ascua de Fernia
+251	Sapo de ascuas
+252	Temple de corazón de ascuas
+253	Corazón de ascuas
+254	Hoja de ascuas
+255	Calla, santa de las ascuas
+256	Ficha de Calla, santa de las ascuas
+257	Bronce de carne de ascuas
+258	Cola de zorro de ascuas
+259	Martilleo de placas de ascuas
+260	Madera de ascuas
+261	Bordado
+262	Evento de bordado
+263	Esmeralda
+264	Soldado de la Garra Esmeralda
+265	Dragón esmeralda recién nacido
+266	Empático
+267	Vidrio del cielo vacío
+268	Encantamientos de duración doble
+269	Encantado
+270	Cota de malla encantada
+271	Encantado o mejor
+272	Encantador
+273	Encantadores y joyeros.
+274	Encantamiento
+275	Evento de encantamiento
+276	Conjuros de encantamiento +# CD.
+277	Encuentro
+278	Creador de encuentros
+279	Botín del encuentro
+280	Nombre del encuentro
+281	Ajustador de encuentros
+282	Fin
+283	Terminar sesión
+284	Terminar la sesión
+285	Premios de fin de sesión votados desde los teléfonos
+287	Finalizador
+288	Perla de la oscuridad sin fin
+289	Ventaja para los enemigos contra ti
+290	Los enemigos cercanos se sienten intranquilos
+291	Enemigo +# CA.
+292	Inglés (Reino Unido)
+293	Inglés (EE. UU.)
+294	Grabar glifo
+295	Grabado divino
+296	Grabado simple
+297	Grabado de alma
+298	Grabado
+299	Evento de grabado
+300	Métodos de grabado
+301	Grabado quemado.
+302	Vista mejorada
+303	Golpe atrapador #/día
+304	Enmarañar #/día.
+305	Enmarañar (#/día)
+306	Ventaja al enmarañar.
+307	Enmaraña con un crítico
+308	Flecha enmarañadora.
+309	Hilo enmarañador
+310	Entrópico
+311	Reloj de la entropía
+312	Motor de la entropía
+313	Acabado de la entropía
+314	Pliegue de la entropía
+315	Entramado de la entropía
+316	Miembro de la entropía
+317	Toque de la entropía
+318	Acero envenenado
+319	Borrado.
+320	Erinia
+322	Se erosiona (pierde # espacio)
+323	Se erosiona.
+324	Erosión
+325	Errático
+326	Errático.
+327	Escapa sin ser visto de una muerte segura.
+329	Español
+330	Esencia
+331	Esencia (resonancia)
+332	Atadura de esencia
+333	Fractura de madera de hierro por atadura de esencia
+334	Eco de esencia
+335	Lente de esencia
+336	Maestría de esencia
+337	Paleta de esencias
+338	Resonancia de esencia
+339	Oleada de esencia
+340	Esencia de furia sin fin
+341	Espíritus de esencia
+342	Tormenta de esencias
+343	Telepatía atada a la esencia
+344	Chispas del color de la esencia
+345	Estético
+347	Guardián de la Llama Eterna
+348	Sacerdote de la Llama Eterna
+349	Vida eterna
+350	Herrero eterno
+351	Herrero eterno.
+352	Hilo de éter
+353	Etéreo #/día, +# CA contra ataques de oportunidad
+354	Flechas de vuelo etéreo
+355	Forma etérea
+356	Vidrio etéreo
+357	Movilidad etérea
+358	Armadura fantasma etérea
+359	Flechas fantasma etéreas
+360	Desfase etéreo
+361	Proyectiles etéreos
+362	Sombra etérea
+363	Vista etérea
+364	Hilera etérea
+365	Paso etéreo
+366	Caminante etéreo
+367	Caminante etéreo de muros
+368	Arma etérea
+369	Etéreo.
+370	Forma etérea #/día
+371	Forma etérea #/día
+372	Forma etérea #/día.
+373	Forma etérea #/semana
+374	Forma etérea (#/día)
+375	Forma etérea.
+376	Ettercap
+377	Ettin
+378	Ceremorfo ettin
+379	Corazón de ettin
+380	Diente de ettin
+381	Evaporado
+382	Evasión.
+383	Evento
+384	Horizonte de sucesos
+385	Las tiradas de evento obtienen +#.
+386	Eventos, tormentas y leyendas
+387	Siempre helado
+388	Corazón de escarcha eterna
+389	Perenne
+390	Cada Fusión vale +# más en el Despertar.
+391	Cada vínculo de sinergia activo vale +# más.
+392	Cada flecha es un rayo de sol.
+393	Cada dosis también cura una enfermedad
+394	Cada trago que das de él cura.
+395	Cada objeto terminado deja un Fragmento Estelar.
+396	Cada forja tiene sus materiales
+397	Cada forja empieza con +# Punto de Forja.
+398	Cada forja empieza con +# Puntos de Forja.
+399	Cada forja empieza con el impulso ya caliente.
+400	Cada forja empieza con un reactivo más.

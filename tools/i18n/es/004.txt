@@ -1,0 +1,340 @@
+1	Minijuegos
+2	Refleja la runa
+3	Desalineado
+4	Travesura
+10	Mezcla la esencia
+11	Modificador
+12	Cazador de monstruos
+13	Portal lunar
+14	Quemadura de luz lunar
+16	Más defectos de -#
+17	Más contragolpe
+18	Más dados
+19	Más flechas con nombre
+20	Más formas cortas
+28	La mayoría de las pruebas vienen con un breve juego de artesanía.
+36	Movimiento
+37	Amortiguado
+41	Murkmask (nivel #) #/día y visión en la oscuridad de # pies.
+44	Murksnare (nivel #): cegado # asalto (salvación de Con.).
+46	Música y ambiente
+47	Volumen de música y ambiente
+48	Almizclado
+49	Mudo
+50	Silenciado
+51	Mi recetario
+52	Mítico (#).
+53	Buscador mítico
+54	Nombre, p. ej.
+55	Flechas con nombre
+56	# natural / # natural
+57	Natural #-#
+58	Naturaleza
+59	Necrótico
+60	Necesita un encargo.
+61	Necesita un ayudante contratado.
+62	Necesita un rival.
+63	Neutralizado
+64	Nunca se oxida
+67	Mella
+69	Terror nocturno
+70	Pesadillas
+71	Sin desv. por CA
+72	Sin desv.
+73	Sin desv. en Sigilo
+74	No se puede desarmar
+75	Sin curación
+76	Sin curación / Marchito
+77	Sin magia
+78	Sin magia / Deshacer
+79	Sin espacio
+80	Sin desv. en Sigilo
+81	No hace falta cuenta.
+82	Sin color
+83	Sin curación
+84	Aún no hay tiradas.
+85	No hay sonido en el radio a tu alrededor
+86	Normal
+87	Aún no estás en una mesa
+88	Destacados
+89	Aún nada.
+90	Nada de lo que juegues aquí cuenta para una forja.
+91	Novato
+92	Entumecido
+93	Aparecen estrellas numeradas y luego los números se desvanecen.
+94	Números entre paréntesis
+95	Los rompejuramentos no pueden empuñarlo
+96	Inmunidad a objetos
+97	Protección oceánica
+98	Apagado
+99	Desafinado
+100	Desafinado, Débil, Voluble, Tarde, Solitario, Vacío, Turbio, Estático, Desvaído, Podrido, Nublado, Enfermizo y Simple marcan un paso de forja que falló.
+101	Ofrece objetos a otros jugadores; el DM aprueba los intercambios.
+102	Se ofrece como opción en tu siguiente prueba pedida
+104	Vela de presagio
+105	En una prueba pedida
+106	En una prueba
+107	Si falla, una criatura con # PG o menos cae a # PG; una más grande recibe en cambio #d# de daño extra.
+108	Al impactar, una criatura de tu tamaño o menor queda derribada.
+109	Al impactar, mueve al objetivo la distancia indicada lejos de ti (Empujar) o hacia ti (Atraer).
+110	Al impactar, empuja a una criatura Grande o menor hasta # pies en línea recta lejos de ti («Empujar #» significa # pies).
+111	Al impactar, el objetivo tiene desventaja en su siguiente tirada de ataque antes del inicio de tu siguiente turno.
+112	Al impactar, el objetivo hace una salvación de Constitución (CD #
+113	Al impactar, la armadura del objetivo pierde # CA durante # minuto (No mág.: solo armaduras no mágicas; Mágica: también las mágicas).
+114	Al impactar, la velocidad del objetivo baja # pies hasta el inicio de tu siguiente turno.
+115	Al impactar, tienes ventaja en tu siguiente ataque contra esa criatura antes del final de tu siguiente turno.
+116	Con un # natural contra una criatura con cabeza, le cortas una de sus cabezas.
+117	Con un # natural el objetivo debe hacer una salvación de Constitución (la CD indicada, CD # si no hay).
+118	En un objeto empieza en el nivel más alto que el grupo puede lanzar y crece hasta esta forma desde el nivel #.
+119	En un objeto, primero va el nombre del método, esencia o fusión que lo creó.
+120	Con la tirada natural indicada, el arma se atasca: no puede atacar hasta que gastes una acción en desatascarla.
+121	Una vez al día, un grito fantasmal: las criaturas a # pies o menos (o alrededor de la flecha) hacen una salvación de Sabiduría (CD #) o reciben #d# psíquico y quedan asustadas hasta el final de su siguiente turno.
+122	Una vez al día, como acción adicional, entras en furia durante # minuto: +# al daño en impactos cuerpo a cuerpo y resistencia al daño contundente, perforante y cortante.
+123	Una vez al día, como acción adicional, entras en una sombra y sales por otra zona de luz tenue u oscuridad que veas a # pies o menos.
+124	Una vez al día, haz una pregunta a una criatura: sabes si su respuesta fue una mentira deliberada.
+125	Una vez al día, recupera un espacio de conjuro de nivel # gastado.
+126	Una vez al día, repite un ataque a distancia fallado.
+127	Una vez por forja, una prueba tuya fallada se convierte en un Éxito básico
+128	Una vez por forja, un # natural en tu prueba cuenta como un fallo normal
+129	Una vez por forja, un # natural en tu prueba es solo un fallo.
+130	Una vez por objeto, un Éxito básico tuyo se convierte en un Éxito excelente
+131	Una vez por descanso largo, como acción, adoptas la forma nombrada durante # minuto y obtienes los beneficios indicados.
+132	Una vez por descanso largo, te transformas durante # minuto (o según se indica).
+133	Una vez por descanso, un ataque que te impacta falla en su lugar (#% de probabilidad si se indica).
+134	Una vez por turno, al impactar, no tires los dados de daño de esta arma: cuentan como su número más alto.
+135	Una vez por turno, cuando recibas daño contundente, perforante o cortante, reduce ese impacto a # de daño.
+136	Una vez por turno.
+137	Una criatura a # pies o menos crece o encoge una categoría de tamaño durante # minuto (concentración): +#d# o −#d# al daño de sus armas.
+138	Una criatura a # pies o menos: salvación de Constitución o sus ataques con armas hacen la mitad de daño durante # minuto.
+139	Una criatura a # pies o menos: salvación de Constitución, #d#
+140	Una criatura a # pies o menos: salvación de Constitución, #d# de daño necrótico (no puede bajar de # PG por esto), la mitad si se supera.
+141	Una criatura a # pies o menos: salvación de Constitución, #d# de daño necrótico, la mitad si se supera.
+142	Una criatura a # pies o menos: salvación de Fuerza o hechizada durante # minuto.
+143	Una criatura a # pies o menos: salvación de Sabiduría o hechizada durante # minuto.
+144	Una criatura a # pies o menos: salvación de Sabiduría o se convierte en una bestia de tu elección durante # hora (concentración); una criatura voluntaria no necesita salvación.
+145	Una criatura a # pies o menos: salvación de Sabiduría o paralizada durante # minuto (solo humanoides).
+146	Un nivel de Cansancio que no desaparece con un descanso largo hasta que se corte la cuerda (Levantar maldición).
+147	Una mezcla, # segundos.
+148	Uno de los Ecos del objeto despierta en cuanto se forja.
+149	Uno de los poderes del objeto se desactiva, nombrado entre paréntesis: Se atenúa = sin luz, Apagado = sin resistencia, Se solidifica = sin bono, Se desvanece = sin repetición, Cortocircuito = sin magia, Seco = pierde todas las propiedades del material, Se funde = sin frío, etc.
+150	Uno de los poderes del objeto se desactiva, nombrado entre paréntesis: Conectado a tierra = sin relámpago, Amortiguado = sin trueno, Se atenúa = sin luz, Empapado = sin magia, Mudo = sin hechizar ni inspirar, Neutralizado = sin veneno, Chamuscado = sin regeneración, Anclado = sin teletransporte (o sin alcance), Nublado = sin bono.
+151	Una pieza del patrón tiene un defecto.
+152	Una criatura voluntaria durante # minuto (concentración): +# CA, velocidad doble y una acción extra cada turno.
+153	Forma de cieno
+154	Abrir
+155	Abre un portal durante # minuto a un lugar que hayas visto, a hasta # millas.
+156	Orbita la mota
+157	Orden
+159	Recargado
+160	Si lo llenas de más, se derrama.
+161	Maleza
+162	Guardia de manada
+163	Cazador de manada
+164	Cazador de manada / Disparo de manada / Guardia de manada
+165	Disparo de manada
+166	Tácticas de manada
+167	Pálido
+168	Ancla de paradoja
+169	Las Paradojas y la Discordia de esta forja no añaden Inestabilidad.
+170	Dechado (#).
+171	Parada
+172	Reacción de parada
+173	Alijo del grupo
+174	Rastro de paso
+175	Atravesar muros
+176	Pasaje
+180	Brasero del mecenas
+181	Tejido de patrones
+182	Penitencia
+183	Perc.
+184	Perc. = Percepción, Atl. = Atletismo, Inic. = Iniciativa.
+185	Forma perfecta
+186	Manos perfectas
+187	Perm.
+188	Invis. perm.
+189	Invisibilidad perm.
+190	Invisibilidad permanente
+191	Personalidad o aspecto del objeto, para interpretar. «Cuenta como mágico»: supera la resistencia a ataques no mágicos. «+# Valor»: se vende por más. «Perfectamente equilibrado», «El tensado parece vivo», «Calidad»: solo se aplica el bono escrito al lado. «Plegable»: se pliega al tamaño de una daga para llevarlo u ocultarlo. «Reluce»: ventaja en Persuasión, según se indica.
+192	Peculiaridades de personalidad del objeto.
+193	Petrificar
+194	Mirada petrificante
+195	Disparo petrificante
+196	Armadura de fase
+197	Armadura de fase / Corazón de fase
+198	Flecha de fase
+199	Cambio de fase
+200	Seda de fase
+201	Golpe de fase
+202	Fase y fantasma
+203	Desfase
+204	Ceniza de fénix
+205	Foto de la forja #D
+206	Elige lo que pide el momento.
+207	Rosa
+208	Aura de plaga
+209	Le crecen plantas
+210	Jugar
+211	Jugador
+212	Húndelo (Espacio o toque) cuando el brillo pase por la marca dorada, tres veces.
+213	Aura venenosa
+214	Pulir
+217	Poseer
+218	Poseído
+219	Poción de aliento de fuego
+220	Poción de curación mayor
+221	Poción de curación
+222	Patio de prácticas
+223	Practica cualquier juego en el ◎ Patio de prácticas.
+224	Impostor
+225	Impostor / Altivo / Codicioso
+226	Primordial (#).
+227	Fragmento de prisma
+228	Profanado
+229	Derribado
+230	Psiónico
+231	Ven.
+232	Psí.
+233	Psí. = psíquico, Lig. = relámpago, Ven. = veneno, Ele. = elemental, AF = daño de Ataque furtivo, Vel. = velocidad, Niv. = nivel, Atqs. = ataques, Inm. = inmune a, Visión osc. = visión en la oscuridad, Ver invis. = ver criaturas invisibles, Tele. = teletransporte, Prot. mal = Wardshell (nivel #), Comp. = competencia. «Sin comp.»: no sumas tu bonificador por competencia con él.
+234	Represalia psíquica
+235	Disparo psíquico
+236	Disparo psíquico / Buscapensamientos
+237	El daño psíquico contra ti se reduce a la mitad.
+238	Atraer
+239	Atraer # pies
+240	Titiritero / Marioneta de sangre
+241	Empujar
+242	Empujar #
+243	Forzar la forja la calienta
+244	Poner
+245	Ordena los escudos de # en adelante, con el menor número de cambios posible.
+246	Pon pesas en el platillo derecho hasta que iguale exactamente al izquierdo y pulsa Hecho.
+249	Protección de la pira
+252	Templado
+253	Rápido
+254	Disparo veloz
+255	Los toques rápidos encadenan un combo.
+256	Rad., Necro., Cont., Perf.
+257	Radiante
+258	Arcoíris
+259	Arcoíris (resiste los #)
+260	Luz de arcoíris
+261	Subir modificador
+262	Tele. al azar
+263	Tele. al azar / Tele. falla
+264	Truco al azar
+265	Truco al azar cada turno
+266	Efecto al azar
+267	Resistencia al azar
+268	Teletransporte al azar
+269	A distancia
+270	Forja de armas a distancia
+271	Ataque de conjuro a distancia, # pies: #d# de daño de frío.
+272	Ataque de conjuro a distancia, # pies: #d# de daño de un tipo al azar (tira un d#: ácido, frío, fuego, fuerza, relámpago, veneno, psíquico, trueno).
+273	Ataque de conjuro a distancia, # pies: #d# de daño de fuego, y el objetivo arde con #d# de fuego al inicio de su siguiente turno.
+274	Ataque de conjuro a distancia, # pies: #d# de daño de fuego.
+275	Ataque de conjuro a distancia, # pies: #d# de daño de fuerza.
+276	Ataque de conjuro a distancia, # pies: #d# de daño de relámpago, y no puede usar reacciones hasta su siguiente turno.
+277	Ataque de conjuro a distancia, # pies: #d# de daño de relámpago.
+278	Ataque de conjuro a distancia, # pies: #d# de daño necrótico, y recuperas PG iguales a la mitad del daño.
+279	Ataque de conjuro a distancia, # pies: #d# de daño necrótico.
+280	Ataque de conjuro a distancia, # pies: #d# de daño psíquico, y queda asustado de ti hasta tu siguiente turno.
+281	Ataque de conjuro a distancia, # pies: #d# de daño psíquico.
+282	Ataque de conjuro a distancia, # pies: #d# de daño radiante.
+283	Recompensas de rango
+284	Las recompensas de rango pagan el doble de monedas
+285	Disparo rápido
+286	Raro
+287	Raro y fuerte.
+288	Palabras de rareza
+289	Traquetea
+290	Alcance
+291	Reacción cuando te impactan o te eligen como objetivo
+292	Lee el calor
+293	Lee las chispas
+294	Lee el viento
+295	Leer pensamientos
+296	Preparado
+297	Preparado / Larga distancia
+298	Los disparos preparados (acción Preparar) obtienen el bono indicado. «Sin desv. a larga distancia»: los ataques a larga distancia no tienen desventaja.
+299	Morral de reactivos
+300	Renacer
+301	Recordar
+302	Recarga
+303	Temerario
+304	Retrocede
+305	Retrocede, Parpadea, Nota agria, Se astilla
+306	Graba la forja #D
+307	Débil al rojo
+308	Reflejar
+309	Reflejar #d#
+310	Recuperar
+311	Recupera #d#+# PG.
+312	Recupera los puntos de golpe indicados al inicio de cada uno de tus turnos, siempre que tengas al menos # PG.
+314	Regen.
+315	Regen. #/turno
+316	Cuerda regeneradora
+317	Regenerar
+318	Cuerda regeneradora
+319	Los nombres de región y de estación son de dónde salió un material o cuándo está activo un bono.
+320	Vuelve a crecer
+321	Vuelve a crecer / Rebrote
+322	Repara las mellas
+323	Rebrote
+324	Rechazo
+325	Rechaza vínculos
+326	Te rechaza
+327	Se reaviva
+328	Se reaviva / Renacer
+330	Recargar
+331	Renombre
+332	Renombre y habilidades
+333	Represalias
+334	Peticiones y tu propia forja
+335	Repetir tirada
+336	Repetir # atq./d
+337	Repetir # dado de daño
+338	Repetir: hechizo
+339	Repite un d# (un ataque, prueba o salvación) después de ver la tirada y usa la nueva.
+340	Repite cualquier # una vez al día.
+341	Repite el dado nombrado, una vez por turno en dados de daño o por día según se indica, y quédate con el nuevo resultado.
+342	Resistencia = recibes la mitad de ese tipo de daño.
+343	Resistencia al ácido, frío, fuego, relámpago y trueno. «Luz de arcoíris»: emite luz de colores # pies y da ventaja contra ilusiones.
+344	Resistencia, Inmunidad, Vulnerabilidad
+345	Resistencia
+346	Inquieto
+347	Inquieto / Entumecido
+348	Da #d#+# PG temporales a un aliado con armadura.
+349	Apresado
+350	Apresado, Derribado, Agarrado
+351	Recambiar cuerda
+352	Vuelve a la mano
+353	Retornable
+354	Revelado
+355	Revela qué técnicas del siguiente paso se vincularán con el objeto y cuáles encajan con sus esencias.
+360	Reverieyoke (nivel #) una vez por semana.
+361	Rebobinar
+362	Reescribir el cielo
+365	Guardia de escarcha / Caparazón de escarcha
+366	Zumbido en los oídos
+367	Alzarse
+368	Remaches
+369	Tirar
+370	Saca un éxito Legendario en una prueba.
+371	Saca un # natural en una prueba pedida.
+372	Las llamadas a tirar llenan la pantalla
+373	Tira en la tabla de Oleada de magia salvaje (Manual del jugador, hechicero) cuando se active. «A tu elección» significa que puedes decidir no tirar.
+374	Tira el d# (o deja que la página tire), elige un enfoque (Cuidadoso, Estándar o Temerario), añade suministros de tu Bolsa y envíalo.
+375	Tira dos d# y quédate con el más alto (Ven.) o el más bajo (Desv.). «Ven. Sigilo» = ventaja en las pruebas de Sigilo; «Desv. Sab.» = desventaja en las pruebas y salvaciones de Sabiduría.
+376	Tiradas
+379	Podredumbre
+380	Protección contra la podredumbre
+386	Frota adelante y atrás sobre la superficie mate hasta que brille, antes de que se acabe el tiempo.
+387	Reglas
+388	Reglas de la forja
+389	Memoria rúnica
+390	Runa de manos firmes
+396	Piedra de protección rúnica
+397	Óxido
+398	Oxidado
+399	Se oxida
+400	Se oxida / Oxidado

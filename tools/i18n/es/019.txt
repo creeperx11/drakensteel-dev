@@ -1,0 +1,225 @@
+1	Golpe de fuerza
+2	Fuerza una salvación fallada #/día
+3	Jaula de fuerza #/semana
+4	Prevé una muerte y no logra impedirla.
+5	Verde bosque
+6	Corona de astas del rey del bosque
+7	Profetizado
+8	Forja
+9	Forja # objetos.
+10	Forja (yunque y zumbido)
+11	Corona de forja
+12	Festival de la forja
+13	Fuego de forja
+14	Arma de fuego de forja
+15	Ayudantes de forja
+16	Prisa de forja
+17	Calor de forja
+18	Inmolación por el calor de forja
+19	Himno de la forja
+20	Registro de la forja
+21	Maestría de forja
+22	Puntos de Forja
+23	Forja un objeto Legendario.
+24	Forja un objeto Puro.
+25	Forja un objeto maldito.
+26	Forjar un objeto para un villano
+27	Accidentes de forja con # naturales
+28	Forja un objeto con dos Dones o Cicatrices.
+29	Forja un objeto del nivel más alto.
+30	Forja un objeto con una Fusión.
+31	Forja un objeto con una Paradoja.
+32	Forja en las cuatro forjas.
+33	Forja en la etapa de campaña Mítica.
+34	Cámara de la forja
+35	Cámara de la forja encendida (toca para apagar)
+36	Campaña de la forja
+37	Gato de la forja
+38	Ciudad de la forja
+39	Condiciones de la forja
+40	Condiciones de la forja en cada sesión
+41	Criatura de la forja
+42	Desastre de forja
+43	Desastres de forja
+44	Duelos de forja
+45	Duelos de forja entre jugadores o contra herreros PNJ
+46	Eventos de forja
+47	Tarifa de la forja en el camino
+48	Festival de la forja
+49	Festivales de la forja
+50	Fuego de forja
+51	Forjar para
+52	Previsión de la forja
+53	Sala de la forja
+54	Ayudante de forja
+55	Calor de forja
+56	Forjar aquí
+57	Forja en las cuatro forjas.
+58	Forja en secreto; no se guarda nada
+59	Forjar en silencio
+60	Forjarlo
+61	Liga de forjas
+62	Nivel de la forja
+63	Forjar en otro plano
+64	Forja un objeto con tres jugadores por turnos.
+65	Forjar solo antes del alba
+66	Forjar solo para los necesitados
+67	Plan de forja
+68	Precios de la forja en el camino
+69	Reliquias de forja
+70	Reglas de la forja
+71	Configuraciones de la forja
+72	Tamaño de la forja
+73	Aspectos de la forja
+74	Estadísticas de la forja
+75	Estadísticas de la forja (todas las sesiones)
+76	Existencias de la forja
+77	Forja objetos fuertes para tus villanos
+78	Forjar el equipo
+79	Tradiciones de la forja
+80	Forja bajo seis presagios distintos.
+81	Forja bajo seis mecenas distintos.
+82	Forja con un material de trofeo.
+83	Forja con dos ayudantes de forja.
+84	Forja › Herreros
+85	Forja → En el yunque
+86	Forja → Reglas de la forja
+87	Forja → Herreros
+88	Forja → Tradiciones
+89	Forja → 📣 Discord.
+90	Aguante de la forja
+91	Barba de ceniza de forja
+92	Nacido en la forja.
+93	Visita de un pariente de forja
+94	Prensado en la forja
+95	Forjado
+96	Forjado en el sueño de un dios.
+97	Lasca del yunque del Padre Forjador
+98	Corazón de forja
+99	Debilidad del corazón de forja ante el vacío
+100	Olvidar a un jugador
+101	Olvidar a este jugador
+102	Forja
+103	Libros de forja
+104	Libros de forja y lo que ha leído cada jugador
+105	Tarifas de forja
+106	Forjando para
+107	Repetición de la forja
+108	Habilidad de Forja
+109	Bono de habilidad de Forja
+110	Relato de la forja
+111	Perdona a alguien que te hizo daño.
+112	Olvidado
+113	Amorfo
+114	Adaptación amorfa
+115	Flechas de la fortuna
+116	Bambú de la fortuna
+117	Corteza de la fortuna
+119	La fortuna sonríe
+120	Acabado de la fortuna
+121	Canalizador de la fortuna
+122	Glifo de la fortuna
+123	Corazón de la fortuna
+124	Horno de la fortuna
+125	Miembro de la fortuna
+126	Placas de la fortuna
+127	Runa de la fortuna
+128	Caparazón de la fortuna
+129	Alma de la fortuna
+130	Latón de la fortuna
+131	Latón de la fortuna (✤♪)
+132	Brigantina de la fortuna
+133	Filo de la fortuna
+134	Favor de la fortuna.
+135	Favorecido por la fortuna
+136	Favor de la fortuna
+137	Canalizador de la fortuna.
+138	Púa de laúd de la fortuna
+139	Diente de la fortuna
+140	Rueda de la fortuna
+141	Favorecido por la fortuna
+142	Fósil
+143	Diario de Foundry VTT (macro)
+144	Cuatro fuegos
+145	Cuatro hojas
+146	Gambesón de cuatro hojas
+147	Relicario de cuatro hojas
+148	Junco de cuatro hojas
+149	Madera de cuatro hojas
+150	Madera de cuatro hojas (✤✿)
+151	Trato con el espíritu zorro
+152	Mascota fractal
+154	Fracturado
+155	Fracturado.
+156	Atadura de fragmentos
+157	Lugares de fragmentos
+158	Fragmentos
+159	Armazón
+160	Fundición del armazón
+161	Evento del armazón
+163	Gratis (pruebas, o un regalo)
+164	Libera a un prisionero o esclavo.
+165	Liberar espacio
+166	Culata de libertad
+167	Libertad de movimiento.
+168	Congelar #/día.
+169	Quemadura por congelación
+170	Flecha helada #/día.
+171	Flecha helada.
+172	Esfera congelante #/semana
+173	Andanada helada
+174	Grupo del viernes
+175	Frito (#d# relámpago)
+176	Rivalidades amistosas
+177	Rivalidad amistosa
+178	Aura de espanto
+179	Asustar
+180	Asustar (CD #).
+181	Asustar CD #.
+182	Asusta a los atacantes con un crítico (CD #).
+183	Asusta con un crítico
+184	Asustado
+185	Asustado # h, #d# psíquico
+186	Asustado # asaltos
+187	Empieza asustado
+188	Asustado con un crítico
+189	Asustado.
+190	Asusta a los animales salvajes
+191	Presencia aterradora #/día.
+192	Rugido aterrador #/día.
+193	Rana
+194	Froghemoth
+267	De una banshee a la que se dio descanso
+268	De la guarida de un basilisco
+269	De un contemplador
+270	De un artefacto maldito
+271	De un demonio del Abismo
+272	De un gólem de hierro destruido
+273	De un liche destruido
+274	De una bestia trasplazante
+275	Del cofre de un dragón
+276	De una salamandra de fuego
+277	De un gigante de escarcha
+278	De un metal líquido que se esconde de la luz
+279	Del cráter de un meteorito
+280	De un azotamentes
+281	De un mecenas
+282	De un pegaso, entregado libremente
+283	Del nido de un fénix
+284	De un roc de tormenta
+285	De un unicornio, entregado libremente
+286	De un guiverno
+287	De un yeti
+288	De un pergamino antiguo
+289	De un ent antiguo
+290	De un oso lechuza
+291	De ruinas antiguas
+292	De un bronce que respira como un animal dormido
+293	De un cobre que repta hacia el relámpago
+294	De un hierro crecido dentro de un árbol antiguo
+348	De la Última Guerra
+354	De los titanes caídos del Mournland
+381	De la mismísima Tarrasca
+398	Del mar profundo
+399	Aura de escarcha.
+400	Fragilidad por escarcha

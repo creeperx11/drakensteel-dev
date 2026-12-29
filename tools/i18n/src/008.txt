@@ -1,0 +1,400 @@
+#d# Poison.
+#d# Psy
+#d# Psy hit
+#d# Psy/t
+#d# Psychic
+#d# Psychic damage to wielder on each hit.
+#d# Psychic on crit
+#d# Psychic on crit.
+#d# Rad
+#d# Rad Undead.
+#d# Rad/t
+#d# Radiant to you
+#d# Thunder in #ft on crit
+#d# Thunder on crit
+#d# Thunder on crit.
+#d# Thunder.
+#d# bludgeoning, #/rest.
+#d# bludgeoning, #/rest; +# initiative
+#d# bludgeoning, #/rest; resist bludgeoning
+#d# damage per turn.
+#d# fire to you
+#d# force damage to the caster.
+#d# lightning to you
+#d# random element
+#d# random element, teleport #ft
+#d# random, arrows split
+#d# to you, Blinded # rnd
+#d# to you, Prone
+#ft Fear.
+#ft poison.
+#ft pull.
+#ft push, Prone.
+#ft push.
+#th lvl Sp #/day.
+#½ min
+(# pt): +# Forge Point on every success
+(# pt): +# extra skill point
+(# pt): +# more skill point
+(# pt): +# more to every technique check
+(# pt): +# more to the Awakening
+(# pt): +# to every technique check
+(# pt): +# to the Awakening
+(# pt): Your Forging skill grows #% faster
+(# shards)
+(#–#): +# to the Awakening roll.
+(#–#): No effect.
+(+# to a check)
+(-# Instability)
+(-#, +# Instability).
+(-#, +# Instability); a natural # makes it
+(Any other path)
+(Arcane Focus, Int (Arcana))
+(Arcane Focus, Wis (Survival))
+(Armor, Int (Arcana))
+(Armor, Str (Athletics))
+(Basic, +#)
+(Cracked molds switch)
+(Dream visions switch)
+(Fame #+ and Fear # or less)
+(Fear #+)
+(Forge disasters switch)
+(Ghost smiths switch)
+(Great or material, +#)
+(Instrument, Cha (Performance))
+(Jewelry, Dex (Sleight of Hand))
+(Legendary, +#)
+(Price of power switch)
+(Prosperity #+)
+(Ranged, Wis (Survival))
+(Rival party switch)
+(Weapon, Int (Religion))
+(Weapon, Str (Athletics))
+(a mote of magic circles the focus)
+(a pattern of links lights up, then fades)
+(a pattern of strikes appears)
+(a sigil glows above six others)
+(a spark of magic drifts around the circle)
+(a wheel of feathers spins around the shaft)
+(blows fly in from the left or right)
+(cap +#)
+(dark slag bubbles up on the molten metal)
+(fill three vials to their gold lines)
+(hold to pump the bellows)
+(keep: none)
+(numbered stars appear, then the numbers fade)
+(one piece of the pattern is flawed)
+(score #
+(sparks flash on the anvil for a moment)
+(tap the rising motes of the item's essence)
+(tap two neighbors to swap them)
+(targets pop up and vanish)
+(tell the DM; no switch)
+(the blade cools through its colors)
+(the first two techniques)
+(the last technique)
+(the steel glows hotter and cooler)
+(the third technique)
+(the wind pushes the arrow off course)
+(the work rolls along a tilting beam)
+(three straps keep slipping)
+(your aim sways with your breathing)
++ Add an act
++ Add cue
++ Another bench
++ Empty party
++ Hire
++ New setup
++# #st
++# AC
++# AC #/day
++# AC against Undead.
++# AC against bites and claws.
++# AC against breath weapons.
++# AC against creatures you haven't attacked.
++# AC against piercing attacks.
++# AC against ranged attacks.
++# AC against spells.
++# AC against the first hit each round.
++# AC and Evasion
++# AC and Magic Resistance
++# AC and Sentient
++# AC and saves.
++# AC for the construct
++# AC for the vehicle
++# AC per # HP missing
++# AC under the night sky.
++# AC vs Ele.
++# AC vs Evil
++# AC vs Fiends
++# AC vs Magic
++# AC vs Shove
++# AC vs Spells
++# AC vs Spells.
++# AC vs Undead.
++# AC vs crits
++# AC while an ally is adjacent
++# AC while concentrating
++# AC while in water.
++# AC while not moving
++# AC while playing
++# AC while still
++# AC while unarmored
++# AC while wearing armor.
++# AC while wielded two-handed.
++# AC while wielding
++# AC while wielding a shield.
++# AC while you are not moving.
++# AC, +# DC.
++# AC, +# Saves.
++# AC, +# Stats.
++# AC, -# to your Wisdom saving throws.
++# AC, Advantage on Initiative.
++# AC, Antimagic Field #/week
++# AC, Aura +# Saves.
++# AC, Crit Immune.
++# AC, Evasion
++# AC, Forcecage #/week
++# AC, Haste Short Rest.
++# AC, Immovable
++# AC, Immune Prone, Earthquake #/week
++# AC, Magic Resist
++# AC, Magic Resist.
++# AC, Magic Resistance.
++# AC, Resist #.
++# AC, Resist All Magic, Trample
++# AC, Resist Non-Mag.
++# AC, Resist Rad/Necro, Command #/day
++# AC, Revivify yourself #/week
++# AC, Sentient
++# AC, Sentient.
++# AC, Spell Turning #/day
++# AC, Tidal Wave #/day
++# AC, Time Stop (#/Mo).
++# AC, Tsunami #/week
++# AC, cannot be moved or Charmed
++# AC, immune to crits #/day
++# AC, return from death #/year
++# Aether
++# All Stats
++# Animal Handling
++# Apprentice: Quick Study.
++# Arcana
++# Athletics
++# Attack
++# Cantrip
++# Cold die
++# Con
++# Con (Surv)
++# Concentration
++# Constitution saving throws
++# Constitution saving throws while playing
++# DC
++# DC Enchantment
++# DC, +# Slot.
++# DC, +# Slots.
++# DC, +#d# Dmg
++# DC, Ignore Counterspell
++# DC.
++# Damage
++# Damage.
++# Death Saves.
++# Dex (Acro)
++# Dex (Stealth)
++# Duration
++# Expert: Hot Iron.
++# Fire Dmg
++# Fire die
++# Flame
++# Flame, +# Sand
++# Flesh, +# Doom
++# Force die
++# Forge Points
++# Forging skill experience
++# Frost
++# Grandmaster: Grandmaster's Touch.
++# Grip.
++# HP
++# HP regained each time you hit.
++# HP regen/turn.
++# HP to all heals.
++# HP/t.
++# History
++# Hit.
++# Hit. d#.
++# Initiative.
++# Insight
++# Instability
++# Instability on the item
++# Instability when you begin
++# Instability.
++# Intelligence saving throws
++# Intimidate
++# Intimidation
++# Intimidation; fiends sense it
++# Iron
++# Journeyman: Cool Head.
++# Life
++# Lightning Dmg.
++# Lightning die
++# Master: Master's Recovery.
++# Necro Dmg
++# Necrotic die
++# Novice: Steady Hands.
++# Perc
++# Perc.
++# Perception
++# Performance
++# Persuasion
++# Persuasion with merchants
++# Poison die
++# Psychic die
++# Radiant
++# Radiant die
++# Radiant or Necrotic die
++# Radiant, +# Aether
++# Range
++# Range.
++# Reach
++# Regen
++# Regeneration per turn.
++# Saves.
++# Shadow, +# Dream
++# Shadow, +# Void
++# Sleight
++# Slot
++# Slot Cost
++# Speed
++# Speed to the wielder.
++# Speed.
++# Spell DC
++# Spell DC and Magic Resistance.
++# Spell DC for all weapon effects.
++# Spell DC, Cantrips At-Will
++# Spell DC.
++# Spell Save DC
++# Spell Slot (Highest).
++# Star Shard every third finished item.
++# Stat (Max #).
++# Stats.
++# Stealth
++# Stealth (plays silently)
++# Stealth in darkness
++# Stone
++# Storm
++# Storm, +# Chaos
++# Storm, +# Tide
++# Temporary Hit Points/Spell Cast
++# Tide, +# Life
++# Value
++# Void
++# Weapon.
++# against fey and fiends
++# at Awakening
++# at Awakening.
++# at the Awakening
++# at the Awakening at a planar forge
++# at the Awakening for armour
++# at the Awakening for items with Flame
++# at the Awakening for party members' items
++# at the Awakening instead.
++# cold spell damage
++# damage when you are below half HP.
++# day
++# each if unspent
++# fire spell damage
++# focus.
++# force spell damage
++# fragment
++# ft speed
++# ft speed in the open
++# ft speed.
++# generous
++# initiative
++# momentum
++# month
++# more to every Awakening total.
++# necrotic spell damage
++# per Necrotic die
++# per Radiant die
++# per necrotic die
++# points
++# points now, +# Instability.
++# poison spell damage
++# radiant spell damage
++# reagent
++# reagent in every forging.
++# renown
++# renown.
++# save vs lycanthropes and fey
++# spell attack
++# spell attack.
++# spell save DC
++# spell save DC at night
++# spell save DC once per day
++# spell save DC vs fey
++# strict
++# to Align the Plates results.
++# to All Ability Scores.
++# to Alloy Sums results.
++# to Arc Shot results.
++# to Balance Beam results.
++# to Balance the Blade results.
++# to Balance the Load results.
++# to Bellows results.
++# to Concentration saves.
++# to Constellation results.
++# to Constitution saving throws
++# to Constitution saving throws.
++# to Dexterity saving throws
++# to Draw and Release results.
++# to Essence Catch results.
++# to Fit the Plates results.
++# to Fletch the Shaft results.
++# to Grindstone results.
++# to Hammer Out Dents results.
++# to Hammer Rhythm results.
++# to Hit.
++# to Hold Focus results.
++# to Hold the Line results.
++# to Initiative
++# to Initiative.
++# to Insight checks.
++# to Intimidation
++# to Lead the Target results.
++# to Ley Lines results.
++# to Mana Pour results.
++# to Match the Buckles results.
++# to Mirror the Rune results.
++# to Mix the Essence results.
++# to Orbit the Mote results.
++# to Pattern Weave results.
++# to Performance checks.
++# to Polish results.
++# to Quick Loose results.
++# to Read the Heat results.
++# to Read the Sparks results.
++# to Read the Wind results.
++# to Religion and Persuasion.
++# to Rivets results.
++# to Rune Memory results.
++# to Sharpen the Edge results.
++# to Shield Wall results.
++# to Sigil Match results.
++# to Skim the Slag results.
++# to Spot the Flaw results.
++# to Stack the Layers results.
++# to Stalk the Prey results.
++# to Steady Aim results.
++# to Strength checks
++# to Strike Pattern results.
++# to Target Gallery results.
++# to The Quench results.
++# to Tighten the Straps results.
++# to Trace the Glyph results.
++# to Tune the String results.
++# to Unscramble the Word results.
++# to Volley Rhythm results.
++# to all saving throws while attuned.
++# to all saving throws.
++# to attack and damage rolls.

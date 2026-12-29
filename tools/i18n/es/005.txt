@@ -1,0 +1,321 @@
+1	Oxidado
+2	AF
+3	Aceite de sabotaje
+4	Saco de carbón duro
+10	Vela del santo
+15	Santuario / Trucos a voluntad
+16	Santuario a voluntad
+17	Arena
+18	Cegado por la arena
+19	Cegado por la arena / Agarrotado / Resaca
+20	Reloj de arena de la paciencia
+21	Tormenta de arena
+22	Savia
+23	Guardar
+24	Guardar un vídeo de cada Despertar
+25	Guarda una copia o descárgalos como LootStash o como imágenes de cartas.
+26	Guarda las tiradas que haces a menudo y tíralas con un toque.
+27	Tiradas guardadas
+28	Salvaciones
+29	Guardar tu página
+30	Di primero lo que quieres
+31	Cicatriz
+32	Dispersar
+33	Saca un Perfecto en un minijuego.
+34	Chirrido
+35	Pergamino de perspicacia
+36	Buscar
+37	Buscar en la guía
+38	Busca, o abre cualquier tema.
+39	Flecha abrasadora
+40	Estaciones y lugares
+41	Ver # pies en el Etéreo
+42	Ver lo etéreo
+43	Ver invis.
+44	Ver lo invisible
+45	Ves fantasmas, espíritus y el Plano Etéreo a # pies o menos (Sentir vida: percibes criaturas vivas a # pies o menos a través de muros).
+46	Buscador
+47	Buscador / Flecha buscadora
+48	Buscadora / Teledirigida
+49	Flecha buscadora
+50	Flechas buscadoras
+57	Ve invis.
+58	Agarrotado
+59	Agarrotado / Enredado
+60	Dolor propio / Corrompe / Drena / Condenado
+61	Inseguridad
+62	Autojuzgado
+63	Autojuzgado / Pecado / Del usurpador / Maldición feérica
+64	Autoenvenenado
+65	Autoenvenenado / Esporas
+66	Autorreparación
+67	Vende un objeto en la casa de subastas.
+68	Envía la petición
+69	Sentir vida
+70	Sentir vida
+71	Sentidos
+72	Consciencia
+73	Consciente
+74	Consciente / Consciencia
+75	Sereno da +# al Despertar.
+76	Sereno, Templado, Volátil y luego Crítico.
+77	Corazón de serpiente
+78	Resumen de la sesión
+79	Ajusta el ángulo y la fuerza y dispara por encima del muro al objetivo en cinco segundos.
+80	Siete flechas.
+81	Encadenado
+82	Manto de sombra / Sudario / Malla sudario
+86	Sombra
+87	Caminante del Plano de la Sombra
+88	Paso sombrío
+89	Paso sombrío #/d
+93	Comparte monedas, materiales y elaboraciones en el Alijo del grupo.
+94	Lo comparte todo el grupo.
+96	Afila el filo
+97	Represalia destrozadora
+98	Destrozado
+99	Se destroza
+100	Se destroza / Se parte / Se raja
+101	Desprende
+102	Desprende luz / Brilla
+103	Caparazones y mallas
+104	Muro de escudos
+105	Escudo de estrellas
+106	Resistencia cambiante
+107	Rayo eléctrico / Agarre electrizante
+108	Electrocutado
+109	Electrocutado, Congelación, Frío sepulcral
+110	Tienda
+111	Cortocircuito
+112	Disparos y flechas
+113	Los disparos se curvan hacia su objetivo
+114	Disparos que hacen +#d# de su tipo (+#d# en los de una vez al día): Llameante / Abrasadora = fuego, Fuego infernal = fuego y necrótico, Marea = frío y el objetivo es empujado # pies, Abisal = necrótico, Sangre = +#d# y tú recibes #d#, Drenaje = necrótico y te curas la mitad, Sagrada = radiante (doble contra muertos vivientes), Viento = trueno y empujado # pies, Montaña = contundente y derribado (salvación de Fue.), Rapaz = ventaja contra objetivos voladores, Espina / Viva = perforante y -# pies de velocidad.
+115	Empujón
+116	Empujón # pies
+117	Empujón / Atraer
+118	Enséñame la forja otra vez
+119	Chilla
+120	Chilla / Zumbido en los oídos
+121	Tímido
+122	Asedio
+123	Monstruo de asedio
+124	Empareja los sellos
+130	Sigildart (nivel #) dirigido a ti rebota. «+#d# Tipo de daño»: daño extra de la esencia principal del objeto.
+137	Silencio
+138	Silencio a # pies alrededor del objetivo durante # asalto.
+139	Aura de silencio
+140	Aura de silencio # pies
+141	Aura de silencio (# pies)
+142	Silencioso
+143	Silencioso / Inaudible
+144	Guardia silenciosa
+145	Muerte silenciosa
+146	Pasos silenciosos
+147	Encenagado
+148	Aceite de plateado
+149	Modo sencillo
+150	Cantarín
+151	Flecha cantora
+152	Seis capas.
+153	Seis sellos.
+156	Retira la escoria
+157	Saltar este minijuego
+158	Floja / Cuerda roma
+159	Cuerda floja
+160	Flecha de sueño
+161	Sonámbulo
+164	Desliza el fulcro bajo la hoja hasta que quede nivelada y pulsa Fijar.
+165	Desliza tu puntería contra el viento para que se anulen y pulsa Disparar.
+166	Resbaladizo
+167	Resbala
+168	Espacio
+169	Coste en espacios
+170	Ralentizar #/d
+171	Ralentizar (maestría)
+172	Ralentizar (conjuro)
+173	Ralentiza con crítico
+174	Ralentizado
+175	Ralentizado # asaltos
+176	Ralentizador
+177	Disparo ralentizador
+178	Ralentizar, sujetar y mover enemigos
+179	Las criaturas Pequeñas tienen desventaja con él. «Req. Fue #»: sin Fuerza #, tienes desventaja en los ataques (armadura: -# pies de velocidad).
+180	Castigado
+181	Castigado / Rechazo / Metal solar
+182	Habilidades de herrero
+183	Ración de herrero
+184	Tónico de herrero
+185	Humeante
+186	Ardiendo lento
+187	Arde sin llama
+188	Se parte
+189	Virotes de trampa (#)
+190	Furtivo
+191	Furtivo (+#d# furtivo, AF)
+192	Estornudo
+193	Apaga el cielo
+194	Apagado
+195	Blando
+196	Blando, Silenciado, Templado, Helado
+197	Se solidifica
+198	Algunos hallazgos esconden sorpresas.
+199	Algunas técnicas funcionan bien juntas (vínculos de sinergia, ★) y otras chocan (vínculos de riesgo, ⚠).
+200	Algo sale mal para el portador, como se indica al lado.
+201	Canción
+202	Tiznado
+203	Devorador de almas
+204	Mella del alma
+205	Canales de sonido
+206	Sonido apagado
+207	Sonido encendido
+208	Volumen del sonido
+209	Nota agria
+210	Espacio, Intro o toca la barra.
+211	Se astilla
+216	Las chispas destellan un momento sobre el yunque.
+217	Vel.
+218	Hablar con plantas
+219	Hablar con plantas/animales
+220	Habla mente a mente con cualquier criatura que conozca un idioma, dentro del alcance indicado.
+221	Disparos especiales, usos según se indica (una vez al día si no).
+222	Velocidad a la mitad / Desfase temporal / Singularidad
+223	Velocidad de la luz
+224	Espacio de conjuro
+225	Mejoras de conjuros
+226	Guardaconjuros
+227	Guardaconjuros (armadura): lo mismo, y los ataques de conjuro contra ti tienen desventaja.
+228	Conjuros lanzados así
+229	Los conjuros de un objeto siguen necesitando concentración si el conjuro la necesita normalmente. «+# Concentración»: +# a las salvaciones de Constitución para mantener la concentración. «Ven. Concentración»: ventaja en ellas.
+230	Conjuros en un objeto
+231	Los conjuros de los objetos son conjuros de forja, hechos a partir del método, la esencia o la fusión que los dio; búscalos en ✦ Conjuros de forja.
+232	Protección contra conjuros
+233	Gastar PG
+234	Gastar PG por espacios
+235	Gástalo en el Taller (suministros para la forja), en el Mercado (materiales de expedición), en ayudantes para tu propia forja o en elaborar pociones, aceites y flechas en la pestaña Elaborar.
+236	Derramado / Estrangulado = velocidad # durante # asalto; Grasiento = lo sueltas con un # natural; Erróneo = tu conjuro impacta a un objetivo al azar con un # natural; Con fugas = vulnerable al ácido; Conductor = vulnerable al relámpago; Hinchado = cuenta como Pesado; Rebanado = sangras #d# al inicio de tus turnos hasta que te curen.
+237	Espíritu
+238	Protección contra espíritus / fantasmas
+239	Yunque espiritual
+240	Guardianes espirituales leve
+241	Vista espiritual
+242	Protección contra espíritus
+243	Se raja
+244	Voces habladas
+245	Volumen de las voces habladas
+246	Esporas
+247	Encuentra el defecto
+248	Primavera
+250	Squallbloom (nivel #) = #d# de trueno al atacante, Drenaje = recibe #d# necrótico y tú te curas lo mismo, Trueno = #d# de trueno y empujado # pies, Aturdir = salvación de Con. o aturdido # asalto, Ataques en cadena = las cadenas de la armadura hacen un ataque (#d#
+253	Apila las capas
+254	Acecha a la presa
+255	Estampida
+256	Estampida / Guardia contra arrollar
+257	Disparo de estampida
+258	Estándar
+259	Condiciones estándar de D&D.
+260	Propiedades estándar de D&D.
+261	Estándar, Mundano y No mágico significan sin magia en absoluto. «Artefacto.
+262	Altar Estelar
+263	Fusión estelar
+264	Protección estelar
+265	Ayuda llamada por las estrellas
+266	Tocado por las estrellas
+272	Bolsa de polvo de estrellas
+273	Golpe de estrella fugaz
+275	Forjado en estrellas (#).
+279	Firma de luz estelar
+283	Los materiales del alijo se pueden usar en la forja de cualquiera.
+284	Campo estático
+285	Puntería firme
+286	Guantes firmes
+287	Manos firmes
+288	Robar
+289	Acércate solo mientras el ciervo pasta (verde: muévete).
+290	Severo
+292	Pegajoso
+293	Rígido
+294	Rígido / Demasiado pesado
+295	Piedra
+303	Tormenta
+304	Rey de la Tormenta
+305	Esfera de tormenta
+306	Esfera de tormenta / Temblor de tierra / Maremoto
+307	Protección contra tormentas
+311	Fallo en salvación de Fue.
+312	Fue., Des., Con., Int., Sab., Car.
+313	Patrón de golpes
+314	Golpea cinco veces cuando la chispa cruce la franja dorada.
+315	Golpea cuando su brillo sea del color pedido.
+316	Cuerdas y palas
+317	Aturdir
+318	Flecha aturdidora
+319	Represalia aturdidora
+320	Sutil
+321	Lanzamiento sutil
+322	Conjuro sutil
+323	Verano
+324	Invocar lobo terrible
+325	Metal solar
+328	Hendido / Se dobla / La savia hierve
+332	Aquí aparecen los suministros que compras en el Taller y las pociones y flechas que elaboras.
+333	Supervivencia
+334	Suda
+335	Cambiar elemento
+336	Cambia de elemento en cada disparo
+337	Hinchado de agua
+339	LA GRAN
+340	Código de mesa
+341	Pantalla de mesa
+342	Tiradas de la mesa
+345	Recibes #d# cada vez que lo desenvainas: daño cada vez que lo sacas.
+346	Sacar
+347	Tiene efecto al comprarlo
+348	Enredado
+350	Toca una chincheta para leerla.
+351	Toca una correa para apretarla y mantén las tres dentro de la franja dorada.
+352	Mantén pulsada una palabra del juego para ver qué significa
+353	Toca cuando el hueco llegue al marcador dorado de arriba, cuatro veces.
+354	Toca cada burbuja antes de que se hunda, y deja en paz el fundente brillante.
+355	Toca para la música
+356	Toca su gemela antes de que se apague la luz.
+357	Toca ese lado cuando el golpe llegue a la zona dorada junto al escudo.
+358	Toca rápido las doradas; deja las rojas.
+359	Toca las flechas correspondientes en orden (o pulsa las flechas del teclado), lo más rápido que puedas.
+360	Toca las placas para girarlas hasta que todas las flechas apunten arriba.
+361	Toca las motas que suben de la esencia del objeto.
+362	Toca los remaches en orden, del # al último, antes de que se acabe el tiempo.
+363	Toca las mismas casillas para reconstruirlo y pulsa Hecho.
+364	Toca las estrellas en orden.
+365	Tócalos en el orden correcto.
+366	Toca las piezas para girarlas hasta que una línea de poder vaya del glifo de la izquierda al de la derecha.
+367	Toca para soltarlo; solo queda la parte que cae sobre la capa de abajo.
+368	Toca para colocarla cuando esté alineada; cuatro placas.
+369	Si tocas demasiado pronto, el disparo se pierde.
+370	Toca dos vecinos para intercambiarlos.
+371	Objetivo
+372	Objetivo -# CA / -# salvación
+373	Galería de tiro
+374	Las dianas aparecen y desaparecen.
+375	Tatuaje
+376	Tele. falla
+377	Telepatía
+378	Telepatía # pies
+379	Teletranspórtate tú y una criatura voluntaria hasta # pies.
+381	Aceite de temple
+382	Malla de tempestad
+383	Tambor de tempo
+384	Diez dianas.
+386	Funciones de prueba
+387	Atadura
+388	Atadura #/d
+389	Tamaño del texto
+391	Se descongela
+392	El Yunque Eterno (#).
+393	Los Picos Cenicientos
+394	El Despertar
+395	El DM y el jugador eligen un conjuro que encaje con sus esencias, de un nivel no mayor del que permite el nivel del objeto (#.º para Legendario salvo que se indique).
+396	El DM te da monedas.
+397	El DM dirige una forja
+398	El DM lo ve al instante.
+399	La forja del DM aparece aquí cuando la abra.
+400	La Biblioteca Ahogada

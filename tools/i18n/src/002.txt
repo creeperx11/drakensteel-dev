@@ -1,0 +1,400 @@
+Breaks (Cosmetic): looks broken but works.
+Breaks / Destroyed
+Breaks Crit
+Breath
+Breath Weapon
+Breathe fire # times: #d# fire, # ft line (DC #).
+Breathe water
+Brew
+Brew and fletch
+Brew five consumables.
+Brewer
+Bright light # ft and dim light # ft more, for # hour.
+Brittle
+Brittle (Break on #)
+Brittle Vanes
+Broken Oath
+Broken Scrap / Molten Slag
+Bruised
+Brutal
+Brutal Crit
+Buckles
+Bulwarkguard
+Bulwarkmantle
+Bulwarkmantle (#th level) all the time.
+Bulwarkrally
+Bulwarkshell
+Burn Melee / Pulse
+Burned
+Burned / Burns You
+Burning / Fire
+Burning Arrow
+Burns You
+Burrow
+Burst
+Buy
+Buy supplies for the forge with coin the DM gives you.
+Buzz my phone on a natural # or #, and when the table waits on my roll
+Buzz on a natural # or #
+Buzz when a new contract is posted
+Buzz when the table waits on my roll
+Calming Censer
+Cannot be disarmed
+Cantrip
+Cantrip, abjuration
+Cantrip, divination
+Cantrip, enchantment
+Cantrip, evocation
+Cantrip, illusion
+Cantrip, necromancy
+Cantrip, transmutation
+Cantrips At-Will
+Careful
+Careful work and some supplies cool it.
+Cast
+Cast Driftleap (#th level) once per day, or Windleap (#nd level) at will, as shown.
+Cast Twice
+Cast a spell with no verbal or somatic parts, so nobody can tell you are casting.
+Cast as shown with no slot.
+Cast the Slow spell once per day (save DC: your spell save DC, or # if you have none).
+Cast the spell whenever you like, with no limit.
+Catastrophe
+Celestial (#).
+Chain
+Chains Attack
+Chalk Line
+Challenge other players or NPC smiths to forge duels for coin.
+Change Resist
+Changes how long putting the armor on or off takes (normally # to # minutes): to a bonus action, a free action, # action, or longer, as shown.
+Chaos
+Character
+Charmed Shell
+Check supplies are offered when the forge calls on you; the others you use here.
+Checks and DCs
+Chilled
+Choir Mail
+Chrono Heart
+Cinderdart
+Cinderfield
+Cinderspear
+Clashes
+Cleave
+Cliffscrape
+Close
+Clunky
+Co-DM
+Coin, the shop and brewing
+Cold Aura
+Cold Aura (Slow)
+Color-blind mode
+Common
+Common to Artifact follow D&D rarity.
+Comprehend Lang
+Con save DC # or blinded # round.
+Con save DC # or stunned until the end of its next turn.
+Con save or restrained, and petrified after a second failure (once per week).
+Concentration
+Cone Cold
+Connect to the forge to buy or use them.
+Connect to the forge to use them.
+Constellation
+Consumed
+Consumed (Necro Dmg)
+Consumed.
+Contact Poison
+Contagion-lite
+Control arrows
+Cool Head
+Cooling Salts
+Copper
+Copy the effect of any forge spell of #th level or lower, or ask the DM for one wish: the DM sets its price.
+Copy the rune on the left onto the right grid as its mirror image, then press Done.
+Corrode Arm
+Corroded
+Corrupted
+Corrupted (Necrotic only)
+Cosmic (#).
+Count them, then pick how many there were.
+Cracked Bell
+Cracks / Cracked
+Cragwar
+Creaks
+Creatures that attack you have disadvantage on saves against your powers.
+Creatures that hit you in melee take #d# fire.
+Creatures within # ft of the point are pulled # ft toward it, and have disadvantage on checks to escape a grapple or restraint while there.
+Creatures you choose within # ft for # minute: advantage on saves, and attacks against them have disadvantage.
+Cree
+Crimson Focus
+Crit #
+Crit #-#
+Crit Immunity
+Critical gives −# to checks, makes minigames harder and leaves a scar on the work.
+Critical hit on a roll of #, # or #.
+Critical hits and killing blows
+Crown
+Crush
+Cursed
+Cursed (Disadv Saves)
+Cursed Gold
+DC #, #d#.
+DC #.
+DV = darkvision range. "True #" = truesight # ft.
+Daily Spell
+Damage Threshold
+Damage Threshold #
+Damage dice roll at least
+Damage types
+Danthaven
+Dark
+Dark slag bubbles up on the molten metal.
+Dash
+Dash Bonus
+Dash as a bonus action.
+Dead Wood (No Magic): plain wood, no magic.
+Deafened for # round.
+Death
+Death Saves
+Deep Quench Salts
+Defensive powers
+Delethorn
+Deliver a commission.
+Demigod (#).
+Dents
+Desert Mail
+Destroy
+Destroyed
+Destroyed, Catastrophe, Failure and Useless mean it has to be forged again from scratch. "Becomes non-magical": it keeps its shape but loses all magic. "Becomes Heavy": it gains the Heavy property.
+Detect Lies
+Detect Mag / Identify At-Will
+Dice camera
+Dice tray
+Dice, e.g.
+Dims
+Dirge
+Dirge Guard
+Dis
+Disadvantage
+Disadvantage on saving throws (or on your first save each day, for Jinx) while you are attuned.
+Disadvantage on saving throws for # hour.
+Disadvantage on the checks shown (Wisdom, Intelligence, Insight...) until a long rest unless a time is given.
+Discord
+Disengage Bonus
+Dissolve
+Dissolve / Corrode
+Dissolve Armor
+Dissolve Magic
+Dissolve Non-Mag
+Distant
+Distilled Essence
+Divine Avatar
+Divine Sight
+Dizzy
+Dmg = its damage rolls. "+# Atk/Dmg" = +# to both.
+Dmg Thresh
+Don
+Don # Min
+Don Bonus Act
+Don Free Action
+Donning
+Dons
+Doom
+Doom Heart
+Double Duration
+Double damage to objects and structures (doors, walls, siege engines, constructs' armor is not included).
+Double damage to objects and structures, and your critical hits against them destroy a #-ft section outright.
+Dour
+Doused
+Dozy
+Draconic Shape
+Drag along the bar, or hold Space to push right and let go to slide back.
+Dragon Fear
+Dragon Form
+Dragon Hide
+Dragon's Curse
+Dragonroost
+Drain
+Drain # HP/t
+Drain Reprisal
+Drains # HP/turn
+Draw and Release
+Draw one quick, steady stroke along the curved edge, from the gold dot to the grey one, without going back.
+Draw the glyph in one stroke, from its gold dot, staying close to its line.
+Dread Aura
+Dread Executioner
+Dream
+Dream Ward
+Dried
+Driftcrossing
+Driftleap
+Drop
+Drop on #
+Drop weapon
+Duelist
+Duels, bets, trades and the party
+Dull
+Dull Bite
+Dull String
+Dulled
+Dulls
+Dulls, Snuffed, Solidifies, Shorted
+Duration
+During a forging
+Duskbane
+Duskdart
+Dusklash
+Duskmark
+Duskwane
+Each dent needs as many blows as the dots on it.
+Each new renown rank also pays # coin per rank, plus a Star Shard from Master upwards
+Each technique has a check (for example Dex (Acrobatics)) and a DC.
+Each weight can be used once.
+Eagle Eye
+Eagle Eye / Hunter's Sight
+Earth Tremor
+Echo Bell
+Echo Chamber
+Echo Tuning Fork
+Echo of Stars
+Echo-Sense
+Echoes
+Effects (dice, hammer, chimes)
+Effects (dice, hammer, chimes) volume
+Effects can't be dispelled
+Eight blows.
+Elder Brain
+Ele
+Elem / Elemental
+Elemental arrows
+Ember Flask
+Ember Shell
+Emberbloom
+Emberlash
+Empty
+Empty.
+End one spell of #rd level or lower on a creature or object, or, as a reaction, stop a creature casting one.
+Enemies Slowed
+Enemies that start their turn within # ft of you are slowed (see Slowed) and take #d# cold.
+Enemies that start their turn within # ft of you take #d# poison (Con save DC # or also poisoned for the turn).
+Enemies within # ft who can see you make a Wisdom save (DC #) or are frightened of you for # minute, repeating the save at the end of each turn.
+Engrave Ward
+Engrave Ward / Glyph
+Entangle Adv
+Entangling
+Entangling Arrow
+Erlaskar
+Essence Catch
+Essence Vial
+Essences
+Eston
+Eternal (#).
+Eternal Flame
+Ethereal
+Ethereal / Incorporeal
+Ever-Flame (#).
+Every dormant synergy bond in this forging wakes as Kindled (+#).
+Every dormant synergy in this forging wakes as Kindled (+#).
+Every hired forge hand can help once more this forging.
+Every item you start begins with # extra Forge Points
+Every item you start begins with # more Forge Point (# in total)
+Every item you start begins with # more Forge Points (# in total)
+Every material and technique carries essences (Flame, Frost, Storm and # more).
+Every roll you make for the forge earns renown and ranks with small perks.
+Evolve one of your items.
+Exalted (#).
+Execute
+Execute / Smite-like
+Executioner
+Exhaust
+Exhaust #
+Exhaustion
+Explosion
+Exposed
+Exposed, Jinxed, Clashes, Gritty
+Extra Shot
+Extra Shot / Rapid Shot
+Extra damage of the item's strongest element.
+Extra damage when you have advantage on the attack or an ally is next to the target (the Sneak Attack rule, once per turn).
+Eyegaze
+Eyeglimpse
+Eyeomen
+Eyereading
+Eyesight
+FORGE
+Fades
+Fail an enemy save
+Failed-step marks
+Failure
+Faint
+Fairhaven
+Fast
+Fated
+Fated Arrow
+Fear Aura
+Fear Aura / Dread Aura / Dragon Fear
+Fear DC
+Featherweight
+Fellowship
+Fever
+Fewer dice
+Fewer turns is better.
+Fey Bane
+Fey Touched
+Fickle
+Field Repair Kit
+Fill three vials to their gold lines.
+Find a mythic material on an expedition.
+Find it and tap it before time runs out.
+Finds, expeditions and harvests
+Fine or Perfect
+Finesse
+Fire
+Fire Arrow
+Fire Arrows (#)
+Fire Walker
+First Legendary
+First hit from hiding
+Fit the Plates
+Five arrows that deal +#d# fire.
+Five patterns.
+Five rounds.
+Five seconds per blade; three blades.
+Five seconds per string; three strings.
+Five seconds per stroke; four strokes.
+Five shots.
+Flame
+Flamekeep
+Flaming Arrows
+Flammable
+Flammable (Vuln Fire)
+Flaws on the item
+Flesh
+Fletch the Shaft
+Flickers
+Flight
+Floats
+Fly
+Fly / Flight
+FoM Always
+Focus Incense
+Focus goes dead / Crumbles
+Fog Cloud Hit
+Foldcrossing
+Foldleap
+Foldstep
+Foldway
+For # days, a square mile of land looks, sounds and feels as you choose.
+For # hour you change how you look, or make a silent illusion up to # ft.
+For # hour you have truesight # ft.
+For # hour, +# AC against the first hit each round.
+For # hour, a weapon counts as silvered.
+For # hours you and up to # creatures become drifting mist that moves # ft a round.
+For # minute (concentration): +# AC and resistance to bludgeoning damage.
+For # minute (concentration): +# AC and resistance to fire damage; a creature that hits you in melee takes #d# fire damage.
+For # minute (concentration): +# AC and resistance to force and bludgeoning, piercing and slashing damage.
+For # minute (concentration): +# AC and resistance to force and bludgeoning, piercing and slashing damage; a creature that hits you in melee takes #d# force damage.
+For # minute (concentration): +# AC and resistance to force and bludgeoning, piercing and slashing damage; a creature that hits you in melee takes #d# force damage; spells of #th level or lower aimed only at you fail.
+For # minute (concentration): +# AC and resistance to necrotic damage.
+For # minute (concentration): +# AC and resistance to radiant damage; a creature that hits you in melee takes #d# radiant damage.
+For # minute you read the surface thoughts of creatures within # ft (Wisdom save to resist).
+For # minute, a weapon deals +#d# damage.
+For # minutes (concentration): a flying speed of # ft.

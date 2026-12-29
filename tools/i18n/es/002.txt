@@ -1,0 +1,365 @@
+1	Se rompe (estético): parece roto pero funciona.
+2	Se rompe / Destruido
+3	Se rompe con crítico
+4	Aliento
+5	Arma de aliento
+6	Escupe fuego # veces: #d# de fuego, línea de # pies (CD #).
+7	Respirar agua
+8	Elaborar
+9	Elaborar y emplumar
+10	Elabora cinco consumibles.
+11	Elaborador
+12	Luz brillante # pies y luz tenue # pies más, durante # hora.
+13	Quebradizo
+14	Quebradizo (se rompe con #)
+15	Aletas quebradizas
+16	Juramento roto
+17	Chatarra rota / Escoria fundida
+18	Magullado
+19	Brutal
+20	Crítico brutal
+21	Hebillas
+24	Bulwarkmantle (nivel #) todo el tiempo.
+27	Quema cuerpo a cuerpo / Pulso
+28	Quemado
+29	Quemado / Te quema
+30	Ardiendo / Fuego
+31	Flecha ardiente
+32	Te quema
+33	Excavar
+34	Estallido
+35	Comprar
+36	Compra suministros para la forja con monedas que te da el DM.
+37	Vibrar el teléfono con un # o un # natural, y cuando la mesa espera mi tirada
+38	Vibrar con un # o un # natural
+39	Vibrar cuando se publique un contrato nuevo
+40	Vibrar cuando la mesa espera mi tirada
+41	Incensario calmante
+42	No se puede desarmar
+43	Truco
+44	Truco, abjuración
+45	Truco, adivinación
+46	Truco, encantamiento
+47	Truco, evocación
+48	Truco, ilusión
+49	Truco, nigromancia
+50	Truco, transmutación
+51	Trucos a voluntad
+52	Cuidadoso
+53	El trabajo cuidadoso y algunos suministros lo enfrían.
+54	Lanzar
+55	Lanza Driftleap (nivel #) una vez al día, o Windleap (nivel #) a voluntad, según se indica.
+56	Lanzar dos veces
+57	Lanza un conjuro sin componentes verbales ni somáticos, así que nadie nota que lanzas.
+58	Lánzalo como se indica sin espacio de conjuro.
+59	Lanza el conjuro Ralentizar una vez al día (CD de salvación: tu CD de salvación de conjuros, o # si no tienes).
+60	Lanza el conjuro cuando quieras, sin límite.
+61	Catástrofe
+62	Celestial (#).
+63	Cadena
+64	Ataques en cadena
+65	Línea de tiza
+66	Desafía a otros jugadores o a herreros PNJ a duelos de forja por monedas.
+67	Cambiar resistencia
+68	Cambia lo que se tarda en ponerse o quitarse la armadura (normalmente de # a # minutos): a una acción adicional, una acción gratuita, # acción o más, según se indica.
+69	Caos
+70	Personaje
+71	Caparazón hechizado
+72	Los suministros de prueba se ofrecen cuando la forja te llama; los demás se usan aquí.
+73	Pruebas y CD
+74	Helado
+75	Malla del coro
+76	Corazón cronal
+80	Choques
+81	Hendir
+83	Cerca
+84	Torpe
+85	Co-DM
+86	Monedas, la tienda y la elaboración
+87	Aura fría
+88	Aura fría (ralentiza)
+89	Modo para daltónicos
+90	Común
+91	De Común a Artefacto según las rarezas de D&D.
+92	Comprender idiomas
+93	Salvación de Con. CD # o cegado # asalto.
+94	Salvación de Con. CD # o aturdido hasta el final de su siguiente turno.
+95	Salvación de Con. o apresado, y petrificado tras un segundo fallo (una vez por semana).
+96	Concentración
+97	Cono de frío
+98	Conéctate a la forja para comprarlos o usarlos.
+99	Conéctate a la forja para usarlos.
+100	Constelación
+101	Consumido
+102	Consumido (daño necrótico)
+103	Consumido.
+104	Veneno de contacto
+105	Contagio leve
+106	Flechas de control
+107	Cabeza fría
+108	Sales refrescantes
+109	Cobre
+110	Copia el efecto de cualquier conjuro de forja de nivel # o inferior, o pide al DM un deseo: el DM pone su precio.
+111	Copia la runa de la izquierda en la cuadrícula de la derecha como su imagen reflejada y pulsa Hecho.
+112	Corroe el brazo
+113	Corroído
+114	Corrompido
+115	Corrompido (solo necrótico)
+116	Cósmico (#).
+117	Cuéntalos y elige cuántos había.
+118	Campana rajada
+119	Grietas / Agrietado
+121	Cruje
+122	Las criaturas que te atacan tienen desventaja en las salvaciones contra tus poderes.
+123	Las criaturas que te impactan cuerpo a cuerpo reciben #d# de fuego.
+124	Las criaturas a # pies o menos del punto son atraídas # pies hacia él, y tienen desventaja en las pruebas para escapar de un agarre o apresamiento mientras estén allí.
+125	Criaturas que elijas a # pies o menos durante # minuto: ventaja en las salvaciones, y los ataques contra ellas tienen desventaja.
+127	Canalizador carmesí
+128	Crítico #
+129	Crítico #-#
+130	Inmunidad a críticos
+131	Un crítico da −# a las pruebas, hace más difíciles los minijuegos y deja una cicatriz en la obra.
+132	Crítico con una tirada de #, # o #.
+133	Críticos y golpes mortales
+134	Corona
+135	Aplastar
+136	Maldito
+137	Maldito (desv. en salvaciones)
+138	Oro maldito
+139	CD #, #d#.
+140	CD #.
+141	VO = alcance de visión en la oscuridad. «Verdadera #» = visión verdadera # pies.
+142	Conjuro diario
+143	Umbral de daño
+144	Umbral de daño #
+145	Los dados de daño sacan al menos
+146	Tipos de daño
+148	Oscuro
+149	Escoria oscura burbujea sobre el metal fundido.
+150	Correr
+151	Bono a Correr
+152	Correr como acción adicional.
+153	Madera muerta (sin magia): madera normal, sin magia.
+154	Ensordecido durante # asalto.
+155	Muerte
+156	Salvaciones de muerte
+157	Sales de temple profundo
+158	Poderes defensivos
+160	Entrega un encargo.
+161	Semidiós (#).
+162	Abolladuras
+163	Malla del desierto
+164	Destruir
+165	Destruido
+166	Destruido, Catástrofe, Fallo e Inútil significan que hay que forjarlo de nuevo desde cero. «Pierde la magia»: conserva su forma pero pierde toda la magia. «Se vuelve Pesado»: gana la propiedad Pesada.
+167	Detectar mentiras
+168	Detectar magia / Identificar a voluntad
+169	Cámara de dados
+170	Bandeja de dados
+171	Dados, p. ej.
+172	Se atenúa
+173	Endecha
+174	Guardia de endecha
+175	Desv.
+176	Desventaja
+177	Desventaja en las tiradas de salvación (o en tu primera salvación de cada día, en el caso de Gafe) mientras estés sintonizado.
+178	Desventaja en las tiradas de salvación durante # hora.
+179	Desventaja en las pruebas indicadas (Sabiduría, Inteligencia, Perspicacia...) hasta un descanso largo salvo que se dé un tiempo.
+180	Discord
+181	Bono a Retirarse
+182	Disolver
+183	Disolver / Corroer
+184	Disolver armadura
+185	Disolver magia
+186	Disolver lo no mágico
+187	Distante
+188	Esencia destilada
+189	Avatar divino
+190	Vista divina
+191	Mareado
+192	Daño = sus tiradas de daño. «+# Atq./Daño» = +# a ambas.
+193	Umbral daño
+194	Ponerse
+195	Ponerse # min
+196	Ponerse: acción adicional
+197	Ponerse: acción gratuita
+198	Ponérsela
+199	Se pone
+200	Perdición
+201	Corazón de perdición
+202	Duración doble
+203	Daño doble a objetos y estructuras (puertas, muros, máquinas de asedio; no incluye la armadura de los constructos).
+204	Daño doble a objetos y estructuras, y tus críticos contra ellos destruyen de golpe una sección de # pies.
+205	Adusto
+206	Empapado
+207	Adormilado
+208	Forma dracónica
+209	Arrastra por la barra, o mantén Espacio para empujar a la derecha y suelta para que vuelva.
+210	Miedo dracónico
+211	Forma de dragón
+212	Piel de dragón
+213	Maldición del dragón
+215	Drenar
+216	Drena # PG/t
+217	Represalia de drenaje
+218	Drena # PG/turno
+219	Tensa y suelta
+220	Traza un trazo rápido y firme a lo largo del borde curvo, del punto dorado al gris, sin volver atrás.
+221	Dibuja el glifo de un solo trazo desde su punto dorado, sin alejarte de la línea.
+222	Aura de pavor
+223	Verdugo temible
+224	Sueño
+225	Protección onírica
+226	Seco
+229	Soltar
+230	Lo sueltas con #
+231	Soltar el arma
+232	Duelista
+233	Duelos, apuestas, intercambios y el grupo
+234	Romo
+235	Mordisco romo
+236	Cuerda roma
+237	Embotado
+238	Se embota
+239	Se embota, Apagado, Se solidifica, Cortocircuito
+240	Duración
+241	Durante una forja
+247	Cada abolladura necesita tantos golpes como puntos tenga.
+248	Cada nuevo rango de renombre también paga # monedas por rango, y un Fragmento Estelar desde Maestro
+249	Cada técnica tiene una prueba (por ejemplo Des. (Acrobacias)) y una CD.
+250	Cada pesa se puede usar una vez.
+251	Ojo de águila
+252	Ojo de águila / Vista de cazador
+253	Temblor de tierra
+254	Campana de eco
+255	Cámara de eco
+256	Diapasón de eco
+257	Eco de las estrellas
+258	Sentido de eco
+259	Ecos
+260	Efectos (dados, martillo, campanas)
+261	Volumen de efectos (dados, martillo, campanas)
+262	Los efectos no se pueden disipar
+263	Ocho golpes.
+264	Cerebro anciano
+265	Ele.
+266	Elem. / Elemental
+267	Flechas elementales
+268	Frasco de brasas
+269	Caparazón de brasas
+272	Vacío
+273	Vacío.
+274	Termina un conjuro de nivel # o inferior sobre una criatura u objeto, o, como reacción, detén a una criatura que lo esté lanzando.
+275	Enemigos ralentizados
+276	Los enemigos que empiezan su turno a # pies o menos de ti quedan ralentizados (ver Ralentizado) y reciben #d# de frío.
+277	Los enemigos que empiezan su turno a # pies o menos de ti reciben #d# de veneno (salvación de Con. CD # o también envenenados ese turno).
+278	Los enemigos a # pies o menos que puedan verte hacen una salvación de Sabiduría (CD #) o quedan asustados de ti durante # minuto, repitiendo la salvación al final de cada turno.
+279	Grabar protección
+280	Grabar protección / Glifo
+281	Ven. al enredar
+282	Enredador
+283	Flecha enredadora
+285	Atrapar esencias
+286	Vial de esencia
+287	Esencias
+289	Eterno (#).
+290	Llama eterna
+291	Etéreo
+292	Etéreo / Incorpóreo
+293	Llama perpetua (#).
+294	Cada vínculo de sinergia dormido de esta forja despierta como Avivado (+#).
+295	Cada sinergia dormida de esta forja despierta como Avivada (+#).
+296	Cada ayudante de forja contratado puede ayudar una vez más en esta forja.
+297	Cada objeto que empiezas comienza con # Puntos de Forja extra
+298	Cada objeto que empiezas comienza con # Punto de Forja más (# en total)
+299	Cada objeto que empiezas comienza con # Puntos de Forja más (# en total)
+300	Cada material y cada técnica llevan esencias (Llama, Escarcha, Tormenta y # más).
+301	Cada tirada que haces para la forja da renombre y rangos con pequeñas ventajas.
+302	Haz evolucionar uno de tus objetos.
+303	Exaltado (#).
+304	Ejecutar
+305	Ejecutar / tipo Castigo
+306	Verdugo
+307	Agotar
+308	Agotar #
+309	Cansancio
+310	Explosión
+311	Expuesto
+312	Expuesto, Gafado, Choques, Arenoso
+313	Disparo extra
+314	Disparo extra / Disparo rápido
+315	Daño extra del elemento más fuerte del objeto.
+316	Daño extra cuando tienes ventaja en el ataque o un aliado está junto al objetivo (la regla del Ataque furtivo, una vez por turno).
+322	FORJA
+323	Se desvanece
+324	Hacer fallar una salvación enemiga
+325	Marcas de pasos fallidos
+326	Fallo
+327	Débil
+329	Rápido
+330	Predestinado
+331	Flecha predestinada
+332	Aura de miedo
+333	Aura de miedo / Aura de pavor / Miedo dracónico
+334	CD de miedo
+335	Peso pluma
+336	Compañerismo
+337	Fiebre
+338	Menos dados
+339	Cuantos menos turnos, mejor.
+340	Perdición feérica
+341	Toque feérico
+342	Voluble
+343	Kit de reparación de campo
+344	Llena tres viales hasta sus líneas doradas.
+345	Encuentra un material mítico en una expedición.
+346	Encuéntralo y tócalo antes de que se acabe el tiempo.
+347	Hallazgos, expediciones y cosechas
+348	Fino o Perfecto
+349	Sutil
+350	Fuego
+351	Flecha de fuego
+352	Flechas de fuego (#)
+353	Caminante de fuego
+354	Primer Legendario
+355	Primer golpe desde el escondite
+356	Encaja las placas
+357	Cinco flechas que hacen +#d# de fuego.
+358	Cinco patrones.
+359	Cinco asaltos.
+360	Cinco segundos por hoja; tres hojas.
+361	Cinco segundos por cuerda; tres cuerdas.
+362	Cinco segundos por trazo; cuatro trazos.
+363	Cinco disparos.
+364	Llama
+366	Flechas llameantes
+367	Inflamable
+368	Inflamable (vuln. al fuego)
+369	Defectos del objeto
+370	Carne
+371	Empluma el astil
+372	Parpadea
+373	Vuelo
+374	Flota
+375	Volar
+376	Volar / Vuelo
+377	Libertad de movimiento siempre
+378	Incienso de concentración
+379	El canalizador muere / Se desmorona
+380	Niebla al impactar
+385	Durante # días, una milla cuadrada de terreno se ve, suena y se siente como elijas.
+386	Durante # hora cambias tu aspecto, o creas una ilusión silenciosa de hasta # pies.
+387	Durante # hora tienes visión verdadera # pies.
+388	Durante # hora, +# CA contra el primer impacto de cada asalto.
+389	Durante # hora, un arma cuenta como plateada.
+390	Durante # horas tú y hasta # criaturas os convertís en niebla flotante que se mueve # pies por asalto.
+391	Durante # minuto (concentración): +# CA y resistencia al daño contundente.
+392	Durante # minuto (concentración): +# CA y resistencia al daño de fuego; una criatura que te impacte cuerpo a cuerpo recibe #d# de daño de fuego.
+393	Durante # minuto (concentración): +# CA y resistencia al daño de fuerza, contundente, perforante y cortante.
+394	Durante # minuto (concentración): +# CA y resistencia al daño de fuerza, contundente, perforante y cortante; una criatura que te impacte cuerpo a cuerpo recibe #d# de daño de fuerza.
+395	Durante # minuto (concentración): +# CA y resistencia al daño de fuerza, contundente, perforante y cortante; una criatura que te impacte cuerpo a cuerpo recibe #d# de daño de fuerza; los conjuros de nivel # o inferior dirigidos solo a ti fallan.
+396	Durante # minuto (concentración): +# CA y resistencia al daño necrótico.
+397	Durante # minuto (concentración): +# CA y resistencia al daño radiante; una criatura que te impacte cuerpo a cuerpo recibe #d# de daño radiante.
+398	Durante # minuto lees los pensamientos superficiales de las criaturas a # pies o menos (salvación de Sabiduría para resistir).
+399	Durante # minuto, un arma hace +#d# de daño.
+400	Durante # minutos (concentración): velocidad de vuelo de # pies.

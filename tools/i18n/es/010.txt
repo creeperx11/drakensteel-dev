@@ -1,0 +1,388 @@
+1	Una incursión tipo roguelike en busca de materiales, en la TV
+2	Una tirada sigue pendiente
+3	Una regla que cambia cada sesión
+4	Una cinta de noticias en la TV
+5	Una puerta sellada en los caminos profundos.
+6	Una semilla que brota en los muertos.
+7	Una sombra caída de la Noche Sin Fin
+8	Un escudo tallado del corazón de una montaña.
+9	Un breve recorrido por lo que tiene tu edición
+10	Una breve campaña tutorial para un DM nuevo
+11	El mojón de un herrero en un paso volcánico.
+12	Hay que tapar una mancha
+13	Una astilla de un espíritu onírico de Dal Quor
+14	Una tormenta azota el patio
+15	Se rompe una cuerda
+16	Un alambre de acero cantado de los bardos trasgos
+17	Un ladrón va tras un objeto famoso
+18	Se corre un hilo
+19	Una historia en tres capítulos para cada jugador
+20	Un golpe en tres fases contra el tesoro de un dragón
+21	Un insecto atrapado susurra advertencias
+22	Un árbol que creció alrededor de un yunque.
+23	Un villano encarga un objeto en secreto
+24	Ayuda un artífice errante
+25	Una enfermedad debilitante
+26	Un periódico semanal para los teléfonos y la TV
+27	Una ventana que muestra la estación y el tiempo
+28	CA #.
+29	CA +#
+30	CA +# (nat.)
+31	DESPERTAR
+33	Anciano aartuk
+34	Polluelo aartuk
+35	Guerrero aartuk
+36	Nómada aberrante
+37	Espíritu aberrante
+38	Aberración
+40	Cerebro de aboleth
+41	Mucosa de aboleth
+42	Tentáculo de aboleth
+43	Yeti abominable
+44	Inmunidad criogénica absoluta
+45	Defensa absoluta
+46	Dominación absoluta
+47	Congelación absoluta
+48	Protección absoluta
+49	Cero absoluto
+50	Armadura de cero absoluto
+51	Temple de cero absoluto
+52	Absorbe # conjuro/día
+53	Absorbe # conjuro/d
+54	Absorbe nivel # #/día.
+55	Absorbe nivel # #/día
+56	Absorbe nivel # #/día.
+57	Absorber (pierdes PG)
+58	Absorbe cualquier conjuro
+59	Absorbe elem. #/día
+60	Absorbe un conjuro (nivel #-#) para lanzarlo
+61	Absorbe un alma con un crítico.
+62	Absorbido
+63	Polvo del abismo
+64	Vidrio del abismo
+65	Hierro del abismo
+66	Temple del abismo
+67	Atado al abismo
+68	Flecha abisal.
+69	Marca abisal
+70	Vidrio del caos abisal
+71	Pollo abisal
+72	Tinta de códice abisal
+73	Coral abisal
+74	Drenaje abisal
+75	Filo abisal
+76	Endurecimiento abisal
+77	Hierro abisal
+78	Hierro abisal (☾※)
+79	Núcleo de cieno abisal
+80	Placas abisales
+81	Furia abisal #/día.
+82	Furia abisal.
+83	Espina abisal
+84	Corazón de la marea abisal
+85	Resaca abisal
+86	Desdichado abisal
+87	Accidente
+89	Logros # / #
+90	Ácido
+91	Baño de ácido
+92	Corrosión ácida
+93	Inmune al ácido
+94	Inmune al ácido.
+95	Temple de ácido
+96	Disolución del temple de ácido
+97	Resiste el ácido.
+98	Neutralización del vapor ácido
+99	Acólito
+100	Acrobacias
+101	Actúa primero en el primer asalto #/día
+102	Oleada de acción.
+103	Adamantina
+104	Adamantina (⚒)
+105	Banda de adamantina
+106	Placas de adamantina
+107	Blindaje de asedio de adamantina
+108	Adaptación (cambia de resistencia #/turno)
+109	Adaptación.
+110	Caparazón adaptable
+111	Añadir
+112	Añadir un miembro
+113	Añadir una chincheta
+114	Añadir villano
+115	Suma tu modificador de Inteligencia a las tiradas de iniciativa.
+116	Añade tus propios materiales, técnicas y suministros
+117	Añade y luego haz clic en su sitio
+118	Adderport (Q'barra)
+119	Añade Inestabilidad
+120	Adepto
+121	Obra de adepto
+122	Ajusta los encuentros al equipo del grupo
+123	Adrenalina
+124	Dragón amatista adulto
+125	Dragón negro adulto
+126	Dragón azul adulto
+127	Dragón de latón adulto
+128	Dragón de bronce adulto
+129	Dragón de cobre adulto
+130	Dragón de cristal adulto
+131	Dragón profundo adulto
+132	Dragón adulto.
+133	Dragón esmeralda adulto
+134	Forma adulta.
+135	Dragón de oro adulto
+136	Dragón verde adulto
+137	Dragón de piedra lunar adulto
+138	Oblex adulto
+139	Dragón rojo adulto
+140	Dragón zafiro adulto
+141	Dragón de plata adulto
+142	Dragón topacio adulto
+143	Dragón blanco adulto
+144	Avanzar una noche
+145	Ventaja con un aliado cerca.
+146	Ventaja en Trato con Animales.
+147	Ventaja en salvaciones de Con.
+148	Ventaja en tiradas de salvación de Constitución
+149	Ventaja en tiradas de salvación de Constitución para concentrarte.
+150	Ventaja en salvaciones de muerte
+151	Ventaja para desarmar.
+152	Ventaja para agarrar
+153	Ventaja contra agarres que te hagan
+154	Ventaja en Historia
+155	Ventaja en Historia.
+156	Ventaja en Perspicacia.
+157	Ventaja en tiradas de salvación de Int./Sab.
+158	Ventaja en tiradas de salvación de Inteligencia
+159	Ventaja en Intimidar
+160	Ventaja en Intimidación
+161	Ventaja en pruebas de Naturaleza.
+162	Ventaja en Naturaleza.
+163	Ventaja en la siguiente prueba
+164	Ventaja en Perc.
+165	Ventaja en Perc.
+166	Ventaja en Percepción
+167	Ventaja en Percepción (vista)
+168	Ventaja en Percepción (olfato)
+169	Ventaja en Interpretación
+170	Ventaja en Persuasión
+171	Ventaja en Persuasión.
+172	Ventaja en salvaciones contra el miedo
+173	Ventaja en salvaciones contra feéricos.
+174	Ventaja en Sigilo
+175	Ventaja en Sigilo tras un disparo
+176	Ventaja en Sigilo con luz tenue
+177	Ventaja en Sigilo contra ti
+178	Ventaja en Sigilo mientras está envainado.
+179	Ventaja en Sigilo.
+180	Ventaja en Fue.
+181	Ventaja en pruebas de Fue.
+182	Ventaja en salvaciones de Fue.
+183	Ventaja en pruebas de Fue.
+184	Ventaja en pruebas de Fue./Atletismo
+185	Ventaja en Sabiduría (Percepción).
+186	Ventaja en tiradas de salvación de Sabiduría
+187	Ventaja en Conocimiento Arcano e Historia.
+188	Ventaja en Atletismo para trepar
+189	Ventaja en pruebas de Carisma con nobles
+190	Ventaja en salvaciones de Con.
+191	Ventaja en salvaciones de Constitución contra veneno y enfermedad.
+192	Ventaja en tiradas de salvación de Constitución.
+193	Ventaja en Engaño y Persuasión.
+194	Ventaja en pruebas de Engaño.
+195	Ventaja en Engaño.
+196	Ventaja en pruebas de Destreza (Sigilo) con luz tenue.
+197	Ventaja en pruebas de agarre.
+198	Ventaja en iniciativa
+199	Ventaja en iniciativa.
+200	Ventaja en pruebas de Perspicacia para detectar mentiras.
+201	Ventaja en Perspicacia para detectar mentiras
+202	Ventaja en Perspicacia.
+203	Ventaja en pruebas de Intimidación.
+204	Ventaja en Percepción (vista).
+205	Ventaja en pruebas de Percepción desde lo alto.
+206	Ventaja en Percepción basada en la vista.
+207	Ventaja en Percepción basada en el olfato.
+208	Ventaja en Interpretación y juegos de azar.
+209	Ventaja en Interpretación.
+210	Ventaja en Persuasión en la corte
+211	Ventaja en pruebas de Persuasión con nobles.
+212	Ventaja en Persuasión mientras apuestas.
+213	Ventaja en Persuasión con criaturas codiciosas.
+214	Ventaja en pruebas de Sigilo mientras estés en silencio.
+215	Ventaja en Sigilo para la tripulación
+216	Ventaja en Sigilo en la oscuridad
+217	Ventaja en Sigilo en desiertos.
+218	Ventaja en Sigilo con luz tenue.
+219	Ventaja en Sigilo en bosques y selvas.
+220	Ventaja en Sigilo en bosques.
+221	Ventaja en Sigilo entre hierba y matorral.
+222	Ventaja en Sigilo en pantanos.
+223	Ventaja en pruebas de Fuerza para levantar y empujar.
+224	Ventaja en pruebas de Fuerza para empujar.
+225	Ventaja en pruebas de Fuerza.
+226	Ventaja en tiradas de salvación de Fuerza.
+227	Ventaja en pruebas de Supervivencia para rastrear.
+228	Ventaja en pruebas de Sabiduría.
+229	Ventaja en tiradas de salvación de Sabiduría contra hechizos
+230	Ventaja en tiradas de ataque
+231	Ventaja en ataques contra criaturas heridas.
+232	Ventaja en pruebas para escapar de ataduras y agarres.
+233	Ventaja en pruebas para encontrar gemas y metal.
+234	Ventaja en salvaciones de concentración.
+235	Ventaja en salvaciones de muerte
+236	Ventaja en pruebas de agarre contra criaturas Grandes.
+237	Ventaja en pruebas de agarre.
+238	Ventaja en agarres
+239	Ventaja en los siguientes # ataques.
+240	Ventaja en una salvación #/día
+241	Ventaja en salvaciones contra quedar cegado.
+242	Ventaja en salvaciones contra ser hechizado por la realeza.
+243	Ventaja en salvaciones contra quedar hechizado o paralizado.
+244	Ventaja en salvaciones contra quedar hechizado.
+245	Ventaja en salvaciones contra ser asustado por muertos vivientes.
+246	Ventaja en salvaciones contra quedar asustado.
+247	Ventaja en salvaciones contra quedar agarrado o apresado.
+248	Ventaja en salvaciones contra quedar agarrado.
+249	Ventaja en salvaciones contra quedar aturdido.
+250	Ventaja en salvaciones contra quedar cegado.
+251	Ventaja en salvaciones contra ser hechizado o poseído.
+252	Ventaja en salvaciones contra ser asustado o provocado.
+253	Ventaja en salvaciones contra ser derribado.
+254	Ventaja en salvaciones contra hechizos y sueño.
+255	Ventaja en salvaciones contra hechizos.
+256	Ventaja en salvaciones contra enfermedades.
+257	Ventaja en salvaciones contra el miedo.
+258	Ventaja en salvaciones contra ataques de mirada.
+259	Ventaja en salvaciones contra ilusiones.
+260	Ventaja en salvaciones contra licantropía y maldiciones.
+261	Ventaja en salvaciones contra veneno y hechizos.
+262	Ventaja en salvaciones contra veneno y enfermedad.
+263	Ventaja en salvaciones contra veneno.
+264	Ventaja en salvaciones contra sueño e ilusiones.
+265	Ventaja en salvaciones contra efectos de sueño.
+266	Ventaja en salvaciones contra conjuros.
+267	Ventaja en salvaciones contra el trueno.
+268	Ventaja en salvaciones contra la confusión
+269	Ventaja en salvaciones contra sueño e ilusiones.
+270	Ventaja en la primera tirada de ataque.
+271	Ventaja en las siguientes # tiradas de ataque de conjuro.
+272	Ventaja en la siguiente prueba.
+273	Seguimiento de ventaja
+274	Ventaja contra hechizos
+275	Ventaja contra hechizos.
+276	Ventaja contra quedar asustado
+277	Ventaja contra agarres.
+278	Ventaja contra ilusiones.
+279	Ventaja contra la magia.
+280	Ventaja contra la petrificación.
+281	Ventaja contra derribo
+282	Ventaja contra cambiaformas.
+283	Ventaja contra empujones
+284	Ventaja contra emborracharte o quedar envenenado
+285	Ventaja contra ser movido
+286	Ventaja contra hechizos
+287	Ventaja contra criaturas que te han mentido hoy.
+288	Ventaja contra ilusiones
+289	Ventaja contra la petrificación
+290	Ventaja contra conjuros
+291	Ventaja contra conjuros #/día
+292	Aventura
+293	Ideas de aventura que sugiere cada objeto
+294	Sello de égida
+295	Égida del alba.
+296	Égida de la ley.
+297	Égida del escudo
+298	Aegisguard (nivel #) Guardián
+299	Absorbente aeoriano
+300	Anulador aeoriano
+301	Inversor aeoriano
+302	Emplumado de los inmortales aerenos
+303	Emplumado de los inmortales aerenos (técnica antigua)
+304	Duramen de los inmortales aerenos
+305	Núcleo de éter
+306	Acabado de éter
+307	Corazón de éter
+308	Laca de éter
+309	Malla de éter
+310	Costuras de éter
+311	Caparazón de éter
+312	Temple de éter
+313	Núcleo de éter
+314	Éter, ♪ Canción
+315	Entramado de éter
+316	Tras matar, +#d# en tu siguiente impacto.
+317	Después de la noche
+318	Unos contra otros
+319	Atadura de la Era de los Demonios
+320	Atadura de la Era de los Demonios (técnica antigua)
+321	Envejecido (velocidad a la mitad)
+322	Envejecido (pierde # espacio)
+323	Envejecido (envejeces #d# años)
+324	Horno sin edad
+325	Entramado sin edad
+326	Malla sin edad
+327	Placas sin edad
+328	Caparazón sin edad.
+329	Envejece (desventaja en concentración)
+330	Envejece (pierde # espacio)
+331	Envejece.
+332	Elemental del aire
+333	Núcleo de elemental del aire
+334	Mirmidón elemental del aire
+335	Aeronaves
+336	Guerrero enano albino
+337	Remojo alquímico
+338	Alquim.
+339	Explosión del martillo alquímico
+340	Perfección alquímica
+341	Plata alquímica
+342	Glifos potenciados por alquimia
+343	Herrero alquimista
+345	Alkilith
+346	Funcionan los # botones del menú
+347	Todo o nada
+348	Todos los botones
+349	Apagar todo (deja uno)
+350	Encender todo
+351	Todos los ajustes
+352	Ojo que todo lo ve
+353	Alergia (envenenado)
+354	Aliados # pies +# contra miedo.
+355	Aliados +# CA, Protección
+356	Aliados +# contra miedo
+357	Aliados +# contra miedo.
+358	Aliados +#d# salvaciones
+359	Aliados +#d# salvaciones, inmunes a ensordecer
+360	Los aliados ganan +# pies de velocidad a su llamada
+361	Los aliados tienen ventaja en agarres
+362	Los aliados tienen ventaja contra el miedo
+363	Los aliados te oyen a # pies.
+364	Los aliados oyen tu voz hasta # pies.
+365	Los aliados cercanos pueden rastrear por el olor
+366	Los aliados cercanos no sienten el frío
+367	Los aliados cercanos se sienten más valientes
+368	Los aliados cercanos tienen ventaja en salvaciones de muerte
+369	Los aliados cercanos resisten el fuego
+370	Los aliados cercanos resisten el relámpago
+371	Los aliados a tu lado ganan +# CA.
+372	Los aliados que duermen bajo él sueñan con su hogar
+373	Los aliados a # pies o menos ganan +# CA.
+374	Los aliados a # pies o menos ganan +# a la iniciativa.
+375	Los aliados a # pies o menos ganan +# a las salvaciones.
+376	Aliados a # pies +# a las salvaciones
+378	Alosaurio
+379	Aleación
+380	Laboratorio de aleaciones
+382	Alma alfa
+383	Llamada del alfa
+384	Corazón del alfa
+385	Alfa.
+391	Alterar la realidad.
+392	Ventaja siempre.
+393	Ámbar
+394	Esfera de ámbar
+395	Draco emboscador
+396	Amatista
+397	Dragón amatista
+398	Dragón amatista recién nacido
+400	Anfisbena

@@ -1,0 +1,400 @@
+1	+# a las tiradas de ataque
+2	+# a las tiradas de ataque a larga distancia
+3	+# a las tiradas de ataque de noche.
+4	+# a las tiradas de ataque en tu primer turno
+5	+# a las tiradas de ataque contra líderes
+6	+# a las tiradas de ataque contra armaduras metálicas
+7	+# a las tiradas de ataque contra perjuros
+8	+# a las tiradas de ataque.
+9	+# a las pruebas en la forja arcana.
+10	+# a las pruebas en la forja de armaduras.
+11	+# a las pruebas en la forja a distancia.
+12	+# a las pruebas en la forja de armas.
+13	+# a las pruebas.
+14	+# a las salvaciones de concentración
+15	+# a las tiradas de daño
+16	+# a las tiradas de daño del tipo.
+17	+# a las tiradas de daño en una carga.
+18	+# a las tiradas de daño contra dragones.
+19	+# a las tiradas de daño contra criaturas Grandes o mayores.
+20	+# a las tiradas de daño con este objeto.
+21	+# a las tiradas de daño, Fue. #.
+22	+# a las tiradas de daño.
+23	+# a las salvaciones de muerte.
+24	+# a cada Despertar.
+25	+# a cada prueba en una forja planar
+26	+# a cada prueba en la forja arcana
+27	+# a cada prueba en la forja de armaduras
+28	+# a cada prueba en la forja de instrumentos
+29	+# a cada prueba en la forja de joyería
+30	+# a cada prueba en la forja a distancia
+31	+# a cada prueba en la forja de tatuajes
+32	+# a cada prueba en la forja de armas
+33	+# a cada prueba de forja
+34	+# a cada prueba de técnica.
+35	+# a cada prueba de vehículo
+36	+# a las tiradas de cosecha; las monedas de expedición se duplican.
+37	+# a la curación
+38	+# a la iniciativa
+39	+# a la iniciativa.
+40	+# a las pruebas de material
+41	+# a las salvaciones contra quedar asustado.
+42	+# a las salvaciones contra el miedo.
+43	+# a las tiradas de ataque de conjuro.
+44	+# a los ataques de conjuro de noche
+45	+# a la CD de salvación de conjuros.
+46	+# a la tirada del Despertar.
+47	+# a las pruebas del cuarto paso
+48	+# a las pruebas del último paso
+49	+# a la siguiente prueba
+50	+# a la tirada, +# Inestabilidad.
+51	+# a las pruebas del segundo paso (forjado)
+52	+# a las pruebas del tercer paso
+53	+# a la cámara
+54	+# a tu siguiente prueba de forja
+55	+# semana
+56	+# ϟ Tormenta, +# ▣ Orden
+57	+# ※ Caos, +# ≈ Marea
+58	+# ▣ Orden, +# ♔ Corona
+59	+# ◈ Mente, +# ※ Caos
+60	+# ◐ Sueño, +# ◈ Mente
+61	+# ◐ Sueño, +# ✤ Suerte
+62	+# ☀ Radiante, +# ✿ Vida
+63	+# ☾ Sombra, +# ✠ Perdición
+64	+# ✥ Bestia, +# ✿ Vida
+65	+# ✹ Llama, +# ◆ Piedra
+66	+# ❃ Espíritu, +# ✠ Perdición
+67	+#/+# CA, nivel divino.
+68	+#d# ácido
+69	+#d# de daño de ácido.
+70	+#d# ácido.
+71	+#d# cont.
+72	+#d# cont.
+73	+#d# contundente
+74	+#d# contundente
+75	+#d# de daño contundente.
+76	+#d# contundente contra Grandes.
+77	+#d# contundente, agarra a # criaturas
+78	+#d# frío
+79	+#d# frío y fuego
+80	+#d# de daño de frío.
+81	+#d# frío o fuego
+82	+#d# frío, Cono de frío #/día
+83	+#d# frío, apresado con un crítico
+84	+#d# frío, flecha tsunami #/semana
+85	+#d# frío, arrastra al objetivo # pies
+86	+#d# frío.
+87	+#d# de daño a los objetivos marcados.
+88	+#d# daño.
+89	+#d# daño
+90	+#d# tipo de daño.
+91	+#d# daño.
+92	+#d# elem.
+93	+#d# elem.
+94	+#d# elem.
+95	+#d# de daño elemental.
+96	+#d# elemental.
+97	+#d# fuego
+98	+#d# de daño de fuego.
+99	+#d# fuego, Tormenta de fuego #/semana
+100	+#d# fuego, Bola de fuego #/día
+101	+#d# fuego, Rayo de sol #/día
+102	+#d# fuego, la flecha vuelve
+103	+#d# fuego.
+104	+#d# fuego/rad.
+105	+#d# fuerza
+106	+#d# de daño de fuerza (#/descanso corto)
+107	+#d# de daño de fuerza por impacto.
+108	+#d# de daño de fuerza.
+109	+#d# fuerza, Puerta dimensional #/día
+110	+#d# fuerza, Disipar magia #/día
+111	+#d# fuerza, Lluvia de meteoritos #/año
+112	+#d# fuerza, Invertir la gravedad #/semana
+113	+#d# fuerza, ignora toda cobertura
+114	+#d# fuerza.
+115	+#d# sagrado.
+116	+#d# Gr.
+117	+#d# relámp.
+118	+#d# robo de vida.
+119	+#d# relámpago
+120	+#d# relámpago, Invocar relámpagos #/día
+121	+#d# relámpago, Relámpago #/día
+122	+#d# relámpago, encadenado
+123	+#d# relámpago.
+124	+#d# necro.
+125	+#d# necro.
+126	+#d# necrótico
+127	+#d# de daño necrótico.
+128	+#d# necrótico, Tentáculos negros #/día
+129	+#d# necrótico, Marchitar #/día
+130	+#d# necrótico, asusta al impactar
+131	+#d# necrótico, la armadura se corroe (-# CA)
+132	+#d# necrótico, sin curación # asaltos
+133	+#d# necrótico.
+134	+#d# perf.
+135	+#d# perf.
+136	+#d# perforante
+137	+#d# de daño perforante.
+138	+#d# veneno
+139	+#d# veneno, Nube aniquiladora #/día
+140	+#d# veneno, ignora la resistencia al veneno
+141	+#d# veneno, ignora la resistencia
+142	+#d# veneno, el veneno se extiende
+143	+#d# veneno.
+144	+#d# ven.
+145	+#d# psíq.
+146	+#d# psíq.
+147	+#d# psíquico
+148	+#d# psíquico, Dominar bestia #/día
+149	+#d# psíquico, Prisión mental #/semana
+150	+#d# psíquico, Asesino fantasmal #/día
+151	+#d# psíquico, Sugestión #/día
+152	+#d# psíquico, lee los pensamientos superficiales
+153	+#d# psíquico.
+154	+#d# rad.
+155	+#d# rad.
+156	+#d# radiante
+157	+#d# de daño radiante contra feéricos.
+158	+#d# de daño radiante en todos los ataques.
+159	+#d# de daño radiante contra cambiaformas.
+160	+#d# de daño radiante.
+161	+#d# radiante contra infernales.
+162	+#d# radiante contra cambiaformas.
+163	+#d# radiante contra muertos vivientes.
+164	+#d# radiante contra perjuros
+165	+#d# radiante contra cambiaformas
+166	+#d# radiante, Luz del día #/día
+167	+#d# radiante.
+168	+#d# AF.
+169	+#d# cort.
+170	+#d# cort., ventaja contra derribados
+171	+#d# cort.
+172	+#d# de daño cortante.
+173	+#d# furtivo
+174	+#d# furtivo.
+175	+#d# trueno
+176	+#d# trueno, empuja # pies
+177	+#d# ácido al impactar.
+178	+#d# frío al impactar.
+179	+#d# con crítico.
+180	+#d# de daño del tipo elemental del dragón.
+181	+#d# de daño contra criaturas Grandes.
+182	+#d# fuego
+183	+#d# de daño de fuego al impactar.
+184	+#d# fuego al impactar.
+185	+#d# fuego en los conjuros; prende con un crítico.
+186	+#d# fuego en tus conjuros
+187	+#d# fuego, +# CA, CD #
+188	+#d# fuego; inmunidad al fuego.
+189	+#d# desde escondido, Silencio #/día
+190	+#d# de daño de relámpago al impactar.
+191	+#d# relámpago al impactar.
+192	+#d# de daño de relámpago o trueno una vez por turno.
+193	+#d# de daño necrótico al impactar.
+194	+#d# necrótico al impactar.
+195	+#d# necrótico en tus conjuros
+196	+#d# necrótico; visión en la oscuridad # pies, incluida la oscuridad mágica.
+197	+#d# del elemento de un dragón
+198	+#d# de tu elemento más fuerte
+199	+#d# al impactar.
+200	+#d# al impactar a criaturas sangrantes o heridas.
+201	+#d# al impactar a criaturas por debajo de la mitad de PG.
+202	+#d# perforante en un impacto con agarre.
+203	+#d# de daño de veneno al impactar.
+204	+#d# veneno al impactar una vez por descanso corto.
+205	+#d# veneno al impactar una vez por turno.
+206	+#d# veneno al impactar.
+207	+#d# veneno en tus conjuros
+208	+#d# radiante contra criaturas incorpóreas.
+209	+#d# radiante contra muertos vivientes e infernales.
+210	+#d# radiante contra muertos vivientes.
+211	+#d# radiante y +#d# fuego al impactar.
+212	+#d# radiante al impactar una vez por turno.
+213	+#d# radiante contra infernales y muertos vivientes
+214	+#d# elemento al azar
+215	+#d# elemento al azar, Rayo de caos #/día
+216	+#d# cortante al impactar.
+217	+#d# trueno en los conjuros
+218	+#d# trueno en tus conjuros
+219	+#d# a la curación que das
+220	+#d# contra infernales
+221	+#d# contra infernales y muertos vivientes
+222	+#d# contra Grandes
+223	+#d# contra Gr.
+224	+#d# contra Gr.
+225	+#d# contra muertos vivientes
+226	+#d# contra muertos vivientes, Hablar con los muertos
+227	+#d# contra muertos vivientes, ignora la cobertura
+228	+#d# contra muertos vivientes.
+229	+#d# contra acorazados
+230	+#d# contra bestias
+231	+#d# contra celestiales e infernales
+232	+#d# contra feéricos
+233	+#d# contra feéricos, Sugestión en masa #/semana
+234	+#d# contra ilusiones
+235	+#d# contra los que quebrantan la ley, Heroísmo en aliados #/día
+236	+#d# contra mentirosos
+237	+#d# contra mentirosos.
+238	+#d# contra cambiaformas, Rayo de luna #/día
+239	+#d# contra cambiaformas.
+240	+#d# contra objetivos por debajo de #/# de PG.
+241	+#d# contra objetivos por debajo de la mitad de PG.
+242	+#d# contra atados
+243	+#d#, Ceguera #/día, sin sed
+244	+#d#, Enmarañar #/día
+245	+#d#, Presciencia #/semana
+246	+#d#, Marca del cazador #/día
+247	+#d#, Zancada arbórea #/día
+248	+#d#, flecha de aliento de dragón #/día
+249	+#d#, ignora el bono a la CA de los escudos
+250	+# pies de alcance.
+251	+# pies de alcance cuerpo a cuerpo.
+252	+# pies de velocidad
+253	+# pies de velocidad al correr.
+254	+# pies de velocidad.
+255	+# pies de alcance de conjuros.
+256	+# pies de alcance
+257	+# pies, trepar, ventaja en salvaciones de Fue.
+258	-# CA
+259	-# CA y Quebradizo.
+260	-# CA y Maldito
+261	-# CA y Ensordecido
+262	-# CA y desventaja en Relig.
+263	-# CA y Desvaneciéndose
+264	-# CA y Embrujado
+265	-# CA y Sofocante
+266	-# CA y Atascado
+267	-# CA y Desequilibrado
+268	-# CA y vulnerabilidad al ácido.
+269	-# CA y Debilitado.
+270	-# CA y heridas abiertas
+271	-# CA permanente.
+272	-# CA hoy
+273	-# CA, Quebradizo.
+274	-# CA, Agrietado.
+275	-# CA, Maldito.
+276	-# CA, Ensordecido.
+277	-# CA, Desvaneciéndose.
+278	-# CA, Embrujado.
+279	-# CA, Sofocante.
+280	-# CA, atascado permanentemente.
+281	-# CA, Desequilibrado.
+282	-# CA, vulnerable al ácido.
+283	-# CA, Debilitado.
+284	-# CA, las heridas se reabren.
+285	-# CA/hora en el agua
+286	-# Car.
+287	-# CD.
+288	-# daño.
+289	-# Des.
+290	-# impacto.
+291	-# Inestabilidad
+292	-# nivel, Condenado.
+293	-# nivel y Condenado
+294	-# PG máximos
+295	-# PG máximos.
+296	-# Perc.
+297	-# alcance
+298	-# velocidad, carga muy pesada, -# CA
+299	-# espacio de conjuro.
+300	-# Fue.
+301	-# Sab.
+302	-# concentración.
+303	-# pies de velocidad
+304	-# pies de velocidad hoy
+305	-# puntos
+306	-# reactivo
+307	-# a las tiradas de daño.
+308	-# a impactar.
+309	-# a la iniciativa
+310	-# a las tiradas de ataque y daño.
+311	-# a las tiradas de ataque
+312	-# a las tiradas de ataque.
+313	-# a las tiradas de daño
+314	-# a las tiradas de daño.
+315	-# a las salvaciones hoy
+316	-# a la siguiente prueba
+317	-# a la siguiente prueba.
+318	-#d# daño.
+319	-#d# daño
+320	-#d# psíq.
+321	-# pies
+322	-# pies de velocidad a los atacantes #/día
+323	-# pies de velocidad.
+324	-# pies.
+325	Una temporada de forja de # meses con niveles y recompensas
+326	El deseo de un niño
+327	Un dragón llega a la forja
+328	Guía de campo de partes de monstruo
+329	Un amigo para toda la vida
+330	Una Fusión, y Éter # o más.
+331	Se abre una puerta en el muro
+332	Un dios vuelve su mirada
+333	Un Gran éxito solo necesita CD
+334	Una parte legendaria
+335	Una parte legendaria, encontrada en una tapa de hierro estelar
+336	Una Paradoja, de cualquier tipo.
+337	Algo puro
+338	Un objeto puro.
+339	Una tinta rara
+340	Una parte rara de una bestia
+341	Una parte rara de la armadura de un antiguo rey
+342	Una parte rara, encontrada en la tapa del diario
+343	Una parte rara, encontrada prensada entre las páginas
+344	El desafío de un rival
+345	Entra un santo
+346	Un escudo para el orfanato
+347	Una ceremonia de premios en la TV con votos desde los teléfonos
+348	Una reliquia del templo
+349	Un titán despierta bajo tierra
+350	Una gema muy rara
+351	Una parte muy rara
+352	El desafío de un dios de la guerra
+353	Una viga se parte
+354	Una hoja que casi no está ahí.
+355	Llega un comprador
+356	Un cambio
+357	Una ciudad sitiada
+358	Una capa tejida de llama viva.
+359	Un co-DM abre la
+360	Una moneda bajo el mástil
+361	Una coronación
+362	Una criatura que no está en la lista
+363	Se reúne una multitud
+364	Se reúne una multitud para escuchar
+365	Una daga que siempre encuentra un hueco.
+366	Un pacto oscuro
+367	Pasa un día
+368	Un fragmento de dragón del Khyber más profundo
+369	Un sonido dramático
+370	Una gota de tu propia sangre
+371	Un cuento de hadas, o una confesión.
+372	Una fanfarria en cada Despertar
+373	Una forja amable para mesas nuevas, por niveles
+374	Aparece un herrero fantasma
+375	Una ráfaga levanta la tela
+376	Un dúo de martillos necesita dos jugadores conectados
+377	Un martillo que, según dicen, dio forma a las montañas.
+378	Una capucha cosida con una noche sin luna.
+379	Una articulación se bloquea
+380	Un concurso con jueces, una vez por temporada
+381	Una hoja de la hierba equivocada
+382	Una biblioteca cuyas estanterías se reordenan cada noche.
+383	Se extiende una línea
+384	Un laberinto de setos vivos alrededor de una herrería en ruinas.
+385	Una clasificación mensual de forjas
+386	Un material mítico, gratis
+387	Se publica una nueva recompensa en cada descanso largo
+388	Se publica un nuevo contrato
+389	Un nuevo día de mercado
+390	Una nota resuena demasiado tiempo
+391	Un artefacto del grupo forjado a lo largo de varias sesiones
+392	Un mecenas exige un objeto en # sesiones
+393	Un mecenas de esta ciudad pide
+394	Una puntada perfecta
+395	Un objeto de jugador despierta en el combate
+396	Un reloj de bolsillo que recuerda el último minuto.
+397	Se forma una cicatriz en relieve
+398	Una campaña lista para usar sobre llevar una forja
+399	Un grupo rival que sabotea al tuyo
+400	Un herrero rival sabotea el fuelle
