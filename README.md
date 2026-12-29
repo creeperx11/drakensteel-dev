@@ -1,13 +1,27 @@
-# The Grand Forge
+# DRAKENSTEEL: Born of Dragonfire
 
 Two pages:
 
 - **`GrandForge.html`** is the DM's forge, running all four crafting forges: **Weapon, Ranged, Armor and Arcane Focus**. It works offline in any browser and needs no install.
 - **`Player.html`** is the players' page: dice tray, saved rolls, the forge's calls, initiative, and a live view of the anvil. Hosted together with the forge, it sends every roll to the DM's screen.
 
+## Addresses
+
+| Page | Address |
+|---|---|
+| DM forge | https://drakensteel.com/forge (Spanish: /forge-es) |
+| Players' phones | https://drakensteel.com/play (Spanish: /play-es) |
+| Table display (TV) | https://drakensteel.com/tv (Spanish: /tv-es) |
+
+The old file names (`GrandForge.html`, `Player.html`, `Player.html?tv`) forward to these, so old links, QR codes and bookmarks keep working. The files themselves keep their names, so the forge still opens straight from a folder.
+
+**Moving from the old address.** `grandforge.grandforge-dndforge.workers.dev` forwards to drakensteel.com. Saves live in each browser per address, so a browser that has a forge at the old address is asked once to **Move my forge to drakensteel.com**: it opens the new address and copies every save across (nothing is deleted at the old address). Browsers with nothing saved there are forwarded at once. Test: `tests/batchW2.js`.
+
+What keeps its old name on purpose: the Cloudflare worker (`grandforge`, renaming it would make a new worker without the cloud saves and relay), the browser save keys (`grandforge.*`), the table-code formula (`dndforge-…`, so tables on old and new pages still find each other), and the GitHub repositories.
+
 ## Online at Cloudflare (free)
 
-The forge runs at **https://grandforge.grandforge-dndforge.workers.dev** as a Cloudflare Worker (`wrangler.jsonc`, `cloudflare/worker.js`). Every push to the site repo deploys it. Alongside the pages it gives you:
+The forge runs at **https://drakensteel.com** as a Cloudflare Worker (`wrangler.jsonc`, `cloudflare/worker.js`). Every push to the site repo deploys it. Alongside the pages it gives you:
 
 - **The forge's own connection server.** DM, players and TV link through `/mqtt/…` on the same site first, and the public relays are kept as backups. Messages stay sealed with the table code, so the server can't read them.
 - **Cloud saves.** Click ☁ on the DM page (or the cloud button on the player page), then *Create a cloud code* (for example `FORGE-7KQ2-M9XP-4TCW-H3RV`). Type the same code on another device to restore. Everything is encrypted in the browser with that code before upload, so keep the code safe: lose it, and the save is gone. The DM can turn on auto-save every 15 minutes.
@@ -21,7 +35,7 @@ The forge runs at **https://grandforge.grandforge-dndforge.workers.dev** as a Cl
 
 ## What's new compared with the separate forges
 
-| | Old forges | Grand Forge |
+| | Old forges | DRAKENSTEEL |
 |---|---|---|
 | Rolling | You clicked the outcome button yourself | Enter the natural d20 and your modifier, or press Roll. The forge compares the total with the DC (Basic / +4 Great / +9 Legendary, nat 1/20). Manual mode is still there. |
 | DCs | Shown but never used | Campaign tier (Apprentice / Journeyman / Master) picks DC I / II / III |
@@ -1087,7 +1101,7 @@ The `ddb-extension` folder is a browser extension for Opera, Chrome, Edge and Br
 - **Automatic:** when the DM gives a player an item, it is added to their open D&D Beyond sheet by itself (or the next time they open the Forge panel there); the panel's "Add forged items to this sheet" box turns it off.
 - **✨ Add to D&D Beyond as a magic item** makes the item a D&D Beyond homebrew magic item (extension 1.7) and adds it to the character, for all four forges: weapons and ranged weapons on their base weapon with the magic bonus and extra damage dice, armor and shields on their base armor with the extra AC, and arcane items as a wand, rod, staff, ring or wondrous item with their spell attack and save DC bonus. Rarity, attunement and charges (short or long rest) come along, so the sheet can roll its damage and track its charges. Its usable powers go on the Actions tab only while the item is equipped (and attuned if it needs it), and come off again when it is unequipped, so they never stack. On weapons, every power that adds damage on a hit is added to the weapon's own damage roll (its action then only tracks uses); area blasts and saves keep their own roll. The powers are stored hidden in the item's own D&D Beyond description, so this works from any computer, and the sheet reloads itself after each change (extension 1.10).
 
-Download: https://grandforge.grandforge-dndforge.workers.dev/GrandForge-DDB.zip. Unzip it, open `opera://extensions`, turn on Developer mode, click **Load unpacked** and pick the folder. It picks up rolls from the messages D&D Beyond's dice roller sends to its game log (the same route AboveVTT uses), and from the result popup as a backup. If rolls stop arriving, the 🐞 button in the panel copies a report to send.
+Download: https://drakensteel.com/GrandForge-DDB.zip. Unzip it, open `opera://extensions`, turn on Developer mode, click **Load unpacked** and pick the folder. It picks up rolls from the messages D&D Beyond's dice roller sends to its game log (the same route AboveVTT uses), and from the result popup as a backup. If rolls stop arriving, the 🐞 button in the panel copies a report to send.
 
 ## Hosting it yourself (Docker + nginx)
 
@@ -1492,7 +1506,7 @@ All three need the forge website (the Cloudflare Worker); from a file they say s
 The sellable edition can be sold as a monthly or yearly subscription. Suggested prices: **Basic $8/month or $80/year, Full DM $15/month or $150/year**, with Free at $0.
 
 **In Lemon Squeezy**
-1. Create two subscription products: **Grand Forge Basic** and **Grand Forge Full DM**. Give each a monthly and a yearly variant.
+1. Create two subscription products: **DRAKENSTEEL Basic** and **DRAKENSTEEL Full DM**. Give each a monthly and a yearly variant.
 2. Switch on **Generate license keys** for both, and set the key length to match the subscription, so a key expires when its subscription ends.
 3. Optional: add a free trial (e.g. 14 days) to the variants, and a discount code for founder pricing (e.g. 50% off, limited to 100 uses).
 

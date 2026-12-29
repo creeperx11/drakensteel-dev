@@ -1,4 +1,4 @@
-# Running the Grand Forge in Docker (nginx)
+# Running DRAKENSTEEL in Docker (nginx)
 
 This folder runs the forge in a small Linux container with nginx. The same setup works in two places:
 

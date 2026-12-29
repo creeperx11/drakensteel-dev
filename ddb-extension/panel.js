@@ -1,8 +1,9 @@
-// Bridge between the D&D Beyond page and the Grand Forge player page.
-var DEF = 'https://grandforge.grandforge-dndforge.workers.dev/Player.html';
+// Bridge between the D&D Beyond page and DRAKENSTEEL player page.
+var DEF = 'https://drakensteel.com/play';
 var url = localStorage.getItem('gfUrl') || DEF;
 // The old GitHub site is gone: move anyone still pointing at it to the new address.
 if (url.indexOf('creeperx11.github.io/dnd-forge') >= 0) { url = DEF; localStorage.setItem('gfUrl', url); }
+if (url.indexOf('grandforge-dndforge.workers.dev') >= 0) { url = DEF; localStorage.setItem('gfUrl', url); }
 var f = document.getElementById('f'), inp = document.getElementById('url');
 function load() { f.src = url + (url.indexOf('?') < 0 ? '?' : '&') + 'ddb=1&v=' + Date.now(); inp.value = url; }
 load();

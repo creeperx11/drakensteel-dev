@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Grand Forge build script.
+ * DRAKENSTEEL build script.
  *
  * Reads the four original forge pages in ../original, normalises their tables
  * into one shared shape, tags every material and method with Essences, and
@@ -708,7 +708,7 @@ const SITEJS = fs.readFileSync(path.join(ROOT, 'tools', 'site.js'), 'utf8');
 const BUILD = require('crypto').createHash('sha256').update(tpl + PSRC + ITEMART + SITEJS + data).digest('hex').slice(0, 12);
 const SITE = SITEJS.replace("'__BUILD__'", () => JSON.stringify(BUILD));
 fs.writeFileSync(path.join(ROOT, 'version.json'), JSON.stringify({ v: BUILD }) + '\n');
-const inlinePeer = (html) => html.replace('/*__PEERJS__*/', () => PEERJS).replace('/*__ITEMART__*/', () => ITEMART).replace('/*__SITE__*/', () => SITE);
+const inlinePeer = (html, isCore) => { const core = isCore || /var EDITION='core'/.test(html); return html.replace('/*__PEERJS__*/', () => PEERJS).replace('/*__ITEMART__*/', () => ITEMART).replace('/*__SITE__*/', () => core ? coreEd(SITE) : SITE.replace(EB_MARK, '')); };
 // qrcode-generator (MIT, Kazuhiko Arase) draws the invite QR code on the DM's page.
 const QRCODE = fs.readFileSync(path.join(ROOT, 'vendor', 'qrcode.js'), 'utf8');
 // The Khorvaire map is its own file next to the pages (assets/), loaded only when a map is opened.
@@ -748,7 +748,7 @@ const coreText = (t) => { CORE_WORDS.replace.forEach(([re, to]) => { t = t.repla
 // Forges that belong to the setting (f.eb) stay out of the core edition.
 const coreData = coreText(JSON.stringify(Object.fromEntries(Object.entries(forges).filter(([k, f]) => !f.eb))).replace(/</g, '\\u003c'));
 const coreDm = coreText(inlinePeer(coreEd(tplSrc).replace(/var EDITION='full'/g, "var EDITION='core'").replace('/*__CORE_SHIMS__*/', () => fs.readFileSync(path.join(ROOT, 'src', 'core-shims.js'), 'utf8')).replace('/*__FORGE_DATA__*/null', () => asParse(coreData))).replace('/*__QRCODE__*/', () => QRCODE).replace('__KHORIMG__', ''));
-const corePl = coreText(inlinePeer(coreEd(PSRC_RAW).replace(/var EDITION='full'/g, "var EDITION='core'")).replace('/*__MAPDATA__*/null', 'null').replace('__KHORIMG__', ''));
+const corePl = coreText(inlinePeer(coreEd(PSRC_RAW).replace(/var EDITION='full'/g, "var EDITION='core'"), true).replace('/*__MAPDATA__*/null', 'null').replace('__KHORIMG__', ''));
 let left = [];
 const coreKeep = (t) => !new RegExp(CORE_WORDS.banned.source, 'i').test(t);
 const corePages = [['GrandForge.html', coreDm], ['Player.html', corePl]];

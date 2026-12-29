@@ -11,7 +11,7 @@ console.log('dm',JSON.stringify(r));Object.keys(r).forEach(k=>{if(r[k]!==true)ba
 const t=await b.newPage({viewport:{width:1300,height:760}});t.on('pageerror',e=>errs.push('tv '+e.message));await t.goto('file://'+ROOT+'Player.html?tv');await t.waitForTimeout(2000);
 const tv=await t.evaluate(async()=>{const o={};let snd=[];const us=u4Snd;window.u4Snd=function(k){snd.push(k);return us.apply(this,arguments)};
  let ST={kind:'forge',mat:'Iron',step:2,u4:{w:'storm',s:'winter',intro:[5,['Ann','Bo'],''],gal:[{n:'Ember Fang',k:'',r:'Rare',o:'Ann',f:'Weapon Forge',l:1,sh:0,tx:[],wt:'Longsword',mt:'Ember Iron',c:{flame:3},d:1}]}};window.f3St=()=>ST;
- u4Tick();o.intro=!!document.getElementById('u4Intro')&&/Ann/.test(document.getElementById('u4Intro').textContent)&&/GRAND FORGE/.test(document.getElementById('u4Intro').textContent);o.introSnd=snd.indexOf('intro')>=0;
+ u4Tick();o.intro=!!document.getElementById('u4Intro')&&/Ann/.test(document.getElementById('u4Intro').textContent)&&/DRAKENSTEEL/.test(document.getElementById('u4Intro').textContent);o.introSnd=snd.indexOf('intro')>=0;
  o.fx=!!document.getElementById('u4Fx')&&U4.fx.w==='storm'&&u4FxKind('storm','winter')==='rain'&&u4FxKind('','autumn')==='leaves'&&u4FxKind('','spring')==='petals';
  await new Promise(r=>setTimeout(r,400));o.fxDraw=U4.fx.p.length>50;
  // idle gallery after 45 s without changes

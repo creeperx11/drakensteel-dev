@@ -1,4 +1,4 @@
-/* Grand Forge: things that need the forge's own website (the Cloudflare Worker).
+/* DRAKENSTEEL: things that need the forge's own website (the Cloudflare Worker).
  * Shared by the DM page and the player page (inlined by tools/build.js).
  * Everything here switches itself off on other hosts (the Claude page, a file,
  * a plain web server), so the pages work everywhere exactly as before.
@@ -22,7 +22,7 @@ var SITE = (function () {
   /* ---- Error reports (filed privately by the site; off unless set up) ---- */
   S.report = function (msg, note) {
     if (!S.api || !S.api.report) return Promise.resolve({ ok: false, off: true });
-    var page = /Player/i.test(location.pathname) ? (/[?&]tv\b/.test(location.search) ? 'TV' : 'Player') : 'DM';
+    var page = /Player|\/(play|tv)(-[a-z]{2})?\/?$/i.test(location.pathname) ? (window.GF_TV ? 'TV' : 'Player') : 'DM';
     return fetch(base + 'api/report', { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ m: String(msg).slice(0, 600), note: String(note || '').slice(0, 400), page: page, v: S.build, ed: window.EDITION || '', ua: navigator.userAgent.slice(0, 160) }) })
       .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); }).catch(function () { return { ok: false }; });
@@ -40,6 +40,71 @@ var SITE = (function () {
     return licInfoP;
   };
 
+/*@EB{*/  /* ---- Moving house: the old workers.dev address forwards to drakensteel.com ----
+   * Saves live in each browser per address, so a browser with a forge at the old address is asked
+   * once to carry it over (all its grandforge.* keys, sent page to page with postMessage). */
+  var OLD_HOST = 'grandforge.grandforge-dndforge.workers.dev', NEW_ORIGIN = 'https://drakensteel.com';
+  S.newPath = function (path, search) {
+    var m = /\/(GrandForge|Player|forge|play|tv)(?:[.-]([a-z]{2}))?(?:\.html)?\/?$/i.exec(path || '/'), sp = new URLSearchParams(search || '');
+    if (!m) return '/' + (search || '');
+    var n = /^(g|f)/i.test(m[1]) ? 'forge' : /^tv$/i.test(m[1]) ? 'tv' : 'play';
+    if (n === 'play' && sp.has('tv')) { n = 'tv'; sp.delete('tv'); }
+    var q = sp.toString().replace(/=(?=&|$)/g, '');
+    return '/' + n + (m[2] ? '-' + m[2].toLowerCase() : '') + (q ? '?' + q : '');
+  };
+  function ownKeys() { var o = {}; for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && k.indexOf('grandforge') === 0 && k !== 'grandforge.mirrorSeeded' && k !== 'grandforge.moved') o[k] = localStorage[k]; } return o; }
+  S.moveTarget = function () { return NEW_ORIGIN + S.newPath(location.pathname, location.search) + location.hash; };
+  if (location.hostname === OLD_HOST) (function () {
+    var keys; try { keys = ownKeys(); } catch (e) { keys = {}; }
+    var go = function () { location.replace(S.moveTarget()); };
+    if (!Object.keys(keys).length || localStorage.getItem('grandforge.moved')) { go(); return; }
+    function card() {
+      var d = document.createElement('div'); d.id = 'gfMove';
+      d.style.cssText = 'position:fixed;inset:0;z-index:2147483000;background:rgba(10,8,7,.94);display:flex;align-items:center;justify-content:center;padding:16px;font:16px system-ui,sans-serif;color:#f5e9d6';
+      d.innerHTML = '<div style="max-width:480px;background:#1c1714;border:1px solid #b45309;border-radius:14px;padding:22px;box-shadow:0 10px 40px #000">' +
+        '<div style="font:700 26px Georgia,serif;letter-spacing:.08em;color:#f59e0b">DRAKENSTEEL</div><div style="opacity:.75;margin-bottom:12px">Born of Dragonfire</div>' +
+        '<p style="margin:0 0 10px">The forge has a new home: <b>drakensteel.com</b>. This address will stop working.</p>' +
+        '<p style="margin:0 0 16px">Your forge is saved in this browser at the old address (' + Object.keys(keys).length + ' saved parts). Move it once and it is all there at the new address. Nothing is deleted here.</p>' +
+        '<button id="gfMoveGo" style="font:inherit;font-weight:700;background:#b45309;color:#fff;border:0;border-radius:9px;padding:11px 16px;cursor:pointer;width:100%">🐉 Move my forge to drakensteel.com</button>' +
+        '<div id="gfMoveMsg" style="margin-top:10px;min-height:1.3em;opacity:.85"></div>' +
+        '<button id="gfMoveSkip" style="font:inherit;background:none;color:#d6c3a5;border:0;text-decoration:underline;cursor:pointer;margin-top:6px;padding:4px 0">Not now: keep using the old address</button></div>';
+      document.body.appendChild(d);
+      var msg = document.getElementById('gfMoveMsg');
+      document.getElementById('gfMoveSkip').onclick = function () { d.remove(); };
+      document.getElementById('gfMoveGo').onclick = function () {
+        var w = window.open(NEW_ORIGIN + S.newPath(location.pathname, location.search) + '#gfmove', 'gfmove');
+        if (!w) { msg.textContent = 'Your browser blocked the new tab. Allow pop-ups for this page and press the button again.'; return; }
+        msg.textContent = 'Opening drakensteel.com…';
+        var sent = false;
+        window.addEventListener('message', function (e) {
+          if (e.origin !== NEW_ORIGIN || !e.data || !e.data.gfmove) return;
+          if (e.data.gfmove === 'ready' && !sent) { sent = true; msg.textContent = 'Copying your forge…'; w.postMessage({ gfmove: 'data', keys: ownKeys() }, NEW_ORIGIN); }
+          else if (e.data.gfmove === 'done') { try { localStorage.setItem('grandforge.moved', String(Date.now())); } catch (x) {} msg.textContent = '✓ Moved (' + e.data.n + ' parts). This tab now goes to the new address.'; setTimeout(function () { location.replace(S.moveTarget()); }, 1500); }
+          else if (e.data.gfmove === 'kept') { sent = false; msg.textContent = 'The new address already has a forge, and you chose to keep it. Nothing was copied.'; }
+          else if (e.data.gfmove === 'fail') { sent = false; msg.textContent = 'Could not copy: ' + (e.data.why || 'unknown problem') + '. Use 💾 Backup to download a file instead.'; }
+        });
+      };
+    }
+    if (document.body) card(); else document.addEventListener('DOMContentLoaded', card);
+  })();
+  /* the new address, opened by the old one: take the forge it sends */
+  if (location.origin === NEW_ORIGIN && /(^|#)gfmove$/.test(location.hash) && window.opener) (function () {
+    history.replaceState(null, '', location.pathname + location.search);
+    window.addEventListener('message', function (e) {
+      if (e.origin !== 'https://' + OLD_HOST || !e.data || e.data.gfmove !== 'data') return;
+      var src = e.source, keys = e.data.keys || {}, n = 0;
+      try {
+        var mine = Object.keys(ownKeys()).filter(function (k) { return !/^grandforge\.(lang|license|wnSeen|vol|sound|display)$/.test(k); });
+        if (mine.length && !confirm('This browser already has a forge at drakensteel.com. Replace it with the one from the old address?')) { src.postMessage({ gfmove: 'kept' }, e.origin); return; }
+        Object.keys(keys).forEach(function (k) { if (k.indexOf('grandforge') === 0 && typeof keys[k] === 'string') { localStorage[k] = keys[k]; n++; } });
+        localStorage.removeItem('grandforge.mirrorSeeded');
+        src.postMessage({ gfmove: 'done', n: n }, e.origin);
+        setTimeout(function () { location.reload(); }, 400);
+      } catch (x) { src.postMessage({ gfmove: 'fail', why: String(x && x.name === 'QuotaExceededError' ? 'this browser is out of space' : x) }, e.origin); }
+    });
+    window.opener.postMessage({ gfmove: 'ready' }, 'https://' + OLD_HOST);
+  })();
+/*}@EB*/
   /* ---- Own relay -------------------------------------------------- */
   S.relayUrl = function (topic) {
     if (!S.api || !S.api.relay) return '';
@@ -177,8 +242,9 @@ var SITE = (function () {
   S.zip = function (t, un) { var cs = un ? new DecompressionStream('deflate-raw') : new CompressionStream('deflate-raw'); return new Response(new Blob([t]).stream().pipeThrough(cs)).arrayBuffer().then(function (a) { return new Uint8Array(a); }); };
   S.shareUrl = function (it) {
     var o = {}; SHARE_KEYS.forEach(function (k) { if (it[k] != null && it[k] !== '') o[k] = it[k]; });
-    var site = web ? location.origin + base : 'https://grandforge.grandforge-dndforge.workers.dev/';
-    return S.zip(JSON.stringify(o)).then(function (z) { return site + 'Player.html#see=z' + S.b64u(z); });
+    var site = web ? location.origin + base : 'https://drakensteel.com/';
+    var pg = !web || /\/(forge|play|tv)(-[a-z]{2})?\/?$/.test(location.pathname) ? 'play' : 'Player.html';
+    return S.zip(JSON.stringify(o)).then(function (z) { return site + pg + '#see=z' + S.b64u(z); });
   };
   S.share = function (it, toast) {
     return S.shareUrl(it).then(function (u) {

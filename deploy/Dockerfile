@@ -1,4 +1,4 @@
-# Grand Forge web server: nginx serving the built forge pages.
+# DRAKENSTEEL web server: nginx serving the built forge pages.
 # Build from the project root:  docker compose build   (run inside deploy/)
 FROM nginx:stable-alpine
 

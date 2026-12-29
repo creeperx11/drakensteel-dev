@@ -1,4 +1,4 @@
-/* Translations for the Grand Forge.
+/* Translations for DRAKENSTEEL.
  *
  *   node tools/i18n.js segs <crawl.json>   adds every new piece of shown text to tools/i18n/src/NNN.txt
  *   node tools/i18n.js stats [es]           how much is translated

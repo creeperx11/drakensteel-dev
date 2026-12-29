@@ -1,4 +1,4 @@
-# Grand Forge: one-step Docker Desktop setup for Windows.
+# DRAKENSTEEL: one-step Docker Desktop setup for Windows.
 #
 # Open PowerShell (normal, not admin) and run:
 #   irm https://raw.githubusercontent.com/creeperx11/dnd-forge/main/deploy/setup-windows.ps1 | iex

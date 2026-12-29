@@ -69,7 +69,7 @@
 91	Forjado por dioses (#).
 92	Fundente de oro
 93	Las motas doradas cuentan doble.
-94	Gran Forja
+94	DRAKENSTEEL
 95	Agarrar
 96	Frío sepulcral
 97	Placa sepulcral

@@ -1,8 +1,8 @@
-Grand Forge link for D&D Beyond
+DRAKENSTEEL link for D&D Beyond
 ================================
 
 Adds a red "Forge" tab to your D&D Beyond character sheets. Open it to join
-your DM's Grand Forge table right there, beside your sheet. Every roll you make
+your DM's DRAKENSTEEL table right there, beside your sheet. Every roll you make
 on the sheet (skills, saves, attacks, damage) is sent to the forge:
 
   * When the forge calls on you for a roll, the panel shows your latest sheet
@@ -82,7 +82,7 @@ short report you can send so the extension can be fixed. That also shows the
 🐞 report buttons (at the top of the panel and on homebrew pages) until you
 click "hide report buttons".
 
-The panel uses the forge on grandforge.grandforge-dndforge.workers.dev. To use another copy of the
+The panel uses the forge on drakensteel.com. To use another copy of the
 forge, click "Forge address" at the bottom of the panel.
 
 Forge fees (1.18): when the DM's forge shows a fee for your item, the forge panel on your character sheet shows a Pay button. After you confirm, the gold is taken from your character's coins (with change if needed) and the forge marks the fee paid.

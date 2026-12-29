@@ -1,4 +1,4 @@
-// Grand Forge offline cache.
+// DRAKENSTEEL offline cache.
 // Pages: always the newest from the network when online (so a new version shows up at once);
 // the saved copy only when offline or the network takes over 4 seconds. Saved under the address
 // without ?tv, ?room=… etc., so every way of opening a page shares one up-to-date copy.

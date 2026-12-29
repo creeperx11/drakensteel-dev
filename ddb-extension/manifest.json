@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Grand Forge link for D&D Beyond",
-  "version": "1.19.0",
-  "description": "Unofficial Grand Forge companion: join your forge table from a D&D Beyond sheet, send rolls, add forged items.",
+  "name": "DRAKENSTEEL link for D&D Beyond",
+  "version": "1.20.0",
+  "description": "Unofficial DRAKENSTEEL companion: join your forge table from a D&D Beyond sheet, send rolls, add forged items.",
   "content_scripts": [
     {
       "matches": [
@@ -48,5 +48,5 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "homepage_url": "https://grandforge.grandforge-dndforge.workers.dev/extension.html"
+  "homepage_url": "https://drakensteel.com/extension.html"
 }

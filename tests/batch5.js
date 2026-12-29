@@ -29,5 +29,5 @@ const o=await p.evaluate(()=>{const out={};const a=armory();
 console.log(JSON.stringify(o,null,1));
 const ok=o.search.length===1&&/Rime/.test(o.search[0])&&o.owner.length===1&&/Storm/.test(o.owner[0])&&/Storm/.test(o.sortTop)&&o.ui&&o.clash.some(n=>/Clash with Rime/.test(n))
  &&o.bond&&o.bond.n===3&&o.bondLines.some(n=>/Bond with Ember/.test(n))&&o.payload.length>=1&&o.fevFp>=2&&o.fevLeft===1&&o.dcUp===1&&o.fevGone&&o.seasonUi
- &&o.pass[0]==='Kael'&&o.pass[1]==='Mallory'&&o.legacy.length===1&&/Grand Forge/.test(o.disc)&&o.disc.length<2000&&/Item experience/.test(o.recap);
+ &&o.pass[0]==='Kael'&&o.pass[1]==='Mallory'&&o.legacy.length===1&&/DRAKENSTEEL/.test(o.disc)&&o.disc.length<2000&&/Item experience/.test(o.recap);
 if(!ok)console.log('FAIL');console.log('errs',errs);await b.close()})();

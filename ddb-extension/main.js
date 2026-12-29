@@ -134,7 +134,7 @@
     hbStep('picture fields on the edit page: ' + (ins.length ? ins.map(function (el) { return el.name.slice(0, 10) + ' "' + labelOf(el, doc).replace(/\s+/g, ' ').trim().slice(0, 60) + '"' + (pick.indexOf(el) >= 0 ? ' (used)' : ''); }).join('; ') : 'none found'));
     return pick.length;
   }
-  function hbStep(t) { var R0 = { to: 'Grand Forge magic item: ' + String(t).slice(0, 200), fields: [] }; netBuf.push(R0); if (netBuf.length > 40) netBuf.shift(); window.postMessage({ __gfddb: 'net', rec: R0 }, '*'); }
+  function hbStep(t) { var R0 = { to: 'DRAKENSTEEL magic item: ' + String(t).slice(0, 200), fields: [] }; netBuf.push(R0); if (netBuf.length > 40) netBuf.shift(); window.postMessage({ __gfddb: 'net', rec: R0 }, '*'); }
   // D&D Beyond's own ids for modifier types and sub-types, for when its page fills those lists in only after a click.
   // t: type name -> id; s: 'type|sub' (normalised) -> id. Filled in from a report of the modifier page.
   var MOD_IDS = { t: {}, s: {} };
@@ -163,7 +163,7 @@
           return call('POST', { characterId: cid, name: name, actionType: 3 }).then(function (j) {
             var id = findId(j, name); if (!id) throw new Error('no id for the new action'); ids.push(id);
             return call('PUT', { characterId: cid, id: id, actionType: 3, activationTime: 1, activationType: at, aoeSize: null, aoeType: null, attackSubtype: null, damageBonus: null,
-              damageTypeId: dm && DMG_ID[a.dt] || null, description: String(a.desc || '') + '\n\nFrom ' + short + ' (Grand Forge' + (gid ? ' #' + gid : '') + ').', diceCount: dm ? +dm[1] : null, diceType: dm ? +dm[2] : null, fixedValue: null,
+              damageTypeId: dm && DMG_ID[a.dt] || null, description: String(a.desc || '') + '\n\nFrom ' + short + ' (DRAKENSTEEL' + (gid ? ' #' + gid : '') + ').', diceCount: dm ? +dm[1] : null, diceType: dm ? +dm[2] : null, fixedValue: null,
               displayAsAttack: false, fixedSaveDc: null, isMartialArts: false, isOffhand: false, isProficient: false, isSilvered: false, longRange: null, name: name, onMissDescription: null, range: null, rangeId: null,
               saveFailDescription: null, saveStatId: null, saveSuccessDescription: null, snippet: String(a.desc || '').slice(0, 300) + uses, spellRangeType: null, statId: null, toHitBonus: null });
           }).then(function () { made++; }).catch(function (e) { warn.push('action "' + a.name + '": ' + (e.message || e)); });
@@ -203,7 +203,7 @@
   function gfTag(q) { try { var acts = (q.acts || []).slice(0, 12); if (!acts.length && !(q.mv || []).length) return ''; return '<!--gfacts:' + btoa(unescape(encodeURIComponent(JSON.stringify({ s: shortOf(q.name), g: String(q.id || '').slice(0, 24), att: !!q.att, a: acts, m: (q.mv || []).slice(0, 3) })))) + '-->'; } catch (e) { return ''; } }
   function gfRead(html) { var m = /<!--\s*gfacts:([A-Za-z0-9+\/=]+)\s*-->/.exec(String(html || '')) || /gfacts:([A-Za-z0-9+\/=]{20,})/.exec(String(html || '')); if (!m) return null; try { return JSON.parse(decodeURIComponent(escape(atob(m[1])))); } catch (e) { return null; } }
   // An action belongs to an item by its forge id (new items) or, for items made before 1.16, by its short name.
-  function isMine(desc, pay) { desc = String(desc || ''); return pay.g ? desc.indexOf('(Grand Forge #' + pay.g + ')') >= 0 : desc.indexOf('From ' + pay.s + ' (Grand Forge)') >= 0; }
+  function isMine(desc, pay) { desc = String(desc || ''); return pay.g ? desc.indexOf('(DRAKENSTEEL #' + pay.g + ')') >= 0 : desc.indexOf('From ' + pay.s + ' (DRAKENSTEEL)') >= 0; }
   var MOVE_NAME = { 4: 'flying', 5: 'swimming', 3: 'climbing', 2: 'burrowing' };
   // Flying and swimming speeds D&D Beyond takes only on the character (Speeds), set while the item is in use and cleared when not.
   function setMove(cid, md, on, tok) {
@@ -235,7 +235,7 @@
           var c = invCache[inv];
           if (!local && c) local = L.find(function (x) { return x.cid === cid && x.entity === c.entity; }) || null;
           var pay = c && gfRead(c.desc);
-          if (c && !pay && /Grand Forge/i.test(c.desc) && !local) hbStep('this item came from the forge but its description has no stored powers (made before 1.10, or D&D Beyond removed the note)');
+          if (c && !pay && /DRAKENSTEEL/i.test(c.desc) && !local) hbStep('this item came from the forge but its description has no stored powers (made before 1.10, or D&D Beyond removed the note)');
           var src = pay ? 'its powers are stored in the item\'s description' : '';
           if (!pay && local) { pay = { s: local.short ? shortOf(local.short) : shortOf(local.name), g: local.g || '', att: local.att, a: local.acts || [], m: local.m || [] }; src = 'its powers came from this browser\'s memory (the description had none)'; }
           if (!pay) return;
@@ -266,7 +266,7 @@
   var warn = [], moves = [];
   var making = 0;
   // Leaving the page mid-way leaves a half-made item, so the browser asks first while one is being made.
-  window.addEventListener('beforeunload', function (e) { if (making && window === window.top) { hbStep('the page tried to reload while the item was still being made'); e.preventDefault(); e.returnValue = 'Grand Forge is still adding the item. Leave anyway?'; return e.returnValue; } });
+  window.addEventListener('beforeunload', function (e) { if (making && window === window.top) { hbStep('the page tried to reload while the item was still being made'); e.preventDefault(); e.returnValue = 'DRAKENSTEEL is still adding the item. Leave anyway?'; return e.returnValue; } });
   // A reforged, levelled-up or Echo-awakened item is made again: the new copy takes the old one's place on the sheet
   // (same equipped and attuned state, its actions swapped), and the old copy is deleted from the homebrew list.
   function replaceOld(cid, oldEntity, newEntity, q) {
@@ -530,7 +530,7 @@
     }).catch(function () {});
   }
   window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'charinfo?') charInfo(); });
-  window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'pay') payGold(e.data.gp, String(e.data.why || 'Grand Forge fee').slice(0, 80)); });
+  window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'pay') payGold(e.data.gp, String(e.data.why || 'DRAKENSTEEL fee').slice(0, 80)); });
 
   window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'debug?') window.postMessage({ __gfddb: 'debug', types: types.slice(), ws: !!WS, socks: socks.map(function (r) { return r.u + ' in:' + r.n + ' (' + r.last + ') out:' + (r.out || 0) + ' (' + (r.lastOut || '') + ')'; }), posts: posts.slice(), workers: workers.slice() }, '*'); });
 })();

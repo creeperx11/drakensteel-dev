@@ -1,4 +1,4 @@
-/* Grand Forge translation layer (built into the *.es.html pages).
+/* DRAKENSTEEL translation layer (built into the *.es.html pages).
  * The forge runs in English underneath; this swaps the text people see.
  * GF_DICT maps English to the translation. Every run of digits in a key is
  * written as #, and the translation has the same number of #, in the same order.

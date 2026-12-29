@@ -81,7 +81,7 @@ Switch it off in ⚙ Look and feel.
 Switch the forge's stock to each city's setup when the forge moves there
 Switching saves this party and reloads the forge with the other one.
 Sworn Edge
-THE GRAND FORGE
+DRAKENSTEEL
 Table is now 🎲 Session (before, during and after the night) and 👥 Party (the party, sharing and the TV). 🛠 Forge and 🎒 Items have clearer sections, one per column.
 Tables that join send only their forge name and this month's numbers: items forged, Very Rare and Legendary items, natural #s and the best rarity.
 Tails, it misses.
@@ -193,7 +193,7 @@ The Fey Court wants a gift.
 The Forbidden Word (✠◎◈∅)
 The Gaze
 The Gem Inlay at mythic quality creates a prismatic core that functions as a spell storage matrix.
-The Grand Forge's own D&D Beyond text (📤 Export) reads back in too.
+DRAKENSTEEL's own D&D Beyond text (📤 Export) reads back in too.
 The Homing property and +# Attack make every shot devastatingly accurate.
 The Hunger
 The Hush

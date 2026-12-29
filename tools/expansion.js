@@ -1,5 +1,5 @@
 /*
- * Grand Forge expansion: materials 21-100 for every forge (d100 tables) and the
+ * DRAKENSTEEL expansion: materials 21-100 for every forge (d100 tables) and the
  * extra techniques that bring each forge to 60. Merged into the original tables
  * by tools/build.js.
  *

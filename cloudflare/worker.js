@@ -1,5 +1,5 @@
 /*
- * Grand Forge on Cloudflare Workers.
+ * DRAKENSTEEL on Cloudflare Workers.
  *
  * The forge itself is static files (served from the assets folder). This small
  * Worker adds four things on the same address:
@@ -96,17 +96,35 @@ export default {
       return env.VAULT.get(env.VAULT.idFromName(m[1])).fetch(request);
     }
 
+    // Page addresses: /forge (DM), /play (players), /tv (table display); -es etc. for other languages.
+    // The old file names forward to them, keeping ?… and (in the browser) #….
+    m = p.match(/^\/(GrandForge|Player)(?:\.([a-z]{2}))?(?:\.html)?\/?$/i);
+    if (m && request.method === 'GET') {
+      const sp = new URLSearchParams(url.search);
+      let name = /^g/i.test(m[1]) ? 'forge' : 'play';
+      if (name === 'play' && sp.has('tv')) { name = 'tv'; sp.delete('tv'); }
+      const q = sp.toString().replace(/=(?=&|$)/g, '');
+      return new Response(null, { status: 301, headers: { Location: '/' + name + (m[2] ? '-' + m[2].toLowerCase() : '') + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=3600', ...SEC_HEADERS } });
+    }
+    const pretty = p.match(/^\/(forge|play|tv)(?:-([a-z]{2}))?\/?$/);
+    const pageFile = pretty ? (pretty[1] === 'forge' ? 'GrandForge' : 'Player') + (pretty[2] ? '.' + pretty[2] : '') : '';
     const dmJs = /^\/dm\/[a-f0-9]{16}\.js$/.test(p);
-    if (dmJs || /^\/GrandForge(\.[a-z]{2})?(\.html)?\/?$/i.test(p)) {
+    const assetReq = () => pageFile ? new Request(new URL('/' + pageFile + url.search, url), request) : request;
+    if (pageFile && pretty[1] !== 'forge') {
+      const r = await env.ASSETS.fetch(assetReq());
+      if (r.status === 404) return env.ASSETS.fetch(request);
+      const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
+    }
+    if (dmJs || pageFile) {
       if (!dmAllowed(request, env)) {
         return new Response('The DM page needs the DM password.\n', {
           status: 401,
-          headers: { 'WWW-Authenticate': 'Basic realm="Grand Forge DM", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', ...SEC_HEADERS }
+          headers: { 'WWW-Authenticate': 'Basic realm="DRAKENSTEEL DM", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', ...SEC_HEADERS }
         });
       }
-      const res = await env.ASSETS.fetch(request);
+      const res = await env.ASSETS.fetch(assetReq());
       const out = new Response(res.body, res);
-      if (env.DM_PASSWORD) out.headers.set('Cache-Control', 'private, no-cache');
+      out.headers.set('Cache-Control', env.DM_PASSWORD ? 'private, no-cache' : 'no-cache');
       if (dmJs) out.headers.set('Cache-Control', (env.DM_PASSWORD ? 'private' : 'public') + ', max-age=31536000, immutable');
       return out;
     }
@@ -446,7 +464,7 @@ async function discordVerify(request, env, body) {
   } catch (e) { return false; }
 }
 const DISCORD_COMMANDS = [{
-  name: 'forge', description: 'The Grand Forge at your table', type: 1, options: [
+  name: 'forge', description: 'DRAKENSTEEL at your table', type: 1, options: [
     { type: 1, name: 'status', description: 'What is on the anvil right now' },
     { type: 1, name: 'party', description: 'The party\'s forged items' },
     { type: 1, name: 'item', description: 'One forged item in full', options: [{ type: 3, name: 'name', description: 'Part of the item\'s name', required: true }] },
@@ -491,7 +509,7 @@ async function handleDiscord(request, env) {
   if (!r.snap) return dReply('This channel isn\'t linked to a forge yet. The DM can link it from **🤖 Discord bot** on the DM page.', [], true);
   let S; try { S = JSON.parse(r.snap); } catch (e) { S = {}; }
   const ago = r.at ? ' · updated <t:' + Math.floor(r.at / 1000) + ':R>' : '';
-  const title = cleanName(S.t, 60) || 'The Grand Forge';
+  const title = cleanName(S.t, 60) || 'DRAKENSTEEL';
   if (sub.name === 'status') {
     const f = S.f;
     if (!f) return dReply('', [{ title: '⚒ ' + title, description: 'The anvil is quiet. No forging in progress.' + ago, color: 0x78716c }]);

@@ -1,5 +1,5 @@
-// Grand Forge link for D&D Beyond.
-// Adds a "Forge" tab to D&D Beyond character sheets. The tab opens the Grand Forge player page in a side panel,
+// DRAKENSTEEL link for D&D Beyond.
+// Adds a "Forge" tab to D&D Beyond character sheets. The tab opens DRAKENSTEEL player page in a side panel,
 // and every dice roll made on the sheet is passed to it, so it can answer the forge's roll calls.
 (function () {
   if (window.__gfLoaded) return; window.__gfLoaded = true;
@@ -62,7 +62,7 @@
   }
   if (!/\/characters\/\d+/.test(location.pathname)) {
     // Other D&D Beyond pages (like Homebrew): only a small report button.
-    var rb = document.createElement('button'); rb.textContent = '🐞 Forge report'; rb.title = 'Copy what the Grand Forge extension recorded';
+    var rb = document.createElement('button'); rb.textContent = '🐞 Forge report'; rb.title = 'Copy what DRAKENSTEEL extension recorded';
     rb.style.cssText = 'position:fixed;right:10px;bottom:10px;z-index:2147483000;background:#b91c1c;color:#fff;border:0;border-radius:8px;padding:8px 12px;font:600 12px system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.4)';
     // On a modifier page: try every modifier type and list what each one offers, so the forge can use D&D Beyond's exact names.
     function scanModifiers(cb) {
@@ -71,16 +71,16 @@
       Array.prototype.forEach.call(document.scripts, function (sc) { var x = sc.textContent || ''; re.lastIndex = 0; while ((m = re.exec(x))) (out[m[3]] = out[m[3]] || []).push(m[1] + ':' + m[2]); });
       cb(Array.prototype.slice.call(t.options).filter(function (o) { return o.value; }).map(function (o) { var L = out[o.value] || []; return o.value + ' ' + o.textContent.trim() + ' (' + L.length + ') => ' + (L.length > 140 ? L.slice(0, 140).join(', ') + ', …' : L.join(', ')); }).join('\n'));
     }
-    rb.onclick = function () { rb.textContent = '🐞 Working…'; scanModifiers(function (mods) { rb.textContent = '🐞 Forge report'; fullLog(function (L) { showBox(['Grand Forge D&D Beyond report', 'Page: ' + location.pathname, 'Extension ' + chrome.runtime.getManifest().version, '', 'This page\'s forms:', pageForms() || 'none', '', 'Picture fields:', picInfo(), '', mods ? 'Modifier types and their choices:\n' + mods + '\n' : '', 'Recorded (oldest first):', L || 'nothing yet'].join('\n')); }); }); };
+    rb.onclick = function () { rb.textContent = '🐞 Working…'; scanModifiers(function (mods) { rb.textContent = '🐞 Forge report'; fullLog(function (L) { showBox(['DRAKENSTEEL D&D Beyond report', 'Page: ' + location.pathname, 'Extension ' + chrome.runtime.getManifest().version, '', 'This page\'s forms:', pageForms() || 'none', '', 'Picture fields:', picInfo(), '', mods ? 'Modifier types and their choices:\n' + mods + '\n' : '', 'Recorded (oldest first):', L || 'nothing yet'].join('\n')); }); }); };
     try { chrome.storage.local.get('gfDebug', function (o) { if ((!o || !o.gfDebug) && !/\/homebrew\/|\/magic-items\//.test(location.pathname)) return; (document.body ? document.body.appendChild(rb) : addEventListener('DOMContentLoaded', function () { document.body.appendChild(rb); })); }); } catch (e) {}
     return;
   }
 
-  var tab = document.createElement('button'); tab.id = 'gfTab'; tab.title = 'Grand Forge';
+  var tab = document.createElement('button'); tab.id = 'gfTab'; tab.title = 'DRAKENSTEEL';
   tab.innerHTML = '<i></i>🔨 Forge';
   var panel = document.createElement('div'); panel.id = 'gfPanel';
-  panel.innerHTML = '<div class="gfh"><span>🔨 Grand Forge</span><button id="gfDbg" title="Copy a report to send" style="display:none">🐞</button><button id="gfWide" title="Wider or narrower">↔</button><button id="gfClose">✕ Hide</button></div>';
-  var frame = document.createElement('iframe'); frame.title = 'Grand Forge';
+  panel.innerHTML = '<div class="gfh"><span>🔨 DRAKENSTEEL</span><button id="gfDbg" title="Copy a report to send" style="display:none">🐞</button><button id="gfWide" title="Wider or narrower">↔</button><button id="gfClose">✕ Hide</button></div>';
+  var frame = document.createElement('iframe'); frame.title = 'DRAKENSTEEL';
   frame.src = chrome.runtime.getURL('panel.html'); frame.allow = 'autoplay';
   panel.appendChild(frame);
   document.body.appendChild(tab); document.body.appendChild(panel);
@@ -96,7 +96,7 @@
   function setDbg(on) { dbgOn = !!on; panel.querySelector('#gfDbg').style.display = dbgOn ? '' : 'none'; try { chrome.storage.local.set({ gfDebug: dbgOn }); } catch (e) {} send({ gfddb: 'debugstate', on: dbgOn }); }
   try { chrome.storage.local.get('gfDebug', function (o) { dbgOn = !!(o && o.gfDebug); panel.querySelector('#gfDbg').style.display = dbgOn ? '' : 'none'; }); } catch (e) {}
   // What the extension is doing with a forged item, shown in the panel while it works.
-  window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'net' && e.data.rec && /^Grand Forge magic item: /.test(e.data.rec.to || '')) send({ gfddb: 'step', t: String(e.data.rec.to).replace(/^Grand Forge magic item: /, '').slice(0, 200) }); });
+  window.addEventListener('message', function (e) { if (e.source === window && e.data && e.data.__gfddb === 'net' && e.data.rec && /^DRAKENSTEEL magic item: /.test(e.data.rec.to || '')) send({ gfddb: 'step', t: String(e.data.rec.to).replace(/^DRAKENSTEEL magic item: /, '').slice(0, 200) }); });
   var recentRolls = [];
   function emitRoll(r) {
     var now = Date.now(); recentRolls = recentRolls.filter(function (x) { return now - x.at < 2500; });
@@ -298,7 +298,7 @@
       if (seen.length > 25 || el.children.length > 3) return; var t = (el.textContent || '').trim();
       if (/\b\d*d(4|6|8|10|12|20|100)\b/i.test(t) && t.length < 60) seen.push((el.className && el.className.baseVal === undefined ? String(el.className) : '') + ' => ' + t);
     });
-    var rep = ['Grand Forge D&D Beyond report', 'Page: ' + location.pathname, 'Extension ' + chrome.runtime.getManifest().version,
+    var rep = ['DRAKENSTEEL D&D Beyond report', 'Page: ' + location.pathname, 'Extension ' + chrome.runtime.getManifest().version,
       'Page hook running: ' + (main ? 'yes' : 'NO'), 'Messages seen: ' + (main && main.types.length ? main.types.join(', ') : 'none'),
       'Roll messages: ' + (lastMsg.join(', ') || 'none'),
       'Connections: ' + (main && main.socks && main.socks.length ? main.socks.join(' | ') : 'none'),

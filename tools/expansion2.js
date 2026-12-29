@@ -1,5 +1,5 @@
 /*
- * Grand Forge expansion 2: techniques that bring every method step to 20.
+ * DRAKENSTEEL expansion 2: techniques that bring every method step to 20.
  * Same row format as expansion.js:
  * [name, check, DC I, natural 1, failure, basic, great, legendary, natural 20, essences, synergy, risk]
  * The last row of each step is a "gamble": a higher DC and a harsher failure for a stronger top result.

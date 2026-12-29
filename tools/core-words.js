@@ -117,10 +117,12 @@ var banned = [
 module.exports = {
   banned: new RegExp('\\b(?:' + banned.join('|') + ')\\b', 'i'),
   replace: [
-    [/<title>DnD Forge/g, '<title>Grand Forge'],
+    [/https:\/\/drakensteel\.com\/assets\/khorvaire\.webp/g, ''],
     [/https:\/\/grandforge\.grandforge-dndforge\.workers\.dev\/assets\/khorvaire\.webp/g, ''],
     [/https:\/\/grandforge\.grandforge-dndforge\.workers\.dev\//g, ''],
     [/ https:\/\/grandforge\.grandforge-dndforge\.workers\.dev/g, ''],
+    [/https:\/\/drakensteel\.com\//g, ''],
+    [/ https:\/\/drakensteel\.com/g, ''],
     [/Simple mode \(hides the Eberron menu/g, 'Simple mode (hides the Records menu'],
     [/\/Eberron\/\.test/g, '/Records/.test'],
     [/<b>Khorvaire city setups<\/b>: one setup for each of the 23 cities/g, '<b>City setups</b>: one setup for each of your towns'],

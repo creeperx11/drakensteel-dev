@@ -15,7 +15,7 @@
 15	Peso de lápida
 16	Tenazas de la paciencia
 17	Esta noche
-18	Esta noche en la Gran Forja
+18	Esta noche en DRAKENSTEEL
 19	Demasiado suave
 20	Demasiado pesado (-# pies).
 21	Demasiado pesado.

@@ -1,5 +1,5 @@
 /*
- * Grand Forge expansion 3: ten more techniques per step (30 per step).
+ * DRAKENSTEEL expansion 3: ten more techniques per step (30 per step).
  * Same row format as expansion.js:
  * [name, check, DC I, natural 1, failure, basic, great, legendary, natural 20, essences, synergy, risk]
  * Rows named "(gamble)" are high-risk, high-reward (a second gamble per step).

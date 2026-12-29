@@ -1,4 +1,4 @@
-# Publishing the Grand Forge extension
+# Publishing DRAKENSTEEL extension
 
 Everything the stores ask for is in this folder or linked below. Upload
 `GrandForge-DDB.zip` (in the repository root) as the package.
@@ -16,16 +16,16 @@ Review usually takes a few days. Once a listing is live, paste its link into
 
 ## Listing text
 
-**Name:** Grand Forge link for D&D Beyond
+**Name:** DRAKENSTEEL link for D&D Beyond
 
 **Summary (132 characters max):**
-Unofficial Grand Forge companion: join your forge table from a D&D Beyond sheet, send rolls, add forged items.
+Unofficial DRAKENSTEEL companion: join your forge table from a D&D Beyond sheet, send rolls, add forged items.
 
 **Category:** Entertainment (Chrome: "Entertainment"; Opera/Edge: "Entertainment" or "Fun")
 
 **Description:**
 
-Play the Grand Forge, a D&D magic item forging game, straight from your D&D Beyond character sheet.
+Play DRAKENSTEEL, a D&D magic item forging game, straight from your D&D Beyond character sheet.
 
 - Join your Dungeon Master's forge table from a panel on your sheet. No account needed: just the table code.
 - Roll on your sheet as you always do. When the forge asks you for a check, your D&D Beyond roll answers it.
@@ -36,7 +36,7 @@ Play the Grand Forge, a D&D magic item forging game, straight from your D&D Beyo
 
 This is a fan-made tool. It is not made by, endorsed by or connected with D&D Beyond or Wizards of the Coast.
 
-Privacy policy: https://grandforge.grandforge-dndforge.workers.dev/privacy.html
+Privacy policy: https://drakensteel.com/privacy.html
 
 ## Images
 
@@ -51,13 +51,13 @@ Privacy policy: https://grandforge.grandforge-dndforge.workers.dev/privacy.html
 
 ## Privacy and permissions answers
 
-**Single purpose:** Connects a D&D Beyond character sheet to the Grand Forge item-forging game: it sends the sheet's rolls to the forge table and adds forged items to the character.
+**Single purpose:** Connects a D&D Beyond character sheet to DRAKENSTEEL item-forging game: it sends the sheet's rolls to the forge table and adds forged items to the character.
 
 **Permission justifications:**
 - *storage*: remembers the player's settings (forge table, automatic rolls) and a short diagnostic log, only in their browser.
 - *Host access to www.dndbeyond.com* (content scripts): reads the open character sheet's rolls and name, shows the Forge panel, and, when the player chooses, adds forged items to their character using their own signed-in session.
 
-**Remote code:** No. The extension runs only the code in its package. The Forge panel shows the Grand Forge web page (grandforge.grandforge-dndforge.workers.dev) in a frame, as a web page, not as extension code.
+**Remote code:** No. The extension runs only the code in its package. The Forge panel shows DRAKENSTEEL web page (drakensteel.com) in a frame, as a web page, not as extension code.
 
 **Data use (Chrome's checkboxes):**
 - Personally identifiable information: No

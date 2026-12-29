@@ -1,4 +1,4 @@
-# Grand Forge: forge prices by city
+# DRAKENSTEEL: forge prices by city
 
 Gold (gp) a player pays to have one item forged, before reputation discounts.
 Reputation in the city takes off 5% (Known), 10% (Respected) or 20% (Renowned).
