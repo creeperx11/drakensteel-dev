@@ -1,0 +1,399 @@
+1	Guarda # conjuro, lanza #/día, +# CA
+2	Aquí las historias se hacen realidad, si sigues sus reglas.
+3	Tormenta # o más, de una forja Volátil o Crítica: la quiere salvaje.
+4	Pluma de águila de tormenta (ϟ✥)
+5	Vidrio de tormenta (⁂ϟ✹)
+6	Polvo de vidrio de tormenta trabajado con aguja de tormenta
+7	Pluma de gaviota de tormenta (ϟ✤)
+8	Miel de tormenta trabajada con infusión de suerte
+9	Horno de tormenta
+10	Banderola de tormenta trabajada con tejido de sarga
+11	Tinta de calamar de tormenta (≈ϟ☾)
+12	Corona del titán de las tormentas (ϟ♔◆✦)
+13	Las propiedades conductoras del bambú de tormenta, modeladas con un corte flexible que guarda más energía elástica, amplían muchísimo el alcance efectivo del arco.
+14	El relámpago almacenado del bambú de tormenta se descarga por la cuerda de tripa en la mano del portador cada vez que tensa el arco.
+15	La Tormenta gana +# en cada éxito.
+16	Llamatormentas
+17	Las tormentas también golpean por azar (aproximadamente # paso de técnica de cada #).
+18	Acero de tormenta (ϟ✦)
+19	Reglas de la historia
+20	Estricto y justo.
+21	Cadenas de golpes
+22	Ataca ahora, o deja que ocurra por azar: tras cada descanso largo un objeto famoso tiene una pequeña probabilidad (# entre #) de convertirse en objetivo.
+23	Da el primer golpe en tres combates seguidos.
+24	Las estructuras reciben el doble de daño de la onda expansiva.
+25	Aturdido # asalto, #d# para ti
+26	Si sale bien, el grupo se lleva # monedas para el fondo, # materiales míticos cada uno y # de renombre.
+27	Éxito
+28	El éxito levanta la maldición; el fracaso la agrava.
+29	El éxito mueve # de esencia (# con un éxito excelente, superando la CD por #).
+30	Tasas de éxito, niveles de objeto, avisos de poder, habilidades y dificultad
+31	Sugerencias
+32	Sugerencias desactivadas Los materiales desconocidos están desactivados 📖 Límites de rareza de D&D activados: los objetos siguen la guía de la GDM de # para el nivel del grupo
+33	Cristal de azufre (✹ϡ)
+34	Invoca un compañero bestia (VD #) durante # hora, #/día; +#d# de fuego en los conjuros; prende con un crítico
+35	Invoca un compañero bestia (VD #) durante # hora, #/día; los aliados a # pies o menos ganan +# a las salvaciones
+36	Invoca un compañero bestia (VD #) durante # hora, #/día; Perdición, sin concentración, #/descanso
+37	Invoca un compañero bestia (VD #) durante # hora, #/día; ata a una criatura con cadenas espectrales (apresada # min), #/descanso
+38	Invoca un compañero bestia (VD #) durante # hora, #/día; Relámpago una vez por descanso corto
+39	Invoca un compañero bestia (VD #) durante # hora, #/día; maximiza un conjuro, #/descanso largo
+40	Invoca un compañero bestia (VD #) durante # hora, #/día; Rociada venenosa hace #d#, #/descanso
+41	Invoca un compañero bestia (VD #) durante # hora, #/día; repite una salvación fallida, #/descanso
+42	Invoca un compañero bestia (VD #) durante # hora, #/día; resistencia al veneno y a las enfermedades
+43	Invoca un compañero bestia (VD #) durante # hora, #/día; Revivir una vez por descanso largo
+44	Corteza solar (☀)
+45	Latón solar (☀⚒)
+46	Polvo solar (☀✹⚒)
+47	Hilo solar (☀◎)
+48	Rayo de sol una vez al día.
+49	Quemado por el sol (-# a las tiradas de daño).
+50	Estallido solar y Oscuridad a voluntad #/día, +# CD de conjuros
+51	Estallido solar una vez al mes.
+52	Filo partellamas / Arco cometa / Placas de horno / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante / Corona del piromante
+53	Lingote de la forja solar (☀⚒▣✦)
+54	Vidrio solar (⁂☀)
+55	Sunlantern (nivel #; nivel # a nivel #) #/día.
+56	Lona de vela solar (☀✦ϟ)
+57	El resplandor solar del acero solar, amplificado por la consagración del agua bendita, crea un aura de luz solar divina.
+58	Piedra solar trabajada con líneas de oración
+59	La luz solar atrapada en la madera solar quema activamente la oscuridad del aceite de sombra.
+60	La luz solar atrapada en la madera solar prende la magia oscura del glifo del dolor.
+61	La luz solar atrapada en la madera solar prende las plumas de sombra.
+62	La luz solar atrapada en la madera solar, enfocada por un emplumado de pan de oro que actúa como una lente, crea flechas cegadoramente radiantes que abrasan a los muertos vivientes y las criaturas malvadas.
+63	Polvo de oleaje (≈)
+64	Mena de oleaje (≈♔❄)
+65	Oleada a voluntad, recupera un espacio con #-#
+66	Sobrevive a una caída, trampa o explosión que debería haberte matado.
+67	Sobrevive a una noche de frío mortal sin fuego.
+68	Sobrevive a un conjuro de nivel # o superior, o contrarréstalo.
+69	Sobrevive al mordisco o a las garras de una bestia monstruosa.
+70	Capa de enjambre
+71	Temple de vidrio de enjambre
+72	Suda (-# a las tiradas de ataque).
+73	Nadar # pies, respirar bajo el agua.
+74	Cruza a nado un río, un lago o un estrecho de una vez.
+75	Velocidad nadando de # pies, respira bajo el agua.
+76	Velocidad nadando igual a tu velocidad caminando; respira bajo el agua # hora al día.
+77	Velocidad nadando de # pies y resistencia al frío.
+78	Velocidad nadando igual a tu velocidad, y puedes respirar bajo el agua.
+79	Golpea de todos modos.
+80	Desactívalo en ⚙ Aspecto.
+81	Cambia las existencias de la forja a la configuración de cada ciudad cuando la forja se traslada allí
+82	Cambiar guarda este grupo y recarga la forja con el otro.
+83	Filo juramentado
+85	Mesa ahora es 🎲 Sesión (antes, durante y después de la noche) y 👥 Grupo (el grupo, compartir y la TV). 🛠 Forja y 🎒 Objetos tienen secciones más claras, una por columna.
+86	Las mesas que se unen solo envían el nombre de su forja y los números de este mes: objetos forjados, objetos Muy raros y Legendarios, # naturales y la mejor rareza.
+87	Cruz: falla.
+88	Contaminado (-# a las tiradas de daño).
+89	Recibe un golpe que debería haberte matado y sigue en pie.
+90	Sácame fuera.
+91	Haz una acción extra, #/descanso largo; +# a la CD de salvación de conjuros
+92	Haz una acción extra, #/descanso largo; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+93	Haz una acción extra, #/descanso largo; ventaja en las salvaciones contra la confusión
+94	Haz una acción extra, #/descanso largo; destierra a una criatura # asalto si falla la salvación, #/descanso
+95	Haz una acción extra, #/descanso largo; ciega a un enemigo con arena # asalto, #/descanso
+96	Haz una acción extra, #/descanso largo; Zona de verdad una vez por descanso largo
+97	Acepta un trabajo del tablón en el paso de material.
+98	Encaja bien los elogios y mal los insultos.
+99	Tamsin Gale empieza a forjar una daga en la TV
+100	Pulsa Elegir para escoger uno.
+101	Pino negro de alquitrán trabajado con brazo de catapulta
+102	El objetivo tiene -# en su siguiente salvación cuando le impactas con un conjuro.
+103	Objetivo apresado (tirada de salvación de Constitución).
+104	El objetivo queda ralentizado.
+105	Los objetivos quedan ralentizados por el frío extremo.
+106	Los objetivos quedan ralentizados.
+107	Los objetivos quedan congelados al instante y apresados.
+108	Los objetivos reciben el impacto de la hoja Y de la onda expansiva.
+109	Los objetivos sangran por heridas desgarradas.
+110	Los objetivos pueden repetir la salvación al final de cada uno de sus turnos.
+111	Los objetivos no pueden ver venir la flecha.
+112	Los objetivos impactados deben salvar o quedar aturdidos por el golpe mental.
+113	Los objetivos deben salvar CD # o quedar aturdidos.
+114	Los objetivos a los que impactas tienen desventaja en su siguiente tirada de salvación antes de tu siguiente turno (sustituye el −#).
+115	Deslustrado (-# a las tiradas de ataque).
+116	Deslustrado (-# a las tiradas de daño).
+117	Piel de tarasca
+118	Enseña una al grupo cuando la gane; luego usa una por forja para +# en el Despertar y un poder característico en el objeto.
+119	Telequinesis a voluntad sobre el arma.
+120	Telepatía de # pies.
+121	Telepatía de # pies con cualquiera a quien hayas tocado hoy.
+122	Telepatía de # pies con una criatura que elijas cada día.
+123	Telepatía de # pies; inmunidad a quedar hechizado.
+124	Teletranspórtate # pies una vez al día.
+125	Teletranspórtate # pies hasta el objetivo antes de cada ataque.
+126	Templa un objeto antiguo hasta una etapa de campaña posterior.
+127	Núcleo de tempestad (ϟ※≈✦)
+128	Perla de tempestad (ϟ✦)
+129	Piedra de tempestad (ϟ※✠)
+130	Oro del templo (☀♔)
+131	Tentáculos del tamaño de torres rompen la superficie y observan la forja.
+132	Cristal de atadura (∞)
+133	Atado
+134	El ojo de Tharashk
+135	Eso es todo lo que necesitas para forjar.
+136	Así es como caen las montañas.
+137	Eso es fuerza.
+138	Reina descongelada
+139	Se descongela (-# a las tiradas de daño).
+140	El aura de # pies hace que la zona se sienta como un templo consagrado.
+141	La forja #D de la TV ahora reproduce una escena corta de cada paso: verter, martillear, templar, infundir, pulir, encordar, eventos de caos y el Despertar.
+142	Los #d# de fuerza vienen de los filos como navajas que se enganchan y desgarran a nivel molecular.
+143	El +# CA contra ataques de oportunidad representa lo difícil que es golpear a alguien que parpadea entre planos.
+144	El +# CA y la Resistencia mágica hacen que sea extremadamente difícil impactar al portador tanto con ataques físicos como mágicos.
+145	El +# CA viene de ataques que simplemente no logran conectar bien.
+146	El +# CA viene del mejor equilibrio y la mejor capacidad de parada que da el pomo pesado.
+147	El +# CA viene del núcleo consciente que refuerza activamente los puntos débiles.
+148	El +# CA representa una protección física casi perfecta.
+149	El +# CA representa las patas fantasmales del espíritu del oso desviando los golpes antes de que lleguen.
+150	El +# CA se acumula con otros bonificadores.
+151	Los +# PG máximos se conceden para siempre al forjar
+152	La mejora de +# a la velocidad viene de que la armadura acelera activamente los movimientos del portador en lugar de limitarlos.
+153	El +# a la CD de conjuros se aplica en concreto a los conjuros lanzados a través del arma o mejorados por ella.
+154	El +# a la iniciativa representa la mayor atención del portador a los huecos.
+155	Los +#d# de daño de fuerza y el alcance ampliado hacen de cada disparo un pozo de gravedad.
+156	Los +#d# de daño necrótico vienen del hambre del vacío.
+157	Los +#d# de ataque furtivo se aplican a cada ataque, no solo al primero.
+158	Los +#d# de daño base hacen letal cada disparo.
+159	Los +#d# de daño necrótico son el hambre del vacío manifestándose en cada golpe.
+160	Los +#d# en los críticos representan la hoja cortando la propia realidad, haciendo un daño que trasciende la clasificación física y mágica.
+161	El -# CA refleja la armadura adelgazada, y el ácido ha sensibilizado la quitina a más daño de ácido.
+162	El -# CA representa estos fallos estructurales, y cualquier impacto crítico puede hacer añicos algunas secciones.
+163	La penalización de -# empeora tras semanas de uso salvo que se engrase constantemente.
+164	El bonificador a la CA que daban se pierde para siempre.
+165	El Sello de la égida con calidad legendaria crea la protección defensiva más completa posible.
+166	El Sello de la égida con calidad mítica crea la runa más defensiva que pueda existir.
+167	El Sello de la égida es la runa defensiva definitiva.
+168	La energía defensiva del Sello de la égida, corrompida por el temple en sangre, se vuelve hacia dentro.
+169	La Puntada antigua acelera y amplifica esta propiedad, conectando los nodos regenerativos por toda la superficie de la armadura.
+170	La pluma de ángel con calidad mítica da todo el poder seráfico.
+171	El arsenal está vacío Modo sencillo
+172	El ataque de acción adicional representa al portador moviéndose tan rápido que completa un segundo golpe antes de que nadie lo note.
+173	El juramento roto
+174	La propiedad Brutal añade un dado de daño extra en los impactos críticos.
+175	El Relámpago en cadena salta hasta cuatro objetivos adicionales.
+176	La criatura hechizada ve al lanzador como su amigo más cercano para siempre, hasta que se disipe.
+177	La persecución
+178	La ciudad
+179	El Cono de frío sale de la hoja en un cono de # pies, congelando al instante todo lo que toca.
+180	El DM siempre puede deshacer con Ctrl+Z.
+181	El DM toma nota de un rumor.
+182	La página del DM en un móvil
+183	El DM fija cuánto ha leído un jugador de cada libro.
+184	El cuerno de demonio con calidad mítica canaliza todo el poder infernal.
+185	El núcleo de cuerno de demonio con calidad legendaria canaliza toda la resistencia al fuego infernal de su origen demoníaco.
+186	El cuerno de demonio da fuego infernal.
+187	El bot de Discord funciona en la web de tu forja (la dirección de Cloudflare), no desde un archivo ni desde la página de Claude.
+188	El efecto de Dominar persona usa la CD de salvación de conjuros del portador.
+189	La sed del ahogado
+190	La Atadura de esencia con calidad mítica crea un pozo de energía mágica caótica pura.
+191	El núcleo de Atadura de esencia da la energía psíquica para alimentarlo.
+192	La Corte Feérica quiere un regalo.
+193	La palabra prohibida (✠◎◈∅)
+194	La mirada
+195	La incrustación de gemas con calidad mítica crea un núcleo prismático que funciona como matriz de almacenamiento de conjuros.
+196	El propio texto de D&D Beyond de La Gran Forja (📤 Exportar) también se puede volver a leer.
+197	La propiedad Rastreadora y el +# al ataque hacen cada disparo devastadoramente preciso.
+198	El hambre
+199	El silencio
+200	Despierta la Última Forja
+201	La almohadilla de cuero con calidad mítica logra una ligereza sobrenatural.
+202	El mercado vende materiales de expedición; los precios cambian cada día de mercado.
+203	Las Imágenes reflejadas son réplicas exactas proyectadas con la luz del glifo.
+204	Las Tierras Lúgubres cerca de Making se abren a Xoriat, el Reino de la Locura
+205	El glifo místico con calidad mítica convierte la armadura en un espejo de conjuros perfecto.
+206	El glifo místico estabiliza este vínculo espiritual en una mejora protectora.
+207	El glifo místico guarda estos conjuros defensivos en sus superficies reflectantes y los libera a voluntad.
+208	El filo perfecto / Mecanismo de ojo certero / Bastión / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido / Canalizador protegido
+209	La seda de fase con calidad mítica crea un estado etéreo parcial permanente que permite al portador ignorar por completo la gravedad en superficies verticales.
+210	La seda de fase con calidad mítica deja al portador de forma casi permanente en el Plano Etéreo.
+211	El núcleo de seda de fase con calidad legendaria hace que la armadura pueda absorber para siempre la luz y curvarla alrededor del portador.
+212	La propiedad Alcance amplía el alcance de amenaza cuerpo a cuerpo.
+213	El hambre roja
+214	El temple de Saltmere
+215	El Tejido sombrío con calidad mítica da al portador dominio sobre la propia oscuridad.
+216	Las runas del Tejido sombrío abren un portal a la sombra, y el portador entra por una oscuridad y sale por otra.
+217	El cambio de forma dura hasta que el portador quiera que termine.
+218	La Llama de Plata arde sobre un toque de Irian, el Día Eterno
+219	El Sello del alma con calidad legendaria crea un sentido del yo inquebrantable que ninguna influencia mágica externa puede anular.
+220	El Sello del alma con calidad mítica crea una fortaleza mental inquebrantable.
+221	El Sello del alma crea una interfaz telepática.
+222	El Sello del alma da la interfaz telepática.
+223	La Jaula de espíritu con calidad mítica manifiesta por completo el poder mental del espíritu atado.
+224	La Jaula de espíritu captura y guarda esta energía para usarla después.
+225	El núcleo de Jaula de espíritu atrapa y concentra esta energía en un aura protectora.
+226	La Jaula de espíritu atrapa a un espíritu.
+227	El entablillado con calidad mítica crea una armadura de una densidad tan imposible que resiste TODO el daño mágico.
+228	La Fuerza necesaria para evitar el cansancio es # puntos mayor de lo normal.
+229	Los dados de la TV ruedan por la pantalla y se siguen leyendo; con la forja #D activada ruedan en una esquina para que la escena siga visible.
+230	La TV necesita un toque en "🔊 Sonido" la primera vez (los navegadores lo exigen).
+231	La taberna
+232	El Golpe de titán con calidad legendaria comprime la estructura molecular de la armadura con tanta densidad que el portador se convierte en una máquina de asedio viviente.
+233	El Golpe de titán con calidad mítica convierte la armadura en una extensión de la propia tierra.
+234	El tañido
+235	El glifo de Visión verdadera canaliza la luz solar atrapada de la madera solar a través de la mira, creando un haz de puntería que hace daño radiante a todo lo que ilumina.
+236	El Muro de fuego surge de la hoja, creando un muro de llamas rugientes de # pies de largo y # pies de alto que hace #d# de daño de fuego a las criaturas que lo atraviesan.
+237	El Bloque de protección con calidad mítica crea el sistema de runas defensivas definitivo.
+238	Las runas del Bloque de protección inscriben sellos protectores en cada unión de placas.
+239	Las runas del Bloque de protección proyectan una barrera de fuerza momentánea en el punto de impacto.
+240	La forja de Armas espera.
+241	El Plegado susurrante con calidad mítica hace la armadura casi inexistente para la percepción.
+242	Los susurros
+243	El forro de madera con calidad mítica conecta al portador con el propio mundo vivo.
+244	La energía mágica absorbida también se puede liberar como Contraconjuro una vez al día.
+245	El baño de ácido alcanza un potencial corrosivo sobrenatural.
+246	El baño de ácido corroe la superficie del acero, creando hoyos y canales microscópicos que arruinan la geometría del filo.
+247	El baño de ácido alcanza un potencial corrosivo sobrenatural que afecta a la propia magia, no solo a la materia.
+248	El baño de ácido satura el material de hueso de energía corrosiva.
+249	El ácido no daña la hoja en sí
+250	El ácido ignora las protecciones mágicas.
+251	El aire alrededor de la armadura reluce con vapor venenoso.
+252	El aire alrededor de la hoja se cristaliza en nieve.
+253	El aire alrededor del portador parece relucir con intención depredadora.
+254	El aire alrededor del portador reluce débilmente.
+255	El aire está totalmente quieto
+256	El propio aire es un horno.
+257	El aire huele a cobre y las brasas se avivan en azul.
+258	El temple de plata alquímica alcanza una pureza que trasciende la química
+259	El temple de plata alquímica alcanza la máxima pureza, creando una plata tan pura que es tóxica para los cambiaformas en lo más profundo.
+260	El remojo alquímico endurece la superficie de la madera hasta una densidad casi metálica.
+261	El altar ahora tiene su propia ventana
+262	La antigua costura espectral alcanza todo su poder nigromántico.
+263	El antiguo hilo espectral se vuelve quebradizo con el frío extremo.
+264	La costura antigua ata el hilo espectral a través de la matriz de hueso, creando una conexión con la energía negativa que sostiene a los muertos vivientes.
+265	La esencia divina de la pluma de ángel canaliza la luz solar atrapada de la madera solar en cada flecha, creando proyectiles de puro resplandor sagrado.
+266	La placa arcana se convierte en un absorbente de conjuros vivo.
+267	La estructura encantada de la placa arcana crea una protección mágica pasiva que altera los conjuros entrantes.
+268	El archimago Ilvarre lo habría lanzado mejor.
+269	La armadura también da resistencia al daño necrótico gracias a la protección parcial del fantasma.
+270	La armadura y el portador son totalmente inmunes al frío
+271	La armadura se convierte en un frío tan profundo que genera su propio hielo.
+272	La armadura se convierte de verdad en la piel de un dragón.
+273	La armadura se convierte en una fortaleza contra la fuerza aplastante.
+274	La armadura se vuelve torpe y ruidosa, y el portador se mueve a la mitad de velocidad.
+275	La armadura se vuelve totalmente no mágica.
+276	La armadura se convierte en simples placas de metal sin propiedades mágicas.
+277	El frío no puede afectar a la armadura porque ES el frío encarnado.
+278	La armadura chisporrotea con magia desatada.
+279	La armadura no resiste el fuego
+280	La armadura drena # PG por turno, y el portador queda marcado con una sensación de perdición inminente.
+281	La armadura mejora la velocidad natural del portador en lugar de limitarla.
+282	La armadura se siente extraña
+283	La armadura brilla con un calor interno que nunca quema al portador pero prende el aire a su alrededor.
+284	La armadura brilla con una suave luz dorada e irradia un calor que a las criaturas malvadas les resulta doloroso.
+285	La armadura queda inerte
+286	La armadura zumba débilmente con la frecuencia de la armonía celestial, haciendo que la magia hostil resbale.
+287	La armadura zumba con una contramagia que hace resbalar los encantamientos hostiles.
+288	La armadura queda atascada para siempre en una configuración mal alineada.
+289	La armadura literalmente no se puede quitar por ningún medio salvo intervención divina, y el vínculo del alma da +# CA.
+290	La armadura literalmente echa vapor en combate, creando una nube de niebla que oculta y da ocultación.
+291	La armadura pierde todas sus capacidades basadas en veneno y la purga deja el metal debilitado y fino.
+292	La armadura hace al portador inmune tanto a lo radiante como a lo necrótico.
+293	La armadura da resistencia a la energía necrótica que canaliza.
+294	La armadura late con un leve pulso, y la energía vital refuerza activamente su estructura física, dando +# CA.
+295	La armadura irradia un aura de inviolabilidad que suma +# CA.
+296	La armadura irradia un frío que apaga las antorchas y congela el agua al contacto.
+297	La armadura irradia un calor que no quema al portador pero prende todo lo inflamable que la toca.
+298	La armadura irradia una autoridad infernal.
+299	La armadura regenera # PG cada turno y el portador se vuelve totalmente inmune al veneno y a las enfermedades.
+300	La armadura regenera las secciones dañadas entre combates.
+301	La armadura recuerda lo que podía aguantar su dueño original.
+302	La armadura parece absorber la luz a su alrededor.
+303	La armadura se hace añicos con más facilidad al recibir impactos.
+304	La armadura se sostiene sola.
+305	La armadura vibra con una vitalidad apenas contenida.
+306	La matriz de cadenas defensiva de la armadura se deshace bajo la tensión del combate.
+307	Las juntas de la armadura se separan bajo tensión.
+308	La luz de la armadura se invierte en una oscuridad devoradora que ciega al portador y hace daño necrótico cada turno.
+309	La masa de la armadura se concentra en cada impacto.
+310	Las placas de la armadura se enganchan entre sí en los peores momentos.
+311	El bonificador a la CD de conjuros de la armadura se pierde y mantener la concentración se vuelve extremadamente difícil.
+312	La superficie de la armadura ondula con una distorsión apenas visible donde la realidad se curva a su alrededor.
+313	El portador de la armadura se vuelve tan inmune a la corrupción biológica como los propios huesos
+314	Las propiedades de calor innatas de la madera de fresno se combinan con el emplumado empolvado de carbón para crear flechas que se prenden al impactar.
+315	La cuerda de seda astral crea un vínculo dimensional con cada flecha disparada.
+316	La flexibilidad planar innata de la seda astral se combina con el núcleo de seda de fase para dar acceso permanente a un teletransporte de corto alcance.
+317	El ataque empieza a quemarropa.
+318	El ataque usa el bonificador de ataque del portador y hace #d# de daño contundente más el agarre constrictor de las cadenas.
+319	La pared del fondo de la forja se convierte en una puerta a un lugar luminoso y equivocado.
+320	El plegado equilibrado logra un reparto de peso perfecto, permitiendo usar el arma con Destreza en lugar de Fuerza.
+321	La base antes del d# es lo que ganó la forja más los bonificadores (Serena, patrones, el Espíritu de la forja, ciudades, rango, presagios, materiales míticos, el Coro).
+322	El portador ve el siguiente paso en su página.
+323	La atadura es violenta
+324	La hoja parece semitransparente en el filo.
+325	La hoja parece hecha de madera incandescente con llamas vivas recorriendo su veta.
+326	La hoja se vuelve frágil y sin valor, propensa a hacerse añicos.
+327	La hoja arde con una llama más caliente que el sol pero que no daña al portador ni a sus aliados.
+328	La hoja canaliza la luz de soles lejanos en cada golpe.
+329	La hoja suelta sin cesar brasas cálidas y huele a humo de leña y canela.
+330	La hoja no solo quema
+331	La hoja no solo hiere a los cambiaformas
+332	La hoja emite luz de estrellas en un radio de # pies que no se puede apagar.
+333	La hoja existe como una imagen fantasmal que solo el portador puede empuñar.
+334	La hoja existe en un microbucle temporal, golpeando y luego rebobinando una fracción de segundo para volver a golpear.
+335	La hoja se siente "extraña" al blandirla.
+336	La hoja encuentra cada hueco, cada debilidad, cada vulnerabilidad.
+337	La hoja se flexiona al impactar en lugar de cortar.
+338	La hoja parpadea y dos líneas temporales se superponen un instante mientras la causalidad se vuelve a coser.
+339	La hoja pliega el espacio a su alrededor, lo que le permite esquivar cualquier defensa simplemente no existiendo en el espacio entre el portador y el objetivo.
+340	La hoja brilla con una cálida luz blanca dorada que se intensifica en combate.
+341	La hoja brilla con una suave luz blanca dorada.
+342	La hoja se enfría, el brillo rojo se apaga a un gris mate, y todas las propiedades mágicas desaparecen.
+343	La hoja se guía sola hacia los huecos de la armadura y los puntos débiles de las guardias.
+344	La hoja zumba de consciencia, y el portador gana un sentido sobrenatural de los ataques que llegan
+345	La hoja ilumina # pies con una cálida luz naranja.
+346	La hoja es de una belleza cegadora
+347	La hoja está fría al tacto y a veces susurra.
+348	La hoja es de una belleza imposible y peligrosa de mirar directamente.
+349	La hoja parece normal hasta que golpea algo
+350	La hoja parece una silueta recortada de la realidad.
+351	La hoja se movió.
+352	La hoja se mueve como agua que fluye
+353	La hoja se mueve tan rápido que deja imágenes residuales en el aire.
+354	La hoja nunca se desafila.
+355	La hoja late con poder dracónico y muestra levemente patrones de escamas de dragón en su superficie.
+356	La hoja parece guiarse sola hacia los puntos vitales
+357	La hoja pasa de plata brillante a negro mate con leves vetas moradas.
+358	La hoja brilla con una luz que revela todo lo oculto.
+359	La hoja chisporrotea y humea pero nunca logra prenderse del todo.
+360	El ojo de la hoja brilla con una intensa luz morada que se intensifica durante la dominación.
+361	El ojo de la hoja parpadea a veces por su cuenta, y el portador oye susurros que no son sus propios pensamientos.
+362	El plegado ardiente prende el núcleo de la hoja, creando un arma que ES fuego.
+363	El plegado ardiente prende esta luz interior, convirtiendo cada golpe en un destello brillante como una estrella.
+364	El temple en sangre despierta la esencia dracónica latente en las escamas.
+365	La armadura templada en sangre late con una amenaza oscura y depredadora que despierta un miedo primario en quien la contempla.
+366	El cuerpo rechaza la pieza
+367	El hueso se vuelve en parte translúcido, y las heridas que causa la hoja no solo cortan
+368	El hueso se oscurece con cada vida robada, desarrollando vetas negras que se extienden por su superficie.
+369	Los fragmentos de hueso llevan energía necrótica que corrompe el canalizador.
+370	El mango de hueso se convierte en un pozo sin fondo de vida robada.
+371	El mango de hueso tiene sed de vida.
+372	El hueso es negro como la pez y cálido al tacto, latiendo con vitalidad robada.
+373	El contacto hueso con hueso transfiere energía sin pérdidas, golpeando más fuerte de lo que la física permitiría.
+374	El jefe recibe un arma y una armadura de su VD; cada esbirro recibe un arma (automático: VD del jefe menos #).
+375	La energía atada se escapa o detona, destruyendo el núcleo.
+376	La esencia atada entra en una fluctuación salvaje constante, provocando Oleadas de magia salvaje en momentos impredecibles.
+377	La esencia atada tiene su propia personalidad y objetivos, y puede intentar influir en el portador.
+378	El arco se convierte en un arco de madera normal sin ninguna propiedad de hielo.
+379	El arco se vuelve un estorbo y requiere mucha fuerza para usarlo bien.
+380	El arco se vuelve consciente con Int #, telepatía de # pies y un Vínculo vital con su portador.
+381	El arco desarrolla microfracturas que pueden hacerlo añicos por completo con una mala tirada.
+382	El arco gana Sutil, permitiendo usar Destreza en las tiradas de ataque y daño.
+383	El arco literalmente cura a su usuario, cerrando heridas entre disparo y disparo.
+384	El arco pierde # pies de alcance por el patrón de flexión deformado.
+385	Las capas del arco empiezan a separarse, haciendo #d# de daño por turno al portador por las astillas.
+386	Las palas del arco guardan y liberan energía con una eficiencia perfecta, sumando # pies a su alcance efectivo.
+387	El rasgo más singular del arco
+388	La previsibilidad del arco se traduce en una mejor posición defensiva al apuntar.
+389	La principal ventaja del arco
+390	El arma de aliento usa el mismo elemento que el tipo del dragón.
+391	El lanzador queda hechizado por el atractivo del oro y no puede renunciar a él por voluntad propia.
+392	El lanzador se convierte en un avatar divino que irradia poder sagrado.
+393	El lanzador se vuelve uno con las sombras.
+394	El lanzador puede pasar de un plano a otro a voluntad como acción adicional.
+395	El lanzador gana la CA de un dragón, arma de aliento, vuelo de # pies y todas las capacidades dracónicas.
+396	El lanzador debe luchar contra su propio canalizador para recuperar el control.
+397	El lanzador debe salvar contra su propia codicia o quedar hechizado para siempre.
+398	El lanzador recibe #d# de daño radiante y queda castigado
+399	El lanzador recibe #d# de daño radiante por el rechazo divino y queda marcado para siempre como castigado.
+400	El lanzador recibe daño necrótico y puede quedar maldito para siempre salvo que se le purifique.

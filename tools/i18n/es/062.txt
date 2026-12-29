@@ -1,0 +1,225 @@
+1	una criatura tiene desventaja en todo durante # min, #/día; Marchitar una vez por descanso corto
+2	una criatura tiene desventaja en todo durante # min, #/día; invisible durante # asalto tras recibir un impacto, #/descanso
+3	una criatura tiene desventaja en todo durante # min, #/día; Relámpago una vez por descanso corto
+4	una escama de dragón, aún caliente. "Por un reactivo", dice, "es tuya.
+5	un reactivo menos y cada CD de prueba +#.
+6	uno por línea, opcionalmente con una ciudad de origen y monedas iniciales
+7	uno por rango de renombre, más uno por cada # rangos de habilidad de Forja.
+8	una configuración para cada una de las # ciudades, con existencias acordes a la ciudad.
+9	solo lo que toca la hoja.
+10	ábrelo en el arsenal y pulsa 📣.
+11	pasa cada técnica al siguiente jugador
+12	por descanso largo (# por nivel de sala, # por trabajador contratado).
+13	-# Car. permanente hasta Restablecimiento mayor.
+14	personalidades, regalos, amigos y rivales
+15	personalidad, precios y un secreto
+16	los fotones se pegan a la superficie de la armadura en lugar de reflejarse, haciendo al portador totalmente invisible.
+17	elige una técnica, tira su prueba (o deja que la tire un jugador) y observa las esencias y la Inestabilidad.
+18	los jugadores depositan y sacan monedas, materiales y brebajes de su Bolsa.
+19	los jugadores se unen desde sus móviles.
+20	los jugadores escriben /forge status, party, item, gazette o roll en tu servidor.
+21	precios ×#.#
+22	bonificador por competencia, y la velocidad del atacante pasa a ser # hasta su siguiente turno.
+23	colores de arcoíris bailan sin cesar sobre su superficie.
+24	herramientas raras que cambian una regla de la forja mientras están equipadas.
+25	lee un presagio nuevo, deshaciendo el anterior.
+26	lee pensamientos a voluntad, inmune al daño psíquico y a quedar hechizado.
+27	graba la forja #D en la TV, un objeto girando en un móvil, o cada Despertar automáticamente.
+28	reduce el daño en #d#
+29	recuperas # PG al inicio de cada uno de tus turnos mientras tengas al menos # PG y estés sobre suelo natural.
+30	quita todo lo de un jugador (El grupo → Jugadores).
+31	repáralo (# po) o −# a la siguiente prueba.
+32	las reparaciones dejan historias, fama del objeto, una elección de punto de ruptura, herencias de objetos retirados y poderes ocultos en los objetos Legendarios.
+33	resiste el fuego durante # hora
+34	resistencia al fuego y +#d# de fuego en los impactos.
+35	resistencia al fuego, y una vez por descanso largo tu impacto hace +#d# de fuego.
+36	hacerlo sonar también cura #d# a los aliados a # pies o menos y cura sus enfermedades.
+37	rivalidad #
+38	guárdalo, dáselo a un jugador, engasta gemas, registra hazañas, hazlo evolucionar, fúndelo, recupéralo, aliméntalo con objetos menores, compáralo, repite su forja, expórtalo a LootStash, Foundry o DndPlaybook.
+39	las escamas brotan de la piel del portador, se despliegan las alas y la presencia del dragón llena el campo de batalla.
+40	busca cualquier herramienta por nombre (Ctrl+K)
+41	viendo a través de todo engaño e ilusión.
+42	cuerdas que se reparan solas
+43	envía el archivo Player.html y el código.
+44	sirviendo como detector natural de mentiras para el engaño visual.
+46	ajuste (ahora Estándar) en la barra superior; la columna resaltada es la que está en uso.
+47	mostrar todo
+48	enseña objetos, envía objetos, habla
+49	simplemente pasa sobre el portador sin hacerle daño.
+50	habilidad contra la misma CD, a su manera).
+51	habilidades, impulso, mutaciones, accidentes, crecimiento de objetos, comercio y mercados, sin los sistemas más pesados.
+52	sáltalo, sin tirada y sin puntos.
+53	sáltate los eventos, la tirada de Caos y las encrucijadas (más o menos la mitad de los pasos).
+54	algunas esencias se ayudan o se pelean entre sí
+55	alguien pierde #d# po.
+56	canciones para cantar mientras forjas, cada una para un metal distinto.
+57	especialista: Barra de equilibrio
+58	especialista: Tensar y soltar
+59	especialista: Atrapar esencia
+60	especialista: Encajar las placas
+61	especialista: Ritmo de martillo
+62	especialista: Verter maná
+63	especialista: Orbitar la mota
+64	especialista: Memoria de runas
+65	especialista: Quitar la escoria
+66	especialista: Puntería firme
+67	especialista: El temple
+68	reparte el trabajo entre tres herreros, forja gemela, una profecía sellada, el punto sin retorno, ecos de forja, metal vivo y recuerdos de materiales.
+69	postura, agarre y cómo no perder un pulgar.
+70	sigilo en la oscuridad
+71	sigilo en la sombra
+72	pasos y añade un poder terrible, pero el herrero paga un precio que cambia a su personaje para siempre.
+73	cantado por el último sacerdote de un templo del sol enterrado
+74	velocidad sobrenatural al montar el campo electromagnético, duplicando su velocidad y dándole una acción adicional.
+75	jura un voto por +# en cada prueba, y paga si lo rompes.
+76	cambia entre tus grupos.
+77	objetivo cegado, ensordecido o derribado (d#) durante # asalto.
+78	los conjuros con objetivo simplemente fallan, los de área se abren a su alrededor.
+79	enseñado por un guardián de un templo de fuego tras una vigilia nocturna
+80	enseñado por una santa el día que ascendió
+81	enseñado por un titán del mar a cambio de una corona hundida
+82	enseñado por un viejo maestro enano en una fortaleza de montaña
+83	enseñado por el fantasma del herrero que lo inventó
+84	enseñado por el único superviviente de un asedio famoso
+85	enseñado bajo una lluvia de meteoros por un herrero nacido de las estrellas
+86	teletransportándose distancias cortas para recolocarse.
+87	pruébalo (chispa, olor, doblado) y ponle nombre para una bonificación.
+88	el DM puede empezar el último capítulo de la campaña de la forja
+89	el DM puede ofrecerte un pacto prohibido en cada forja
+90	el DM te cuenta un método secreto
+91	el Imperio Dhakaani, los gigantes de Xen'drik, la Era de los Demonios y los primeros dragones.
+92	la TV reproduce un ambiente sonoro de forja en directo creado al momento (fuego, fuelles, un zumbido para cada tipo de forja, golpes de yunque).
+93	el alfa puede manifestar cada turno un Lobo terrible espectral que lucha por su cuenta y desaparece tras # minuto.
+94	la armadura ni siquiera registra el impacto.
+95	los mejores objetos, los grandes momentos, la guerra de gremios, el grupo rival y el mercado.
+96	la hoja se engancha en la armadura y resbala en ángulos imposibles.
+97	la hoja chisporrotea con el elemento del dragón en cada golpe.
+98	la hoja encuentra la juntura y se cuela.
+99	la hoja está más fría que el vacío del espacio.
+100	la prueba es más difícil.
+101	la estructura rígida del cristal la ancla demasiado firmemente a este plano, suprimiendo sus propiedades extradimensionales.
+102	la capacidad definitoria de cualquier dragón
+103	el temple de fuego estabiliza la llama eterna del alma de fénix en lugar de crear un riesgo.
+104	el primero es gratis, el segundo cuesta un reactivo.
+105	la fuerza se transmite a través del escudo al brazo que hay detrás.
+106	la forja se alimenta con la fuerza del herrero durante un mes
+107	el modificador de la forja) fija su calidad: por debajo de # Tosca, #+ Sólida, #+ Fina, #+ Obra maestra.
+108	la forja necesita combustible extra (# po) o el calor baja en #.
+109	la forja se abre más o menos el doble de rápido en las visitas siguientes, y el sonido espera a tu primer clic.
+110	la forja rechaza los objetos de perdición (las esencias de perdición y podredumbre se reducen a la mitad), pero los objetos radiantes ganan +# en el Despertar.
+111	la forja muestra las herramientas básicas y añade más a medida que forjas objetos y juegas sesiones
+112	el poder del gigante vive en los huesos.
+113	la empuñadura ya ha consumido suficientes almas para dar poder a su portador.
+114	el corazón de un constructo, con una personalidad sacada de sus esencias.
+115	la ventana de calor es estrecha, y un Fallo prende fuego a la empuñadura del objeto (+# de Inestabilidad).
+116	el objeto lleva un inconveniente: los animales te temen; no puedes montar mientras lo llevas.
+117	el objeto lleva un inconveniente: cualquiera que aprenda su verdadero nombre puede darle una orden una vez.
+118	el objeto lleva un inconveniente: la luz brillante lo debilita: a la luz del sol tienes desventaja en los ataques con él.
+119	el objeto lleva un inconveniente: cada luna llena, haz una salvación de Sab. CD # o entras en furia durante # hora.
+120	el objeto lleva un inconveniente: a la luz del sol se apaga: desventaja en las tiradas de ataque con él con luz brillante.
+121	el objeto lleva un inconveniente: quema: recibes #d# de daño de fuego cada vez que sacas un # natural con él.
+122	el objeto lleva un inconveniente: enfría: tienes desventaja en las salvaciones de Destreza en lugares fríos.
+123	el objeto lleva un inconveniente: pudre la comida y la bebida cercanas en un día.
+124	el objeto lleva un inconveniente: tiene hambre: cada amanecer, haz una salvación de Sab. CD # o pierdes #d# PG que no se pueden curar hasta el anochecer.
+125	el objeto lleva un inconveniente: tiene hambre: una vez al día se come un objeto pequeño de tu mochila.
+126	el objeto lleva un inconveniente: es impío: los celestiales y los paladines lo perciben, y un clérigo de buen corazón no puede sintonizarse con él.
+127	el objeto lleva un inconveniente: es salvaje: con un # natural, tira en la tabla de magia salvaje.
+128	el objeto lleva un inconveniente: hay que alimentarlo con una gota de sangre cada amanecer o sus poderes fallan ese día.
+129	el objeto lleva un inconveniente: tira hacia abajo: te hundes en el agua y no puedes nadar mientras lo llevas.
+130	el objeto lleva un inconveniente: susurra sobre la muerte: tienes desventaja en las pruebas de Perspicacia, y los animales te temen.
+131	el objeto lleva un inconveniente: susurra sobre finales: desventaja en las salvaciones contra quedar asustado.
+132	el objeto lleva un inconveniente: los feéricos vienen a cobrar: una vez por temporada el DM puede llamarte a la Cacería durante una noche.
+133	el objeto lleva un inconveniente: no puedes hablar más alto que un susurro mientras lo sostienes.
+134	el objeto lleva un inconveniente: no puedes soltarlo voluntariamente en combate.
+135	el objeto lleva un inconveniente: olvidas cosas pequeñas: una vez por sesión, el DM puede decir que olvidaste un objeto o un nombre.
+136	el objeto lleva un inconveniente: duermes profundamente: desventaja en las pruebas de Percepción mientras duermes.
+137	el objeto cuenta como pieza de forja de creación: una vez por descanso largo, Arcwork (nivel #; nivel # a nivel #); los forjados recuperan #d# PG cuando los tocas con él.
+138	el objeto cuenta como pieza de forja de creación: una vez por descanso largo, Fabricar; los forjados recuperan #d# PG cuando los tocas con él.
+139	el objeto se come # po de metal cada día
+140	el objeto no para de cambiar.
+141	la siguiente esencia Radiante o de Vida cuenta doble.
+142	la siguiente prueba tiene −#.
+143	el siguiente objeto que forje el grupo tiene +# en el Despertar.
+144	el siguiente material cuesta un #% más.
+145	la bonificación de artesanía del dueño contra CD #
+146	la cima de la magia mortal.
+147	la verdad de la plata es ineludible.
+148	el herrero puede sumar su modificador de Inteligencia a una prueba por forja, pero los defectos mentales se extienden (+# de Inestabilidad con un # natural).
+149	el herrero talla su propio nombre verdadero en el metal
+150	el herrero renuncia a su voz para templar el objeto
+151	el herrero vende su sombra a un poder oscuro
+152	los resultados más fuertes piden un sacrificio
+153	el objetivo no puede obtener los beneficios de un descanso corto.
+154	el objetivo es atraído # pies hacia el portador y queda apresado por fuerzas gravitatorias.
+155	la temperatura mínima teórica.
+156	el veneno es así de potente.
+157	el portador puede cambiar su resistencia elemental a cualquier tipo de daño al inicio de cada turno.
+158	el portador se convierte en un fantasma de velocidad, existiendo a la vez en todos los puntos de un recorrido.
+159	el portador simplemente ESTÁ donde necesita estar.
+160	el botón ✧ Altar estelar de la barra superior.
+161	su mente es un territorio soberano inexpugnable.
+162	su historial, su rencor y su trabajo en el mundo
+163	su esencia compartida fluye fiel.
+164	su habilidad contra la CD de la técnica.
+165	luego las microfracturas se propagan en cascada por el punto de impacto, absorbiendo energía que debería haber ido al objetivo.
+166	luego pégalo aquí.
+167	luego avanza por cada etapa de técnica: elige un método, elige un
+168	luego −# en sus siguientes # forjas, y después pueden jurar uno nuevo.
+169	allí y escribe este código.
+170	ELLOS son el frío.
+171	actúan, y luego la realidad olvida las consecuencias.
+172	no solo rompen el hueso, alteran la matriz de espíritu fantasmal que lo mantiene unido.
+173	se funden en posiciones equivocadas.
+174	se mueven como un rayo, en líneas rectas con una aceleración imposible.
+175	atraviesan una fina capa de inexistencia antes de llegar al portador.
+176	se pudren.
+177	atraviesan las paredes.
+178	los ladrones lo tienen más difícil (+# a su CD)
+179	esta es la posición de tu forja, que sube las CD de las pruebas a medida que crece.
+180	tres tiradas Excelentes seguidas desbloquean un Golpe final (+#)
+181	tres grandes golpes seguidos desbloquean un movimiento especial para el objeto.
+182	tres etapas (Explorar, Infiltrarse, Escapar), cada una una tirada de toda la mesa en los móviles (CD #, #, #, +# por alarma).
+183	de tres a cinco esencias que cuentan doble cada una, +# en el Despertar, un poder de Núcleo mítico y un Vínculo mítico con cada técnica que comparte una esencia.
+184	cambiado a un ermitaño que habla con los muertos
+185	viajar por agua lleva la mitad de tiempo.
+186	convierte una técnica fallida (no un # natural) en un éxito básico.
+187	actívalos en ⚙ Todos los ajustes.
+188	dos esencias no opuestas, una con #+ y la otra con #+, desbloquean un poder con nombre (+# en el despertar).
+189	dos jugadores llevan el ritmo en sus móviles para ganar Puntos de Forja.
+190	bajo un cielo nocturno, tus impactos te curan la mitad del daño hecho, una vez por turno.
+191	se desbloquea del # de jun. al # de jul.
+192	se desbloquea del # de sep. al # de oct.
+193	hasta # chinchetas, tu propio orden y los # botones que usaste los últimos (🕘)
+194	actualizado #/#/#, #:#:# AM
+195	gasta un material de expedición mítico de la cámara
+196	cuando cualquiera de los dos recibe daño, podéis repartirlo entre los dos.
+197	cuando sufren un efecto que permite una tirada de salvación de Destreza para recibir la mitad del daño, no reciben daño si tienen éxito y la mitad si fallan.
+198	cuando el grupo encuentre el lugar, márcalo como encontrado.
+199	qué materiales y técnicas tiene esta forja
+200	ganado a una diosa de la suerte en una partida de dados
+201	ganado en un juego de acertijos con una sombra
+202	se desactivaría: Impulso; desactivado: Desastres de forja; desactivado: Visiones en sueños en cada sesión nueva; desactivado: Moldes agrietados: a veces un objeto intenta cambiar de forma; desactivado: Punto sin retorno (ofrecer seguir o parar con Inestabilidad alta); desactivado: Una forja rival responde a los objetos Heroicos o mejores del grupo con un objeto villano; desactivado: Mutaciones de obra maestra con # naturales; desactivado: Accidentes de forja con # naturales
+203	se activaría: Herreros fantasma; activado: Grupo rival; activado: Los objetos despiertan en combate (sugerencias cada asalto); activado: Reto semanal; activado: Precio del poder: los resultados más fuertes piden un sacrificio; activado: Técnicas prohibidas (métodos oscuros con precios permanentes); activado: Indicador de calor: mantén el metal en la zona perfecta que se mueve; activado: Condiciones de la forja en cada sesión
+204	tú y los aliados a # pies o menos respiráis agua y nadáis a vuestra velocidad; la ola golpea por #d#.
+205	puedes respirar agua y nadar a tu velocidad caminando.
+206	puedes ver en la oscuridad mágica, y una vez por descanso corto puedes pasar de una sombra a otra a # pies o menos.
+207	no puedes ver algo tan fino.
+208	no se te puede mover ni derribar contra tu voluntad.
+209	no puedes sentir el calor; la curación de fuego y la comida caliente no te hacen nada.
+210	no puedes cumplir una promesa; el DM puede hacerte romper una por sesión.
+211	pierdes un nivel hasta Restablecimiento mayor.
+212	debes beber agua salada cada día o ganas un nivel de cansancio.
+213	nunca recibes daño por caída, y una vez por descanso largo puedes volar durante # minuto.
+214	tiras la prueba con ventaja.
+215	ves la dificultad de cada cliente
+216	PG iguales a tu modificador de Constitución.
+217	tus impactos obligan a una tirada de salvación de Constitución CD # o el objetivo recibe #d# de veneno y queda envenenado durante # minuto (la mitad y sin envenenar si tiene éxito).
+218	tus impactos te curan a ti o a un aliado a # pies o menos la mitad del daño, y no se te puede drenar.
+219	tu nivel.
+220	tu impulso salta directamente a En la zona.
+221	tu siguiente éxito sube un nivel (Básico → Excelente → Legendario), y luego la racha se enfría a #.
+222	PG iguales a tu bonificador por competencia.
+223	tu modificador de lanzamiento de conjuros.
+224	tus conjuros no se pueden contrarrestar; una vez por descanso largo, lanza Sigilbreak (nivel #; nivel # a nivel #).
+225	tus conjuros ignoran la resistencia y la inmunidad al daño necrótico.
+226	los dados de daño de tu arma pasan a ser de un tamaño mayor, tus impactos cuerpo a cuerpo empujan # pies a criaturas Enormes o menores, y haces +#d# de daño de frío.

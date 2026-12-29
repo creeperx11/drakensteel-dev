@@ -1,0 +1,400 @@
+1	Oleada salvaje con un crítico (puedes elegir conservarla)
+2	Filo salvaje / Virote disperso / Placa cambiante / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje / Canalizador salvaje
+3	Vidrio de farol de fuego fatuo (☀※)
+4	Gana una discusión a una criatura más lista que tú.
+5	Gana para +# Puntos de Forja y una bendición de esencia; pierde para +# de Inestabilidad.
+6	Ráfagas de viento
+7	El caminante del viento con calidad legendaria hace que las flechas monten corrientes de viento que amplían mucho el alcance y les permiten atravesar la cobertura como el propio viento.
+8	El caminante del viento con calidad mítica hace que las flechas monten corrientes de viento cósmicas.
+9	El emplumado de caminante del viento sobre seda astral crea flechas que montan corrientes de viento dimensionales.
+10	El emplumado de caminante del viento depende de astiles ligeros y flexibles.
+11	Vidrio nacido del viento (ϟ✦◷)
+12	Windleap (nivel #) una vez por descanso corto, y ventaja en las salvaciones contra quedar hechizado.
+13	Alas de ceniza
+14	Alas del roc
+15	Esquirla de luna invernal (❄☀∅)
+16	Garra del invierno
+17	Prueba de Sabiduría CD #: conoce la CD y tus probabilidades
+18	Salvación de Sabiduría CD # o se duerme durante # minuto (despierta si recibe daño).
+19	Deseo #/descanso.
+20	Deseo (un conjuro de hasta nivel #), luego el objeto se agrieta; los aliados a # pies o menos ganan +# a las salvaciones
+21	Deseo (un conjuro de hasta nivel #), luego el objeto se agrieta; afortunado: # puntos de suerte por descanso largo
+22	Deseo una vez al año.
+23	Relicario de espoleta trabajado con escudo familiar
+24	Corteza de fuego fatuo (❃)
+25	Vidrio de fuego fatuo (❃✤)
+26	Hilo de fuego fatuo (❃✠)
+27	Nostálgico y amable.
+28	Ramita de la escoba de la Reina Bruja (※ϟ☾✤)
+29	Con
+30	Con los cinco, la siguiente forja puede seguir la receta: añade su propia técnica y un poder único.
+31	Con él tienen +# a la prueba y +# Punto de Forja con un Excelente o mejor.
+32	Sin ciudad elegida, no se bloquea nada.
+33	Con jugadores conectados, puedes someterlo a la mesa: votan en sus propias pantallas y gana la mayoría (un empate se queda con la primera opción).
+34	Con tres puntos de percepción psíquica, el azotamentes alcanza un estado de casi omnisciencia dentro de su alcance telepático.
+35	Efecto marchitador.
+36	Withermark (nivel #; nivel # a nivel #) Recocido
+37	Se marchita (-# a las tiradas de daño).
+38	A las pocas horas de forjarla, un óxido marrón anaranjado avanza por la hoja desde el filo hacia dentro.
+39	Sin cuidado, el calor se apagará antes del siguiente paso.
+40	Sin su poder dado por la forja, el daño del arco baja en # para siempre.
+41	Perla testigo (◎◈)
+42	Acónito (ϡ❃)
+43	Madera de un árbol cuidado por la Corte Imperecedera
+44	La madera es demasiado blanda para las tensiones mecánicas del engranaje de repetición.
+45	La humedad de la madera corroe los componentes metálicos del mecanismo de relojería.
+46	El forro de madera da madera viva.
+47	La culata de madera con calidad legendaria crea un punto de suelta perfecto que amplía el rango de impacto crítico.
+48	La culata de madera con calidad mítica crea un punto de suelta perfecto que amplía el rango de crítico a #-#, suma +# de daño y aumenta el alcance en un #%.
+49	Paño de lana trabajado con mano sanadora
+50	Corre la voz, y el mundo reacciona: ganchos de aventura para ti.
+51	Palabras de la Creación
+52	Mundo → Ciudad muestra Khorvaire.
+53	La raíz del mundo es madera viva de un árbol del mundo.
+54	La conexión de la raíz del mundo con el mundo vivo, canalizada a través de una cuerda espiritual, da al portador comunicación telepática con cualquier criatura a su alcance.
+55	La raíz del mundo, el duramen de un árbol del mundo, fundida con un núcleo de madera, crea una armadura que forma parte literalmente del mundo vivo.
+56	La lleva el gobernante de una ciudad que solo existe en sueños.
+57	Peor aún, el cristal refracta la luz de forma que el portador se ve débilmente incluso en la oscuridad total.
+58	Tensado de más
+59	Las heridas se cierran a la vista entre intercambio e intercambio, y ningún veneno ni magia oscura puede tocarlas.
+60	Las heridas del metal se cierran a la vista.
+61	Las heridas que la costura regenerativa debería cerrar se quedan abiertas.
+62	Sudario de espectro (☾❃∅)
+63	Vendas del Rey Imperecedero (✠❃⁂)
+64	Hierro de naufragio (≈⚒✠)
+65	Cristal de mandato (▣◈❥)
+66	Lingote de mandato (▣)
+67	Escrito en sueños; la mitad es un galimatías y la otra mitad es genial.
+68	Escrito en la Profecía
+69	Ceniza de sierpe (✹♔)
+70	Cuerda de tendón de guiverno trabajada con espolón de ariete
+71	Veneno de guiverno
+72	PX necesarios
+73	Amarillento (-# a las tiradas de ataque).
+74	Piel de yeti anciano (❄✥✚)
+75	Corazón de yeti (❄✥❥)
+76	La elasticidad natural del tejo, amplificada por el curvado al vapor, crea un arco tan sensible que prácticamente se tensa solo.
+77	La raíz viva de Yggdrasil, combinada con un entramado de enredadera viva, crea un sistema de agarre autónomo que atrapa a todos los enemigos a su alcance.
+78	Siempre actúas primero en combate.
+79	Siempre confirmas el número.
+80	Siempre encuentras vientos y corrientes favorables
+81	Siempre sabes dónde está el norte y qué hora es, y una vez por descanso largo puedes repetir una prueba fallida de Sabiduría o Inteligencia.
+82	Siempre sabes dónde está el norte y el camino a tu objetivo.
+83	Siempre conoces las mareas y puedes predecir el tiempo con un día de antelación.
+84	Siempre sabes el tiempo que hará al día siguiente.
+85	Siempre sabes cuándo alguien a # pies o menos dice una mentira deliberada.
+86	Siempre sabes cuándo cambia la marea; +# a Supervivencia en el agua.
+87	Siempre sabes dónde está el norte y el camino de vuelta a donde empezaste.
+88	Siempre sabes dónde está el norte, y el camino de vuelta a cualquier lugar donde hayas estado.
+89	Tú y los aliados a # pies o menos tenéis ventaja en las salvaciones contra el veneno, la enfermedad y el hechizo.
+90	Tú y tus aliados veis con normalidad en ambos.
+91	Tú y tu equipo sois inmunes al calor de la lava y el fuego que atravesáis.
+92	Eres mejor que eso.
+93	Estás herido.
+94	Eres inmune a quedar hechizado.
+95	Eres inmune a quedar asustado.
+96	Eres inmune al daño de veneno.
+97	Eres inmune al daño de trueno y a quedar ensordecido.
+98	Eres invisible en la oscuridad mientras no te mueves.
+99	Eres invisible en luz tenue u oscuridad.
+100	Eres invisible a la luz de la luna mientras estás quieto.
+101	El viento no te afecta.
+102	Ambos escribís el mismo código de enlace; luego podéis enseñar objetos, enviaros objetos y hablar entre vuestras mesas.
+103	Puedes Esconderte como acción adicional en luz tenue.
+104	También puedes difundir rumores tú mismo.
+105	También puedes activar y desactivar filas sin una configuración con nombre: eso es la
+106	Puedes ser indistinguible de una estatua mientras estás quieto.
+107	Puedes respirar bajo el agua mientras lo sostienes, y tienes una velocidad nadando igual a tu velocidad caminando.
+108	Puedes respirar agua.
+109	Puedes lanzar Hablar con los muertos una vez por descanso largo mientras lo sostienes.
+110	Puedes lanzar conjuros sin componentes verbales.
+111	Puedes cambiar todo esto más tarde.
+112	Puedes trepar por paredes verticales y techos a la mitad de velocidad.
+113	Puedes dar órdenes a cualquier agua a # pies o menos.
+114	Puedes comer casi cualquier cosa; ventaja en las salvaciones contra el veneno de la comida.
+115	Puedes comer metal y piedra; resistencia al daño perforante y cortante de ataques no mágicos.
+116	Puedes comer comida estropeada sin peligro, y recuperas #d# PG cuando una criatura muere a # pies o menos de ti.
+117	Puedes disparar una flecha a un aliado para curarle #d# PG en lugar de dañarle (#/descanso corto por aliado).
+118	Puedes seguir un rastro por el olor
+119	Puedes congelar un cuadrado de agua de # pies en una plataforma sólida como acción adicional.
+120	Puedes pasar una semana sin comer ni dormir, y tienes ventaja en las salvaciones contra el veneno y la enfermedad.
+121	Puedes extraer una dosis de veneno de una criatura venenosa muerta.
+122	Puedes oír la primera palabra de un objeto antes de que despierte: el DM te cuenta su personalidad antes del último paso
+123	Puedes contener la respiración durante una hora, y los venenos y gases inhalados no pueden dañarte.
+124	Puedes contener la respiración diez veces más tiempo e ignoras el terreno difícil de hielo o nieve.
+125	Puedes encender o apagar un fuego a # pies o menos como acción adicional, y una vez por descanso largo tu daño de fuego ignora la resistencia durante un turno.
+126	Puedes hacer un ataque extra cuando realizas la acción de Atacar (una vez por turno).
+127	Puedes hacer un disparo extra en tu primer turno de cada combate.
+128	Puedes moverte a través de criaturas y objetos (como terreno difícil) durante # minuto una vez al día.
+129	Puedes moverte a través de criaturas y objetos (terminar dentro de uno hace #d# de fuerza).
+130	Puedes ajustarlo a mano.
+131	Puedes recordar a la perfección cualquier camino que hayas recorrido.
+132	Puedes impulsar una tendencia tú mismo
+133	Puedes leer cualquier idioma escrito mientras lo sostienes.
+134	Puedes leer todos los idiomas escritos mientras sostienes el objeto.
+135	Puedes leer el doble de rápido y nunca olvidas lo que lees.
+136	Puedes liberarla para hacer tres preguntas o para devolverla a la vida (Salverekindle (nivel #; nivel # a nivel #)).
+137	Puedes ver # pies en el Plano Etéreo.
+138	Puedes ver criaturas invisibles y etéreas a # pies o menos.
+139	Puedes ver criaturas y objetos invisibles a # pies o menos, y fantasmas a # pies o menos.
+140	Puedes ver auras mágicas a # pies o menos como con Detectar magia, a voluntad.
+141	Puedes ver el Plano Etéreo a # pies o menos.
+142	Puedes hablar con cualquier bestia, y las bestias son amistosas contigo salvo que estén obligadas por magia.
+143	Puedes hablar con cadáveres durante # minuto una vez por descanso largo.
+144	Puedes seguir tirando tú por la mesa
+145	Puedes guardar un mensaje de # palabras que suena al tocarlo.
+146	Puedes usar una reacción en cada turno, no solo una vez por asalto, para hacer ataques de oportunidad.
+147	Puedes hacer un descanso corto mientras atiendes a otros.
+148	Puedes teletransportarte entre sombras a # pies o menos como acción adicional (tres veces por descanso largo).
+149	Puedes saber el punto de fusión de un material por su brillo (el DM te muestra la ventana de calor de un material antes de que elijas)
+150	No se te puede hechizar, asustar ni obligar.
+151	No se te puede oír salvo que quieras.
+152	No se te puede derribar ni empujar mientras estás sobre tierra, y recuperas #d# PG al inicio del combate.
+153	No se te puede derribar, empujar ni mover contra tu voluntad, y una vez por descanso largo te sacudes un impacto crítico (se convierte en un impacto normal).
+154	No se te puede sorprender, y sumas tu bonificador por competencia a la iniciativa.
+155	No se te puede hechizar mientras te concentras.
+156	La magia no puede obligarte a mentir, y quienes oyen tus promesas las creen (Perspicacia CD # para dudar).
+157	No se te puede ensordecer.
+158	Las ilusiones no pueden engañarte mientras te concentras.
+159	No se te puede asustar mientras estás por encima de la mitad de tus PG.
+160	No se te puede asustar mientras estás sobre suelo firme.
+161	La magia no puede moverte contra tu voluntad.
+162	No se te puede mover contra tu voluntad.
+163	No se te puede mover, derribar ni teletransportar contra tu voluntad.
+164	No se te puede petrificar, derribar ni mover contra tu voluntad.
+165	No se te puede poseer, y tienes ventaja en las salvaciones contra hechizos de muertos vivientes.
+166	No se te puede sorprender ni hechizar.
+167	No se te puede sorprender mientras estás consciente.
+168	No se te puede sorprender, y siempre actúas primero en la iniciativa.
+169	No se te puede sorprender.
+170	La magia no puede teletransportarte, desterrarte ni moverte contra tu voluntad.
+171	No puedes hablar más alto que un susurro mientras lo llevas.
+172	No puedes hablar durante una hora después.
+173	No puedes soltarlo ni guardarlo voluntariamente.
+174	Lanzas los conjuros de ritual en la mitad de tiempo.
+175	Tú eliges lo que puede mostrar.
+176	Cuentas como un tamaño mayor para cargar, agarrar y empujar.
+177	No lo hiciste.
+178	No envejeces.
+179	No necesitas dormir; cuatro horas de descanso en silencio te dan un descanso largo.
+180	Lo teñiste del color equivocado
+181	Sientes la necesidad, tan antigua como la herrería, de jurar sobre él.
+182	Encuentras una pieza de cosecha extra de cada monstruo (el DM tira dos veces y tú eliges)
+183	Forjas en una burbuja de aire en el fondo de un mar sin fin.
+184	Olvidas una cosa que aprendiste cada día; el DM elige cuál.
+185	Obtienes un cuarto reactivo.
+186	Das una dosis a un niño enfermo
+187	Tienes -# a las tiradas de salvación de Sabiduría.
+188	Tienes una velocidad trepando igual a tu velocidad caminando sobre piedra.
+189	Tienes una velocidad volando de # pies durante la lluvia o las tormentas.
+190	Tienes ventaja en los ataques contra una criatura que tiene un aliado al lado (una vez por turno).
+191	Tienes ventaja en las salvaciones de muerte, y los aliados a # pies o menos no pueden morir por salvaciones de muerte fallidas mientras estés consciente.
+192	Oyes todo lo que se dice a # pies o menos, incluso a través de la piedra.
+193	Oyes a las criaturas invisibles y etéreas a # pies o menos tan claramente como si pudieras verlas.
+194	Ignoras el terreno difícil de arena o escombros, y necesitas la mitad de agua.
+195	Ignoras el frío extremo y el cansancio por frío.
+196	Heredas una forja que lleva veinte años fría.
+197	Tú juzgas cuándo está rota
+198	Conoces el peligro de cada plano antes de forjar allí
+199	Conoces el estado de puntos de golpe y el humor de cualquier criatura que puedas ver a # pies o menos.
+200	Conoces el camino a la Primera Forja
+201	Sabes cuándo miente cualquiera a quien puedas oír.
+202	No dejas huellas en la nieve.
+203	Pierdes #d# de Inteligencia para siempre (Restablecimiento mayor la restaura).
+204	Haces un ataque extra en el primer turno de cada combate.
+205	Puedes trazar un rodeo a cualquier evento
+206	Puedes recibir #d# de daño para que un disparo haga +#d# necrótico e impida que el objetivo recupere PG hasta tu siguiente turno.
+207	Te mueves en silencio a velocidad completa, y puedes Esconderte como acción adicional.
+208	Necesitas al menos tres objetos en el arsenal.
+209	Necesitas la mitad de agua e ignoras el calor extremo.
+210	Necesitas la mitad de agua; una vez al día, cura un veneno.
+211	Solo necesitas # horas de sueño, y una vez a la semana sueñas la verdad.
+212	Solo necesitas la mitad de comida y agua.
+213	Nunca te pierdes, ignoras el terreno difícil, y una vez por descanso largo puedes hundirte en el suelo y reaparecer a hasta # pies.
+214	Nunca resbalas en el hielo; una vez al día, repite una tirada de salvación de Destreza.
+215	Nunca sufres cansancio por frío, y tienes ventaja en las salvaciones contra quedar asustado.
+216	Nunca sufres sed ni calor.
+217	Abriste la forja desde un archivo, así que no hay dirección web que enviar.
+218	Recuperas # PG al inicio de cada uno de tus turnos mientras tengas al menos # PG.
+219	Recuperas #d# PG al inicio de cada uno de tus turnos mientras estés por encima de # PG, y una vez por descanso largo puedes curar cualquier enfermedad, veneno o maldición con un toque.
+220	Recuperas #d# PG al inicio de tu turno mientras estés por encima de # PG.
+221	Regeneras # PG al inicio de cada uno de tus turnos salvo que hayas recibido daño de ácido o fuego desde tu último turno.
+222	Recuerdas todo lo que viste en el último mes.
+223	Haces impactos críticos con #-#.
+224	Ves criaturas invisibles a # pies o menos y no pueden hechizarte ni engañarte las ilusiones.
+225	Ves criaturas invisibles a # pies o menos.
+226	Ves con normalidad en la oscuridad mágica y en la luz cegadora.
+227	Ves con normalidad dentro; los enemigos dentro tienen desventaja en los ataques y los aliados tienen ventaja en Sigilo.
+228	Ves a través de los disfraces no mágicos, y tienes ventaja en las pruebas para detectar ilusiones.
+229	Percibes la ubicación de las criaturas a # pies o menos que se mueven sobre arena o piedra.
+230	Percibes a los muertos vivientes a # pies o menos, y no se te puede poseer.
+231	Percibes a los muertos vivientes a # pies o menos.
+232	Emites luz tenue de # pies a voluntad; mientras brilla, los infernales y muertos vivientes tienen desventaja en su primer ataque contra ti cada turno.
+233	Dices la palabra equivocada
+234	Lo ves en el metal que se enfría
+235	Te estabilizas solo a # PG, y tienes ventaja en las salvaciones de muerte.
+236	Recibes la mitad del daño por caída y puedes planear # pies hacia delante por cada # pies de caída.
+237	No recibes daño por caída y puedes caminar sobre las nubes.
+238	No recibes daño por caída.
+239	No recibes daño por caídas de # pies o menos.
+240	No recibes daño por caídas de menos de # pies.
+241	Vivirás.
+242	Tu CA no puede bajar de #.
+243	Tu arsenal, renombre, bolsas, hallazgos y ajustes se quedan.
+244	Tus Fallos hacen reír a la mesa
+245	Tu Fuerza pasa a ser # mientras lo llevas (si es menor).
+246	Tu Fuerza cuenta como # para cargar y agarrar, y tus impactos cuerpo a cuerpo hacen +#d#.
+247	Tu Fuerza cuenta como # más para cargar, agarrar y empujar.
+248	Tu aprendiz se acerca a mitad de golpe. "Maestro, ¿por qué lo pliegas siete veces y no seis?
+249	Tu armadura nunca entorpece el Sigilo, y tus armas no hacen ruido.
+250	Tus flechas impactan a criaturas etéreas y atraviesan muros de hasta # pies de grosor, si sabes dónde está el objetivo.
+251	Tus flechas cantan una nota
+252	Tus ataques contra una criatura que no puede verte hacen +#d# psíquico.
+253	Tus ataques hacen +#d# de fuego.
+254	Tus ataques ignoran la media cobertura y la cobertura de tres cuartos.
+255	Tus ataques ignoran hasta +# CA de armaduras y escudos no mágicos, y pueden impactar a criaturas etéreas e incorpóreas.
+256	Tus ataques hacen impactos críticos con #-# contra criaturas por debajo de la mitad de sus PG.
+257	Tus compañeros bestia y bestias invocadas ganan +# a las tiradas de ataque y daño mientras están a # pies o menos de ti.
+258	Tu mordisco o tu toque envenena
+259	Tu daño de frío también impide que el objetivo recupere PG hasta su siguiente turno.
+260	Tu daño de frío hace +#d# necrótico a las criaturas vivas.
+261	Tus conjuros de frío reducen a la mitad la velocidad del objetivo.
+262	Tus minijuegos de artesanía valen +# más, si consigues algo.
+263	Tus impactos críticos hacen el triple de dados una vez por descanso largo.
+264	Tus impactos críticos hacen el triple de dados, y una criatura a la que haces un crítico queda aturdida hasta el final de su siguiente turno.
+265	Tus impactos críticos dejan un corte sangrante
+266	Tus tiradas de d# de # o menos en tiradas de ataque y salvaciones cuentan como #.
+267	Tus sueños te muestran una técnica
+268	Tus conjuros de encantamiento y psíquicos tienen +# a su CD de salvación.
+269	Tus conjuros de encantamiento tienen +# a su CD de salvación.
+270	Tu caída se ralentiza (como Gatestep (nivel #)) a voluntad.
+271	Tus caídas se ralentizan (sin daño por caída hasta # pies).
+272	Tu daño de fuego también deja al objetivo sin poder recuperar PG hasta tu siguiente turno.
+273	No se puede resistir tu daño de fuego.
+274	Tu daño de fuego ignora la resistencia y trata la inmunidad como resistencia.
+275	Tu daño de fuego ignora la resistencia.
+276	Tu daño de fuego convierte la arena en vidrio; las criaturas impactadas quedan apresadas en vidrio caliente durante # asalto (CD # Fue. lo evita).
+277	Tu fuego no hace luz ni ruido; una criatura a la que quemas no puede gritar ni lanzar conjuros verbales hasta su siguiente turno (CD # Con. lo evita).
+278	Tu primer impacto de cada turno contra una criatura asustada hace +#d#.
+279	Tu primer impacto desde el escondite cada turno hace +#d# necrótico.
+280	Tu primer impacto desde la invisibilidad cada turno hace +#d# de daño.
+281	Tu primer impacto de cada combate contra una criatura que aún no ha actuado hace +#d# de veneno.
+282	Tu primer impacto de cada combate contra una criatura que no te ha visto hace +#d#.
+283	Tu daño de fuerza ignora la resistencia.
+284	Tu forja, a salvo si se borra este navegador, y en cualquier dispositivo.
+285	Es difícil escapar de tus agarres a criaturas Grandes o menores (CD #).
+286	Tu curación también termina con una enfermedad o un veneno del objetivo.
+287	Tu curación restaura +#d#.
+288	Tus conjuros de curación también dan #d# PG temporales.
+289	Tus conjuros de curación restauran +#d#.
+290	Tus conjuros de curación restauran #d# extra
+291	Tus conjuros de curación restauran #d# extra.
+292	Tus conjuros de curación restauran su máximo.
+293	Tus impactos también hacen +#d# de daño de fuego.
+294	Tus impactos pueden dormir a una criatura (CD # Con.) una vez al día.
+295	Tus impactos corroen la armadura (-# CA, hasta -#).
+296	Tus impactos maldicen
+297	Tus impactos maldicen al objetivo
+298	Tus impactos hacen +#d# de frío y +#d# radiante.
+299	Tus impactos hacen +#d# de frío y reducen la velocidad en # pies.
+300	Tus impactos hacen +#d# de frío.
+301	Tus impactos hacen +#d# de daño de relámpago.
+302	Tus impactos hacen +#d# necrótico una vez por descanso corto.
+303	Tus impactos hacen +#d# de un elemento aleatorio, y resistes el último elemento que hiciste.
+304	Tus impactos hacen +#d# de veneno e ignoran la resistencia al veneno.
+305	Tus impactos hacen +#d# de daño psíquico.
+306	Tus impactos hacen +#d# psíquico.
+307	Tus impactos hacen +#d# de daño radiante.
+308	Tus impactos hacen +#d# radiante.
+309	Tus impactos hacen el doble de daño a los constructos y objetos de piedra.
+310	Tus impactos hacen el doble de daño a los objetos y +#d# a los constructos.
+311	Tus impactos hacen el doble de daño a los objetos y estructuras, y +#d# a los constructos.
+312	Tus impactos terminan con la invisibilidad, las ilusiones y el cambio de forma del objetivo hasta el final de su siguiente turno.
+313	Tus impactos desde el escondite hacen +#d# de daño.
+314	Tus impactos te curan #d# una vez por turno.
+315	Tus impactos te curan la mitad del daño hecho.
+316	Tus impactos infectan (CD # Con.): -#d# PG cada día hasta que se cure.
+317	Tus impactos provocan putrefacción de momia (CD # Con.): sin curación hasta que se cure.
+318	Tus impactos derriban a criaturas Medianas (CD # Fue.) una vez por turno.
+319	Tus impactos impiden al objetivo respirar aire (CD # Con.) durante # minuto.
+320	Tus impactos paralizan durante # asalto (CD # Con.) una vez al día.
+321	Tus impactos envenenan al objetivo (CD # Con.) por #d# de veneno, la mitad si salva, una vez por descanso corto.
+322	Tus impactos reducen la Fuerza en #d# (hasta un descanso corto) una vez al día.
+323	Tus impactos ralentizan # pies y empujan # pies a criaturas Grandes o menores.
+324	Tus impactos ralentizan al objetivo (velocidad a la mitad) hasta tu siguiente turno.
+325	Tus impactos se pegan (agarrado, CD #) una vez por turno.
+326	Tus impactos detienen la regeneración hasta el final del siguiente turno del objetivo.
+327	Tus impactos con él hacen +#d# de daño de fuego, y puedes encender o apagar cualquier llama a # pies o menos como acción adicional.
+328	Tus conjuros de ilusión son reales al tacto.
+329	Tus ilusiones no hacen ruido y no se pueden descubrir solo por el oído; Invisibilidad #/descanso largo.
+330	Tus instintos son adorables.
+331	Tus objetos pueden cantar
+332	Tus objetos nunca ganan rarezas por Inestabilidad # o #
+333	Tus objetos, jugadores y progreso nunca se quitan de aquí.
+334	Tu daño de relámpago y trueno nunca daña a tus aliados.
+335	Tu daño de relámpago puede saltar a una segunda criatura a # pies o menos (la mitad de daño).
+336	Tus PG máximos aumentan en #, y sumas +# a las salvaciones de muerte.
+337	Tus PG máximos aumentan en el doble de tu nivel (sustituye tu nivel).
+338	Tus PG máximos aumentan en el doble de tu nivel.
+339	Tus conjuros necróticos y de veneno ignoran la resistencia.
+340	Tus conjuros necróticos y psíquicos hacen +# por dado de daño.
+341	Tus conjuros necróticos ignoran la resistencia.
+342	Tu siguiente objeto terminado lleva la Deuda del Mercado Nocturno (una maldición)
+343	Tu siguiente impacto contra él en menos de # hora hace el daño máximo más #d# necrótico.
+344	Tu alcance normal se duplica.
+345	Tu propia forja siempre es Completa.
+346	Tus jugadores
+347	Tus puntos, más las bonificaciones de esencia y vínculo, más el d# deciden el nivel.
+348	Tu daño de veneno ignora la resistencia.
+349	Tu daño de veneno sigue actuando
+350	Tus conjuros de veneno ignoran la inmunidad (pasa a ser resistencia).
+351	Tu progreso vive en este navegador.
+352	Tus ataques a distancia hacen +#d# al primer objetivo de cada turno.
+353	Tu alcance aumenta en # pies, y puedes pasar por un hueco de # pulgada de ancho.
+354	Tu alcance con armas cuerpo a cuerpo es # pies mayor.
+355	Tu alcance con esta arma es de # pies.
+356	Tu rival de la calle de al lado se apoya en la puerta. "Diez de plata a que estropeas la siguiente parte.
+357	Tus descansos cortos duran # minutos, y recuperas un dado de golpe extra en cada uno.
+358	Tus disparos hacen +#d# contra una criatura a la que impactaste en tu último turno.
+359	Tus disparos hacen +#d# necrótico y el objetivo no puede recuperar PG hasta tu siguiente turno.
+360	Tus disparos hacen +#d# de veneno.
+361	Tus disparos explotan al impactar
+362	Tus disparos ignoran la media cobertura y la de tres cuartos, y el alcance largo no te da desventaja.
+363	Tus disparos ignoran la media cobertura y la de tres cuartos.
+364	Tus disparos ignoran la invisibilidad, las ilusiones, Difuminar y el desplazamiento.
+365	Tus disparos no hacen ruido ni dejan rastro; los objetivos no saben de dónde vienen.
+366	Tus disparos no hacen ruido, y atacar mientras estás escondido no te delata.
+367	Tus disparos nunca fallan porque un objetivo sea invisible o tú estés cegado.
+368	Tus disparos acercan al objetivo # pies hacia ti al impactar.
+369	Tus disparos dejan una estela de cadenas espectrales
+370	Tu tamaño cuenta como Grande para cargar y agarrar.
+371	Tu velocidad se duplica y el viento no puede derribarte ni empujarte.
+372	Tu velocidad aumenta en # pies, y una vez por descanso corto puedes Correr como acción adicional.
+373	Tus conjuros y los efectos del objeto no se pueden disipar, y tienes ventaja en todas las salvaciones contra la magia.
+374	Tus conjuros no se pueden contrarrestar, y puedes lanzarlos mientras estás apresado o amordazado.
+375	Tus conjuros ignoran la cobertura de arena, polvo y piedra.
+376	Tus conjuros que apresan o paralizan tienen +# a su CD de salvación.
+377	Tus conjuros con un tiempo de lanzamiento de # acción se pueden lanzar como acción adicional una vez por descanso corto.
+378	Tus conjuros de teletransporte tienen el doble de alcance.
+379	Tus pensamientos no se pueden leer, y sabes cuándo alguien lo intenta.
+380	Tu daño de trueno hace +#d#, y el objetivo queda ensordecido hasta tu siguiente turno (CD # Con. lo evita).
+381	Tu trueno es silencioso.
+382	Tu total decide el nivel del objeto.
+383	Tu total más la bonificación de la forja decide el nivel: Básico, Excelente, Heroico, Legendario.
+384	Tus golpes sin armas y mordiscos hacen +#d# de fuego.
+385	Tus golpes sin armas y mordiscos hacen +#d# de veneno y envenenan al objetivo hasta tu siguiente turno.
+386	Tu voz llega a # pies, y los aliados que oyen tus órdenes ganan +# a la iniciativa.
+387	Tu velocidad caminando sube # pies, y una vez por descanso corto puedes Correr como acción adicional.
+388	Tus conjuros de agua hacen +#d#.
+389	Tus dados de daño de arma y de conjuro tratan una tirada de # como un #.
+390	Tus ataques con arma hacen +#d# de fuego y cuentan como mágicos.
+391	Tu arma corroe la armadura no mágica a la que impacta (-# CA).
+392	Tus dados de daño de arma siempre sacan al menos la mitad de su máximo.
+393	Tus impactos con arma hacen +#d# de fuego y cuentan como mágicos.
+394	Tu arma nunca se desafila ni se oxida.
+395	Corteza de céfiro (✦ϟ∅)
+396	Polvo de céfiro (✦ϟ)
+397	un Éxito básico puede convertirse en Excelente (#%), pero cada objeto gana una rareza feérica.
+398	un Éxito básico puede convertirse en Excelente (#%), pero el objeto gana una rareza feérica.
+399	se hace una copia de seguridad, empieza una sesión nueva y se abre la TV.
+400	se rompe un vínculo de amor o amistad para atar el metal

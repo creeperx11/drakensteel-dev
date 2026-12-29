@@ -1,0 +1,400 @@
+1	Las raíces arrastran a los objetivos hacia el lanzador y los apresan automáticamente.
+2	Las raíces se extienden por el campo de batalla, curando a los aliados de forma pasiva.
+3	Las superficies ásperas cortan y deshilachan la seda, provocando roturas con cualquier mala tirada.
+4	La aspereza que sería un defecto en otros materiales se convierte en una ventaja en el fresno.
+5	El tallado de runas falla por completo.
+6	El vacío consume las runas, dejando la armadura sin magia.
+7	Las runas se mantienen solas.
+8	Las runas se disuelven en arañazos sin sentido.
+9	Las runas se apagan y se desprenden, llevándose sus efectos mágicos.
+10	Las runas se mueven y se reordenan para contrarrestar automáticamente cada conjuro concreto.
+11	Las runas te deshacen
+12	La escritura rúnica con calidad mítica crea una protección permanente de inmunidad a los conjuros.
+13	La escritura rúnica captura la energía mágica y la disipa sin daño.
+14	El óxido penetra la estructura molecular, picando el filo y descompensando el equilibrio del arma.
+15	La misma energía permite al portador pasar de una posición a otra como el viento.
+16	La misma hora ocurre tres veces.
+17	La partida guardada se comprueba cada vez que se abre la forja, y las partes dañadas se reparan desde tus copias de seguridad automáticas.
+18	Las escamas activan su inmunidad latente al aliento y la extienden al portador.
+19	Las escamas se vuelven totalmente adaptables
+20	Las escamas se agrietan en lugar de flexionarse al impactar, creando huecos que exponen al portador a ataques perforantes.
+21	Las escamas reordenan su alineación elemental al ponerse la armadura, fijándose en una resistencia elemental concreta que se convierte en inmunidad total con esta calidad.
+22	El esquema está mal
+23	La mira se hace añicos al primer indicio de tensión.
+24	Las pantallas brillan con la esencia principal del objeto que se está forjando
+25	La escritura te lee a ti
+26	La temporada y el tiempo suman +# a sus esencias en cada forja que empiece mientras duren.
+27	El segundo ataque usa la misma tirada de ataque.
+28	El secreto es solo para el DM.
+29	La edición a la venta ahora tiene tres niveles en un solo archivo: Gratis (el yunque), Básica (todas las forjas, mercados, cosecha, contenido casero, herramientas de sesión) y Completa (todo).
+30	El ojo consciente alcanza la consciencia total.
+31	El ojo consciente se convierte en el tercer ojo del alma de azotamentes
+32	El ojo consciente de la empuñadura alcanza la plena consciencia.
+33	La secuela
+34	El veneno del alma de serpiente alcanza una potencia legendaria.
+35	El veneno del alma de serpiente trasciende su forma física y se convierte en un peligro del entorno.
+36	La rociada de siete colores supera todas las resistencias.
+37	Las sombras arrastran al lanzador hacia el Plano de las Sombras.
+38	Las sombras los arrastran hacia el Plano de las Sombras para siempre.
+39	El proceso de modelado se vuelve una tortura en lugar de algo productivo.
+40	La caja de esquirlas está vacía.
+41	La esquirla que una vez guardó las órdenes de un titán (mítica): una vez al día, da órdenes a un constructo durante # minuto.
+42	La plata se convierte en combustible.
+43	La plata se ennegrece y suelta un líquido oscuro.
+44	El revestimiento de plata, aplicado con un plegado de precisión quirúrgica, capta y concentra la luz ambiental en cada golpe.
+45	El revestimiento de plata, expuesto al calor del plegado ardiente, sufre un cambio químico que lo hace muy reactivo al fuego.
+46	El grabado simple con calidad legendaria crea runas defensivas sorprendentemente eficaces que endurecen la armadura y alteran la magia entrante.
+47	El grabado simple con calidad mítica desmiente por completo su nombre.
+48	El polvo de simulacro crea un duplicado perfecto de todo lo que toca.
+49	La piel se hincha
+50	La honda se vuelve un estorbo y reduce la movilidad.
+51	El herrero envejece # años de golpe.
+52	El herrero se queda mudo; no puede lanzar conjuros con componentes verbales.
+53	El herrero olvida su nombre
+54	El herrero tiene # niveles de cansancio que no se pueden quitar durante # días.
+55	El herrero no tiene sombra.
+56	El herrero pierde # nivel (o #d# PG máximos para siempre si es de nivel #).
+57	El herrero pierde un ojo
+58	El herrero nunca vuelve a soñar y necesita # horas más de descanso cada noche.
+59	El herrero olvida para siempre su recuerdo más preciado (el DM lo elige con el jugador).
+60	La relación más cercana del herrero se rompe para siempre; esa persona ya no puede sentir nada por él.
+61	La familia del herrero queda maldita durante siete generaciones (el DM decide cómo).
+62	La casa del herrero queda destruida y nunca puede asentarse mucho tiempo en un sitio.
+63	Los PG máximos del herrero bajan en # para siempre.
+64	El engaste también se puede usar para lanzar conjuros normalmente.
+65	La energía sónica implosiona con violencia, ensordeciendo y dañando al lanzador.
+66	La afinación sónica no produce sonido.
+67	El alma se defiende, y el daño colateral es el cerebro del portador.
+68	El canal espiritual del plegado del alma queda corrompido por el núcleo de tripa de demonio.
+69	El alma sigue atada al arma y da otros beneficios, pero el arma de aliento
+70	La visión de depredador del alma capta cada movimiento, cada amenaza oculta.
+71	Las copias espectrales son versiones translúcidas del portador que se mueven y luchan por su cuenta, confundiendo a los enemigos y superando sus defensas.
+72	Los hilos espectrales han convertido al portador en parte muerto viviente, compartiendo la invulnerabilidad de la muerte a la corrupción biológica.
+73	El plegado de velocidad reduce el peso efectivo del arma casi a cero e imbuye al portador de reflejos mejorados.
+74	El plegado de velocidad trasciende el movimiento físico
+75	El conjuro queda capturado dentro de la gema y neutralizado sin daño.
+76	El espíritu cura activamente al portador como muestra de gratitud hacia su anfitrión.
+77	El espíritu también da Resistencia mágica gracias a su consciencia sobrenatural.
+78	El alma de oso espiritual manifiesta por completo su antiguo poder de guardián.
+79	El alma de oso espiritual da la resistencia del antiguo guardián del bosque.
+80	El espíritu se vuelve hostil y ataca al portador a través del arco.
+81	El espíritu se vuelve hostil, susurrando amenazas y haciendo que la armadura se mueva sola.
+82	El espíritu atado durante el tallado se vuelve hostil.
+83	El espíritu se marcha.
+84	El espíritu da acceso a conjuros del dominio de la vida y cura solo al lanzador.
+85	La conexión fantasmal de la cuerda espiritual, amplificada por grabados de alma, crea un vínculo telepático entre el portador y el espíritu del arco.
+86	El vínculo espiritual también suma # PG máximos.
+87	El entablillado con calidad legendaria elimina cada punto débil molecular que un impacto crítico podría aprovechar.
+88	Las tablillas parpadean entre sólidas y semietéreas, creando una protección poco fiable.
+89	La lanza estandarte de la guardia real de Cyre, agrietada en el Día del Luto
+90	La luz estelar dentro del metal se apaga, y la pérdida repentina de consciencia celestial desorienta al portador.
+91	El pomo de acero se convierte en un contrapeso que transforma la capacidad defensiva del arma.
+92	El pomo de acero concentra la fuerza sísmica en un único impacto devastador.
+93	El núcleo aún caliente de un titán de guerra (mítico): una vez al día, crece a tamaño Grande durante # minuto con +#d# de daño.
+94	La clave de la tienda decide cuál.
+95	La cuerda resbala y vibra demasiado, haciendo casi imposibles los disparos precisos.
+96	La cuerda se rompe con la fuerza de los impactos de nivel crítico.
+97	Las esencias más fuertes deciden los poderes del objeto; suficiente de dos esencias juntas puede crear una fusión.
+98	El más fuerte de todos
+99	El fallo estructural es permanente.
+100	La sugestión se incrusta profundamente en el subconsciente de los objetivos.
+101	El sol se oscurece a mediodía.
+102	La tarea, p. ej. traer una esquirla del Abismo
+103	El equipo da a la prueba de −# a +#.
+104	La media del equipo da a la prueba de −# a +#.
+105	El teletransporte se puede usar cada turno.
+106	El teletransporte no es movimiento
+107	Los diez mejores objetos de la campaña, ordenados por nivel de objeto, nivel y hazañas.
+108	Los diez mejores objetos, como un muro en la TV
+109	El gremio de ladrones conoce tu nombre (el siguiente robo contra el grupo es más probable)
+110	Las trece casas marcadas por dragón.
+111	Los tres se han ido para siempre.
+112	La energía electromagnética de la piedra del trueno se acumula sin parar, descargándose como una Ola atronadora al liberarse y recargándose rápido con la energía de tormenta atrapada en el metal.
+113	La marea siempre vuelve.
+114	La energía temporal de la arena del tiempo permite al lanzador salir un momento del flujo normal del tiempo.
+115	El golpe del titán crea enormes puntos de choque.
+116	El título que llevas se muestra en las páginas de los jugadores y en la TV.
+117	Las torres de Sharn se alzan sobre una zona manifiesta de Syrania, el Cielo Azur
+118	La ciudad cambia con cada objeto que forjas.
+119	La propia toxicidad actúa como medida defensiva.
+120	La transformación es espectacular
+121	El árbol te rechaza
+122	El árbol te recuerda
+123	Las doce lunas y la 💎 clasificación de fragmentos de dragón (Khorvaire)
+124	El tipo de gema determina el color del efecto visual del conjuro.
+125	La mejora arcana definitiva.
+126	La combinación defensiva definitiva.
+127	La culata defensiva definitiva.
+128	La capacidad de detección definitiva.
+129	La capacidad de daño de precisión definitiva.
+130	La congelación al vacío fija esta propiedad antigravitatoria para siempre.
+131	El vacío dimensional de la congelación al vacío altera la interfaz telepática del Sello del alma.
+132	El vacío dimensional de la congelación al vacío tira de la energía mágica de la escritura rúnica como un agujero negro.
+133	El veneno recorre el cuerpo de la víctima, bloqueando los músculos y apagando el sistema nervioso.
+134	El vacío también da Resistencia mágica.
+135	El vacío sigue tirando de la energía mágica cercana.
+136	El plegado del vacío abre un túnel a través de la realidad dentro de la hoja.
+137	El plegado del vacío crea un sifón de muerte.
+138	El plegado del vacío deshace la conexión del tejido de sombra con la luz visible.
+139	Las propiedades antirrealidad del plegado del vacío chocan de raíz con la naturaleza celestial del metal estelar.
+140	La energía antirrealidad del horno del vacío destruye la conexión divina de la pluma de ángel.
+141	No se puede escapar del vacío hasta que se disipe.
+142	El temple del vacío abre una grieta permanente al espacio entre realidades.
+143	El temple del vacío contamina el resplandor divino del acero de ángel, invirtiendo su naturaleza fundamental.
+144	El temple del vacío transforma la propiedad de drenar vida del hierro de sangre en un sifón gravitatorio.
+145	Las propiedades deformantes de la realidad del temple del vacío amplifican la fuerza bruta del plegado de potencia en ondas de impacto gravitatorias.
+146	Los huecos también debilitan la integridad estructural de la armadura, dificultando las pruebas de Fuerza.
+147	La vulnerabilidad se aplica al portador, no solo al arma.
+148	El muro dura # minuto y no se puede apagar.
+149	Los titanes forjados caídos en la guerra siguen yaciendo en las Tierras Lúgubres.
+150	La maza de guerra que llevó el rey Boranel en el Tratado de Thronehold, con la cabeza partida
+151	El equipo de la guardia y el humor de los guardias lo siguen.
+152	El agua del abrevadero de temple se vuelve roja durante la noche: un presagio.
+153	El temple en agua asienta a la perfección la estructura armoniosa del plegado equilibrado.
+154	El temple en agua satura el arma de agua vivificante que fluye sin cesar por su forma.
+155	El temple en agua despierta esta memoria evolutiva en el material, endureciendo la hoja y extendiendo esa protección al portador.
+156	El enfriado uniforme del agua elimina toda tensión interna, creando una armadura más fuerte que la suma de sus partes.
+157	La armadura templada en agua con calidad legendaria ha sido templada tan a la perfección por el agua que armoniza con cualquier superficie líquida.
+158	El arma siempre se siente fresca y algo húmeda.
+159	El arma se convierte en el propio fuego
+160	Al arma no la afecta el frío porque ES el frío encarnado
+161	El arma queda destruida en el proceso de temple.
+162	El arma se repara sola
+163	El arma pesa el triple de lo que debería.
+164	La principal ventaja del arma
+165	El portador también gana el estilo de combate Protección
+166	El portador se convierte en una máquina de asedio viviente.
+167	El portador se vuelve excepcionalmente difícil de impactar con cualquier ataque mágico.
+168	El portador se convierte en el centro de una formación impenetrable.
+169	El portador respira bajo el agua, nada tan rápido como camina en tierra y una vez a la semana puede invocar un Tsunami devastador que barre el campo de batalla.
+170	El portador apenas puede moverse.
+171	El portador puede parpadear entre posiciones a voluntad como acción adicional, dejando un rastro de luz estelar que se desvanece.
+172	El portador puede lanzar Llama sagrada como truco a través del conducto divino de la armadura.
+173	El portador puede deslizarse entre las sombras tan fácilmente como si no llevara nada.
+174	El portador puede liberar la energía divina almacenada como un conjuro de Curar heridas, mientras la armadura brilla con luz sagrada al cerrar las heridas.
+175	El portador puede hablar con todas las plantas y animales como si compartieran idioma.
+176	El portador puede atravesar muros, criaturas y obstáculos.
+177	El portador puede quitársela igual de rápido para escapar de un agarre, y volver a ponérsela antes de su siguiente turno.
+178	El portador puede entonces lanzar el conjuro almacenado usando el nivel del espacio de conjuro original y la CD de salvación.
+179	El portador puede caminar sobre la lava como si fuera piedra.
+180	El portador puede caminar sobre la lava como si fuera piedra sólida, totalmente inmune al ácido y al fuego.
+181	El portador no puede controlar cuándo se activan los glifos, creando destellos y sombras aleatorios que arruinan el sigilo.
+182	Al portador no se le puede derribar porque la fuerza tectónica lo ancla.
+183	El portador elige un nivel de conjuro y gana resistencia a TODOS los conjuros de ese nivel.
+184	El portador parpadea entre existir y no existir.
+185	El portador fluye por el combate como el humo.
+186	El portador gana +# de Inteligencia por el conocimiento del espíritu.
+187	El portador gana Evasión contra todos los efectos de área.
+188	El portador tiene resistencia a todos y cada uno de los tipos de daño
+189	El portador flota a # pie del suelo en todo momento y puede volar a voluntad.
+190	El portador es totalmente inmune al hechizo, al miedo y a cualquier forma de posesión mental.
+191	El portador es totalmente inmune a todos los venenos.
+192	El portador está envenenado sin cesar por esta filtración necrótica y las manchas oscuras hacen imposible el sigilo.
+193	El portador es inmune a ese tipo de daño.
+194	El portador pierde un nivel de personaje y queda marcado como Condenado.
+195	El portador se mueve como si la armadura no existiera
+196	El portador se eleva en el aire, alzado sin esfuerzo por las bolsas de vacío.
+197	El portador se desliza entre enemigos, agarres y ataduras como si fuera de aire.
+198	El portador recibe daño de fuego continuo y es vulnerable a todo el fuego.
+199	La mente del portador es suya, para siempre.
+200	El reparto de peso está mal, causando un cansancio físico constante.
+201	Las soldaduras no tienen nada que unir.
+202	El cuero mojado se pega a la piel del portador, dificultando la respiración y restringiendo el movimiento.
+203	El plegado susurrante crea placas imposiblemente finas y flexibles.
+204	Las placas de plegado susurrante se mueven y ondulan en el momento del impacto, creando una imagen residual que hace que el portador parezca estar en una posición ligeramente distinta.
+205	Todo el grupo forja un artefacto a lo largo de varias sesiones.
+206	Toda la mesa intenta levantar una maldición junta.
+207	Toda la ciudad sueña con tu forja, y por la mañana todos llaman a tu puerta.
+208	El portador siempre tiene ventaja porque la manada siempre está con él, aunque no se vea ningún lobo.
+209	El portador queda asustado por la influencia del demonio.
+210	El portador se convierte en una fuerza de la naturaleza inquebrantable
+211	El portador se vuelve inmune a TODO el daño elemental
+212	El portador puede volar por el espacio del vacío y desterrar a las criaturas a su plano natal.
+213	El portador puede usar Paso brumoso a voluntad sin límite.
+214	El portador puede sumar su modificador de Destreza a la CA y gana +# de velocidad.
+215	El portador también puede usar Telequinesis a voluntad, pero SOLO sobre el arma: llamarla a su mano desde cualquier distancia, dirigir sus golpes con la mente o hacerla girar como escudo.
+216	El portador puede volverse etéreo, atravesar muros, y las flechas llevan un daño necrótico devastador.
+217	El portador puede lanzar Dominar monstruo a voluntad sin límite, poniendo a cualquier criatura bajo su control mental total.
+218	El portador puede ver los PG, la CA, las puntuaciones de característica, resistencias, vulnerabilidades y capacidades especiales de cualquier criatura solo con mirarla.
+219	El portador puede pasar entre el Plano Material y el Etéreo a voluntad como acción.
+220	El portador puede teletransportarse, desterrar criaturas, y las flechas hacen un daño de fuerza devastador.
+221	El portador se conduce con una autoridad innegable que ni el miedo mágico puede anular.
+222	El portador no aletea ni flota
+223	El portador gana +# CA por el cuerpo reforzado de la ballesta.
+224	El portador gana visión en la oscuridad y las flechas llevan daño necrótico.
+225	El portador gana Acelerar cada turno, atacando con velocidad sobrenatural y +# de daño por disparo.
+226	El portador flota a # pies en el aire, sostenido por la luz de las estrellas.
+227	El portador es inmune porque ES el fuego.
+228	El portador es inmune a la ceguera porque ve a través del espectro de luz refractada del cristal.
+229	El portador es inmune al fuego.
+230	El portador es inmune a todos los conjuros
+231	El portador se mueve más rápido porque la gravedad no arrastra el arma.
+232	El portador se mueve en silencio absoluto y puede ver en cualquier grado de oscuridad como si fuera luz tenue.
+233	El portador reacciona antes que nadie en combate.
+234	El portador ve dos líneas temporales superpuestas
+235	El portador simplemente no puede morir
+236	El propio portador es inmune a todos los efectos de miedo.
+237	El portador se transforma en un Dragón adulto completo con velocidad volando de # pies, un arma de aliento devastadora, inmunidad a su elemento y todo el poderío físico de un dragón.
+238	Los ojos del portador se vuelven dorados y de ave.
+239	Los ojos del portador brillan en oro puro.
+240	Los ojos del portador brillan con una suave luz dorada mientras el aura está activa.
+241	Los ojos del portador adquieren un aire dorado de oso en combate.
+242	La mente del portador se expande hasta abarcar una red telepática de criaturas dominadas.
+243	El viento te susurra
+244	Las alas son reales, plumas espectrales que baten con luz divina.
+245	El ganador gana fama.
+246	El aullido del lobo resuena en la mente del portador durante el combate, y lobos fantasmales parecen correr en el borde de su vista.
+247	El alma de manada de lobos no solo da Tácticas de manada
+248	El alma de manada de lobos alcanza su cúspide
+249	La madera absorbe y descarga la energía mágica como un aislante vivo.
+250	La madera se vuelve seca y muy inflamable, duplicando todo el daño de fuego recibido.
+251	La madera arde desde dentro, reduciendo la CA en # y amenazando la integridad estructural.
+252	La madera no puede sostener la configuración de placas, y el cuerpo del portador carga con el peso.
+253	La madera se carboniza y arde sin llama sin cesar.
+254	La madera no se quema porque YA está ardiendo, eternamente, desde dentro.
+255	La madera no solo sobrevive
+256	La madera grita débilmente al arder.
+257	El trabajo va bien.
+258	El mundo también avanza cuando empiezas una sesión nueva.
+259	El propio sistema inmunitario del mundo protege al portador.
+260	La empuñadura de escama de sierpe da protección dracónica.
+261	La empuñadura de escama de sierpe reconoce el alma de dragón de su interior y crea una barrera derivada de la biología de las escamas de dragón.
+262	La empuñadura de escama de sierpe transforma al portador en un semidragón.
+263	El botón 😐 muestra el humor de la forja.
+264	Sus ataques flaquean mientras la luz sagrada abrasa su esencia necrótica.
+265	En su lugar hablan sus hojas.
+266	Su sangre corre hacia tu puerta.
+267	Su móvil guarda su propia copia hasta que la borren.
+268	Su tienda está en Hatheril.
+269	Su tienda está en Port Krez.
+270	Su tienda está en Sharn.
+271	Su tienda está en Starilaskur.
+272	Sus golpes flaquean, sus garras resbalan en ángulos imposibles y la pureza de la plata altera su energía necrótica.
+273	Suyo.
+274	Luego, choca.
+275	Luego, corta.
+276	Luego, lucha.
+277	Luego únete con el código de tu mesa, como hace un móvil.
+278	Luego, duerme.
+279	Luego, pica.
+280	Luego, golpea.
+281	No hay huecos, ni defectos, ni ángulos vulnerables.
+282	Hay tanta nada entre las estrellas.
+283	Estas reglas mantienen los objetos acordes con la campaña.
+284	Aparecen cuando los jugadores tienen objetos cuyas esencias se fusionan, o cuando tres jugadores comparten una esencia.
+285	Aparecen cuando dos jugadores llevan objetos cuyas esencias principales son opuestas (Llama y Escarcha, Radiante y Sombra…).
+286	Ya se están muriendo.
+287	Se sacan de las esencias más fuertes del objeto.
+288	Los guarda la forja.
+289	No se van a ir.
+290	Son invisibles para siempre y no se les puede detectar por ningún medio
+291	Se guardan con tus copias de seguridad y funcionan con las configuraciones.
+292	Todavía respiran.
+293	Están desactivados
+294	Solo evitan el yunque.
+295	Se vuelven rígidos como la madera y frágiles como el vidrio.
+296	Se vuelven verdaderamente invisibles
+297	Pueden luchar desde los techos, emboscar desde las paredes y moverse en tres dimensiones sin volar.
+298	Pueden aparecer y desaparecer a voluntad.
+299	Pueden invocar y controlar tormentas a voluntad, dominando el clima a lo largo de kilómetros de terreno con autoridad absoluta.
+300	Pueden subir por las paredes, agarrarse a los techos y luchar desde ángulos imposibles.
+301	Cambian las CD, la ventana de calor y el Despertar, y dan a los objetos terminados rasgos como Starlantern (truco) o Pesado. ⚗ Aleación mezcla dos materiales.
+302	No lo hacen.
+303	No solo derriban puertas
+304	Existen como un fantasma en el mundo, golpeando de la nada y desvaneciéndose antes del grito.
+305	Se forman cuando ambas partes están en tu construcción.
+306	Ganan telepatía de # pies
+307	Apresan y constriñen a la orden del portador, moviéndose con su propia inteligencia.
+308	No tienen defectos.
+309	Abren sobres y ven su colección en sus móviles.
+310	Atraviesan la armadura como si fuera papel.
+311	Recuerdan
+312	Ven los objetos de cada jugador, el banco, el registro y las peticiones, y pueden dar monedas, dar PX de objeto y publicar notas.
+313	Solo ven los nombres, no lo que hace cada uno.
+314	Ven la pantalla de la mesa (el yunque, las tiradas, las revelaciones) y pueden enviar reacciones, pero no pueden tirar, comprar ni forjar.
+315	Los gastan en su móvil (pestaña Renombre) en siete ramas de ocho habilidades, muchas más de las que podrán llenar nunca; cada nodo necesita el anterior.
+316	Hacen efecto cuando empiezas una sesión nueva.
+317	Aparecen entre las cenizas de los eventos legendarios (un tercio de las veces que un objeto sobrevive a uno), o el DM puede darlos como tesoro.
+318	Usan los mismos materiales, métodos, esencias y niveles de Despertar que los objetos de tus jugadores.
+319	Piensa primero.
+320	Treinta esencias en quince parejas opuestas.
+321	Esto no cuesta ninguna acción.
+322	Esto es catastrófico contra las armas contundentes
+323	Así es como se logra una Firma a propósito.
+324	Es la única entrada de la columna de riesgo que da un resultado beneficioso.
+325	Esto no es fuego normal
+326	Esta lista es solo para el DM.
+327	Esto significa que el portador puede ponerse una armadura de placas completa en mitad del combate.
+328	Este muere hoy.
+329	Esto se activa solo hasta # veces al día.
+330	Esta agua cura al portador # PG por turno y crea una barrera protectora que desvía los golpes.
+331	Esta arma hace impactos críticos con #-#.
+332	Funciona con cualquier conjuro con objetivo, sea cual sea su nivel.
+333	Astilla del trono de espinas (♔ϡ✿※)
+334	Remate de espinas trabajado con tejido de bestia
+335	Espina de la Reina del Verano (✿♔ϡ)
+336	Corazón de espinas / Pariente del cazador / Corazón de corteza / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde / Canalizador verde
+337	Espina de la reina espina (♔ϡ)
+338	Hilo de pensamiento (◈)
+339	El pensamiento es sólido
+340	Corona de pensamiento
+341	Tres tiradas Excelentes seguidas desbloquean un Golpe final. 🌟 Más o menos uno de cada # pasos es un momento de obra maestra dorada. ✦ Algunas técnicas esconden un paso secreto.
+342	Hay tres en la Taberna en cada forja, elegidos al azar; quien confía en ti (# corazones o más) siempre viene también.
+343	Tres premios dan a un jugador el título de "Héroe de la mesa".
+344	Tres herreros nuevos cada vez que abres esto.
+345	Tres tradiciones de herrería.
+346	Tres herreros comparten un objeto.
+347	Tres veces por descanso largo, repite cualquier tirada de d# que hagas o que se haga contra ti a # pies o menos.
+348	Tres veces al día, invisibilidad total.
+349	Tres veces por descanso largo, repite cualquier d# que tires y quédate con cualquiera de los resultados.
+350	Tres pruebas que elevan un objeto por encima de su nivel más alto
+351	Umbrales
+352	Corteza del trono (♔)
+353	Esquirla del trono (♔▣)
+354	Bobina de cobre de trueno trabajada con montura de balista: su esencia compartida fluye fiel.
+355	Cristal de trueno (ϟ≈)
+356	Vidrio de trueno (ϟ✦※)
+357	Roble de trueno trabajado con vapor de madera de marea
+358	El daño de trueno que hace ignora la resistencia.
+359	El trueno sacude las contraventanas.
+360	La piedra del trueno con calidad legendaria convierte al lanzador en un Rey de la tormenta.
+361	El temple en piedra del trueno con calidad mítica une al portador con la propia tormenta.
+362	El temple en piedra del trueno incrusta energía electromagnética en el metal.
+363	Pluma de ave del trueno (ϟ✥✦)
+364	Piedra del trueno (ϟ♪)
+365	Golpe de trueno / Llamatormentas / Malla de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad / Canalizador de tempestad
+366	Polvo de tictac (◷)
+367	Marca un botón para ocultarlo; no se borra nada, y puedes volver a mostrarlo todo cuando quieras.
+368	Marca objetos sin dueño del arsenal (hasta #).
+369	Marca ⚙ Componente de forjado en "¿Qué vamos a hacer?".
+370	Latón de marea (≈▣)
+371	Sellos a prueba de mareas trabajados con atadura de marea
+372	Tidebane (nivel #) a voluntad; una vez por descanso largo, una criatura marcada con # PG o menos cae a #.
+373	Coral llamamareas (≈◷✿✚)
+374	Vidrio de marea trabajado con ritmo de marea
+375	Señor de las mareas
+376	Escama de la Madre de las Mareas (≈✿✚❃)
+377	Temple muro de marea
+378	Menús más ordenados
+379	El nivel III es un poder de Firma único de cada forja
+380	Detener el tiempo una vez por descanso largo; +# CA contra el primer impacto de cada asalto
+381	Detener el tiempo una vez por descanso largo; contraconjuro una vez por descanso corto
+382	Detener el tiempo una vez por descanso largo; Detectar pensamientos a voluntad
+383	Detener el tiempo una vez por descanso largo; remolino de polvo: #d# contundente, #/descanso
+384	Detener el tiempo una vez por descanso largo; recupera un espacio de nivel #, #/descanso largo
+385	Detener el tiempo una vez por descanso largo; repite una salvación fallida, #/descanso
+386	Detener el tiempo una vez por descanso largo; ve a través de ilusiones a # pies o menos
+387	Detener el tiempo una vez por descanso largo; Piel pétrea una vez por descanso largo
+388	Detener el tiempo trasciende por completo la magia normal.
+389	El tiempo se curva a su alrededor
+390	Hielo eterno (◷❄✦)
+391	Flor del desliz temporal (◷◐✿)
+392	Hilo tejetiempo (◷✦◐◎)
+393	Yunque de titán
+394	Piel de titán
+395	Marca del titán
+396	La vitalidad sobrenatural del titán canalizada a través del canalizador.
+397	Enraizado en titán
+398	Títulos que gana toda la mesa junta.
+399	Para que la forja siga siendo un reto, cada CD de técnica sube según la etapa: Novato +#, Aprendiz +#, Oficial +#, Experto +#, Veterano +#, Perito +#, Maestro +#, Gran maestro +#, Leyenda +#, Mítico +#.
+400	Piedra de sapo (ϡ✤)

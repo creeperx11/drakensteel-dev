@@ -1,0 +1,399 @@
+1	Los componentes somáticos del lanzador desaparecen por completo, liberando las manos para otras tareas.
+2	La cadena muerde
+3	Las cadenas se activan solas para proteger al lanzador cuando recibe un impacto, haciendo daño de fuego a los atacantes.
+4	Las cadenas se convierten en depredadoras plenamente conscientes que se extienden hasta # pies.
+5	Las cadenas no pueden moverse bien, y cualquier impacto fuerte rompe eslabones.
+6	Las cadenas latiguean con velocidad depredadora, golpeando a los enemigos que se acercan demasiado.
+7	Las cadenas tintinean cuando se acerca magia de hechizo, y se aprietan para proteger cuando la magia de sueño intenta hacer efecto.
+8	Las cadenas atrapan
+9	La chimenea está llena de nidos, el yunque está oxidado, y una nota en la puerta solo dice: "Haz que vuelva a cantar.
+10	La ciudad celebra una victoria
+11	Las nubes se abren.
+12	El temple en lecho de carbón lo chamusca desde dentro, creando carbonilla interna que debilita la estructura y lo hace muy vulnerable al fuego.
+13	Las brasas suspiran y se apagan.
+14	El códice recoge los # conjuros de forja, agrupados por elemento (Fuego, Escarcha, Tormenta, Naturaleza y más), con su texto completo.
+15	La forja fría alcanza el verdadero cero absoluto con calidad mítica.
+16	La resistencia innata del hierro frío a la magia se vuelve hacia dentro, suprimiendo todas las propiedades mágicas de la armadura.
+17	Las propiedades criogénicas innatas del acero frío se funden con el temple de escarcha para alcanzar el cero absoluto dentro de la hoja.
+18	Las uniones forjadas en frío sueltan una ráfaga de frío sobrenatural al impactar, congelando al instante el arma, la ropa o el miembro del atacante contra la superficie de la armadura.
+19	El colapso dura solo un instante pero deja una distorsión visible en el aire.
+20	La combinación crea un estilo de lucha en el que el arma fluye alrededor de los ataques como el agua alrededor de las piedras.
+21	La combinación crea un núcleo mágico estable que irradia energía protectora por la armadura.
+22	La combinación crea una armadura plagada de microfracturas que podría hacerse añicos en cualquier momento.
+23	La combinación crea una armadura que se ajusta como una segunda piel
+24	La combinación crea superficies reflectantes brillantes como espejos en la armadura que desvían ataques físicos y mágicos por +# CA.
+25	El conflicto crea una herida espiritual en el portador.
+26	El conflicto crea una disonancia dimensional que hace imposible apuntar con la hoja.
+27	El conflicto hace daño continuo mientras la luz y la oscuridad luchan dentro del arma.
+28	El conflicto reduce la eficacia de la cuerda, costando # CA.
+29	El conflicto desgarra el alma del portador, causando una pérdida de nivel permanente.
+30	Las energías enfrentadas anulan toda magia curativa sobre el portador.
+31	Las energías enfrentadas crean una estática visual que dificulta la percepción en cualquier zona iluminada.
+32	Las energías enfrentadas se desgarran entre sí, haciendo la armadura vulnerable al daño radiante y haciendo daño radiante continuo al portador.
+33	Las consecuencias llegan más adelante en la campaña, cuando menos te lo esperas.
+34	El flujo de aire constante acelera la descomposición mientras seca la madera hasta hacerla extremadamente inflamable.
+35	La presión divina constante lo vuelve loco.
+36	La vibración atronadora constante ensordece al portador y crea una debilidad armónica al daño de trueno.
+37	El constructo se cura #d# cuando descansa en el barro
+38	Las copias son incorpóreas, duran # minuto y hacen la mitad del daño.
+39	El núcleo queda destruido y se pierden todas sus propiedades mágicas.
+40	El núcleo queda destruido y hay que sustituirlo.
+41	El núcleo de la forja
+42	La corrosión es permanente.
+43	La corrosión no se ve a simple vista, pero cada golpe revela el daño
+44	El agrietamiento también descompensa el reparto de peso de la armadura.
+45	El artesano debe hacer una tirada de salvación de Sabiduría contra su propia codicia o quedar hechizado para siempre por el oro.
+46	La tripulación puede respirar bajo el agua durante # minuto
+47	Las runas toscas alteran las propiedades del hierro del vacío, colapsando su existencia parcial en otras dimensiones.
+48	La hoja de cristal se convierte en una lente que enfoca la vista de otro mundo del espíritu del búho.
+49	El acabado de hoja de cristal se convierte en un prisma de pura luz mágica.
+50	El acabado de hoja de cristal refracta la luz en destrucción prismática.
+51	El acabado de cristal altera la estabilidad dimensional del metal del vacío.
+52	El acabado de cristal emite una luz refractada constante que penetra la oscuridad del tejido de sombra.
+53	La estructura de prisma natural de la geoda de cristal, mejorada por la afinación sónica, refracta la energía de los conjuros en efectos de arcoíris.
+54	El foco mágico del corazón de cristal, amplificado por las propiedades de absorción de la nebulita, crea un potente escudo arcano que suma +# CA.
+55	La maldición no es evidente
+56	La oscuridad es donde guardo a mis amigos.
+57	La oscuridad no solo atenúa la luz
+58	La oscuridad hecha sólida se prende fuego y se destruye.
+59	La línea discontinua es la cantidad esperada
+60	Los muertos están mirando.
+61	Las profundidades responden
+62	Las montañas excavadas de los Feudos Mror, llenas de galerías enanas.
+63	El plegado defensivo crea una guardia perfecta momentánea
+64	El plegado defensivo crea puntos de tensión angulares en el acero frío que comprometen su integridad estructural.
+65	El plegado defensivo transforma la hoja en un muro de acero.
+66	El delicado emplumado se destruye de inmediato.
+67	La presencia infernal de la tripa de demonio corrompe la Marca del cazador, convirtiéndola en una marca de presa.
+68	La voluntad infernal de la tripa de demonio, enfocada en flechas emplumadas con sangre que llevan la autoridad del demonio, permite al portador lanzar Orden imperiosa sobre una criatura una vez al día.
+69	Los dados se siguen tirando y mostrando en los móviles y la TV como siempre, pero cada paso cae en el resultado que fijes aquí.
+70	Los dados se siguen viendo.
+71	La contradicción dimensional hace los movimientos del portador bruscos e impredecibles.
+72	El adelgazamiento dimensional es tan extremo que el portador puede teletransportarse distancias cortas como acción adicional, pasando entre pliegues de la realidad.
+73	La distorsión solo dura ese primer golpe antes de que las placas se asienten.
+74	El vínculo divino con calidad legendaria mantiene una conexión permanente con el poder divino que se puede activar como acción adicional.
+75	El vínculo divino con calidad mítica transforma al portador en un avatar divino.
+76	La energía divina también quema las runas infundidas de sombra.
+77	El poder divino y la magia de sangre crean un híbrido maldito que perjudica al portador.
+78	El poder divino contrarresta la magia de sangre tan a fondo que el portador no puede ser curado por ningún medio.
+79	El poder divino suprime por completo las resistencias de la escama de dragón y las energías enfrentadas aterrorizan al portador.
+80	La presencia divina dentro del metal desvía activamente el daño.
+81	La esencia dominante suma +# / +# / +# en el despertar.
+82	El apagado es permanente.
+83	El alma del dragón toma el control por completo.
+84	El alma del dragón alcanza su plena expresión.
+85	El alma del dragón resuena con su propio material de escama, creando un bucle de retroalimentación que amplifica el daño elemental a través de la hoja.
+86	Quien lo bebe puede ver en la oscuridad durante # hora
+87	A quien lo bebe no se le puede mentir durante # minuto
+88	La piel de quien lo bebe se endurece
+89	La velocidad de quien lo bebe es +# pies durante # minuto
+90	El duplicado tiene las mismas propiedades que el original.
+91	El alma de ojo de águila da dominio del cielo y una consciencia absoluta.
+92	El alma de ojo de águila da la consciencia del depredador definitivo.
+93	El plegado de eco captura una instantánea del estado del portador en la memoria temporal.
+94	El plegado de eco rompe la causalidad.
+95	El filo es invisible
+96	El filo es invisible y parece cortar la propia luz.
+97	El efecto es espectacular
+98	El efecto se acumula si se recibe varias veces.
+99	La esencia del núcleo elemental satura el canalizador de energía elemental.
+100	El final depende de la ciudad y de las decisiones que tomó la forja.
+101	La energía se escapa sin cesar, creando un zumbido permanente que ensordece al portador y altera la integridad estructural de la armadura.
+102	La atadura de esencia atrapa la energía dimensional de la madera del vacío en un núcleo mágico estable.
+103	Los circuitos grabados alcanzan una sofisticación arcana que da +# a la CD de conjuros de todos los efectos de la armadura.
+104	La conexión innata del vidrio etéreo con el Plano Etéreo se funde con la flexibilidad dimensional del núcleo de seda de fase.
+105	El evento inunda el trabajo con dos esencias (+# cada una) y añade # de Inestabilidad (un gran poder es peligroso).
+106	El rango de crítico ampliado (#-#) representa la capacidad del águila de ver y aprovechar desde arriba la más mínima vulnerabilidad.
+107	El rango de crítico ampliado (#-#) significa que uno de cada cinco golpes es letal.
+108	La explosión daña al herrero y al arma.
+109	El calor extremo hace añicos el vidrio etéreo en fragmentos inútiles.
+110	La precisión extrema amplía el rango de impacto crítico a #-#, haciendo devastador uno de cada diez disparos.
+111	El ojo sigue el movimiento por su cuenta y a veces parpadea.
+112	El ojo brilla con una luz omnisciente.
+113	El ojo lee los pensamientos superficiales de cualquier criatura que el portador pueda ver.
+114	El apagado continúa con el tiempo hasta que no queda ninguna runa.
+115	El miedo es sobrenatural
+116	La pluma se ennegrece y se corrompe, haciendo daño necrótico al portador mientras las energías divina y necrótica luchan dentro de la armadura.
+117	La pluma da la conexión celestial; el agua bendita da la consagración.
+118	La energía feérica queda amortiguada, reduciendo la eficacia del núcleo en # CA.
+119	La magia salvaje de la hebra feérica, canalizada por plumas de sombra que llevan oscuridad, crea flechas imbuidas de nigromancia feérica que drenan muchísima vida.
+120	Las placas de campaña proyectan un aura defensiva que fortalece a todos los aliados cercanos.
+121	El diseño entrelazado de las placas de campaña crea una cobertura perfecta sin huecos.
+122	El objeto terminado gira en #D, y los jugadores pueden girar sus propios objetos en #D en sus móviles.
+123	El fuego no se puede apagar por medios normales porque es la propia fuerza vital de la madera la que arde.
+124	El fuego se mantiene solo
+125	El fuego es el mismo fuego que forjó la hoja
+126	El temple de fuego crea una reacción nuclear que se mantiene sola dentro de la hoja.
+127	El temple de fuego no lo templa
+128	El temple de fuego aviva el fuego infernal del hierro infernal hasta un incendio inextinguible.
+129	El primer impacto crítico crea una fractura en cascada a través de las uniones forjadas en frío.
+130	El primer objeto terminado que encaja se reclama solo, y quien lo hizo gana la recompensa.
+131	El primero es gratis; un segundo cuesta un reactivo.
+132	El primer # natural de cada forja cuenta en su lugar como un fallo.
+133	El primer impacto fuerte provoca una fractura en cascada que destruye el arma.
+134	El primer impacto sólido provoca una fractura en cadena que destruye la hoja por completo
+135	El primer paso
+136	La primera vez que alguien encuentra una combinación se escribe aquí; cada objeto que la tiene obtiene su poder.
+137	La primera vez cada día que curas a una criatura, también gana #d# PG temporales.
+138	La primera vez cada día que caes a # PG, te quedas a # en su lugar.
+139	El emplumado se destruye antes de poder usarse siquiera.
+140	El canalizador adapta su resistencia elemental a cualquier tipo de daño una vez por turno, teniendo siempre lista la resistencia adecuada.
+141	El canalizador cura solo al aliado más cercano cada turno y puede lanzar Curar en masa una vez por encuentro.
+142	El canalizador se convierte en un faro de luz solar que hace daño de Estallido solar y disipa la oscuridad.
+143	El canalizador se convierte en un conducto del poder de ese elemento.
+144	El canalizador se convierte en un artefacto devoralmas.
+145	El canalizador se vuelve inmune a todos los efectos de rotura, desarme y destrucción.
+146	El canalizador se convierte en madera muerta inerte sin magia.
+147	El canalizador puede ver igual de bien en la oscuridad mágica y en la natural.
+148	El canalizador no se puede reparar y hay que reforjarlo desde cero.
+149	El canalizador lleva el poder puro del corazón de un titán, mejorando la fuerza física más allá de los límites mortales.
+150	El canalizador altera la percepción, la detección y la selección de objetivos mágicas dentro de su alcance.
+151	El canalizador mejora la fuerza física del lanzador con el poderío de un gigante.
+152	El canalizador gana un arma de aliento que hace #d# de daño elemental en un cono de # pies.
+153	El canalizador es totalmente silencioso, lo que lo hace inútil para lanzar conjuros sónicos.
+154	El canalizador recarga sus propios espacios de conjuro.
+155	El plegado concentra una fuerza tan inmensa en la hoja que cada golpe crea un terremoto localizado.
+156	El daño de fuerza viene de la propia realidad desgarrándose en el punto de impacto.
+157	El bosque los reconoce como uno de sus propios hijos.
+158	La forja pide a open-meteo.com el tiempo de allí (solo se envía el nombre de la ciudad) y el yunque lo nota: la lluvia ayuda al temple, la helada ayuda a las técnicas de escarcha, el calor dificulta el calentado, las tormentas ayudan a las técnicas de tormenta y permiten rituales de tormenta.
+159	La forja arde más caliente para mantenerlo fuera.
+160	El fuego de la forja se vuelve verde.
+161	La forja ha contado qué botones de menú usas desde hoy.
+162	La forja solo reacciona a lo que sigue a la palabra forja.
+163	La forja recuerda los últimos # cambios hechos en esta página durante esta sesión: regalos, compras, objetos borrados, renombre, monedas y más.
+164	La tirada de forja (d#
+165	La forja empieza con # de Inestabilidad.
+166	La forja sigue Serena hasta # de Inestabilidad.
+167	La forja sigue Serena hasta # más de Inestabilidad.
+168	La forja sugiere un momento (cada nuevo asalto de combate tiene una probabilidad de # entre # mientras hay combate, si está activado); tú lo confirmas, y se reproduce en la TV y en el móvil del portador.
+169	La forja cronometra cada forja.
+170	La forja sigue su progreso a partir de los objetos que tienen; ellos lo ven en su página.
+171	La forja trabaja en una ciudad a la vez.
+172	Los colores de la forja siguen la temporada del juego (también en la TV y los móviles)
+173	Las condiciones de la forja para la siguiente sesión, conocidas por adelantado para que los jugadores puedan planear.
+174	Los secretos más profundos de la forja
+175	Los secretos más profundos de la forja.
+176	El letrero de la forja en la TV, decorado según el nivel de la forja
+177	Los objetos forjados van al arsenal sin dueño: repártelos, o somételos a una 🗳 votación de botín.
+178	Las forjas de los Feudos Mror beben de Fernia, el Mar de Fuego
+180	El método de modelado básico.
+181	La contención de escarcha impide que la magia salvaje se desestabilice, convirtiéndola en defensa pura.
+182	El temple de escarcha logra un templado criogénico profundo que hace la hoja sobrenaturalmente fría.
+183	El temple de escarcha con calidad legendaria crea un frío tan extremo dentro de la armadura que el fuego simplemente no puede afectarla.
+184	El temple de escarcha con calidad mítica crea un aura permanente de frío sobrenatural.
+185	El temple de escarcha lo lleva al cero absoluto
+186	El temple de escarcha alcanza el verdadero cero absoluto
+187	El frío extremo del temple de escarcha, combinado con la circulación de aire de los fuelles, crea una diferencia de temperatura tan extrema que cada impacto genera niebla al instante.
+188	Las aletas congeladas se derriten y el emplumado se pierde, y hay que sustituirlo por completo.
+189	La experiencia de forja completa
+190	El texto completo está en la Crónica.
+191	Los vapores te marean
+192	Los engranajes encajan sin fallo, sumando +# CA por la puntería perfectamente equilibrada y asistida mecánicamente.
+193	Los engranajes se oxidan y se agarrotan, y el mecanismo acaba fallando por completo.
+194	La gema y posiblemente el canalizador quedan destruidos.
+195	La gema se convierte en un núcleo microprismático que refracta y dispersa la energía entrante, repartiendo los impactos por toda la superficie de la armadura por +# CA.
+196	La gema arde con un poder arcano almacenado que nunca se apaga.
+197	La gema capta y concentra la luz ambiental, iluminando el canalizador y sus alrededores.
+198	La gema concentra la magia de fuerza de la runa en un haz al impactar.
+199	La gema se fractura bajo la precisión del corte láser, liberando toda la energía almacenada en una explosión violenta.
+200	La gema brilla un momento con la energía del conjuro absorbido antes de volver a la normalidad.
+201	La gema tiene un defecto oculto
+202	La gema es imperfecta y está desenfocada.
+203	La culata de gema da un foco cristalino que los grabados de mira simple pueden canalizar en un campo protector, sumando CA.
+204	La gema late con energía mágica almacenada.
+205	El engaste de gema se convierte en un pozo sin fondo de energía mágica.
+206	El engaste de gema se convierte en un canalizador arcano plenamente funcional que puede canalizar cualquier conjuro de nivel # una vez al día.
+207	Los remaches fantasmales con calidad mítica manifiestan por completo el poder vampírico del fantasma atado.
+208	Los remaches fantasmales hacen que la armadura sea en parte fantasmal en todo momento.
+209	El alma de fantasma no solo hace la hoja incorpórea
+210	El alma de fantasma habita el material de hueso, convirtiéndolo en un conducto de energía negativa pura.
+211	El alma de fantasma hace la hoja en parte incorpórea.
+212	La naturaleza incorpórea del alma de fantasma se filtra en el material de hueso, haciéndolo en parte etéreo.
+213	El vidrio se hace añicos con cualquier impacto sólido.
+214	El vidrio se hace añicos bajo el peso y la fuerza.
+215	El glifo se quema, perdiendo todos sus efectos.
+216	Los glifos brillan débilmente al absorber magia.
+217	El oro brilla a la vista cuando hay una ilusión cerca
+218	La incrustación de oro logra un aislamiento mágico perfecto.
+219	La incrustación de oro canaliza la magia ambiental en una protección.
+220	La incrustación de oro brilla con una barrera dorada que reluce cuando se acercan conjuros.
+221	El oro está maldito: llena al artesano de un deseo abrumador de quedárselo.
+222	El espíritu injertado queda abrumado por la corrupción de la tripa de demonio.
+223	El plegado de gravedad curva el espacio-tiempo alrededor de la hoja.
+224	El plegado de gravedad crea un microagujero negro que desestabiliza un instante el espacio-tiempo local.
+225	El gran lago de Aundair, rodeado de torres y de viejas ruinas de Galifar bajo el agua.
+226	El suelo se agrieta y se combea.
+227	El suelo se agrieta en un radio de # pies.
+228	El suelo ondula.
+229	El suelo a # pies o menos de ti es terreno difícil para los enemigos.
+230	El inspector del gremio exige ver tu licencia (Persuasión CD # o paga # po).
+231	El martillo cae sin sonar.
+232	El martillo resbala y te abre la palma.
+233	Los ayudantes del martillo se marcharon
+234	El puerto hierve.
+235	La estructura armoniosa genera una energía de fuerza residual que se manifiesta como daño adicional en cada golpe
+236	La cosecha tiene ahora #.# monstruos: los Manuales de Monstruos, Monsters of the Multiverse, Fizban's, Bigby's, Ravenloft, Theros, Rávnica, Spelljammer, Planescape, Wildemount, Strixhaven, Eberron y los libros de aventuras.
+237	El corazón de los Confines de Eldeen, hogar del Gran Druida y de árboles despertados.
+238	El indicador de calor y las 🌦 condiciones de la forja están en ⚙ Todos los ajustes (desactivados hasta que los actives).
+239	La soldadura por calor alcanza temperaturas primordiales que transforman por completo la relación de la armadura con el calor.
+240	La soldadura por calor con calidad legendaria crea un vínculo térmico tan perfecto que la armadura comparte la naturaleza del calor.
+241	La franja resaltada es donde puede caer un d# desde aquí.
+242	La empuñadura está cálida, como al tocar a una criatura viva.
+243	El temple en agua bendita crea una presencia divina permanente.
+244	El temple en agua bendita infunde luz divina en las propiedades innatas contra los feéricos del hierro frío.
+245	El temple en agua bendita con calidad legendaria crea un campo de consagración permanente que fortalece la determinación y desvía la magia dañina.
+246	La capacidad de flotar permite al portador luchar desde el aire sin necesidad de mantener el movimiento de vuelo.
+247	El casco ignora los primeros # de daño cada día
+248	El hielo es sobrenaturalmente resistente y hace falta mucha fuerza para romperlo.
+249	Las estructuras moleculares idénticas amplifican sus vibraciones mutuamente.
+250	La iluminación es más brillante y el daño radiante es devastador.
+251	La incrustación parece latir con energía mágica almacenada.
+252	El astil de madera de hierro empuja la punta de acero a través de todo con una fuerza imparable.
+253	El objeto se puede alargar en una cadena de # pies como acción adicional, para agarrar y trepar.
+254	El objeto no se puede romper por medios no mágicos, y tienes resistencia al primer impacto que recibes en cada combate.
+255	El calor no puede dañar el objeto.
+256	El objeto no se oxida ni se puede romper por medios no mágicos.
+257	El objeto hace todo su daño a las criaturas incorpóreas y vuelve volando a tu mano desde # pies.
+258	El objeto gana el doble de monedas, y el Despertar recibe +#.
+259	El objeto se repara por completo cada amanecer.
+260	El objeto guarda un fragmento del alma de su herrero.
+261	El objeto es la perdición de ese tipo de criatura: +#d# de daño contra ella, y la criatura tiene desventaja en las salvaciones contra los poderes del objeto. "Perdición #/d" es el conjuro Perdición, una vez al día.
+262	El objeto llega al arsenal y a la página del jugador.
+263	El museo de objetos muestra todo lo que ha forjado la mesa y puede funcionar en la TV. 🧑‍🏭 Perfiles de herreros, y títulos de herreros en la TV durante una forja.
+264	El objeto nunca se rompe ni falla con un # natural.
+265	El objeto nunca se rompe, y tienes +# a las tiradas para resistir que te desarmen o te empujen.
+266	El objeto nunca se deslustra y vale el doble de su precio.
+267	El objeto resiste el daño del objeto del jugador, tiene ventaja contra sus poderes y amortigua sus impactos una vez al día.
+268	El objeto habla con la voz de su herrero y puede lanzar un conjuro al día como un lanzador de nivel # (el DM lo elige con el jugador).
+269	El bonificador del objeto a los ataques o a la CA sube en # (máx. +#).
+270	El tipo de lugar decide qué esencias aparecen.
+271	El rey muere durante la noche.
+272	La lámpara es el reloj
+273	El láser atraviesa el canalizador y al lanzador.
+274	El haz de corte láser atraviesa las manos del lanzador y el canalizador, haciendo daño y abriendo heridas sangrantes.
+275	El filo alineado con láser encuentra huecos en las defensas, dando +# a las tiradas de ataque.
+276	La última tirada despierta el objeto
+277	La última tirada.
+278	El entramado canaliza energía eléctrica infinita, liberando Relámpago en cadena una vez al día como acción gratuita.
+279	Los tribunales de Korth se alzan sobre Daanvi, el Orden Perfecto
+280	La liga funciona en la web de tu forja (la dirección de Cloudflare), no desde un archivo ni desde la página de Claude.
+281	Las almohadillas de cuero mejoran la agilidad natural del portador hasta niveles sobrehumanos y pueden absorber la luz en un instante.
+282	El cuero parece tener diminutos zarcillos que agarran la mano del portador.
+283	Las correas de cuero, mejoradas por un temple de precisión, crean un sistema de armadura perfectamente ajustado que se adapta a los movimientos del portador.
+284	La envoltura de cuero crea un vínculo telequinético irrompible entre el portador y el arma.
+285	La envoltura de cuero se funde con el agarre del portador a nivel molecular.
+286	El libro de cuentas susurra
+287	El temple de relámpago electrifica la energía de movimiento del plegado de velocidad, transformando la velocidad pura en levitación electromagnética.
+288	El temple de relámpago incrusta energía electromagnética en la estructura molecular de la hoja.
+289	El temple de relámpago convierte el arma en una tormenta viviente.
+290	Las palas se deforman de forma catastrófica, perdiendo # pies de alcance.
+291	El forro se pudre desde dentro y todo daño de fuego se duplica.
+292	El enlace se queda solo en este dispositivo; cualquiera que lo tenga puede publicar en ese canal, así que guárdatelo.
+293	El alma de rugido de león proyecta un dominio absoluto.
+294	El alma de rugido de león proyecta un aura de dominio absoluto que se extiende # pies en todas direcciones.
+295	Las cadenas vivas, atadas con correas de cuero que llevan encantamientos protectores, crean una red de metal entrelazado que resiste activamente la intrusión mental.
+296	El núcleo vivo fortalece toda la estructura de la armadura, dando +# CA.
+297	La savia viva canaliza energía del alma en cada flecha, haciendo los proyectiles más afilados de lo que la física permitiría.
+298	La madera viva sigue viva.
+299	La mira larga, hecha del cristal absorbente de magia de la nebulita, convierte la energía mágica ambiental en información visual, dando visión en la oscuridad.
+300	La CD de prueba más baja y más alta de esta forja con la etapa y la dificultad que elegiste
+301	El pegamento mágico con calidad mítica funde la armadura con la propia alma del portador.
+302	El material añade # de cada una de sus esencias.
+303	El material se desmorona en una sustancia seca y quebradiza parecida al coral, sin ninguna de sus propiedades originales.
+304	El material lucha contra los remaches, creando una tensión dimensional constante que se manifiesta como peso físico y cansancio.
+305	La tabla de materiales tiene # materiales, más lo que haya en la cámara: trofeos legendarios, hallazgos de expediciones, piezas de monstruo y fichas de patrón.
+306	El mecanismo se pasa de rosca, se atasca para siempre o se rompe.
+307	El metal se vuelve fino y débil, perdiendo # CA y haciendo que el portador se sienta físicamente mermado.
+308	El punto de fusión del metal fija lo ancha que es la franja.
+309	El alma de azotamentes alcanza la supremacía psíquica total.
+310	El alma de azotamentes establece un vínculo telepático con el portador.
+311	Las minas están secas
+312	El metal fundido atraviesa la carne del lanzador.
+313	El metal fundido deforma el canalizador.
+314	La luna sale roja.
+315	Las lunas avanzan un paso en cada sesión.
+316	Gana el que tiene más votos (los empates se deciden al azar).
+317	Hoy la montaña detrás de la ciudad tiene latido, y va al ritmo de tu martillo.
+318	La montaña nunca tiene prisa.
+319	La nebulita absorbe la magia ambiental, el azotamentes la convierte en energía psíquica, y la energía psíquica hace que la nebulita absorba más.
+320	La nebulita absorbe la propia energía psíquica del azotamentes y la disipa.
+321	Las propiedades de absorción de magia de la nebulita crean un bucle de retroalimentación catastrófico con el alma de azotamentes.
+322	El foso necrótico con calidad legendaria canaliza energía de muerte en cada flecha, drenando vida de los objetivos y transfiriéndola al portador.
+323	El foso necrótico contamina el revestimiento de plata con energía de muerte.
+324	La energía de muerte del foso necrótico pasa directamente por la cuerda de núcleo de tripa de demonio, creando flechas que drenan la vida de todo lo que tocan.
+325	La energía de muerte del foso necrótico rechaza con violencia las propiedades curativas divinas de la pluma de ángel.
+326	El objeto nuevo hereda un poder de la esencia del antiguo y su nombre sigue vivo.
+327	Se ignora el siguiente evento de esta forja.
+328	La veta natural del bastón de roble, tallada con técnicas de tallado de runas, alcanza una integridad estructural absoluta.
+329	La espada del juramento del último rey de la Galifar unida, partida en dos
+330	La obsidiana y el cristal vibran a frecuencias incompatibles al ser golpeados.
+331	El filo de obsidiana alcanza un afilado que viola las leyes de la física.
+332	El filo de obsidiana alcanza un afilado a nivel molecular que roza la deformación de la realidad.
+333	El océano se alza en un muro frente a la ventana y se queda allí, tarareando.
+334	El aceite guía activamente los ataques lejos del portador, haciendo resbalar las armas en ángulos oblicuos.
+335	El aceite absorbe activamente la energía mágica almacenada.
+336	El aceite crea una capa límite que interactúa de forma selectiva con la materia.
+337	El temple en aceite crea una superficie sin fricción que desafía la física.
+338	El aceite empapa cada superficie y los fuelles dan oxígeno constante.
+339	El apagado en aceite con calidad mítica crea una barrera dimensional sin fricción permanente.
+340	El apagado en aceite recubre la superficie absorbente de conjuros de la nebulita con una película que bloquea la absorción mágica.
+341	El apagado en aceite crea una superficie sin fricción que se lubrica sola.
+342	El apagado en aceite empapa cada junta y costura de lubricante sin fricción.
+343	La superficie apagada en aceite tiene tan poca fricción que ninguna restricción puede retener al portador.
+344	Los viejos herreros que escriben magia en el metal.
+345	El presagio se lee cuando empiezas a forjar (d#).
+346	El alma de espíritu del búho alcanza la trascendencia perfecta.
+347	El alma de espíritu del búho da los dones del cazador nocturno.
+348	La percepción sobrenatural del espíritu del búho se funde con la naturaleza divina del acero de ángel.
+349	El dueño paga # po más # por nivel.
+350	Las páginas están frías.
+351	La paradoja se resuelve limpiamente sin efectos secundarios.
+352	La parada representa un desvío perfecto que redirige por completo la fuerza entrante.
+353	La pieza despierta un recuerdo de la guerra
+354	El grupo aprende una runa cada vez que una forja tiene tres o más Éxitos excelentes (o el DM da una como tesoro).
+355	La base del grupo.
+356	La seda de fase con calidad legendaria permite el tránsito etéreo completo.
+357	El fénix y el temple de fuego resuenan a la perfección, dando inmunidad total al fuego.
+358	El alma de fénix alcanza la verdadera inmortalidad dentro de la hoja.
+359	La llama eterna del alma de fénix se funde con los procesos biológicos de la madera viva.
+360	El poder legendario del alma de fénix es la resurrección.
+361	Los móviles y la TV lo siguen.
+362	La filacteria ata un fragmento del alma de un liche al canalizador.
+363	Las piezas no se separan
+364	El plan empieza cuando comienzas la siguiente sesión y dura esa sesión.
+365	El plano de la oscuridad, hambriento de la luz de otros mundos.
+366	Las placas pueden moverse para desviar efectos de área.
+367	El jugador que lo aceptó gana las monedas y el renombre; el objeto va al comprador.
+368	Los jugadores tienen su propia guía de reglas (📖 Reglas en su página); es la segunda mitad de esta lista.
+369	El veneno se renueva cada amanecer, rezumando del metal empapado como sudor.
+370	La geometría precisa se traduce en poder y estabilidad para el portador.
+371	La presión empuja de vuelta
+372	El precio
+373	La refracción prismática también suma +# CA, ya que la luz de la gema divide y dispersa los ataques entrantes.
+374	Las propiedades se mezclan (algunas parejas dan algo mejor que ambas, como el cobre y el estaño en bronce).
+375	Los campos protectores parpadean y fallan en momentos aleatorios.
+376	Las runas protectoras se integran en la empuñadura y el armazón del arco, dando magia defensiva.
+377	Cuanto más pura es la esquirla, más de sus esencias se vierten en la forja actual (Turbia +# cada una, Clara +#, Impecable +#, Prismática +#).
+378	El temple altera los enlaces moleculares que dan al mithral su relación resistencia-peso, dejándolo blando como el aluminio puro.
+379	Los estanques de temple se desbordan
+380	El resplandor es tan intenso que las criaturas malvadas se encogen ante la mera presencia de la hoja.
+381	La lluvia entra de lado.
+382	La reducción de alcance refleja la pérdida de eficiencia aerodinámica.
+383	Los materiales más raros y los métodos de apuesta necesitan posición en la ciudad
+384	Los materiales más raros del juego solo se encuentran así; lo que encuentran va a tu cámara de trofeos y aparece en el paso de material como cualquier trofeo.
+385	El plegado de alcance amplía el alcance efectivo de la hoja mediante una espiga alargada y una técnica de golpeo flexible.
+386	La regeneración continúa hasta que el portador tiene todos sus puntos de golpe, y luego mantiene la integridad de la armadura.
+387	El resultado es un arco que dispara llamaradas solares concentradas como flechas.
+388	El resultado es una armadura que chisporrotea de electricidad estática
+389	El resultado es una armadura que existe en dos planos a la vez.
+390	El resultado es una armadura que parece hecha a medida, dando +# CA.
+391	La armadura resultante es tan pesada que solo llevarla causa cansancio físico.
+392	La ballesta resultante está desequilibrada y ralentiza al portador.
+393	El filo resultante es más fino que una sola célula.
+394	Las secuelas espirituales crean una armadura maldita que suelta sin cesar energía necrótica.
+395	Solo los remaches pesan más que el mithral.
+396	Los remaches están tan perfectamente diseñados que encajan con una precisión sobrenatural en una fracción de segundo.
+397	Los remaches son tan sobrenaturalmente perfectos que la armadura se monta sola alrededor del portador en un instante.
+398	Los remaches fijan las finísimas placas en posiciones que crean huecos y puntos débiles.
+399	Los remaches se desgarran del mithral bajo tensión, creando placas sueltas que tintinean y arrastran.
+400	La roca se mueve cuando no miras.

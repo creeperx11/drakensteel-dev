@@ -1,0 +1,395 @@
+1	Esquirla abrasadora (✹♔◆)
+2	Nervios chamuscados
+3	Quitina de escorpión (ϡ⁂)
+4	Aguijón de la reina escorpión (ϡ⁂♔)
+5	Lona marina trabajada con tejido de marea
+6	Diente de draco marino (≈✥)
+7	Vidrio marino (≈✤)
+8	Sal marina trabajada con salmuera
+9	Seda de espuma de mar (≈✦✚)
+10	Polvo del sello (▣♔❥)
+11	Perla del sello (▣◷)
+12	Sella una predicción secreta del Despertar antes de empezar el trabajo
+13	Sello de la tumba sellada (∞✠∅)
+14	Los cuadros de búsqueda (cosecha, cámara y otros) conservan lo que escribes mientras la lista se actualiza.
+15	Caracola marina trabajada con afinación salvaje
+16	Quilla de roble curado trabajada con casco de tablas solapadas: su esencia compartida fluye fiel.
+17	Las temporadas y el clima añaden esencias, y cada temporada trae sus propios materiales.
+18	Segunda copia en este navegador (IndexedDB): # guardados
+19	Poderes secretos de los objetos Legendarios, y cuándo se desbloquean
+20	Técnicas secretas encontradas en el mundo, una por forja
+21	Técnicas secretas que el grupo encuentra en el mundo (un maestro, un pergamino, un diario).
+22	Reservado y hambriento.
+23	Ve # pies en aguas turbias y en la oscuridad.
+24	Ves criaturas invisibles; una vez por descanso largo, Seerreading (nivel #; nivel # a nivel #) sin componentes.
+25	Mira cómo se ve la forja tras unas cuantas sesiones de campaña: cuatro jugadores, objetos terminados, renombre, un encargo y una crónica.
+26	Ve a través de # pies de humo, niebla o fuego.
+27	Ves a través de las ilusiones a # pies o menos; +# a la CD de salvación de conjuros
+28	Ves a través de las ilusiones a # pies o menos; +#d# radiante contra infernales y muertos vivientes
+29	Ves a través de las ilusiones a # pies o menos; +#d# de trueno en tus conjuros
+30	Ves a través de las ilusiones a # pies o menos; ventaja en las pruebas de Carisma con nobles
+31	Ves a través de las ilusiones a # pies o menos; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+32	Ves a través de las ilusiones a # pies o menos; ventaja en las salvaciones contra la confusión
+33	Ves a través de las ilusiones a # pies o menos; Silencio una vez por descanso corto
+34	Ve con claridad hasta # milla.
+35	Propiedad Buscadora.
+36	Seergaze (nivel #; nivel # a nivel #) #/día.
+37	Se repara solo.
+38	Envía a un jugador a tirar por una expedición (# regiones) o una cosecha de monstruos (# monstruos).
+39	Envía un informe de problema a quien lleve la forja
+40	Envía a cada jugador el
+41	Mándalo a un recado entre sesiones
+42	Envía al grupo (o a un explorador) de aventura a una región; un jugador tira el d# en su página para ver qué trae.
+43	Envía allí al grupo; cuando llegue a un lugar, márcalo como encontrado y gana un fragmento (# fragmentos enseñan una técnica legendaria).
+44	Envía esto a los amigos que no están en la mesa.
+45	Envía el resumen a cada jugador conectado, guarda una copia y te muestra el resumen.
+46	Consciencia (Int #).
+47	Los objetos conscientes hablan, con el temperamento de su esencia dominante.
+48	Aparte del renombre de los jugadores
+49	Volumen aparte para la música, los efectos y las voces (🔊 Sonido).
+50	Corona del rey serpiente (ϡ♔✥◈)
+51	Beso de serpiente / Arco de víbora / Piel de espinas / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico / Códice tóxico
+52	Sirve como canalizador arcano.
+53	Ahora sesión #.
+54	Las sesiones se cuentan con 🌙 Nueva sesión.
+55	Fija la marca de dragón de cada jugador en 🛠 Forja → Herramientas del DM → Tus jugadores.
+56	Fija cuánto ha leído cada jugador y las recompensas se desbloquean en cada porcentaje.
+57	Coloca uno en una forja en curso (uno por forja).
+58	Fijar resultado a mano" sigue permitiendo elegir el resultado directamente.
+59	Fija la etapa de campaña, la dificultad y tus jugadores de una vez.
+60	Cámbialos a medida que avanza la historia, o tira el clima.
+61	Configura un guardado en la nube para que perder el navegador no haga perder la campaña.
+62	Prepara toda la noche de una vez
+63	Prepara toda la noche de una vez (Alt+Q)
+64	Pone el cielo sobre la forja en la TV.
+65	Saldad las monedas en la mesa.
+66	Cordón de plata cortado (❃✦∞)
+67	Fundición de grilletes
+68	Encadenado (-# a las tiradas de ataque).
+69	Corteza de sombra (❃✠)
+70	Mena de sombra (❃)
+71	Escama de sombra (☾)
+72	Sombra # o más, y un objeto de los niveles superiores.
+73	Corazón de sombra trabajado con voluntad astuta
+74	Seda de sombra (☾∅)
+75	Sombra desatada
+76	Paso sombrío una vez al día.
+77	El Tejido sombrío bebe del Plano de la Sombra.
+78	La Sombra y la Canción ganan +# en cada éxito, y los objetos del tercer nivel en adelante despiertan con un Eco más.
+79	La energía de sombra consume al lanzador.
+80	La energía de sombra abruma al lanzador.
+81	Las plumas de sombra con calidad legendaria saturan el arma de energía de sombra.
+82	Las plumas de sombra con calidad mítica convierten el arma en una puerta al Plano de la Sombra.
+83	El aceite de sombra con calidad legendaria satura el arma de energía del Plano de la Sombra.
+84	El aceite de sombra con calidad mítica convierte el arma en una puerta al Plano de la Sombra.
+85	La magia de oscuridad del aceite de sombra, absorbida por la madera del vacío, da al portador la capacidad de ver a través de toda forma de invisibilidad.
+86	Paso de sombra de # pies como acción adicional, #/día; +# CA contra el primer impacto de cada asalto
+87	Paso de sombra de # pies como acción adicional, #/día; +#d# de fuego en los conjuros; prende con un crítico
+88	Paso de sombra de # pies como acción adicional, #/día; Perdición, sin concentración, #/descanso
+89	Paso de sombra de # pies como acción adicional, #/día; lanza cada turno un conjuro sin componentes verbales
+90	Paso de sombra de # pies como acción adicional, #/día; Contraconjuro una vez por descanso corto
+91	Paso de sombra de # pies como acción adicional, #/día; afortunado: # puntos de suerte por descanso largo
+92	Paso de sombra de # pies como acción adicional, #/día; maximiza un conjuro, #/descanso largo
+93	Paso de sombra de # pies como acción adicional, #/día; Rociada venenosa hace #d#, #/descanso
+94	Paso de sombra de # pies como acción adicional, #/día; ves a través de las ilusiones a # pies o menos
+95	El tejido de sombra con calidad básica da visión en la oscuridad.
+96	El tejido de sombra con calidad excelente da invisibilidad periódica.
+97	El tejido de sombra con calidad legendaria convierte al lanzador en el señor de las sombras.
+98	El tejido de sombra con calidad mítica da dominio sobre todas las sombras.
+99	Las capacidades basadas en la sombra, incluida la invisibilidad, se pierden para siempre.
+100	Piedra oscura del Páramo Sombrío (☾✠∅◉)
+101	Las sombras perduran
+102	La oscuridad de la espina sombría absorbe y anula las propiedades radiantes del pan de oro.
+103	La oscuridad de la espina sombría corrompe la esencia divina de la pluma de ángel.
+104	La oscuridad de la espina sombría abruma el glifo de Visión verdadera.
+105	La oscuridad de la espina sombría, amplificada por plumas de sombra que absorben toda la luz, da al portador un uso de invisibilidad verdadera al día.
+106	¿Te lo cuento?
+107	Cambia tus propios rasgos a voluntad; Perdición, sin concentración, #/descanso
+108	Cambia tus propios rasgos a voluntad; ata a una criatura con cadenas espectrales (apresada # min), #/descanso
+109	Cambia tus propios rasgos a voluntad; Revivir una vez por descanso largo
+110	Cambia tus propios rasgos a voluntad; Forma salvaje (VD #) una vez por descanso largo
+111	Los cambiaformas ni siquiera tienen ocasión de resistirse
+112	Modelador, encantador y acabador: tres herreros comparten un objeto
+113	Esquirla de un dios muerto (❃♔✠☀)
+114	Esquirla de la Estrella Polar (❄◎▣☀)
+115	Los fragmentos se guardan con tu Renombre.
+116	Los fragmentos son lo que deja el fracaso
+117	Los fragmentos se pueden comprar en Sharn, Korranberg y Q'barra, y a veces se encuentran en expediciones.
+118	Comparte tu contenido casero (materiales, técnicas y suministros: # en total) con otro DM.
+119	Sueño compartido
+120	Compartido por todo el grupo
+121	Diente de tiburón (✥≈)
+122	Romper = #d# de trueno al atacante, Drenar = recibe #d# necrótico y te curas lo mismo, Trueno = #d# de trueno y empujado # pies, Aturdir = salvación de Con. o aturdido # asalto, Ataque de cadenas = las cadenas de la armadura hacen un ataque (#d#
+123	Hace añicos los escudos no mágicos al impactar.
+124	Si el objeto se hace añicos, el trabajo fracasa.
+125	Ella sigue aquí.
+126	Solo acepta un trabajo por temporada.
+127	Da luz brillante en # pies a voluntad.
+128	Da luz tenue a voluntad; puedes ver # pies en la oscuridad mágica.
+129	Da una luz cambiante; una vez al día, lanza Mistmark (nivel #).
+130	Da luz de estrellas; una vez al día, Starlantern (truco) y Murkglow (truco) sin gastar espacio.
+131	Perla del cambio (※)
+132	Destello
+133	Hierro de naufragio (⚒≈)
+134	Caen estrellas fugaces toda la noche, y tres de ellas aterrizan en tu montón de carbón.
+135	Los cortes breves de conexión ya no parpadean en los móviles; las publicaciones de Discord esperan mientras estás sin conexión.
+136	Mostrar "Sesión terminada" en la TV y los móviles
+137	Mostrar el enlace o el código QR
+138	Muéstralos en la TV (un carrusel) y en el móvil de cada jugador.
+139	Muestra una cuenta atrás hasta la siguiente sesión en la TV y en cada móvil, con una frase de adelanto.
+140	Corazón de chillón (♪✥❧)
+141	Monstruo de asedio duplica el daño a los objetos, y el +# al daño y el +# CA hacen al portador casi imparable.
+142	Sigilblessing (nivel #; nivel # a nivel #) #/día.
+143	Engranajes silenciosos trabajados con atadura del tiempo
+144	Mente silenciosa
+145	Cristal de nevada silenciosa (❄∅☾)
+146	Silencioso y nunca se oxida; ventaja en Sigilo en cuevas.
+147	Cuerda de seda
+148	Seda de la Reina Araña (ϡ∞☾)
+149	La cuerda de seda es demasiado lisa y flexible para la enorme tensión de la madera de perdición de gigantes.
+150	Cristal de limo (⁂✹☀)
+151	Encenagado (-# a las tiradas de ataque).
+152	Banda de plata trabajada con campo pavé: su esencia compartida fluye fiel.
+153	Abedul plateado (✿☀)
+154	Astilla de hoja de plata (◈⚒✦)
+155	Fragmento del cordón de plata (❃✿◷∞)
+156	Tinta de plata trabajada con punción a mano
+157	Cuerdas de plata trabajadas con afinación salvaje
+158	Árboles de corteza plateada en la frontera de Thrane, de los que se dice que tararean al amanecer.
+159	Las runas de Grabado simple son demasiado burdas para canalizar la energía dimensional del hierro del vacío.
+160	Las runas de Grabado simple no pueden contener la energía electromagnética de la piedra del trueno.
+161	Las runas de Grabado simple canalizan energía hacia él.
+162	Las runas de Grabado simple canalizan esta lubricación en una especie de campo de fuerza defensivo.
+163	Modo sencillo por niveles para mesas nuevas; 🃏 tarjetas de reglas que puedes mostrar en la TV; 🧹 oculta los botones de menú que nunca usas; 💾 medidor de almacenamiento.
+164	Modo sencillo (oculta el menú de Eberron y las herramientas avanzadas del Mundo)
+165	La mira simple con calidad legendaria crea un sistema de puntería básico pero eficaz que amplía el alcance y da una detección limitada de criaturas invisibles.
+166	La mira simple con calidad mítica se convierte en un sistema de puntería perfecto.
+167	Los grabados de mira simple combinados con aletas de hueso que siguen las trayectorias crean un bucle de retroalimentación que mejora la precisión con cada disparo, añadiendo daño.
+168	Sencillo, fiable y ruidoso.
+169	Sencillo, fiable, esencial.
+170	Filo cantor
+171	Cuarzo cantor (♪◆)
+172	Suministros de un solo uso para tu propia forja.
+173	Caracola de sirena (≈♪)
+174	Última nota de la sirena (≈♪◈)
+175	Laringe de sirena (≈♪◈◐)
+176	La palabra de Sivis
+177	Seis recetas perdidas, cada una rota en cinco fragmentos.
+178	Los bonificadores de habilidad además de la habilidad de Forja tienen un tope de +# por prueba.
+179	Hierro celeste (⚒ϟ)
+180	Hilo celeste (✦)
+181	Ámbar gris de ballena celeste (ϟ≈✿◐)
+182	Piedra del canto de la ballena celeste (♪✦✥❃)
+183	Hueso de ballena celeste trabajado con espolón de proa
+184	Estrella guía de la forja celeste (✦⚒▣ϟ)
+185	Panel de vidrio celeste (✦◎☀)
+186	Perforacielos
+187	Escama de sierpe de escoria (✹◆⚒✥)
+188	Sueño
+189	Dormir a una multitud
+190	Sueño a nivel #, #/día; los aliados a # pies o menos ganan +# a las salvaciones
+191	Sueño a nivel #, #/día; Controlar agua una vez por descanso largo
+192	Sueño a nivel #, #/día; Contraconjuro una vez por descanso corto
+193	Sueño a nivel #, #/día; Detectar pensamientos a voluntad
+194	Sueño a nivel #, #/día; Restablecimiento mayor una vez por descanso largo
+195	Sueño a nivel #, #/día; recupera un espacio de nivel #, #/descanso largo
+196	Sueño a nivel #, #/día; Guardianes espirituales una vez por descanso largo
+197	Sueño a nivel #, #/día; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+198	Esquirla de aguanieve (❄✠✦)
+199	Componente somático descuidado, pero lo permitiré.
+200	Ralentiza a un enemigo # pies al impactar (una vez por turno)
+201	Lento y seco.
+202	Lento e inquebrantable.
+203	Ralentiza o congela a tres enemigos en un mismo combate.
+204	Lento para hablar, rápido para trabajar.
+205	Despacio.
+206	Mena del sopor (◐)
+207	Pequeños arcos chisporrotean en todo momento entre la hoja y el metal cercano.
+208	Pequeñas manipulaciones como repetir una salvación, ganar iniciativa o hacer una acción extra.
+209	¿Hueles eso?
+210	Sonríeles.
+211	Caras de herrero que reaccionan, martillos y yunques propios de los jugadores, grabados, un segundo material en la empuñadura, una escena del Despertar distinta para cada nivel, una banda sonora que crece, una vitrina, un muro de trofeos y decoraciones de festividades.
+212	La ropa del herrero mejora con la habilidad de Forja, las chispas de cada jugador tienen su propio color, y cada aspecto toca la banda sonora con su propio instrumento.
+213	Diarios del herrero, 📏 presupuesto de poder, 🪝 ganchos de historia, 🗓 plan de forja de la siguiente sesión, 🎲 simulación hipotética, respuestas de forjas rivales, repeticiones en la TV y colores de temporada.
+214	Corazón de serpiente de humo (✹≈✥ϟ)
+215	El humo de la forja molesta a los vecinos
+216	Se parte (-# a las tiradas de daño).
+217	Perla de nieve (❄✤)
+218	Nieva en verano y la nieve no se derrite.
+219	Herrajes de madera de vuelo trabajados con atadura ritual: su esencia compartida fluye fiel.
+220	La infusión solar con calidad legendaria crea un arco que irradia luz solar.
+221	La infusión solar con calidad mítica canaliza el poder del propio sol.
+222	La infusión solar satura la madera solar de luz solar concentrada.
+223	La luz solar concentrada de la infusión solar prende la materia de sombra de la espina sombría.
+224	Resuelve un acertijo o un código que lleva años derrotando a otros.
+225	Algunas se atan a una esencia en lugar de a un método exacto (por ejemplo, "cualquier método de calentado de Llama").
+226	Algunos hallazgos llevan una maldición oculta que solo tú puedes ver (🜏 en la cámara).
+227	Algunos anuncian un material que luego aparece en el mercado, otros un presagio, otros calman las manos del soñador (+# Punto de Forja en su siguiente objeto).
+228	Algunos materiales y esencias van juntos.
+229	Alguien vio las piedras.
+230	Alguien se llevó los buenos cinceles.
+231	Algo que ocurre en el mundo durante unas cuantas forjas.
+232	Algo pasa mientras el trabajo se enfría.
+233	Algo de dentro quiere salir.
+234	Algo está terminando.
+235	Algo está volviendo a cantar el mundo para que exista, y el yunque tararea con él.
+236	Algo abre un ojo donde debería estar el cielo nocturno, y mira solo a tu forja.
+237	Algo bajo la montaña abre un ojo.
+238	A veces el material es desconocido
+239	A veces el material es desconocido y hay que identificarlo
+240	Nacido de la canción
+241	La afinación sónica con calidad excelente crea una devastadora alteración sónica que ensordece a todos los enemigos en alcance, impidiéndoles coordinar sus ataques.
+242	La afinación sónica con calidad legendaria crea un campo de silencio permanente.
+243	Vela de almas (❃☀◎)
+244	El plegado del alma con calidad legendaria canaliza energía psíquica pura en cada flecha.
+245	El plegado del alma de la madera viva canaliza la fuerza vital de la madera hacia el portador.
+246	Gema devoralmas (✠❃❥☾)
+247	Placa de sello del alma trabajada con crecido en cuba: su esencia compartida fluye fiel.
+248	Vidrio de almas (❃✠)
+249	Banda sonora que crece con cada paso (desactivada por defecto)
+250	Nota agria (-# a las tiradas de ataque).
+251	Cristal soberano (♔▣)
+252	Vidrio soberano (♔≈)
+253	Mena soberana (♔)
+254	Se descascarilla (-# a las tiradas de ataque).
+255	Perdona a una bestia o un monstruo que te habría matado.
+256	Perdona a un enemigo
+257	Sparklash (nivel #; nivel # a nivel #) #/semana.
+258	Las chispas saltan para siempre.
+259	Las chispas toman los colores de las esencias del objeto
+260	Pronuncia una perdición
+261	Habla con los animales y las plantas a voluntad.
+262	Habla con la piedra a voluntad (Moldear la piedra una vez por descanso largo).
+263	Habla poco; trabaja mucho.
+264	Jinetes espectrales pasan atronando y uno de ellos te lanza una punta de flecha de plata.
+265	Alas espectrales se despliegan de la espalda del portador, dando # pies de vuelo.
+266	Velocidad -# pies, vulnerable al fuego, no puedes quitarte la armadura
+267	Velocidad a la mitad, -# CA/turno (mín. #), vulnerable a lo psíquico
+268	El plegado de velocidad lo empeora al crear fracturas de tensión internas que se propagan por la estructura cristalina.
+269	Inmunidad a conjuros una vez por turno.
+270	Reflejar conjuros activo en todo momento.
+271	El daño de los conjuros se reduce en # y el canalizador se vuelve inestable.
+272	El daño de los conjuros se reduce en # o el conjuro se pierde por completo.
+273	Hoja de conjuros / Flechas de glifo / Guardia de conjuros / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago / Canalizador del archimago
+274	Los lanzadores de conjuros en alcance quedan entorpecidos.
+275	Los conjuros se curvan alrededor de la armadura como la luz alrededor de un agujero negro.
+276	Los conjuros siguen el nivel del grupo como un lanzador completo: nivel # en los niveles #–#, hasta nivel # a nivel #.
+277	Los conjuros de nivel # o inferior lanzados contra ti tienen desventaja para impactar, y tú tienes ventaja en las salvaciones contra ellos.
+278	Los conjuros de los objetos siguen el nivel del grupo (como un lanzador completo: nivel # en los niveles #–#, hasta nivel # a nivel #)
+279	Los conjuros con componentes verbales lanzados a # pies o menos necesitan una prueba de Con. CD #.
+280	Los conjuros que lanzas a través de él ignoran la cobertura media y la de tres cuartos.
+281	Gasta # PG para ganar +# a la CD de conjuros durante # asalto.
+282	Gasta # Fragmentos Estelares para volver a templar un objeto y curar una de sus Cicatrices.
+283	Gasta PG por espacios de hasta nivel # #/día
+284	Gasta PG por espacios, recupera #d# al matar
+285	Pasa una noche en los Feywild o en el Limbo.
+286	Gasta uno para recuperar #d# PG o sumar +#d# necrótico a un impacto.
+287	Piedra del acertijo de la esfinge (◎◈⁂◷▣)
+288	Piedra del acertijo de la esfinge (◎◈◷)
+289	Capacidad Trepar como una araña, y el arma literalmente no puede ser desarmada
+290	Pararrayos de la aguja (ϟ⚒※)
+291	Guardianes espirituales una vez por descanso largo; +#d# radiante contra infernales y muertos vivientes
+292	Guardianes espirituales una vez por descanso largo; +#d# a la curación que das
+293	Guardianes espirituales una vez por descanso largo; ventaja en las pruebas de Carisma con nobles
+294	Guardianes espirituales una vez por descanso largo; destierra a una criatura # asalto si falla la salvación, #/descanso
+295	Guardianes espirituales una vez por descanso largo; visión en la oscuridad # pies
+296	Guardianes espirituales una vez por descanso largo; Sueño una vez por descanso largo
+297	Guardianes espirituales una vez por descanso largo; Silencio una vez por descanso corto
+298	Corazón espiritual trabajado con soplado de vidrio
+299	El injerto espiritual con calidad legendaria ata a un espíritu que puede volver invisible al portador una vez por turno como acción adicional.
+300	El injerto espiritual en la madera viva ata a un espíritu benévolo directamente en la veta de la madera.
+301	La cuerda espiritual con calidad legendaria da al portador las percepciones del espíritu atado, incluida la capacidad de ver criaturas invisibles.
+302	La cuerda espiritual con calidad mítica despierta por completo al espíritu atado.
+303	El tallado espiritual con calidad básica ata a un espíritu benévolo al canalizador.
+304	El tallado espiritual con calidad excelente crea un canalizador vivo con regeneración continua.
+305	El tallado espiritual con calidad legendaria crea un canalizador vivo con toda la fuerza vital druídica.
+306	El entablillado depende de la rigidez física.
+307	Se agrieta (-# a las tiradas de daño).
+308	Acero de muelle (⚒◷)
+309	Agua de manantial trabajada con remojo frío
+310	Corteza de brote (✿✚)
+311	Cristal de brote (✿◐)
+312	Vidrio de brote (✿☀)
+313	Hilo de brote (✿✥✥)
+314	Tapa de abeto trabajada con cuerpo hueco
+315	Perla de chubasco (ϟ)
+316	Tinta de calamar trabajada con olas y barcos
+317	Ponte en el lugar sagrado de un dios y que te juzgue digno.
+318	Ponte delante de ellos.
+319	Baldosa del mapa estelar (✦◎◷)
+320	Hilo estelar (✦ϟ)
+321	El temple de la forja estelar sobrecarga la naturaleza antimágica del hierro frío.
+322	Metal estelar
+323	El metal estelar contiene resplandor celestial atrapado.
+324	El metal estelar existe GRACIAS al orden cósmico.
+325	El metal estelar templado a la luz de las estrellas alcanza todo su potencial celestial.
+326	La estructura cristalina celestial del metal estelar resuena de forma catastrófica con la energía electromagnética de la piedra del trueno.
+327	El temple en agua suprime la energía celestial del metal estelar.
+328	La energía celestial del metal estelar sobrecarga la contención de la Atadura de esencia.
+329	El origen celestial del metal estelar, amplificado por la infusión de luz de estrellas, crea un canalizador radiante para siempre que da luz y hace +#d# radiante al impactar.
+330	La alineación cósmica del metal estelar, enfocada mediante una mira rúnica que puede ver los hilos del destino, amplía el rango de impacto crítico.
+331	El metal estelar, forjado en el corazón de estrellas moribundas, lleva protección celestial.
+332	Esquirla de deriva estelar (✦◷)
+333	Nieve de estrellas fugaces (❄✦✤)
+334	Caído de las estrellas
+335	Ceniza de la forja estelar (✦✹⚒☀)
+340	Adamantino sin estrellas (◉⚒◆)
+341	Plegado sin estrellas
+342	Luz de estrellas # pies.
+343	Rocío de luz de estrellas (☀✚)
+344	Tinta de luz de estrellas trabajada con carta estelar
+345	Huso de luz de estrellas (☀✦✤◐)
+346	La luz de estrellas con calidad legendaria canaliza luz celestial pura en el canalizador.
+347	Luz de estrellas entre las brasas
+348	El temple a la luz de las estrellas canaliza la luz combinada de todas las estrellas del cielo.
+349	El temple a la luz de las estrellas canaliza en la hoja la luz de soles lejanos.
+350	Seda de polilla estelar (◐✦∅)
+351	Plegado de metal estelar
+352	Pepita de metal estelar trabajada con engaste flotante: su esencia compartida fluye fiel.
+353	Polvo de duendecillo estelar (◐✤✦)
+355	Recocido de lluvia de estrellas
+356	Limo estelar (✦☀)
+357	Partestrellas
+358	Empieza en Primera forja y sube cuando todos estén cómodos.
+359	Empieza cada orden con
+360	Extracción del pozo estelar
+361	Bastones, varitas y orbes tallados bajo la luna adecuada.
+362	Firme y posesivo.
+363	Vidrio de vapor (≈ϟ)
+364	El curvado al vapor con calidad mítica crea un arco de vapor vivo que amplía el alcance un #%, da ventaja en la iniciativa por el vapor arremolinado, y cada flecha lleva daño de fuego de la humedad sobrecalentada.
+365	El curvado al vapor con calidad legendaria alinea a la perfección la veta de la madera para la máxima transferencia de energía.
+366	El curvado al vapor de la madera de hierro crea una tensión interna que deforma las palas.
+367	El calentado al vapor derrite el frío sobrenatural del pino de escarcha.
+368	El vapor neutraliza las propiedades corrosivas del baño de ácido.
+369	El ajuste al vapor después del curvado al vapor crea un patrón de flexión perfectamente uniforme.
+370	El ajuste al vapor con calidad legendaria crea un vuelo de flecha perfectamente uniforme.
+371	El ajuste al vapor con calidad mítica crea un arco tan perfectamente diseñado que duplica el alcance y puede lanzar al portador por el aire sobre una columna de vapor una vez al día.
+372	El vapor deforma las aletas de hueso, alterando la estabilidad del vuelo de la flecha.
+373	Polvo de acero (⚒∞)
+374	Lingote de acero (⚒◆✤)
+375	Los astiles de acero son demasiado pesados para el efecto de cabalgar el viento, haciendo el arma lenta.
+376	Las culatas de acero son demasiado pesadas para las técnicas normales de tallado de culatas.
+377	Las puntas de acero con calidad legendaria crean la punta de flecha perforante definitiva.
+378	Las puntas de acero con calidad mítica crean la punta de flecha perforante definitiva.
+379	Las puntas de acero en flechas de vidrio etéreo crean puntos de fractura armónica.
+380	Las puntas de acero en astiles de madera de hierro crean la combinación perforante definitiva.
+381	La ingeniería de precisión del acero, combinada con un mecanismo de repetición, transforma una ballesta de carga lenta en un arma de disparo rápido.
+382	La fabricación de precisión del acero aloja a la perfección el mecanismo de relojería.
+383	La estructura cristalina uniforme del acero, fijada por un remachado de precisión, crea una superficie que reparte la energía cinética por toda la armadura.
+384	La veta uniforme del acero, plegada con un equilibrio perfecto, crea un filo de golpeo increíblemente certero.
+385	La estructura uniforme del acero se vuelve catastróficamente quebradiza cuando se somete a un temple de frío extremo.
+386	Los pasos se marcan solos a medida que los haces; pulsa ▶ para abrir la ventana adecuada.
+387	Perla de agua quieta (≈∅)
+388	Mena de aguijón (ϡ✥)
+389	Mena de aguijón (ϡ❧)
+390	El tallado de culata con calidad legendaria crea una culata tan bien ajustada que mejora los reflejos del portador.
+391	El tallado de culata con calidad mítica crea una culata tan bien ajustada que da Evasión, Libertad de movimiento y +# CA.
+392	La Piedra gana +# en cada éxito, y la forja sigue Serena hasta # más de Inestabilidad.
+393	La Piedra gana +# en cada éxito.
+394	Las piedras te dicen quién pasó en el último día.
+395	Piel pétrea una vez por descanso largo; +#d# a la curación que das
+396	Piel pétrea una vez por descanso largo; ventaja en las salvaciones contra la confusión
+397	Piel pétrea una vez por descanso largo; Restablecimiento menor una vez por descanso largo
+398	Piel pétrea una vez por descanso largo; afortunado: # punto de suerte por descanso largo
+399	Piel pétrea una vez por descanso largo; oleada salvaje con un crítico (puedes elegir conservarla)
+400	Raíz de lengua de piedra (◆◎❃)

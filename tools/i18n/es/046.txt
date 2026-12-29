@@ -1,0 +1,400 @@
+1	Invocar relámpago, sin concentración, #/día; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+2	Llama a un jugador para cada prueba desde el panel de llamadas, o tira tú mismo.
+3	Llama a un antepasado para que te aconseje cada amanecer; ventaja en las salvaciones contra el sueño y las ilusiones
+4	Llama a un antepasado para que te aconseje cada amanecer; lanza un conjuro sin partes verbales cada turno
+5	Llama a un antepasado para que te aconseje cada amanecer; Orden imperiosa una vez por descanso corto
+6	Llama a un antepasado para que te aconseje cada amanecer; Contraconjuro una vez por descanso corto
+7	Llama a un antepasado para que te aconseje cada amanecer; invisible durante # asalto después de recibir un impacto, #/descanso
+8	Llama a un antepasado para que te aconseje cada amanecer; Revivir una vez por descanso largo
+9	Llama a un antepasado para que te aconseje cada amanecer; haz una acción extra, #/descanso largo
+10	Llama a un antepasado para que te aconseje cada amanecer; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+11	Invoca un evento legendario raro sobre esta forja
+12	Convoca uno ahora en el paso de técnica actual: la mesa decide seguir adelante (las esencias cuentan doble, +# de Inestabilidad) o esperar a que pase.
+13	Pídele tiradas, dale hallazgos, deja que elija materiales.
+14	Las llamadas siguen abiertas cuando cambias de banco; una tirada de otro banco espera allí hasta que lo abras.
+15	Tranquilo y atento.
+16	Días tranquilos
+17	Planificador de arcos de campaña, 🧭 sesión cero (respondida en los móviles) y 📥 importación de objetos de D&D Beyond (Antes de la noche)
+18	Etapa de campaña # (hasta nivel #): la Guía del Dungeon Master de # sugiere objetos hasta Poco común.
+19	Etapa de campaña, pruebas, tope y jugadores de una vez
+20	Puede absorber conjuros hasta de nivel # y da +# CA por el escudo mágico.
+21	Se puede arrojar como veneno en su lugar (CD #)
+22	Puede copiar criaturas, objetos o conjuros.
+23	Cristal de franqueza (◎)
+24	Vidrio de franqueza (◎◈)
+25	Obra maestra de Cannith
+26	No puede quedar asustado.
+27	No te lo pueden quitar contra tu voluntad y nunca se oxida ni se embota.
+28	No se puede desarmar por ningún medio.
+29	No te pueden desarmar ni derribar; Perdición, sin concentración, #/descanso
+30	No te pueden desarmar ni derribar; ata a una criatura con cadenas espectrales (apresada # min), #/descanso
+31	No te pueden desarmar ni derribar; lanza un conjuro sin partes verbales cada turno
+32	No te pueden desarmar ni derribar; Orden imperiosa una vez por descanso corto
+33	No te pueden desarmar ni derribar; Relámpago una vez por descanso corto
+34	No te pueden desarmar ni derribar; repite una salvación fallida, #/descanso
+35	No te pueden desarmar ni derribar; ves a través de las ilusiones a # pies o menos
+36	No te pueden desarmar ni derribar; Piel pétrea una vez por descanso largo
+37	No te pueden desarmar ni derribar; haz una acción extra, #/descanso largo
+38	No te pueden desarmar ni derribar; Forma salvaje (VD #) una vez por descanso largo
+39	No se puede sujetar, desarmar, partir ni ver afectado por ninguna fuerza física del Plano Material.
+40	No se puede oxidar por ningún medio.
+41	No te pueden sorprender.
+42	No puede moverse más de # pies, apresado, #d# de fuerza si se le obliga
+43	No puede moverse más de # pies, apresado, daño de fuerza si se le obliga.
+44	No se puede conectar con el servicio de conexión (#.peerjs.com): comprueba internet, o prueba otra red u otro navegador.
+45	Seda de dosel (✿ϟ)
+46	Truco a varios enemigos a la vez si están juntos.
+47	La capitana Mara Vell quiere un objeto de Vehículo, Raro o mej
+48	La capitana Mara Vell quiere un objeto de Vehículo, Raro o mejor
+49	La capitana Mara Vell quiere un objeto de Vehículo, Raro o mejor (# monedas, # de renombre)
+50	El trabajo cuidadoso no tiene penalización a la tirada.
+51	Lleva la chispa de una marca de dragón
+52	Llévalo una semana sin usarlo con ira.
+53	Lleva el objeto por cuevas profundas o bajo una montaña durante un día entero.
+54	Capacidad de carga duplicada; ventaja en las salvaciones contra ser derribado.
+55	Tallar metal estelar altera su alineación cósmica, creando una disonancia constante de bajo nivel que rompe la concentración del portador en los conjuros.
+56	Lanza Curar heridas (nivel #) #/descanso largo.
+57	Lanza Desintegrar una vez por descanso.
+58	Lanza Excursión etérea una vez al día, o Paso brumoso a voluntad, según se indique.
+59	Lanza Bola de fuego a voluntad.
+60	Lanza Hablar con los muertos a voluntad, una vez por cadáver.
+61	Lanza Onda atronadora (CD #) #/descanso corto.
+62	Lanza Muro de fuego una vez al día.
+63	Lanza un conjuro de nivel # una vez al día.
+64	Lanza un conjuro al día sin espacio; ventaja en las salvaciones contra el sueño y las ilusiones
+65	Lanza un conjuro al día sin espacio; Contraconjuro una vez por descanso corto
+66	Lanza un conjuro al día sin espacio; Detectar pensamientos a voluntad
+67	Lanza un conjuro al día sin espacio; Relámpago una vez por descanso corto
+68	Lanza un conjuro al día sin espacio; afortunado: # puntos de suerte por descanso largo
+69	Lanza un conjuro al día sin espacio; maximiza un conjuro, #/descanso largo
+70	Lanza un conjuro al día sin espacio; repite una salvación fallida, #/descanso
+71	Lanza un conjuro al día sin espacio; ves a través de las ilusiones a # pies o menos
+72	Lanza un conjuro al día sin espacio; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+73	Lanza un conjuro sin partes verbales cada turno.
+74	Lanza un conjuro sin partes verbales cada turno; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+75	Lanza un conjuro sin partes verbales cada turno; destierra a una criatura # asalto si falla la salvación, #/descanso
+76	Lanza un conjuro sin partes verbales cada turno; visión en la oscuridad # pies
+77	Lanza un conjuro sin partes verbales cada turno; Hablar con los muertos una vez por descanso largo
+78	Lanza un conjuro sin partes verbales cada turno; Zona de verdad una vez por descanso largo
+79	Las fortificaciones de los castillos se desmoronan ante ellos.
+80	Se omiten las categorías sin nominados.
+81	Hierro de caldero (❧✹)
+82	Alas celestiales
+83	Cadena de la Puerta Celestial (∞☀▣)
+84	Cadena de los Siete Pecados (∞✠◈)
+85	Cadena de la Primera Ancla (≈∞⚒)
+86	Hoja de cadenas / Arco de garfio / Bastión de cadenas / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura / Vara de atadura
+87	Halo del ángel encadenado (☀∞✠❃▣)
+88	Salta a # objetivos cercanos con la mitad del daño.
+89	La malla de cadena depende de eslabones flexibles.
+90	Desafía a un rival en el paso de material.
+91	Rétalos a comparar tu mejor objeto con su reputación.
+92	Los campeones quieren hojas
+93	Polvo del azar (✤)
+94	Vidrio del azar (✤✥)
+95	Hilo del azar (✤≈◎)
+96	Seta del caos trabajada con infusión de suerte
+97	CD # de Carisma o llega la guardia de la ciudad.
+98	Polvo de encanto (✤)
+99	Flor de osario (❧❥✿ϡ)
+100	Comprueba la conexión a internet; la página vuelve a intentarlo sola.
+101	Pruebas # más fáciles, #% menos de Inestabilidad, #% más de renombre y monedas.
+102	Pruebas # más difíciles, #% más de Inestabilidad, #% menos de renombre y monedas.
+103	Alegre e imprudente.
+104	Rugido helador
+105	La quitina es material orgánico.
+106	Las propiedades de camuflaje natural de la quitina, sujetas con correas de cuero flexible que se adaptan al cuerpo, crean una armadura que se mueve y se dobla como una segunda piel.
+107	Fuego del coro
+108	Forja del coro
+109	Ahoga (-# a las tiradas de daño).
+110	Elige un material.
+111	Elige una técnica.
+112	Elige cualquier material en el paso de material en lugar de tirar.
+113	Elige el tamaño de la forja para esta mesa.
+114	Elígelo antes del primer paso.
+115	Elige una de dos opciones.
+116	Elige qué preparar y la forja lo hace de una vez, y luego te da una hoja de preparación para copiar o imprimir.
+117	Emplumado del coro
+118	Campana de ceniza (✹♪✠)
+119	Filo de ceniza
+120	Mena de ceniza (✹)
+121	Colmillo de sierpe de ceniza (✹✥ϡ✠)
+122	Perla de claridad (◎)
+123	Choca (-# a las tiradas de ataque).
+124	Mena de garra (✥✤❃)
+125	Escama de garra (✥)
+126	Corazón de arcilla trabajado con modelado de arcilla
+127	El trabajo limpio vierte más esencia.
+128	Purificado (-# a las tiradas de daño).
+129	Borra solo la forja en curso si la forja se atasca
+130	Borra el resumen de la sesión, saca un clima nuevo, abre un nuevo día de mercado y publica dos encargos de la ciudad actual.
+131	Haz clic en uno aquí o en el mapa (capa ⛰) para leerlo y explorarlo.
+132	Llaves de relojería trabajadas con cuerpo hueco
+133	Engaste de relojería trabajado con esfera de reloj
+134	La relojería con calidad legendaria crea un mecanismo de cuerda automática que da visión verdadera, Acelerar periódico y +# CA por la precisión mecánica.
+135	La relojería con calidad mítica crea un motor de movimiento perpetuo autosuficiente.
+136	Cierra los ojos.
+137	Corteza de nube (✦◉)
+138	Polvo de nube (✦)
+139	Corona del gigante de las nubes (♔ϟ✦◈)
+140	Sello del gigante de las nubes (✦♔ϟ)
+141	Cuarzo de nube (ϟ◐)
+142	Seda de nube (ϟ◐)
+143	Seda de nube trabajada con tejido de tormenta
+144	El guardado en la nube funciona en la página de Claude de la forja (claude.ai).
+145	Turbio (-# a las tiradas de ataque).
+146	Hilo de seda de nube (✦✚◐)
+147	Escama de trébol (✤✥)
+148	Hilo de trébol (✤)
+149	Apelmazado (-# a las tiradas de daño).
+150	El polvo de carbón con calidad legendaria crea un emplumado que se enciende solo.
+151	El polvo de carbón con calidad mítica crea flechas que se encienden solas, tan potentes que explotan como Bolas de fuego.
+152	Las propiedades del polvo de carbón que generan calor derriten la superficie congelada del pino de escarcha.
+153	Clavo del ataúd del primer rey (∞✠♔)
+154	Las monedas vienen de cada forja (más en los niveles altos), de los encargos cumplidos y de vencer a los rivales.
+155	Aura fría (ralentiza), Cono de frío #/día
+156	Unión de hierro frío trabajada con atadura de hierro: su esencia compartida fluye fiel.
+157	Remaches de hierro frío trabajados con refuerzo de hierro
+158	Torques de hierro frío trabajado con engaste de garras
+159	La unión en forja fría elimina toda flexibilidad, creando juntas rígidas que no pueden absorber los impactos.
+160	La forja en frío combinada con el temple de escarcha alcanza el cero absoluto verdadero dentro de la estructura de la armadura.
+161	Hierro frío
+162	El hierro frío ya existe a temperaturas sobrenaturalmente bajas.
+163	El hierro frío ya daña a los feéricos porque existe fuera del orden natural.
+164	El hierro frío es quebradizo por naturaleza.
+165	El temple frío con calidad mítica alcanza el cero absoluto.
+166	El temple frío con calidad legendaria alcanza una saturación criogénica profunda.
+167	El temple frío del pino de escarcha lleva sus propiedades criogénicas al cero absoluto.
+168	Ola de frío
+169	Rociada de color
+170	Colores que nadie sabe nombrar bailan sobre el yunque.
+171	Núcleo de coloso (◆▣⚒☀)
+172	Los colores son demasiado vivos y el tiempo corre de forma extraña.
+173	Combinado con Brutal, los impactos críticos lo atraviesan todo.
+174	Combinado con la propiedad Brutal, los impactos críticos hacen un daño extra devastador.
+175	Combinadas, la armadura se mueve como el agua
+176	Combinadas, crean un caparazón defensivo casi sin juntas.
+177	Al combinarlas se crea una armadura que intenta ser a la vez etérea y sólida.
+178	Cadenas de combos
+179	Corazón de cometa (✦✹◷※)
+180	Próximos eventos en el calendario, 🏗 niveles de las salas de la herrería, 🎓 momentos de la historia de los aprendices con decisiones, y una 📱 vista de tableta del DM para una segunda pantalla.
+181	Orden imperiosa #/día, aliados +# a las tiradas de ataque
+182	Orden imperiosa #/día, aliados +# a las tiradas de ataque a # pies o menos
+183	Orden imperiosa una vez por descanso corto; +#d# radiante contra infernales y muertos vivientes
+184	Orden imperiosa una vez por descanso corto; ventaja en las salvaciones contra la confusión
+185	Orden imperiosa una vez por descanso corto; inspirar: da a un aliado +#d# una vez por descanso corto
+186	Orden imperiosa una vez por descanso corto; afortunado: # punto de suerte por descanso largo
+187	Orden imperiosa una vez por descanso corto; Hablar con los muertos una vez por descanso largo
+188	Orden imperiosa una vez por descanso corto; Zona de verdad una vez por descanso largo
+189	Tablón de encargos (acepta un trabajo para ganar renombre extra)
+190	Encargo publicado
+191	Encargo publicado 📜 Hay un nuevo contrato en todos los móviles
+192	Las piezas comunes son baratas, las finas mejores, las selectas caras, y los monstruos más duros valen más.
+193	Completa un verso para obtener una bendición en cada objeto del grupo; revela las # líneas y la Profecía nombra al grupo.
+194	Inmunidad total a todas las armas de aliento
+195	Inmunidad total al veneno y a las enfermedades.
+196	Dominio total de la sombra.
+197	Completar un grupo (los hallazgos de una región, las reliquias, las piezas de titán…) paga a la forja # monedas más # por cada material del grupo.
+198	La curva compuesta con calidad mítica alcanza la trascendencia mecánica.
+199	El curvado compuesto con calidad legendaria alcanza la perfección mecánica.
+200	El curvado compuesto requiere materiales que aguanten una tensión extrema.
+201	El acero de curvado compuesto crea la ballesta mecánicamente más eficiente posible.
+202	PG iguales a tu modificador de Con. como acción adicional.
+203	Cono de frío una vez por descanso largo; +# CA contra el primer impacto de cada asalto
+204	Cono de frío una vez por descanso largo; lanza un conjuro sin partes verbales cada turno
+205	Cono de frío una vez por descanso largo; Controlar agua una vez por descanso largo
+206	Cono de frío una vez por descanso largo; Contraconjuro una vez por descanso corto
+207	Cono de frío una vez por descanso largo; Restablecimiento mayor una vez por descanso largo
+208	Cono de frío una vez por descanso largo; Relámpago una vez por descanso corto
+209	Cono de frío una vez por descanso largo; repite una salvación fallida, #/descanso
+210	Cono de frío una vez por descanso largo; Piel pétrea una vez por descanso largo
+211	Cono de frío una vez por descanso largo; haz una acción extra, #/descanso largo
+212	Cono de frío una vez al día.
+213	Conjurar animales #/día, la forma salvaje mantiene la concentración
+214	Conecta jugadores (o forja un objeto para alguien) para que juren lealtad.
+215	Éxitos seguidos.
+216	Tirada de salvación de Constitución o paralizado # asalto, #/día; Perdición, sin concentración, #/descanso
+217	Tirada de salvación de Constitución o paralizado # asalto, #/día; ata a una criatura con cadenas espectrales (apresada # min), #/descanso
+218	Tirada de salvación de Constitución o paralizado # asalto, #/día; invisible durante # asalto después de recibir un impacto, #/descanso
+219	Tirada de salvación de Constitución o paralizado # asalto, #/día; ves a través de las ilusiones a # pies o menos
+220	Tirada de salvación de Constitución o paralizado # asalto, #/día; Forma salvaje (VD #) una vez por descanso largo
+221	Controlar agua una vez por descanso largo; +# CD de salvación de conjuros
+222	Controlar agua una vez por descanso largo; +#d# de trueno en tus conjuros
+223	Controlar agua una vez por descanso largo; +#d# a la curación que das
+224	Controlar agua una vez por descanso largo; inspirar: da a un aliado +#d# una vez por descanso corto
+225	Controlar agua una vez por descanso largo; Restablecimiento menor una vez por descanso largo
+226	Controlar agua una vez por descanso largo; afortunado: # punto de suerte por descanso largo
+227	Controlar agua una vez por descanso largo; ralentiza a un enemigo # pies al impactar (una vez por turno)
+228	Controlar el clima una vez al día.
+229	Enfriado (-# a las tiradas de daño).
+230	Bobina de cobre trabajada con engaste de garras
+231	El alambre de cobre con calidad legendaria crea un conducto de relámpago permanente.
+232	Copia cualquier objeto como objeto mágico casero de D&D Beyond. 🜏 Revela una maldición oculta en el momento justo, en el móvil del dueño y en la TV.
+233	Hueso de coral (≈◆)
+234	Perla de coral (≈✤)
+235	Escama de coral (≈❃)
+236	Escritura de coral (≈◎)
+237	Hilo de coral (≈)
+238	Cuenta atrás de las llamadas a tirar en la TV y aviso al jugador
+239	Cuenta atrás hasta la siguiente sesión en la TV y los móviles
+240	Contraconjuro a voluntad.
+241	Contraconjuro una vez por descanso corto; Silencio una vez por descanso corto
+242	Contraconjuro una vez por descanso corto; Hablar con los muertos una vez por descanso largo
+243	Contraconjuro una vez al día.
+244	Agrietado (-# a las tiradas de daño).
+245	Moldes agrietados
+246	Se agrieta (-# a las tiradas de ataque).
+247	Se agrieta (-# a las tiradas de daño).
+248	Las grietas se cierran.
+249	Las grietas se extienden como telarañas por cada gema, destruyendo su capacidad de canalizar o almacenar energía mágica.
+250	Escama de risco (◆♔)
+251	Escama de risco (◆⚒)
+252	Forja de creación
+253	Las criaturas por debajo de la mitad de sus PG reciben +#d# más.
+254	Las criaturas pueden saber que lo que dices es verdad cuando tú lo eliges.
+255	Las criaturas no pueden mentir en tu presencia (CD # Car.).
+256	Las criaturas no pueden lanzar conjuros con componente verbal a # pies o menos de ti salvo que lo permitas.
+257	Las criaturas inmunes al veneno solo son resistentes a tu veneno.
+258	Las criaturas dentro no pueden lanzar conjuros con componente verbal.
+259	Las criaturas dentro superan una salvación de Fue. CD # o son atraídas al centro y apresadas.
+260	Las criaturas muertas por el objeto no pueden ser revividas durante # día.
+261	Las criaturas nunca despiertan de un sueño natural por el ruido que haces.
+262	Las criaturas de la luz los tratan como a un infernal.
+263	Las criaturas que elijas que puedan ver el objeto tienen desventaja en las salvaciones contra tus hechizos.
+264	Las criaturas que lo atraviesan reciben #d# de frío y quedan cegadas hasta su siguiente turno (CD # Con. lo anula).
+265	Las criaturas que apresas tienen desventaja en las salvaciones para escapar.
+266	Las criaturas que ralentizas tienen desventaja en las salvaciones de Des.
+267	Las criaturas más pequeñas que tú necesitan una prueba de CD # para escapar de tu agarre.
+268	Las criaturas que entran en el aura o empiezan su turno en ella deben hacer una tirada de salvación de Sabiduría o quedar asustadas.
+269	Las criaturas que fallan una salvación contra tus efectos de frío quedan además paralizadas hasta el final de su siguiente turno.
+270	Las criaturas que se acercan notan que sus músculos se debilitan.
+271	Las criaturas que te impactan cuerpo a cuerpo tienen desventaja en su siguiente tirada de ataque, porque el objeto tira de ellas.
+272	Las criaturas que te impactan cuerpo a cuerpo pierden # pies de velocidad hasta su siguiente turno.
+273	Las criaturas que te impactan cuerpo a cuerpo reciben #d# necrótico y no pueden recuperar PG hasta su siguiente turno.
+274	Las criaturas que te impactan cuerpo a cuerpo reciben #d# perforante y quedan envenenadas hasta el final de su siguiente turno.
+275	Las criaturas que te impactan cuerpo a cuerpo reciben #d# perforante.
+276	Las criaturas que te impactan cuerpo a cuerpo reciben #d# de veneno.
+277	Las criaturas que mienten a # pies o menos de ti tienen desventaja en su siguiente ataque.
+278	Las criaturas que mienten a # pies o menos de ti reciben #d# radiante.
+279	Las criaturas que empiezan su turno a # pies o menos de ti tienen desventaja en las salvaciones contra ser asustadas.
+280	Las criaturas que sobreviven a las aplastantes profundidades del océano desarrollan una resistencia increíble.
+281	Las criaturas a # pies o menos del punto de impacto deben hacer una tirada de salvación de Fuerza o caer derribadas.
+282	Las criaturas a # pies o menos de ti quedan envenenadas mientras tú lo elijas.
+283	Las criaturas a # pies o menos de ti no pueden volverse invisibles.
+284	Las criaturas a # pies o menos de ti no pueden lanzar conjuros con componentes verbales.
+285	Las criaturas a # pies o menos de ti no pueden teletransportarse ni volverse etéreas.
+286	Las criaturas a # pies o menos empiezan su turno envenenadas (CD # Con.).
+287	Las criaturas dentro no pueden lanzar conjuros verbales.
+288	Las criaturas dentro del alcance son atraídas al centro por una fuerza gravitatoria aplastante de la que no pueden escapar.
+289	Las criaturas dentro reciben #d# de fuerza/turno.
+290	Las criaturas a las que haces daño de frío tienen -# CA hasta tu siguiente turno.
+291	Las criaturas a las que haces daño de fuego no pueden recuperar PG hasta el principio de tu siguiente turno.
+292	Las criaturas a las que haces daño de fuego tienen desventaja en su siguiente salvación de Int., Sab. o Car. antes de tu siguiente turno.
+293	Las criaturas a las que haces daño de trueno quedan ensordecidas y cegadas hasta el final de su siguiente turno (CD # Con. lo anula).
+294	Las criaturas que ya has agarrado antes no pueden escapar de ti en su primer intento.
+295	Las criaturas que has ralentizado reciben +#d# de frío la próxima vez que las impactes.
+296	Las criaturas a las que impactas no pueden lanzar conjuros con componentes verbales hasta tu siguiente turno.
+297	Las criaturas a las que impactas no pueden recuperar PG hasta el principio de tu siguiente turno.
+298	Las criaturas a las que impactas no pueden ser invisibles hasta tu siguiente turno.
+299	Las criaturas a las que impactas no pueden gritar hasta tu siguiente turno.
+300	Las criaturas a las que impactas no pueden recuperar PG durante # minuto.
+301	Las criaturas a las que impactas no pueden recuperar PG hasta el principio de tu siguiente turno y reciben #d# necrótico al principio de sus turnos hasta que gasten una acción en raspar la podredumbre.
+302	Las criaturas a las que impactas no pueden hablar ni lanzar conjuros con componentes verbales hasta el final de su siguiente turno (CD # Con. lo anula).
+303	Las criaturas a las que impactas ven su velocidad reducida a la mitad hasta tu siguiente turno.
+304	Las criaturas a las que impactas sobre nieve o hielo caen derribadas (CD # Fue. lo anula).
+305	Las criaturas que matas se alzan como zombis bajo tu mando durante # hora; Perdición, sin concentración, #/descanso
+306	Las criaturas que matas se alzan como zombis bajo tu mando durante # hora; Contraconjuro una vez por descanso corto
+307	Las criaturas que matas se alzan como zombis bajo tu mando durante # hora; resistencia al veneno y a las enfermedades
+308	Las criaturas que matas se alzan como zombis bajo tu mando durante # hora; Guardianes espirituales una vez por descanso largo
+309	Las criaturas que matas se alzan como zombis bajo tu mando durante # hora; Forma salvaje (VD #) una vez por descanso largo
+310	Las criaturas que duermes no pueden ser despertadas salvo por ti o con un Deseo.
+311	Las criaturas que reduces a # PG no pueden ser estabilizadas con magia hasta tu siguiente turno.
+312	Corazón carmesí (❥✿ϡ※◷)
+313	Los impactos críticos contra criaturas ralentizadas o apresadas hacen el máximo en los dados.
+314	Los impactos críticos contra el portador se tratan como impactos normales.
+315	Los impactos críticos contra ti se convierten en impactos normales.
+316	Los impactos críticos atraviesan por completo todas las capas defensivas.
+317	Los impactos críticos ignoran toda cobertura.
+318	Los impactos críticos derriban al objetivo.
+319	Los impactos críticos desencadenan fracturas en cascada por estas líneas de falla.
+320	Los impactos críticos desencadenan una fractura por resonancia en la cuerda.
+321	Críticos con #-#.
+322	Cruza a pie agua helada o un glaciar llevando el objeto.
+323	Cruza a otro plano, o atraviesa un portal, llevando el objeto.
+324	Multitudes y monedas
+325	Filo de la corona
+326	Ribete de oro de la corona trabajado con afinación salvaje
+327	Tinta de la corona trabajada con bandas tribales
+328	Corona de escarcha (❄♔◈)
+329	Corona de humo vivo (✹☾♔)
+330	Corona de astas salvajes (✥♔✿ϟ)
+331	Corona del Noveno Foso (♔✠▣✹)
+332	Corona del Rey de la Arena (⁂♔◆▣)
+333	Corona del Rey de la Tormenta (ϟ♔▣✠)
+334	Juntas aplastadas
+335	Hierro de cripta (✠⚒)
+336	Escama de dragón de cristal (☀✦◆◐)
+337	El corazón de cristal con calidad legendaria se vuelve un amplificador arcano perfecto, aumentando en # la CD de conjuros de todos los efectos del arma y absorbiendo conjuros de nivel bajo.
+338	El corazón de cristal con calidad mítica se vuelve el canalizador arcano definitivo.
+339	La lente de cristal con calidad legendaria alcanza una claridad óptica perfecta.
+340	La construcción de cristal sobre cristal crea puntos de fractura por resonancia armónica.
+341	La energía de conjuro almacenada en el maná cristalizado se libera de forma pasiva en cada descanso.
+342	Ctrl+K ahora también encuentra materiales, monstruos, cosechas, piezas de objetos, libros y reglas; cada ventana tiene un ? que la explica.
+343	Astucia
+344	Curado (-# a las tiradas de daño).
+345	Maldito (-# a las tiradas de ataque).
+346	Los clientes te cuentan más
+347	Lente de cíclope (◈◎)
+348	Tirada de salvación de Constitución CD # o apresado durante # turno.
+349	CD -#
+350	Las CD suben más despacio de lo que mejoran los personajes, así que los herreros mejoran en la forja al subir de nivel: una técnica media falla aproximadamente el #% de las veces con un personaje nuevo y aproximadamente el #% en Mítico.
+351	Conjuro diario.
+352	El daño inferior a # nunca rompe tu concentración.
+353	El daño hecho es real.
+354	El daño de esta hoja viene de fuera de la física normal del multiverso
+355	El daño recibido se borra como si nunca hubiera ocurrido.
+356	Azul oscuro casi negro, de las profundidades: poder de atadura.
+357	Zarcillos oscuros se ven tirar del cadáver hacia el portador.
+358	Visión en la oscuridad de # pies (o +# pies si ya la tienes), y no te pueden sorprender mientras estés despierto.
+359	Visión en la oscuridad de # pies.
+360	Visión en la oscuridad de # pies (o +# pies si ya la tienes).
+361	Visión en la oscuridad de # pies, inmune a quedar asustado.
+362	La visión en la oscuridad no puede verte.
+363	Armazón de madera oscura trabajado con fundición a la cera perdida: su esencia compartida fluye fiel.
+364	La ligereza sobrenatural de la madera oscura, canalizada por una cuerda infundida de espíritu, hace del arco una extensión del cuerpo del portador.
+365	Correr como acción adicional.
+366	Perla de rocío del alba (✚☀✿)
+367	Hoja del alba / Disparo solar / Égida del alba / Sello solar / Sello solar / Sello solar / Sello solar / Sello solar / Sello solar / Sello solar / Sello solar / Sello solar
+368	Luz del día y Rayo de sol una vez por descanso largo; +#d# de fuego en los conjuros; prende con un crítico
+369	Luz del día y Rayo de sol una vez por descanso largo; ventaja en las salvaciones contra el sueño y las ilusiones
+370	Luz del día y Rayo de sol una vez por descanso largo; los aliados a # pies o menos ganan +# a las salvaciones
+371	Luz del día y Rayo de sol una vez por descanso largo; Orden imperiosa una vez por descanso corto
+372	Luz del día y Rayo de sol una vez por descanso largo; Restablecimiento mayor una vez por descanso largo
+373	Luz del día y Rayo de sol una vez por descanso largo; afortunado: # puntos de suerte por descanso largo
+374	Luz del día y Rayo de sol una vez por descanso largo; recupera un espacio de nivel #, #/descanso largo
+375	Luz del día y Rayo de sol una vez por descanso largo; repite una salvación fallida, #/descanso
+376	Luz del día y Rayo de sol una vez por descanso largo; Revivir una vez por descanso largo
+377	Luz del día y Rayo de sol una vez por descanso largo; ves a través de las ilusiones a # pies o menos
+378	Luz del día y Rayo de sol una vez por descanso largo; Guardianes espirituales una vez por descanso largo
+379	Aquí pasan los días, con los viajes y con el calendario.
+380	Pensamiento de un dios muerto (◈❃◎✠✦)
+381	Agua muerta
+382	Campana del toque de difuntos (✠♪❃∅)
+383	Anillo del señor de la muerte (✠♔❃∞❧)
+384	Máscara mortuoria del señor de la plaga (❧✠◈)
+385	Lamento de muerte
+386	Toque de difuntos / Flecha del destino / Placas de tumba / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales / Libro de los finales
+387	Pacto sin muerte
+388	Andanada sin muerte
+389	Lingote de descomposición (❧❥)
+390	Esquirla de descomposición (❧ϡ♔)
+391	Decide el resultado de cada paso para un momento de la historia; los dados se siguen mostrando
+392	Decide lo que pasa antes de que pase, para un momento de la historia.
+393	Descifra una escritura o runa que nadie más supo leer.
+394	Dedica una forja a un dios, forja a medianoche, con luna llena o en una tormenta, o deja que el clima real de donde juegas afecte al yunque.
+395	Corteza profunda (≈)
+396	Entramado de cristal profundo (◈◆◎)
+397	Escama de dragón profundo (◉◈☾✥)
+398	Lingote profundo (≈)
+399	Esquirla profunda (≈❃)
+400	Se forman grietas profundas por todo el metal.

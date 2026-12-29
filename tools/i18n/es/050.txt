@@ -1,0 +1,399 @@
+1	No necesita combustible ni aire.
+2	No roba la vida
+3	Termina por sí solo.
+4	Termina con la sesión (o aquí): el ganador gana # de renombre y el derecho a presumir.
+5	Le gusta ver cómo un plan funciona poco a poco.
+6	Espera que lo admiren y recompensa la lealtad.
+7	Está cálido como la piel y le gusta que lo sostengan.
+8	Termina tus frases y se enfurruña cuando actúas por instinto.
+9	Gana experiencia en cada descanso largo, y puedes darle más por grandes hazañas.
+10	Se vuelve callado y pesado cuando actúas con ira.
+11	Sale bien.
+12	Desgasta los problemas hasta que ceden.
+13	Gruñe a los desconocidos y ronronea cuando ganas.
+14	Suena más fuerte y más salvaje a medida que sube la Inestabilidad, y cambia con la ciudad.
+15	Ha detenido todos los golpes durante mil años.
+16	Odia que le metan prisa y le encanta mantener una línea.
+17	Cura
+18	Ayuda en el banco en las forjas de ese jugador y aprende de cada una (sube de nivel con #, #, # y # forjas o recados).
+19	Ayuda.
+20	Guarda tres espacios de conjuro de nivel # que se recargan al amanecer; cualquier criatura sintonizada puede lanzar con ellos un conjuro de forja del objeto.
+21	Tararea en la batalla y se enfurruña en silencio.
+22	Zumba más caliente cuando dudas y quiere acabar rápido cada combate.
+23	Tararea nanas y olvida qué día es.
+24	Ignora la propiedad Carga y la desventaja a distancia larga.
+25	Se suma automáticamente a cada prueba de forja.
+26	Está casi vivo
+27	Está muy oscurecido para todos menos para ti.
+28	Está desactivado salvo que lo actives aquí, y se detiene al cerrar la página.
+29	Se libera al impactar.
+30	A veces no está exactamente donde lo dejaste.
+31	Está cálido y susurra nombres.
+32	Entra en el arsenal como objeto importado, así que se puede dar a un jugador, engastar, reforjar o enviar a los móviles como cualquier objeto forjado.
+33	Conserva hasta tres de sus esencias, entra en la tabla de materiales de la forja que elijas (como material casero) y va al códice de descubrimientos de la mesa con su descubridor, que gana # de renombre.
+34	Le encantan los tiros largos y se aburre cuando juegas sobre seguro.
+35	Nunca suelta nada, ni a nadie.
+36	Nunca habla más alto que un susurro y le disgusta la jactancia.
+37	Abre una técnica única en el siguiente paso de técnica, y si el objeto sobrevive a su Despertar, gana un poder único que ningún otro objeto tiene.
+38	Atraviesa a los aliados sin dañarlos, como si fueran fantasmas para él.
+39	Se reproduce en la TV, y su portador gana # de renombre.
+40	Señala tu trabajo y espera.
+41	Recuerda a todos los que lo han sostenido, y los llora un poco.
+42	Sube con el trabajo Temerario, las técnicas exigentes (CD base #+: +#, #+: +#, marcadas ⚠), los fallos (+#), los # naturales (+#), los malos eventos (+#), la Discordia de esencias y la Paradoja, y los riesgos de rotura.
+43	Funciona en la zona de pruebas, así que tu forja real queda intacta y los jugadores no ven nada.
+44	Guarda una copia, puede copiar el resumen o publicarlo en Discord, muestra "Sesión terminada" en la TV y los móviles, y empieza la siguiente sesión.
+45	Da luz tenue como la luz de la luna sobre el agua; puedes respirar cualquier aire empapado de lluvia.
+46	No muestra nada que los jugadores no puedan ver, así que puedes dejarlo en la mesa.
+47	Aparece en la TV, en las publicaciones de Discord y en los móviles de los jugadores.
+48	Muestra la forja actual, los pasos, las tiradas según llegan, la hora y el mundo, todo grande y fácil de leer, y se une a tu mesa como el móvil de un jugador.
+49	Cura poco a poco sus propios arañazos y le disgusta matar sin necesidad.
+50	Huele un poco a hojas mojadas y le gustan las cosas viejas.
+51	Dice tus secretos en voz alta en los peores momentos (el DM decide cuándo).
+52	Se acelera a medida que sube la Inestabilidad.
+53	Se hincha en el Despertar.
+54	Se hincha de confianza y se deshincha en la duda.
+55	Toma un poder al azar de cada uno y gana un poder salvaje propio.
+56	Habla en sueños, y a veces sabe cosas
+57	Te dice cuándo mientes, incluso a ti mismo.
+58	Hace un leve tictac y odia llegar tarde.
+59	Se desbloquea cuando se cumple la condición
+60	Despierta en el Despertar.
+61	Se calienta con los éxitos Excelentes (+#) y Legendarios (+#), los # naturales (+#) y los finales tranquilos y Serenos (+#).
+62	Se calienta cuando proteges a los débiles y se apaga cuando mientes.
+63	Susurra nombres que nunca le dijiste.
+64	Funciona nueve veces, y luego nunca más.
+65	Se preocupa por tus heridas más que tú.
+66	Los nombres de los objetos crecen
+67	Los objetos envejecen con sus dueños y ganan poderes de Pátina a las #, # y # sesiones; 🌳 árbol genealógico del objeto (Vida del objeto)
+68	Los objetos de nivel # o más pueden empezar una misión legendaria: tres pasos que terminan en una forma final (+# a impactar y al daño y un estallido de su esencia una vez por descanso).
+69	Los objetos se hacen famosos al nivel #, tras tres hazañas o con rareza legendaria.
+70	Los objetos forjados a partir de ahora recuerdan la ciudad.
+71	Objetos de VD menos # hasta el VD, de cualquier forja, con el tema de arriba.
+72	Los objetos se hacen más fuertes a medida que avanza la campaña, así que la forja sigue valiendo la pena.
+73	Los objetos que pudo impactar se listan una vez en el registro.
+74	Objetos hechos con otros objetos
+75	Los objetos de esencias opuestas que llevan jugadores distintos reaccionan entre sí.
+76	Los objetos del tercer nivel en adelante despiertan con # eco, los niveles más altos con # o #.
+77	Los objetos del tercer nivel en adelante despiertan con # a # poderes latentes sacados de sus esencias.
+78	Los objetos del tercer nivel en adelante despiertan con un Eco más.
+79	Los objetos reaccionan a D&D Beyond: con la extensión, un # o un # natural hace que el objeto del jugador reaccione en su móvil y en la TV, y tres golpes perfectos le dan al objeto una hazaña.
+80	Los objetos reciben muescas por los # naturales, los golpes aplastantes o el ácido (añádelas aquí).
+81	Objetos que salieron del juego con su historia.
+82	Los objetos que necesitan sintonización mantienen sus poderes dormidos hasta que el portador se sintoniza.
+83	Objetos que tus jugadores han pedido desde su página.
+84	Se conservan los objetos, los jugadores, el renombre y los materiales.
+85	Sus ataques y ataques de conjuro ignoran la cobertura media, y da luz de estrellas a voluntad.
+86	Sus ataques y conjuros ignoran la resistencia, y una vez por descanso largo invoca un meteorito: #d# de fuego y contundente en un radio de # pies a # pies o menos (salvación de Des. mitad).
+87	Su portador tiene ventaja en las tiradas de salvación de muerte.
+88	Su bonificador (+# a +#) se suma automáticamente a cada prueba de forja; nadie lo tira.
+89	Sus colores cambian con el humor del portador
+90	Su esencia principal le da un poder que crece al subir de nivel.
+91	Sus desventajas también escalan
+92	Sus esencias cuentan doble para la Resonancia, y la mayoría de vínculos dependen de él.
+93	Sus esencias se unen al material (+# cada una) y su pasivo se une al objeto como poder.
+94	Sus esencias marcan la dirección de toda la forja.
+95	Su ojo aún sigue el movimiento
+96	Su nombre parpadea en la TV.
+97	Sus tres siguientes salvaciones contra ti se hacen con desventaja.
+98	Su dueño puede convertirse en una sombra viviente a voluntad: invisible en luz tenue, inmune al daño no mágico durante # minuto, una vez por descanso largo.
+99	Su dueño no puede quedar hechizado ni asustado, y una vez por descanso largo puede entrar en el sueño de una criatura para hablar con ella.
+100	Su dueño no puede sufrir cansancio.
+101	Su dueño gana competencia en todas las habilidades que tiene el herrero.
+102	Su dueño tiene visión verdadera de # pies mientras lo sostiene.
+103	Su dueño recupera # PG cada vez que hace un impacto crítico.
+104	Su gente recuerda.
+105	Su precio está escrito en la hoja con escarcha.
+106	Sus sirvientes vendrán a recuperarlo.
+107	Sus cosas se guardan aparte de las de los jugadores reales.
+108	Su toque ralentiza
+109	Sus dos esencias añaden +# a cada forja empezada allí, los materiales locales aparecen en su mercado, y tu reputación allí crece con cada objeto forjado (+#), encargo entregado (+#) y venta en subasta (+#).
+110	Duramen de jade (✿✥)
+111	Picos escarpados de Aundair donde los eruditos de Arcanix cartografiaron el Anillo de Siberys.
+112	Garra de jaguar (✥☾)
+113	Azabache trabajado con engaste de hueso
+114	Gafado (-# a las tiradas de ataque).
+115	Gracia de Jorasco
+116	Los diarios se rellenan a medida que forjan los jugadores.
+117	Juicio
+118	Solo un buen golpe limpio.
+119	El mandoble de Karrn el Conquistador, roto en el asedio de Thaliost
+120	Mantén una forja, un hogar o una pira encendidos durante toda una noche de tormenta.
+121	Cumple una promesa que te ata durante un año.
+122	Cumple un voto durante un año y un día.
+123	Mantén los objetos terminados dentro de la guía de rarezas de la GDM de # para el nivel del grupo
+124	Mantén el metal en la franja dorada del indicador de calor.
+125	Quédate con los que uses.
+126	Mantén esta forja abierta mientras juegas
+127	Vela a los muertos durante toda una noche.
+128	No pierdas los nervios mientras un amigo cae a tu lado.
+129	Fibra de algas (≈✿)
+130	Llave de la Puerta del Cielo (✦∞▣◷)
+132	Fragmento de Khyber trabajado con atadura de sombra
+133	Polvo de horno (✹◆◆)
+134	Vidrio de horno (✹)
+135	Mena de horno (✹⁂)
+136	Espíritu del horno en un tarro (✹❃▣)
+137	Amable y quisquilloso.
+138	La Resonancia afín (misma esencia dominante) sigue funcionando como antes.
+139	Musgo luminoso del reino (✿☀❧)
+140	Temple del hacedor de reyes
+141	Matarreyes / Arco largo real / Guardia real / Cetro regio / Cetro regio / Cetro regio / Cetro regio / Cetro regio / Cetro regio / Cetro regio / Cetro regio / Cetro regio
+142	¿Arrodillarse?
+143	Lingote del tañido (✠☾)
+144	Tinta de kraken trabajada con aguja de marea
+145	Llamado por el kraken
+146	Temple en tinta de kraken
+147	Cámara de Kundarak
+148	Vidrio de lago (≈◎)
+149	Lagos, ríos e incluso el barro se vuelven suelo firme bajo los pies del portador.
+150	El laminado con calidad legendaria crea capas tan perfectamente unidas que las palas se vuelven indestructibles.
+151	El laminado con calidad mítica crea capas de tal densidad que el portador se convierte en una máquina de asedio.
+152	No acertar nada añade +# de Inestabilidad.
+153	Farol de las almas perdidas (❃☀∞)
+154	Lapislázuli trabajado con engaste flotante
+155	Las partes más grandes del guardado
+156	El corte láser con calidad básica crea un haz enfocado que mejora la precisión.
+157	El corte láser con calidad excelente logra tal precisión que los impactos críticos son automáticos.
+158	El corte láser con calidad legendaria logra tal precisión que cada #-# en los ataques de conjuro se convierte en impacto crítico.
+159	El corte láser con calidad mítica logra tal precisión que cada conjuro crítico se convierte automáticamente en impacto crítico.
+160	Último verso
+161	Las forjas posteriores allí tienen una probabilidad de # entre # de encontrarse con el fantasma de ese herrero, que reta al nuevo herrero a un duelo de destreza (d#
+162	Se ríe de cada error.
+163	Risas, música y una puerta que no estaba ahí.
+164	Perla de lava (✹≈◆)
+165	Mena de la ley (▣)
+166	Esquirla de la ley (▣)
+167	Corazón de plomo trabajado con voluntad firme
+168	Dirige, y te seguirán.
+169	Descubre un secreto que ninguna criatura viva debía conocer.
+170	Aprende una canción en un idioma que no habla nadie vivo.
+171	Aprende un conjuro de nivel # o inferior de cualquier clase; lánzalo una vez por descanso largo.
+172	Apréndelas con misiones, el DM o # fragmentos de # naturales y objetos Legendarios.
+173	Atado con correa (-# a las tiradas de daño).
+174	Las almohadillas de cuero se adaptan perfectamente al cuerpo del portador.
+175	Deja leves marcas de quemadura o escarcha donde reposa por la noche.
+176	Vidrio sanguijuela (❥ϡ)
+177	Piedra sanguijuela (❥ϡ)
+178	Los eventos legendarios y los métodos antiguos ocurren el doble de a menudo.
+179	Legendario solo necesita CD
+180	Los resultados Legendarios añaden # de esencia y los # naturales añaden #
+181	Los materiales legendarios, míticos, selectos y de patrón son muy fuertes: forman un Vínculo mítico con cada técnica que comparte una esencia, nunca un defecto, y añaden +# en el Despertar y un poder de Núcleo mítico.
+182	Legión inquebrantable
+183	Deja que un segundo DM siga y ayude desde su propio dispositivo
+184	Deja que beba la luz de una estrella moribunda (o el último aliento de un dragón).
+185	Déjalo trabajar.
+186	Déjame ayudar.
+187	Déjame.
+188	Deja que algo bello se pudra en lugar de usarlo.
+189	Deja que el clima real de donde juegas afecte al yunque
+190	Que se rompan contra nosotros.
+191	Que vengan a nosotros.
+192	Nivel #: +# Punto de Forja al principio de cada forja
+193	Nivel #: +# Punto de Forja más al principio
+194	Nivel #: +# más en cada Despertar (+# en total)
+195	Nivel #: una forja Legendaria: +# más en cada Despertar (+# en total)
+196	Nivel #: se ignora la primera Inestabilidad de cada forja
+197	Nivel #: la primera prueba de cada forja es # más fácil
+198	Nivel #: las dos primeras pruebas de cada forja son # más fáciles
+199	El nivel IV (#+) y el V (#+) añaden un poder Ascendente y uno Cumbre.
+200	Niveles #–#: Poco común
+201	Niveles #–#: los objetos siguen siendo Poco comunes (Raro solo con un # natural en el Despertar)
+202	Niveles #–#: los objetos siguen siendo Poco comunes; un # natural en el Despertar todavía puede dar un Raro (cámbialo en ⚙ Todos los ajustes).
+203	Sube de nivel con #, #, #, # PX.
+204	Los niveles desbloquean poderes.
+205	Ojo de leviatán (≈◈◎✠)
+206	Piedra del corazón de leviatán (≈ϟ◆✠)
+207	Placas de leviatán
+208	Escama de leviatán (≈ϟ)
+209	Armadura de escamas de leviatán trabajada con casco de tablas solapadas: su esencia compartida fluye fiel.
+210	Ojo del leviatán (≈◎✥)
+211	Campana del bibliotecario (∅▣)
+212	Filacteria rota de liche (✠◷◈❃)
+213	Vínculo vital.
+214	La Vida y la Sombra ganan +# en cada éxito.
+215	La Vida gana +# en cada éxito.
+216	Vida o Radiante # o más, despertado de una forja Serena.
+217	Vida, ❥ Carne
+218	Los grabados de luz emiten una iluminación constante que destruye las propiedades de fundirse con la sombra de la espina sombría.
+219	Los grabados de luz emiten fotones que chocan con la naturaleza oscura de la madera del vacío.
+220	Tamaño de forja Ligero, menús de principiante, y los eventos de caos se resuelven solos.
+221	Hierro sin luz (⚒☾∅)
+222	Relámpago una vez por descanso corto; +#d# de fuego en tus conjuros
+223	Relámpago una vez por descanso corto; +#d# radiante contra infernales y muertos vivientes
+224	Relámpago una vez por descanso corto; visión en la oscuridad # pies
+225	Relámpago una vez por descanso corto; afortunado: # punto de suerte por descanso largo
+226	Relámpago una vez por descanso corto; velocidad nadando igual a la velocidad caminando
+227	Relámpago una vez por descanso corto; oleada salvaje con un crítico (puedes elegir conservarla)
+228	Temple del relámpago
+229	Vidrio de arena de relámpago (ϟ⁂)
+230	El relámpago salta sin cesar de la hoja a los objetos metálicos cercanos.
+231	El relámpago atraviesa el canalizador sin hacer daño, convirtiendo al lanzador en una zona eléctrica nula.
+232	Un rayo cae tres veces en la chimenea.
+233	Como Primera forja, pero la mesa también tira los eventos.
+234	Como un árbol que se cura alrededor de una herida, las fibras de la madera se vuelven a tejer.
+235	Le gustan Corona, Orden, Radiante, Hierro; no le gustan Caos, Veneno, Sombra
+236	Le gustan Vida, Bestia, Marea, Bálsamo; no le gustan Podredumbre, Llama, Vacío
+237	Le gustan Radiante, Vida, Bálsamo, Orden; no le gustan Sombra, Podredumbre, Vacío, Perdición
+238	Le gustan Sombra, Silencio, Suerte, Veneno; no le gustan Orden, Verdad, Radiante
+239	Prepara momentos y lánzalos con un toque
+240	Prepara momentos antes de la sesión y lanza cada uno con un toque en el momento justo.
+241	La línea de visión es el único límite.
+242	Tela de lino trabajada con tejido liso
+243	Líneas de la Profecía Dracónica reveladas por objetos legendarios
+244	Perla del eslabón (∞⚒ϟ)
+245	Enlaza tu forja con la de otro DM
+246	Enlaza tu forja con la de otro DM.
+247	Enlazar mesas funciona en la web de tu forja (la dirección de Cloudflare), no desde un archivo ni desde la página de Claude.
+248	El núcleo líquido con calidad legendaria crea un núcleo de metal líquido que cambia de forma.
+249	Escucha a solas durante una hora el silencio entre las estrellas.
+250	Encendido (-# a las tiradas de ataque).
+251	Encendido (-# a las tiradas de daño).
+252	Sonidos de forja en directo y un yunque animado en la TV
+253	Azufre vivo (✹◆❧)
+254	Constelación viva (✦◎✤☀)
+255	Núcleo de piedra viva trabajado con molde de arena
+256	Fondo de forja vivo (brilla con la Inestabilidad, humo en los fallos, sacudidas con un # natural)
+257	Injertos vivos de los daelkyr, encontrados en Khyber, en ruinas dhakaani o en cultistas del Dragón de Abajo.
+258	Metal vivo
+259	El acero vivo ya se repara solo poco a poco.
+260	Las propiedades regenerativas del acero vivo necesitan una atmósfera para funcionar.
+261	El tejido vivo alrededor de la herida se ennegrece y se pudre.
+262	Las enredaderas vivas con calidad legendaria crean una red vegetal consciente que cura automáticamente al lanzador.
+263	Mundo vivo (menú Mundo): los objetos que vendes, regalas o pierdes siguen viajando y envían noticias; # clientes con historia llegan con un problema y te enteras de cómo le fue a tu objeto; la ciudad tiene prosperidad, miedo, fama y orden que cambian con tu trabajo, fijan los precios y el equipo de la guardia; # decisiones permanentes marcan la forja; y la 🏺 cámara del legado lleva objetos a tu siguiente campaña como reliquias antiguas.
+264	La carga es gratuita y el portador gana un ataque adicional por turno.
+265	Filo de la estrella polar
+266	¿Probabilidades remotas?
+267	La mira larga con calidad legendaria crea una óptica de precisión que amplía el alcance # pies y da la capacidad Ojo de águila.
+268	La mira larga con calidad mítica se convierte en la óptica de francotirador definitiva.
+269	Mírale las manos.
+270	Busca partes dañadas del guardado y repáralas
+271	Contempla algo que no debería verse y supera una salvación de Sab. CD #.
+272	Golpe en bucle
+273	Escamas sueltas
+274	Señor de las tormentas
+275	Los miembros perdidos vuelven a crecer en # hora.
+276	Métodos perdidos que aparecen por azar en un paso posterior
+277	Técnicas perdidas que aparecen por azar (aproximadamente # forja de cada #) en un paso de técnica posterior.
+278	¡Más fuerte!
+279	¡Más fuerte, y de corazón!
+280	Le encanta el trabajo de ϟ Tormenta.
+281	Le encanta el trabajo de ※ Caos.
+282	Le encanta el trabajo de ⁂ Arena.
+283	Le encanta el trabajo de ∅ Silencio.
+284	Le encanta el trabajo de ≈ Marea.
+285	Le encanta el trabajo de ▣ Orden.
+286	Le encanta el trabajo de ◆ Piedra.
+287	Le encanta el trabajo de ◈ Mente.
+288	Le encanta el trabajo de ◉ Vacío.
+289	Le encanta el trabajo de ◐ Sueño.
+290	Le encanta el trabajo de ◷ Tiempo.
+291	Le encanta el trabajo de ☀ Radiante.
+292	Le encanta el trabajo de ☾ Sombra.
+293	Le encanta el trabajo de ♪ Canción.
+294	Le encanta el trabajo de ⚒ Hierro.
+295	Le encanta el trabajo de ✠ Perdición.
+296	Le encanta el trabajo de ✤ Suerte.
+297	Le encanta el trabajo de ✥ Bestia.
+298	Le encanta el trabajo de ✦ Éter.
+299	Le encanta el trabajo de ✹ Llama.
+300	Le encanta el trabajo de ✿ Vida.
+301	Le encanta el trabajo de ❃ Espíritu.
+302	Le encanta el trabajo de ❄ Escarcha.
+303	Le encanta el trabajo de ❥ Carne.
+304	Le encanta el trabajo de ❧ Podredumbre.
+305	Madera de la suerte trabajada con afinación salvaje
+306	Borla de la suerte trabajada con tejido de canción
+307	Esencia afortunada
+308	Lingote de calma (◐)
+309	Esquirla de calma (◐)
+310	Corazón de lobo lunar (✥☀☾❥)
+311	Nv. #: # Fragmento Estelar
+312	Nv. #: # Fragmentos Estelares
+313	Nv. #: # po
+314	Nv. #: un plano de material
+315	Nv. #: el título "Campeón de la temporada
+316	Nv. #: el título "Oficial de la temporada
+317	Hecho con la última rama de un árbol del mundo quemado.
+318	Proyectil mágico dirigido a ti rebota. "+#d# Tipo de daño": daño extra de la esencia principal del objeto.
+319	Conductividad mágica #/#
+320	El pegamento mágico funde para siempre la armadura con el alma del portador.
+321	El temple mágico introduce en las tablillas una energía inestable que socava su integridad estructural.
+322	Magia.
+323	La oscuridad mágica no bloquea tu visión.
+324	La oscuridad mágica no te estorba.
+325	Acero de magma (✹⚒)
+326	Lente de vidrio de magma (✹◎☀)
+327	Haz antes una copia si puede que lo quieras de vuelta.
+328	Haz un trato con algo que vive en la oscuridad, y cúmplelo.
+329	Haz cada prueba más fácil o más difícil para tu mesa
+330	Que sea rápido.
+331	Haz un ataque extra cada turno; recuperas # PG cada vez que recibes daño de fuego de ninguna otra fuente.
+332	Haz que se arrodillen.
+333	Haz que se sientan orgullosos.
+334	Haz dos ataques con una acción de Ataque una vez por turno.
+335	Inventa un plan sobre la marcha, y que funcione.
+336	Cuerda de pelo de mamut (✥◆)
+337	Marfil de mamut (❄✥)
+338	Colmillo del rey mamut (✥❄◆)
+339	Colmillo del rey mamut (❄✥♔)
+340	Cristal de maná (✦◈)
+341	Corteza de melena (✥)
+342	Vidrio de melena (✥)
+343	Los objetivos marcados reciben +#d# de daño y el portador gana visión verdadera de # pies para rastrearlos.
+344	Día de mercado #.
+345	Perla de médula (❥❧ϡ)
+346	Hilo de médula (❥✠)
+347	Curar heridas en masa #/día, los enemigos a los que perdonas te deben un favor
+348	Curar en masa #/semana: las runas del Toque divino canalizan energía divina pura que sale en una ola de restauración, curando al portador y a todas las criaturas amigas a # pies o menos hasta # puntos de golpe cada una.
+349	Curar en masa una vez al mes.
+350	Palabra curativa en masa a nivel #, puntos de golpe temporales
+351	Sugestión en masa sobre multitudes enteras a la vez.
+352	Sugestión en masa una vez por descanso largo; los aliados a # pies o menos ganan +# a las salvaciones
+353	Sugestión en masa una vez por descanso largo; afortunado: # puntos de suerte por descanso largo
+354	Sugestión en masa una vez por descanso largo; repite una salvación fallida, #/descanso
+355	Sugestión en masa una vez por descanso largo; ves a través de las ilusiones a # pies o menos
+356	Sugestión en masa una vez por descanso largo; Guardianes espirituales una vez por descanso largo
+357	Sugestión en masa una vez por descanso largo; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+358	Sugestión en masa planta pensamientos irresistibles en multitudes enteras.
+359	Inspiración en masa
+360	Una enorme ampliación del alcance y daño extra a distancia extrema hacen del portador un dios del combate a larga distancia.
+361	El temple de nivel maestro da el poder para activarlo del todo.
+362	Momentos de obra maestra
+363	Mutaciones de obra maestra con # naturales, 💥 accidentes de forja con # naturales, ⚗ combinaciones de materiales, 💰 compradores que pujan, 🎯 recompensas por objetos, ⚔ duelos de objetos, 🏰 la forja sube de nivel, 🧬 árboles genealógicos, 🌟 movimientos característicos, ⏱ el desafío de forja del grupo y 🕯 encargos malditos.
+364	Afinidad de material
+365	Memoria del material
+366	Los materiales y las técnicas llevan esencias.
+367	Los materiales pueden acoger o rechazar una técnica, y el martillo recuerda las esencias favoritas de cada herrero.
+368	Telaraña de seda de la matrona (ϡ☾∞∅)
+369	Maximiza un conjuro, #/descanso largo; inspirar: da a un aliado +#d# una vez por descanso corto
+370	Maximiza un conjuro, #/descanso largo; afortunado: # punto de suerte por descanso largo
+371	Visión de Medani
+372	Cúmplelo en una forja jurada a ese patrón para +# de favor y # Fragmentos Estelares.
+373	Cumple sus condiciones en el Despertar para ganar su renombre.
+374	Colmillo de megalodón (≈✥❥)
+375	Funde tres objetos (fallidos, no deseados o rotos) en un objeto nuevo y extraño.
+376	Punto de fusión #/#
+377	Agua de deshielo (-# a las tiradas de daño).
+378	Hoja de la misericordia / Flechas curativas / Placas de la misericordia / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador / Canalizador del sanador
+379	Acabado de la misericordia
+380	El metal brilla del rojo al blanco incandescente mientras se forja, y los objetos sin terminar se rellenan desde una sombra.
+381	El metal brilla rojo, naranja y luego blanco incandescente a medida que avanza la forja
+382	Los metales se funden demasiado rápido y las esencias arden con fuerza.
+383	Las microfracturas se propagan por el entramado cristalino, creando puntos débiles en toda la armadura.
+384	Fibras de hierro microscópicas se vuelven a tejer sin cesar, y esta propiedad regenerativa se extiende al portador mientras sostiene el arma.
+385	Fuego de pleno verano
+386	Explosión mental
+387	Flor de la mente trabajada con infusión arcana
+388	Coral de la mente (◈◉)
+389	Tinta de azotamentes trabajada con esfera de reloj
+390	Miembro mental
+391	La Mente gana +# en cada éxito, y cada Fusión vale +# más en el Despertar.
+392	Caparazón de engendro devoramentes (◈✠◉)
+393	Orbe de pensamiento devoramentes (◈♔∞)
+394	Hoja mental / Buscapensamientos / Escudo mental / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico / Corona del psiónico
+395	Vidrio de espejismo (⁂◐)
+396	Aceite de espejismo (⁂◐※)
+397	Escama de espejismo (⁂)
+398	Vidrio de ciénaga (❧)
+399	Perla de ciénaga (≈❧)
+400	Plata de espejo (◎☀)

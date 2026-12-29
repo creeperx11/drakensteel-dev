@@ -1,0 +1,400 @@
+1	Crece.
+2	Crecido del último árbol de un bosque muerto.
+3	Crecido, no forjado, de una semilla del primer bosque.
+4	Piedra guardiana (◆▣)
+5	A veces llegan noticias del gremio tras un descanso largo.
+6	La cuerda de tripa y las aletas de hueso crean frecuencias de vibración incompatibles.
+7	La cuerda de tripa con calidad legendaria crea la máxima transferencia de energía.
+8	La cuerda de tripa con calidad mítica combina un poder devastador con velocidad.
+9	Núcleo de giroscopio (▣ϟ)
+10	Diente de saga (✠◐)
+11	Nudo de saga (✠∞◈)
+12	La mitad de cada una de sus esencias (máx. #) se traspasa, el linaje cuenta (Generación II, III...), y el alma antigua añade +# de Inestabilidad.
+13	Salón de las leyendas, Salón de la fama, momentos míticos y líneas temporales
+14	Filo santificado
+15	Mena de halo (☀✿⚒)
+16	El modelado con martillo crea microfracturas por todo el vidrio etéreo.
+17	El modelado con martillo abolla y agrieta los sellos de protección, destruyendo su magia protectora.
+18	Las vibraciones del modelado con martillo hacen añicos el corazón de cristal.
+19	Las vibraciones del modelado con martillo hacen añicos la delicada culata de gema.
+20	El temple con martillo endurece las cadenas hasta volverlas quebradizas.
+21	El temple con martillo hace añicos las delicadas incrustaciones de gemas.
+22	El temple con martillo hace añicos estos canales mágicos con fuerza bruta.
+23	La fuerza contundente del temple con martillo agrieta las runas defensivas del bloque de protección.
+24	La fuerza bruta del temple con martillo rompe las uniones adhesivas mágicas.
+25	Reparte cualquier material especial
+26	Repártelos desde 🎁 Repartir, o encuéntralos en expediciones.
+27	Repártelos como botín.
+28	Los metales duros hacen las pruebas más difíciles pero golpean más fuerte; los flexibles perdonan un fallo; los conductores ayudan al Despertar.
+29	Las técnicas más difíciles los hacen más difíciles y una forja Crítica los hace más rápidos.
+30	Más difícil, pero +# en el Despertar si sale Excelente o mejor
+31	Dureza #/#
+32	Cuerda de arpa de los Cuatro Vientos (♪ϟ✦)
+33	Cosecha (cura #d# al matar).
+34	Luna de la cosecha
+35	Cosecha monstruos, envía expediciones o reparte trofeos, y se reúnen aquí.
+36	Aquí se venden las piezas de monstruo cosechadas.
+37	Acelerar como acción adicional una vez por turno.
+38	Acelerar una vez por descanso corto.
+39	Acelerar una vez por turno.
+40	Perla embrujada (❃✤)
+41	Haz que un sacerdote de un dios de la forja lo bendiga al amanecer.
+42	Haz que lo engrase un herrero que haya forjado un objeto Mítico.
+43	Haz que alguien que te quiere le diga tu nombre.
+44	Está mintiendo.
+45	Cabeza del martillo de un dios (⚒♔ϟ❃)
+46	Cara: tu siguiente ataque es un impacto crítico.
+47	Curar una vez por descanso largo; +#d# de fuego en los conjuros; prende con un crítico
+48	Curar una vez por descanso largo; ventaja en las salvaciones contra el sueño y las ilusiones
+49	Curar una vez por descanso largo; afortunado: # puntos de suerte por descanso largo
+50	Curar una vez por descanso largo; Revivir una vez por descanso largo
+51	Curar una vez por descanso largo; haz una acción extra, #/descanso largo
+52	Cruz del sanador trabajada con mano sanadora
+53	Campana sanadora
+54	Los efectos de curación se convierten en daño.
+55	Lingote del corazón (✿)
+56	Corazón de una isla flotante (◆✦▣)
+57	Corazón del Pico Ardiente (✹◆♔✿)
+58	Corazón de la Noche Sin Fin (◉☾∅◷✠)
+59	Corazón del dragón gema (♔◈◆✥)
+60	Corazón de la Reina del Hielo (❄♔∞✠)
+61	Corazón del último oasis (✿≈✚)
+62	Forja del latido
+63	Ámbar de savia del corazón (✿◷)
+64	Injerto de duramen
+65	Esquirla de espejismo de calor (✹◐※)
+66	Acero de calor (⁂✹)
+67	Indicador de calor
+68	Calor en el trabajo.
+69	La soldadura por calor del hierro a temperaturas primordiales transforma por completo la relación del metal con el calor.
+70	El modelado de placas pesadas aprovecha cada gramo de peso.
+71	La tensión pesada con calidad legendaria crea un arco que requiere mucha fuerza pero da un poder devastador.
+72	La tensión pesada con calidad mítica crea el arma definitiva contra criaturas grandes.
+73	La tensión extrema de la tensión pesada es demasiado para una cuerda de seda.
+74	El laminado pesado añade tanto peso que la madera oscura pierde su ligereza característica.
+75	Propiedad Pesada.
+76	Las runas pesadas amplifican las propiedades contra grandes de la perdición de gigantes, añadiendo daño de fuerza que hace tambalearse incluso a los objetivos más grandes.
+77	Las runas pesadas con calidad legendaria canalizan fuerza gravitatoria en cada flecha.
+78	Las runas pesadas con calidad mítica canalizan una fuerza gravitatoria que aplasta incluso a criaturas gargantuescas.
+79	Las runas pesadas talladas en una honda de hueso añaden peso que ralentiza al portador.
+80	Las runas pesadas sobre madera oscura añaden peso que elimina el bonificador de velocidad de la madera oscura e impone una penalización adicional de -# pies a la velocidad.
+81	Hierro forjado en el infierno (✹∞)
+82	Reprensión infernal una vez al día.
+83	Échale una mano.
+84	Ayuda sin que se lo pidan.
+85	Henna trabajada con esfera de reloj
+86	Cuerno del heraldo (♪♔)
+87	Aquí, usa ⤓ Copia del progreso en el arsenal, y restaura ese archivo en la página de Claude para mover tu forja a la nube.
+88	Aquí.
+89	Madera maldita (※✠)
+90	Hoja oculta (ventaja en la primera tirada de ataque).
+91	Esconderse como AA en luz tenue.
+92	Perla de piel (✥ϡ)
+93	Perla de piel (✥✿)
+94	Hilo de piel (✥)
+95	Una Inestabilidad alta hace más difícil el Despertar y puede agrietar el objeto.
+96	Una prosperidad alta sube los precios y trae clientes más ricos.
+97	Las tiradas más altas son mejores.
+98	Piedra rúnica de la colina (◆▣)
+99	Contrata hasta dos en el paso de material
+100	Guardias contratados
+101	Las entradas de la historia que los nombran dicen "un antiguo herrero" en su lugar.
+102	Los impactos hacen +#d# de frío y reducen la velocidad # pies.
+103	Los impactos hacen +#d# de fuerza y la resistencia no los reduce.
+104	Los impactos hacen +#d# de relámpago y +#d# de trueno.
+105	Los impactos hacen +#d# necrótico y el objetivo no puede curarse durante # minuto (salvación de Con. al final de sus turnos).
+106	Los impactos hacen +#d# necrótico.
+107	Los impactos hacen +#d# de veneno y envenenan al objetivo durante # minuto (salvación de Con. al final de cada turno).
+108	Los impactos hacen +#d# psíquico.
+109	Los impactos hacen +#d# radiante contra criaturas que te han mentido.
+110	Los impactos hacen +#d# radiante y dañan por completo a las criaturas incorpóreas.
+111	Los impactos hacen +#d# cortante.
+112	Los impactos hacen +#d# de trueno.
+113	Hmpf.
+114	Escama de escarcha (❄)
+115	Oro del tesoro (♔✤)
+116	Inmovilizar monstruo #/día, los enemigos atados tienen desventaja
+117	Mantén una línea de batalla con tus aliados durante todo un combate.
+118	Defiende solo una puerta, un puente o una línea durante tres asaltos.
+119	Sujeta y modela metal al rojo vivo con las manos desnudas.
+120	Aguanta.
+121	Pétalo de luna hueca (◐✿☾)
+122	Las cámaras huecas con calidad legendaria crean un conducto de alcance infinito.
+123	Ahuecado (-# a las tiradas de daño).
+124	Aura sagrada de # pies (los aliados tienen ventaja en las salvaciones, los enemigos tienen desventaja en los ataques contra los aliados).
+125	El agua bendita y la energía necrótica se aniquilan al contacto.
+126	El agua bendita con calidad legendaria crea un aura divina permanente que fortalece a todos los aliados a # pies o menos y da +# a todas las tiradas de salvación.
+127	El agua bendita infunde al revestimiento de plata una consagración divina.
+128	El agua bendita lo convierte en un arma de juicio divino contra ellos.
+129	El agua bendita purifica por completo el remojo en veneno.
+130	El agua bendita templa el acero de ángel hasta todo su potencial divino.
+131	El temple en agua bendita a este nivel crea un arma consagrada para siempre.
+132	El agua bendita rechaza las propiedades vampíricas del hierro de sangre, creando un arma maldita que perjudica activamente a su portador.
+133	El temple en agua bendita con calidad mítica crea una armadura de puro poder celestial.
+134	El temple en agua bendita la inunda de luz divina.
+135	El temple en agua bendita, combinado con un núcleo de pluma de ángel, crea una armadura de puro origen divino.
+136	La luz divina del agua bendita destruye la conexión del Tejido sombrío con la oscuridad.
+137	Propiedad Rastreadora.
+138	Esquirla de cuerno (✥ϡ❃)
+139	Cuerno de toro trabajado con cadencia de guerra
+140	Suenan los cuernos.
+141	Hilo de la hora (◷)
+142	Colgante de reloj de arena trabajado con montura de relojería: su esencia compartida fluye fiel.
+143	Arena de reloj de arena (◷⁂)
+144	Arena de reloj de arena trabajada con infusión de tiempo
+145	Casa Vol (la marca perdida)
+146	Casas Phiarlan y Thuranni
+147	Flota a # pies.
+148	Flotar a # pies mantiene al portador a salvo por encima del campo de batalla.
+149	Lo famoso que es cada objeto, y cómo reaccionan los PNJ
+150	Lo respetuosa con la ley que es la ciudad.
+151	Cuánto teme la ciudad a la forja.
+152	Lo rica que es la ciudad.
+153	Cómo ha funcionado de verdad la forja en tu mesa.
+154	Cómo funciona la forja, por temas.
+155	Cómo reaccionan los vecinos a los objetos más nuevos del grupo.
+156	Lo conocida que es la forja.
+157	Lo bien que salió la tirada se ve en la escena, desde un rayo dorado con un crítico hasta grietas y humo con un fallo.
+158	Cómo se consiguen fragmentos
+159	Tararea conmigo.
+160	La humedad deforma el cuerpo
+161	Hambre
+162	Hambriento y leal.
+163	Caza una bestia peligrosa y come lo que mataste.
+164	La Marca del cazador con calidad legendaria crea un sistema de rastreo devastador.
+165	La Marca del cazador con calidad mítica crea el sistema de rastreo definitivo.
+166	La Marca del cazador en flechas con aletas de hueso crea un sistema de rastreo que guía la flecha al objetivo marcado y amplifica el daño al impactar.
+167	Pacto del cazador
+168	Cazadores que forjan con hueso, sangre y el espíritu de la presa.
+169	Temple del montero
+170	Silencio / Cuerda susurrante / Malla callada / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa / Escritura silenciosa
+171	Escama del silencio (∅♪)
+172	Esquirla del silencio (∅)
+173	Filo de hidra
+174	Mena del himno (♪∅❧)
+175	Perla del himno (♪≈❧)
+176	Runa del himno
+177	I / II / III con # / # / #
+178	Ya sé lo que van a hacer.
+179	Siempre te veo.
+180	Puedo sentirla.
+181	Puedo sentir tu latido.
+182	Puedo esperar un minuto.
+183	No sé fingir.
+184	Yo no.
+185	Soñé este combate.
+186	Odio esta cueva.
+187	Tengo un presentimiento.
+188	He aguantado cosas peores.
+189	He visto cómo termina esto.
+190	He esperado mil años.
+191	Sé su verdadero nombre.
+192	Lo digo en serio.
+193	Recuerdo este momento.
+194	Te veo.
+195	Huelo el miedo.
+196	Nací para arder, no para esperar.
+197	Fui a algún sitio mientras dormías.
+198	Aguantaré.
+199	El IV añade un poder Ascendente y el V un poder Cumbre, así que un arma de Llama y una armadura de Llama nunca se sienten iguales.
+200	Corona del Emperador de Hielo (❄♔▣∅)
+201	Vidrio de hielo (❄)
+202	Hielo que guarda un momento (❄◷▣)
+203	Armadura de hielo
+204	El emplumado de hielo con calidad legendaria crea flechas que congelan al instante lo que impactan.
+205	El emplumado de hielo con calidad mítica congela al instante y por completo a los objetivos.
+206	Hielo que nunca se derrite, de la Llanura de Hielo
+207	Si una mitad falló, es
+208	Si al menos la mitad de la mesa tiene éxito, la forja se salva (+# Puntos de Forja); si no, +# de Inestabilidad y se pierde el #% del fondo del grupo.
+209	Si se purifica
+210	Si cualquiera de las mitades falló, el vínculo se queda
+211	Si se cumple, el objeto es
+212	Si se apaga, el grupo pierde la mitad de lo que encontró.
+213	Si el canalizador se destruye, la pluma lo vuelve a formar.
+214	Si roban el objeto, o se hace añicos y lo reclamas, al dueño se le paga su valor.
+215	Si te mueves al menos # pies en línea recta antes de impactar, haces +#d# y el objetivo cae derribado (CD # Fue. lo anula).
+216	Forja del corazón de Ignis (✹⚒▣♔)
+217	Piedra de ignición (✹ϟ※)
+218	Ignora la resistencia y la inmunidad.
+219	Ignóralo.
+220	Mal presagio
+221	Ilumina # pies.
+222	Ilumina # pies.
+223	Las ilusiones a # pies o menos de ti parpadean a la vista.
+224	Inmune al miedo y al hechizo.
+225	Inmune a TODAS las condiciones (hechizado, asustado, paralizado, envenenado, aturdido, etc.).
+226	Inmune al ácido.
+227	Inmune a la ceguera.
+228	Inmune al daño de frío.
+229	Inmune al fuego, al veneno y al ácido.
+230	Inmune al fuego.
+231	Inmune al daño de fuerza.
+232	Inmune al daño necrótico y de veneno.
+233	Inmune a lo necrótico y lo radiante.
+234	Inmune al daño necrótico gracias a la saturación radiante.
+235	Inmune a lo necrótico.
+236	Inmune al daño radiante.
+237	Inmune al ácido y al veneno.
+238	Inmune al ácido.
+239	Inmune al ácido; la oscuridad mágica nunca te estorba.
+240	Inmune a todo daño elemental.
+241	Inmune a quedar hechizado, asustado o petrificado.
+242	Inmune al hechizo y al miedo; +# CA contra el primer impacto de cada asalto
+243	Inmune al hechizo y al miedo; +#d# de fuego en los conjuros; prende con un crítico
+244	Inmune al hechizo y al miedo; los aliados a # pies o menos ganan +# a las salvaciones
+245	Inmune al hechizo y al miedo; ata a una criatura con cadenas espectrales (apresada # min), #/descanso
+246	Inmune al hechizo y al miedo; Orden imperiosa una vez por descanso corto
+247	Inmune al hechizo y al miedo; Controlar agua una vez por descanso largo
+248	Inmune al hechizo y al miedo; recupera un espacio de nivel #, #/descanso largo
+249	Inmune al hechizo y al miedo; Revivir una vez por descanso largo
+250	Inmune al hechizo y al miedo; ves a través de las ilusiones a # pies o menos
+251	Inmune al hechizo y al miedo; Piel pétrea una vez por descanso largo
+252	Inmune al hechizo y al miedo; haz una acción extra, #/descanso largo
+253	Inmune al frío.
+254	Inmune a las enfermedades y al veneno.
+255	Inmune al fuego.
+256	Inmune al daño de fuerza.
+257	Inmune al agotamiento por calor.
+258	Inmune al trueno y al relámpago.
+259	Inmune al relámpago.
+260	Inmune al relámpago; tus agarres hacen #d# contundente cada turno.
+261	Inmune a un tipo de daño a tu elección.
+262	Inmune a la petrificación y al movimiento forzado; Restablecimiento mayor una vez por descanso largo
+263	Inmune a la petrificación y al movimiento forzado; afortunado: # puntos de suerte por descanso largo
+264	Inmune a la petrificación y al movimiento forzado; maximiza un conjuro, #/descanso largo
+265	Inmune a la petrificación y al movimiento forzado; repite una salvación fallida, #/descanso
+266	Inmune a la petrificación y al movimiento forzado; Revivir una vez por descanso largo
+267	Inmune al veneno.
+268	Inmune al daño psíquico.
+269	Inmune a los conjuros de nivel # o inferior una vez por descanso largo durante # minuto.
+270	Inmune al elemento del dragón.
+271	Inmune a los efectos del frío extremo.
+272	Inmune al trueno y al relámpago.
+273	Inmunidad a # tipo.
+274	Inmunidad a quedar hechizado; Loreomen (nivel #) a voluntad.
+275	Inmunidad al frío.
+276	Inmunidad al frío; una vez por descanso largo, congela todo en un radio de # pies (CD # Con. o apresado).
+277	Inmunidad al fuego.
+278	Inmunidad al relámpago y al trueno.
+279	Inmunidad al relámpago.
+280	Inmunidad al daño necrótico.
+281	Inmunidad a lo necrótico.
+282	Inmunidad al veneno y a lo necrótico.
+283	Inmunidad al daño de veneno.
+284	Inmunidad al veneno.
+285	Inmunidad a la condición cegado.
+286	Inmunidad a las condiciones hechizado y asustado.
+287	Inmunidad a la condición hechizado.
+288	Inmunidad a la condición envenenado.
+289	Inmunidad al daño de trueno, y tu primer ataque de cada combate tiene ventaja.
+290	Impaciente y orgulloso.
+291	Encarcelamiento (encadenar) una vez en la vida del objeto; +# CA contra el primer impacto de cada asalto
+292	Encarcelamiento (encadenar) una vez en la vida del objeto; Perdición, sin concentración, #/descanso
+293	Encarcelamiento (encadenar) una vez en la vida del objeto; Relámpago una vez por descanso corto
+294	Encarcelamiento (encadenar) una vez en la vida del objeto; Rociada venenosa hace #d#, #/descanso
+295	Encarcelamiento (encadenar) una vez en la vida del objeto; repite una salvación fallida, #/descanso
+296	En un combate, el objeto de un jugador puede despertar: habla, estalla o protege a su portador.
+297	Con luz brillante, el primer ataque contra ti en cada turno tiene desventaja.
+298	En la oscuridad, ilumina un radio de # pies con una cálida luz de estrellas.
+299	En la oscuridad, la hoja brilla débilmente.
+300	A la luz del día, +# pies de velocidad y +# a las tiradas de ataque.
+301	En luz tenue u oscuridad estás ligeramente oscurecido para las criaturas a más de # pies.
+302	A cambio, el portador gana telepatía de # pies y la armadura se convierte en una extensión de su cuerpo.
+303	Con luz, cada corte deja un breve arco de resplandor concentrado.
+304	En la sombra, el portador es prácticamente indetectable.
+305	En el arsenal, da un objeto a un jugador: aparece en su página con todo lo que hace.
+306	En la incursión a la mina, tu lámpara dura # salas más
+307	En la mina, siempre puedes ver una sala por delante
+308	En la ventana de impresión elige
+309	En la oscuridad total, la hoja parece una estrella caída.
+310	Núcleo de inevitable (▣◎∞◷⚒)
+311	Pacto infernal
+312	Moneda de alma infernal (❃∞♔)
+313	Perla de tinta (≈◈)
+314	Tinta de espejos trabajada con aguja de sueño
+315	Piedra de tinta (◈◎)
+316	Los insectos cubren la forja, la calle y el cielo.
+317	Inestabilidad.
+318	En lugar de una comunicación controlada, el portador recibe estática, susurros del vacío y pensamientos intrusivos.
+319	En lugar de volar, el portador gana Acelerar
+320	En lugar de simplemente absorber sangre, la hoja crea un diminuto vacío en el punto de impacto que saca la vitalidad directamente de la fuerza vital del objetivo hacia el portador.
+321	En lugar de proteger al portador, se alimenta de él.
+322	En lugar de repeler a los muertos vivientes, el resplandor corrompido actúa como un faro que los atrae.
+323	En lugar de ver a través de la oscuridad, las energías enfrentadas ciegan al portador.
+324	El seguro cuesta un #% del valor del objeto, una sola vez.
+325	Presencia intimidante.
+326	Invisibilidad #/día: con esta calidad, las propiedades adhesivas del pegamento mágico se extienden a la propia luz
+327	Invisibilidad #/día y visión en la oscuridad de # pies.
+328	Invisibilidad #/día, Evasión contra todos los efectos de área, y visión en la oscuridad hasta # pies.
+329	Invisibilidad una vez por turno.
+330	Invisible durante # asalto después de recibir un impacto, #/descanso.
+331	Invisible durante # asalto después de recibir un impacto, #/descanso; +#d# de fuego en tus conjuros
+332	Invisible durante # asalto después de recibir un impacto, #/descanso; +#d# de veneno en tus conjuros
+333	Invisible durante # asalto después de recibir un impacto, #/descanso; destierra a una criatura # asalto si falla la salvación, #/descanso
+334	Invisible durante # asalto después de recibir un impacto, #/descanso; los enemigos a los que impactas reciben -# a su siguiente salvación
+335	Invisible durante # asalto después de recibir un impacto, #/descanso; afortunado: # punto de suerte por descanso largo
+336	Invisible durante # asalto después de recibir un impacto, #/descanso; resistencia a lo cortante
+337	Invisible durante # asalto después de recibir un impacto, #/descanso; Silencio una vez por descanso corto
+338	Invisible durante # asalto después de recibir un impacto, #/descanso; oleada salvaje con un crítico (puedes elegir conservarla)
+339	Invisible durante # asalto después de recibir un impacto, #/descanso; Zona de verdad una vez por descanso largo
+340	Invisible en la oscuridad.
+341	Invisible en luz tenue y oscuridad hasta que ataques.
+342	Los hilos invisibles con calidad legendaria crean hilos de marioneta telequinéticos que pueden dominar criaturas a distancia.
+343	Invulnerabilidad.
+344	Bellota de hierro (⚒✤)
+345	Hierro de una horca (⚒✠▣)
+346	Pértiga de hierro trabajada con tejido de sarga
+347	El Hierro y la Piedra ganan +# en cada éxito.
+348	El Hierro gana +# en cada éxito, y un Éxito excelente solo necesita CD
+349	Hierro o Piedra # o más, y # vínculos de sinergia activos.
+350	La conductividad del hierro, amplificada por el tallado de runas, crea un campo magnético que absorbe todo relámpago.
+351	La dureza natural del hierro, modelada con una técnica de plegado defensivo, crea un entramado que se repara solo dentro de la estructura de la hoja.
+352	La densidad pura del hierro, modelada con la fuerza sísmica del Golpe de titán, comprime el metal en un entramado impenetrable que absorbe y disipa todos los impactos contundentes.
+353	Hierro, ◷ Tiempo, ▣ Orden
+354	Corteza de hierro (⚒✿)
+355	Madera de hierro trabajada con cadencia de guerra
+356	La densidad antimágica de la madera de hierro suprime la magia salvaje de la hebra feérica.
+357	La densidad extrema de la madera de hierro corta las fibras dimensionales de la seda astral.
+358	La densidad extrema de la madera de hierro fractura la contención mágica de la atadura de esencia.
+359	La densidad extrema de la madera de hierro, enfocada por aletas de hueso que actúan como filos, crea flechas que cortan tanto como perforan.
+360	Daño irreparable.
+361	¿El equipo de un jugador va muy por delante del resto?
+362	¿Hay algún herrero, gremio o patrón al que tu personaje le deba algo?
+363	¿Esto es real?
+364	Número #
+365	Ya estaba así cuando lo encontré
+366	Añade # de cada una de sus esencias; cada técnica añade # con un éxito Básico, # con uno Excelente o Legendario, # con un # natural.
+367	Responde con la verdad en una sola palabra.
+368	Aparece aquí y en la tarjeta de la mesa.
+369	Ataca al lanzador haciéndole #d# de daño psíquico por turno hasta que se le destierre.
+370	Se convierte en una masa grumosa y deforme.
+371	Se convierte en un trozo de metal corriente.
+372	Quema a través del agua y de la protección mágica por igual.
+373	Arde con el calor de un hogar perdido
+374	Te quema por # de daño de fuego cada vez que sacas un # natural con él.
+375	Puede crear luz y estabilizar a los moribundos a voluntad
+376	Puede encender y apagar fuegos a # pies o menos y te avisa del peligro (+# a la iniciativa).
+377	Nunca se puede perder ni romper mientras viva su herrero, y sabe todo lo que sabe su herrero.
+378	Nunca se puede romper, doblar ni desarmar.
+379	No se puede perder, robar ni destruir salvo con su verdadero nombre.
+380	No se oxida, no se pudre ni lo destruye el ácido, y tienes ventaja en las salvaciones contra enfermedades.
+381	No se puede quitar por ningún medio salvo intervención divina o la muerte del portador.
+382	No se puede hacer añicos, fundir ni disolver.
+383	No te lo pueden robar mientras vivas; si se pierde, vuelve a tu mano al amanecer.
+384	Atrapa la luz
+385	Cambia de color con su humor y le encantan las malas ideas.
+386	Cambia cómo funciona la forja para ellos.
+387	Se pega a las víctimas y no se puede apagar por medios normales.
+388	Contiene la esencia de un lugar destruido: una vez por descanso largo, su dueño puede invocar ese lugar a su alrededor durante # minuto (una zona de # pies de terreno difícil para los enemigos, y +# a los ataques de los aliados).
+389	Se enfría con los fallos (−#), los # naturales (−#), el calor Crítico (−#) y los objetos hechos añicos (−#).
+390	Cuesta monedas de la forja salvo que marques "Gratis".
+391	Cuenta como un arma divina
+392	Cuenta los latidos y nunca se deja sorprender.
+393	Cuenta tus pasos y odia las promesas sin cumplir.
+394	Chisporrotea cuando se aburre y le encantan los cielos abiertos.
+395	Cruje y gime con cada movimiento, eliminando cualquier posibilidad de sigilo.
+396	Critica tus conjuros y cita a archimagos muertos.
+397	Desconfía de la magia y respeta un buen mantenimiento.
+398	No solo congela; detiene por completo el movimiento molecular en el punto de contacto.
+399	No solo golpea con precisión
+400	No hace al portador más hábil

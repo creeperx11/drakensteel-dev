@@ -1,0 +1,400 @@
+1	Hoy es nuestro día.
+2	Los puestos de hoy llevan Bellota de hierro (# po), Corteza del momento (# po), Cristal de franqueza (# po), Escama de ruina (# po).
+3	Juntos crean un sistema defensivo que puede parar ataques desde más lejos de lo esperado, con la energía protectora extendiéndose un poco más allá de la superficie física de la armadura.
+4	Juntos crean un sistema de magia de fuego que se mantiene solo.
+5	Juntos crean un escudo de pura voluntad divina alrededor del portador.
+6	Juntos crean un vínculo telepático de doble sentido entre el portador y el espíritu enjaulado, que puede dar información, avisos y consejos mediante una conexión mental constante.
+7	Juntos crean una armadura cubierta de runas brillantes que defienden activamente al portador, y cada símbolo contribuye al bonificador de +# CA.
+8	Juntos crean una armadura que existe en parte en la sombra
+9	Juntos crean la armadura más sagrada posible, con +# CA de protección divina.
+10	Juntos forman un caparazón resistente a los conjuros que desvía los ataques mágicos como la lluvia sobre la piedra.
+11	Juntos dan al portador comunicación telepática con cualquier criatura a su alcance, y la armadura actúa como amplificador psíquico.
+12	Demasiado frío
+13	Demasiado caliente
+14	Rasgado (-# a las tiradas de ataque).
+15	Estandarte de guerra rasgado (♔❃)
+16	Cobertura total, media cobertura, barreras mágicas
+17	Cobertura total, barreras mágicas, blindaje
+18	Recorrido de mi edición (Ayuda): un paseo corto por lo que tiene tu edición.
+19	Polvo de toxina (ϡ)
+20	Viaja por rutas (con eventos de viaje), gana reputación en cada ciudad y obtén esencias de ciudad al empezar las forjas.
+21	Viaja por las líneas
+22	Viajar hace avanzar la fecha los días del trayecto.
+23	Viaja allí para comprar.
+24	Tesoro hecho con materiales de forja, para que el grupo lo traiga de vuelta.
+25	Tesoro para el grupo, hecho con los propios materiales de la forja: oro, materiales raros con los que forjar, gemas para engastes y a veces un trofeo legendario.
+26	Trata cualquier tirada de # o menos en ataques, salvaciones y pruebas como un #, una vez por descanso corto.
+27	Temblores
+28	Bandas tribales, escudo familiar, olas y barcos y # más
+29	Moneda del Rey Embaucador (✤※♔◈◐)
+30	Madera del embaucador (※✤)
+31	Trofeos, hallazgos de expediciones, piezas cosechadas, materiales míticos y gemas
+32	Los trofeos y los materiales de expedición legendarios y míticos nunca se bloquean.
+33	Los materiales de trofeo suman +# más a cada una de sus esencias.
+34	Tregua
+35	Polimorfar verdadero #/semana.
+36	Visión verdadera permanente mientras lo llevas; +# CA contra el primer impacto de cada asalto
+37	Visión verdadera permanente mientras lo llevas; lanza un conjuro sin componentes verbales cada turno
+38	Visión verdadera permanente mientras lo llevas; Orden imperiosa una vez por descanso corto
+39	Visión verdadera permanente mientras lo llevas; Detectar pensamientos a voluntad
+40	Visión verdadera permanente mientras lo llevas; Relámpago una vez por descanso corto
+41	Visión verdadera permanente mientras lo llevas; recupera un espacio de nivel #, #/descanso largo
+42	Visión verdadera permanente mientras lo llevas; repite una salvación fallida, #/descanso
+43	Visión verdadera permanente mientras lo llevas; haz una acción extra, #/descanso largo
+44	Visión verdadera permanente mientras lo llevas; expulsa muertos vivientes como un clérigo de nivel #, #/descanso
+45	Visión verdadera # pies.
+46	El glifo de Visión verdadera con calidad legendaria da una Visión verdadera que llega al Plano Etéreo, permitiendo al portador ver criaturas y objetos etéreos.
+47	El glifo de Visión verdadera con calidad mítica da Visión verdadera permanente a # pies y una vez al día puede canalizar Visión divina
+48	La Visión verdadera atraviesa todas las ilusiones, la invisibilidad y los cambios de forma.
+49	Visión verdadera # pies en todo momento.
+50	Visión verdadera # pies bajo el agua.
+51	Visión verdadera # pies mientras sostienes el objeto
+52	Visión verdadera # pies.
+53	La Visión verdadera a # pies ve a través de todo engaño.
+54	La Visión verdadera llega a # pies, viendo a través de todas las ilusiones, la invisibilidad y las transformaciones.
+55	Confía en mí.
+56	Ojo de vidrio de verdad trabajado con moho de sueño
+57	Agua de verdad trabajada con aguja única
+58	Prueba una campaña ya empezada, a salvo dentro del entorno de pruebas
+59	Prueba aquí cualquiera de los # juegos de artesanía.
+60	Tsunami una vez por descanso largo; los aliados a # pies o menos ganan +# a las salvaciones
+61	Tsunami una vez por descanso largo; Restablecimiento mayor una vez por descanso largo
+62	Tsunami una vez por descanso largo; armadura de hielo: +# CA durante # min, #/descanso
+63	Tsunami una vez por descanso largo; Relámpago una vez por descanso corto
+64	Tsunami una vez por descanso largo; afortunado: # puntos de suerte por descanso largo
+65	Tsunami una vez por descanso largo; recupera un espacio de nivel #, #/descanso largo
+66	Tsunami una vez por descanso largo; Revivir una vez por descanso largo
+67	Tsunami una vez por descanso largo; Piel pétrea una vez por descanso largo
+68	Tsunami una vez por descanso largo; haz una acción extra, #/descanso largo
+69	Corteza afinada (♪)
+70	Cristal afinado (♪)
+71	Diente de gusano de túnel (◆✥❥)
+72	Desactiva materiales y técnicas para crear forjas distintas (una fortaleza enana, un taller élfico, una herrería pirata...).
+73	Activa la barra de indicaciones para tener las tres siguientes en la esquina de la forja.
+74	Convierte una esencia de un objeto terminado en otra
+75	Convierte parte de la esencia de un objeto terminado en otra.
+76	Activa o desactiva que la TV lea en voz alta los objetos nuevos
+77	Activa o desactiva las sugerencias bajo cada paso
+78	Desactívalas para una mesa salvaje.
+79	Desactívalas en Reglas de la forja.
+80	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; +# a la CD de salvación de conjuros
+81	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; +#d# de fuego en tus conjuros
+82	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; +#d# a las curaciones que das
+83	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; ventaja en las pruebas de Carisma con nobles
+84	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; ventaja en las salvaciones contra la confusión
+85	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; Sueño onírico una vez por descanso largo
+86	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; inspirar: da a un aliado +#d# una vez por descanso corto
+87	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; Restablecimiento menor una vez por descanso largo
+88	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; afortunado: # punto de suerte por descanso largo
+89	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; Hablar con los muertos una vez por descanso largo
+90	Expulsa muertos vivientes como un clérigo de nivel #, #/descanso; Zona de verdad una vez por descanso largo
+91	Las filas desactivadas desaparecen de las tablas, los dados y las opciones de los jugadores.
+92	Turquesa trabajada con fundido en arena
+93	Caparazón del Dios Tortuga (≈◆✿✚)
+94	Dos veces por descanso largo, después de que se tire un d# a # pies o menos, decide si tiene éxito o falla.
+95	Dos veces vivido
+96	Guijarro gemelo (◈✤)
+97	Dos materiales cristalinos frágiles combinados crean puntos de resonancia armónica catastróficos.
+98	Dos casas nobles se pelean en la calle de fuera.
+99	Dos jugadores golpean por turnos en sus móviles para ganar Puntos de Forja
+100	Dos disparos por turno en lugar de uno.
+101	Dos reinos en guerra firman la paz en tu forja, porque es terreno neutral.
+102	Escribe una orden para probarla, p. ej. forja siguiente
+103	Escribe la ciudad donde juegas.
+104	Lingote de umbra (☾∅)
+105	Corazón umbrío (☾◉∅✠❃)
+106	Sal umbría (◉✚)
+107	Irrompible; +# al ataque; los conjuros no pueden moverlo ni desarmarlo.
+108	Esquiva asombrosa permite al lanzador esquivar automáticamente un ataque por asalto, y Acelerar una vez al día da velocidad sobrenatural.
+109	Gema de alma sin reclamar (❃∞♔)
+110	Los muertos vivientes y constructos a los que impactas deben superar una salvación de Sab. CD # o quedar asustados de ti durante # minuto.
+111	Los muertos vivientes y infernales a los que impacta hacen una salvación de Sab. o quedan expulsados durante # minuto.
+112	Los muertos vivientes e infernales que empiezan su turno a # pies o menos reciben #d# radiante.
+113	Los muertos vivientes e infernales a los que impactas no pueden volverse invisibles ni etéreos durante # minuto.
+114	Los muertos vivientes e infernales a los que impactas reciben #d# radiante extra.
+115	Los muertos vivientes y espíritus a los que impactas no pueden atravesar objetos ni volverse invisibles hasta el final de su siguiente turno.
+116	Los muertos vivientes no soportan mirar la armadura, y menos golpearla.
+117	Los muertos vivientes retroceden por instinto ante el aura sagrada de la armadura.
+118	Los muertos vivientes tienen desventaja en los ataques contra el portador y están asustados.
+119	Los muertos vivientes tienen desventaja en los ataques contra ti.
+120	Los muertos vivientes tienen desventaja en los ataques contra ti; una vez por descanso largo, Seergaze (nivel #; nivel # a nivel #).
+121	Los muertos vivientes tienen desventaja en los ataques contra ti.
+122	Los muertos vivientes deben hacer una tirada de salvación de Sabiduría CD # para atacarte primero.
+123	Los muertos vivientes deben hacer una tirada de salvación de Sabiduría CD # para tocarte.
+124	Los muertos vivientes retroceden ante su brillo.
+125	Los muertos vivientes a # pies o menos siempre saben dónde estás.
+126	Los muertos vivientes a # pies o menos no pueden hablar, y los espíritus responden con la verdad a tus preguntas (una pregunta cada uno).
+127	Los muertos vivientes a los que impactas no pueden recuperar PG hasta tu siguiente turno.
+128	Con luna llena, tus impactos hacen +#d# necrótico.
+129	Cristal del vacío de la Infraoscuridad (◉◆∅✠)
+130	Indetectable por cualquier medio.
+131	Voluntad imperecedera
+132	Los objetos sin terminar se completan desde una sombra, paso a paso
+133	Sin prisa y hambriento.
+134	Gracia de unicornio
+135	Gafe (# natural con #-#).
+136	Deshaz un objeto del arsenal para aprender su secreto, y úsalo en forjas posteriores.
+137	Deshaz un objeto del arsenal para aprender su secreto.
+138	Impredecible pero potencialmente devastador.
+139	Tiempo que se deshace
+140	Se deshilacha (-# a las tiradas de daño).
+141	Rebelde (-# a la iniciativa).
+142	Desmarca lo que nunca uses
+143	Mejora una sala construida al nivel # o #.
+144	Las mejoras duran para siempre, en este navegador.
+145	Defiende una ley aunque te cueste muy caro.
+146	El mantenimiento es
+147	Úsalo para detectar lo que sea demasiado fuerte o demasiado débil.
+148	Usa uno por forja
+149	Usa su humor en tu historia
+150	Úsalos como ganchos de aventura
+151	Úsalos tal cual o adáptalos a tu campaña.
+152	Úsalo con cuidado, y ponte de acuerdo con el jugador antes.
+153	Usa ⟲ ¿Atascado?
+154	Usado en una forja
+155	Usos por día (se recuperan al amanecer o tras un descanso largo), por semana o por descanso. "Intermitencia #/d" significa que puedes usar Intermitencia una vez, y otra vez tras un descanso largo.
+156	Usa el tema de arriba.
+157	Usa el villano, la forja y la fuerza elegidos arriba.
+158	Usa la posición del portador como punto de origen.
+159	Usurpado (-# a las tiradas de ataque).
+160	La congelación al vacío con calidad mítica crea un vacío parcial permanente alrededor del portador.
+161	El temple al vacío saca todo el aire de la estructura del metal, matando el metal vivo.
+162	El temple al vacío lo priva de la energía térmica que necesita.
+163	Vínculo de Vadalis
+164	Ala de murciélago vampiro (❥☾)
+165	Las tasas de la cámara son # po por objeto en cada descanso largo (gratis con una cámara en la fortaleza).
+166	Ojo de Vel
+167	Temple de venganza
+168	Vidrio de veracidad (◎◉✹)
+169	Vidrio de veracidad (◎☀✹)
+170	Clips de vídeo
+171	Colmillo de víbora (ϡ✥)
+172	Visceral y ansioso.
+173	Perla de visión (◐≈∞)
+174	Órdenes de voz (desactivadas hasta que las actives): di "forja, tira quince", "forja, siguiente" y más.
+175	Corona del vacío
+176	Cristal del vacío (◉✦∅)
+177	Tinta del vacío trabajada con aguja de escarcha
+178	Perla del vacío (◉◐)
+179	La energía del vacío con calidad legendaria crea un agujero negro localizado.
+180	El plegado del vacío representa la ausencia de orden.
+181	La congelación del vacío altera la estructura cristalina del hierro a nivel fundamental, creando huecos microscópicos que hacen el metal vulnerable a los ataques de fuerza.
+182	El horno del vacío con calidad legendaria hace que las flechas existan en parte fuera de la realidad.
+183	El horno del vacío con calidad mítica abre grietas dimensionales permanentes.
+184	El Vacío gana +# en cada éxito, pero la forja deja de estar Serena por encima de # de Inestabilidad.
+185	El calentado al vacío drena la energía creativa del metal corazón de forja.
+186	El hierro del vacío existe en parte fuera de la gravedad.
+187	El metal del vacío funciona existiendo en parte en otra dimensión
+188	El temple del vacío con calidad legendaria saca en parte la hoja de la realidad normal.
+189	La antigravedad de la piedra del vacío fundida con la energía del vacío crea un pozo de gravedad localizado.
+190	Vacío, ∞ Cadena
+191	Piedra del vacío (◉☾)
+192	Legado de Vol
+193	Lengua del volcán (✹ϟ◆✠)
+194	Propiedad Andanada.
+195	Impactos críticos vorpalinos, Monstruo de asedio para destruir fortificaciones y +# de daño en cada disparo.
+196	Críticos vorpalinos, +# de daño y recarga como acción adicional para intentos de decapitación en ráfaga.
+197	Vulnerable al ácido.
+198	Vulnerable a lo radiante.
+199	Vulnerable a un tipo de daño aleatorio durante # semana.
+200	Los cementerios de Vulyar rozan Dolurrh, el Reino de los Muertos
+201	Espera tu turno.
+202	Espera.
+203	Despierta (-# a las tiradas de daño).
+204	Recorre un cementerio a medianoche y habla con los muertos.
+205	Camina a través del fuego verdadero (recibiendo su daño) y sigue luchando.
+206	Muro de fuego, Desintegrar, Relámpago en cadena y todos los conjuros de línea se extienden hasta el horizonte.
+207	Los muros se desmoronan, las puertas se hacen añicos y las fortificaciones caen ante ellos.
+208	Bendecido por la guerra
+209	Atadura del guardián
+210	Acabado del guardián
+211	Marcado por el guardián
+212	Las runas del Bloque de protección crean campos defensivos reactivos.
+213	El sello de protección con calidad legendaria crea una potente protección antimagia.
+214	El sello de protección con calidad mítica crea la protección defensiva definitiva.
+215	Los martillos de guerra rebotan.
+216	Caliéntate las manos conmigo luego.
+217	Deformado (-# a las tiradas de ataque).
+218	Contempla un ciclo completo de la marea en la orilla.
+219	El temple en abrevadero lo nutre.
+220	El agua acelera de forma catastrófica la oxidación natural del hierro.
+221	Se pierde la respiración acuática.
+222	El agua suprime por completo el fuego infernal del hierro infernal.
+223	La esencia de agua con calidad legendaria crea un dominio absoluto del agua.
+224	El contacto con el agua disuelve el pegamento laminado.
+225	El contacto con el agua durante el modelado arruina la integridad estructural de la madera de fresno.
+226	El contacto con el agua oxida las runas de precisión, degradando su mejora de precisión hasta convertirla en un estorbo que impone desventaja.
+227	El agua encuentra su nivel; una hoja equilibrada encuentra su defensa.
+228	El calentado con agua desestabiliza la estructura cristalina del hueso de dragón, deformando las palas del arco y reduciendo su alcance efectivo en # pies.
+229	Agua del Lago de Sangre (❥✿✠)
+230	Agua del Mar de los Sueños (◐✦≈)
+231	Agua del Lago de Sombra (☾≈◐)
+232	El agua apaga el fuego interior del alma del dragón, suprimiendo su capacidad más poderosa.
+233	El temple en agua con calidad legendaria produce un acero templado a la perfección, sin ninguna tensión interna.
+234	El temple en agua empapa las almohadillas de cuero hasta que quedan encharcadas y asfixiantes.
+235	El temple en agua con calidad mítica crea una armadura perfectamente afinada con el agua en todas sus formas.
+236	El agua que tocas se convierte en un trago curativo (#d# PG, # por descanso largo).
+237	El plegado defensivo templado en agua crea un estilo de lucha impenetrable.
+238	La armadura remachada templada en agua logra una alineación molecular perfecta.
+239	Lingote de ola (≈◐)
+240	Lingote de ola (≈♪)
+241	Hilo de ola (≈ϟ❄)
+242	Llamado por las olas
+243	Tenemos todo el tiempo que necesitamos.
+244	Hemos ganado.
+245	Debilitado (-# a las tiradas de daño).
+246	Versiones más débiles del conjuro, una vez al día salvo que se indique: Contagio ligero = envenenado y desventaja en las salvaciones de Con. durante # minuto; Guardianes espirituales ligero = radio de # pies, #d# por turno; Tormenta de hielo ligera = #d# de frío en un radio de # pies; Mente en blanco ligera = inmune al hechizo y a la lectura de mente durante # hora; Impacto de niebla = un impacto crea una nube de niebla de # pies; Cono frío = Cono de frío; Nube de tormenta de arena = ver Esfera de tormenta / Tormenta de arena; Cono antimagia = un cono de # pies donde la magia deja de funcionar durante # asalto.
+247	Las telarañas se disuelven.
+248	Reto semanal desactivado
+249	Peso #/#
+250	Los hombres lobo, doppelgangers y criaturas parecidas temen esta arma por encima de todas.
+251	¿Cómo llamáis a este grupo?
+252	Lo que da cada rango (la misma lista que ven los jugadores)
+253	¿Qué pasa si tiramos de esta palanca?
+254	¿Qué objeto tiene ya tu personaje al que nunca renunciaría?
+255	¿Qué no debería pasarle nunca a un objeto que tu personaje ama?
+256	Lo que hacen cuando ganan sale al mundo: dáselo a un enemigo, a un aventurero rival o a un mercader.
+257	Lo que era un arma de corto alcance se convierte en una amenaza a distancia de campo de batalla.
+258	Lo que fue luz sagrada se convierte en una oscuridad devoradora.
+259	¿Qué se negaría a forjar tu personaje, o a llevar?
+260	Sea cual sea el elemento que respiraba el dragón, la armadura ahora lo ignora por completo.
+261	Cuando una criatura muere a # pies o menos de ti, recuperas #d# PG y tu siguiente impacto hace +#d# de daño de fuerza.
+262	Cuando una criatura muere a # pies o menos, el objeto guarda su alma (máx. #).
+263	Cuando una criatura muere a # pies o menos, puedes hacer una pregunta a su espíritu.
+264	Cuando una criatura muere a # pies o menos, tu siguiente ataque hace +#d# necrótico.
+265	Cuando una criatura te impacta cuerpo a cuerpo recibe #d# de fuego.
+266	Cuando una criatura a # pies o menos se aleja de ti, usa tu reacción para detenerla (CD # Fue.).
+267	Cuando una criatura a la que impactas muere en menos de # minuto, ganas # PG temporales y ventaja en tu siguiente ataque.
+268	Cuando una criatura a la que impactas muere, recuperas PG iguales a cinco veces su VD (al menos #).
+269	Cuando una forja se alarga, un botón ⚡ Camino rápido tira los pasos que quedan de golpe.
+270	Cuando una técnica lleva dos o más esencias, puedes volcarlo todo en una de ellas (+# extra; las demás no reciben nada).
+271	Cuando un aliado cae a # PG a # pies o menos, puedes usar tu reacción para darle #d# PG.
+272	Cuando impactan a un aliado a # pies o menos de ti, puedes usar tu reacción para darle +# CA contra ese ataque.
+273	Cuando se forja un objeto de nivel Legendario o mejor, la ciudad recuerda a su herrero.
+274	Cuando despierta un objeto del tercer nivel o superior, el resultado muestra otros tres nombres para elegir, o puedes escribir el tuyo.
+275	Cuando un objeto alcanza su nivel más alto, el mundo reacciona: un evento en la ciudad y tres PNJ que responden.
+276	Cuando se conocen todas las runas de un objeto, despierta su poder oculto: el poder de su primera runa.
+277	Al plegarla con técnicas que concentran el poder y comprimen aún más su estructura atómica, la hoja puede cortar murallas de fortaleza, puertas de hierro y máquinas de asedio tan fácilmente como la tela.
+278	Cuando te impactan cuerpo a cuerpo, usa tu reacción para hacer #d# de relámpago al atacante.
+279	Cuando termina, cada enemigo a # pies o menos recibe #d# necrótico mientras los años le alcanzan.
+280	Cuando se envía tarda de # a # días de mercado.
+281	Cuando un relámpago fuera a impactarte, tu siguiente impacto hace ese daño extra (máx. #).
+282	Cuando nadie está forjando, la TV muestra los objetos de la mesa girando en una galería.
+283	Cuando una criatura lleva ambos, o los dos dueños luchan a # pies o menos el uno del otro, ambos ganan el poder de Pareja.
+284	Cuando se usa uno, el otro brilla; usados juntos, ambos se hacen más fuertes.
+285	Cuando una se alarga bastante más de lo habitual, una pequeña nota en la esquina sugiere formas de ir más rápido.
+286	Cuando hay jugadores conectados, juegan el minijuego en su propia pantalla antes de tirar.
+287	Al liberarse, detona en una esfera de fuego atómico de # pies de radio que prende todos los objetos combustibles y hace #d# de daño de fuego a todo lo que haya en el área.
+288	Al modelarse con una técnica de plegado adecuada, esta protección cósmica se extiende al portador.
+289	Al modelarse con técnicas de plegado rápido que priorizan movimientos rápidos y fluidos, el arma se vuelve prácticamente ingrávida
+290	Cuando alguien trae la pieza, elígelo para pagarle (la pieza se quita de sus trofeos si la tiene).
+291	Cuando se acaba la resistencia, las pruebas se vuelven más difíciles hasta que el herrero descansa un paso.
+292	Cuando es objetivo de un conjuro de nivel # a #, la armadura puede absorberlo por completo y guardarlo.
+293	Cuando el grupo tiene un objeto, elige: entregarlo (pago completo, el villano lo obtiene), sabotearlo (medio pago, un defecto oculto) o seguir al mensajero (d#, #+ revela al comprador).
+294	Cuando cambia la temporada, llegan cuatro nuevos.
+295	Cuando el arma golpea, una onda expansiva se propaga hacia fuera, empujando a todas las criaturas en una línea de # pies lejos del punto de impacto y derribándolas.
+296	Cuando el portador falla una tirada de salvación, puede rebobinar al momento antes del efecto, sustituyendo la salvación fallida por una tirada nueva.
+297	Cuando impactan al portador, puede usar Reprensión infernal como reacción para envolver al atacante en fuego infernal.
+298	Con esto activado, un objeto recién forjado necesita días de juego antes de que despierten sus poderes: Común #, Poco común #, Raro #, Muy raro #, Legendario #.
+299	Con esto activado, las opciones más raras solo se abren con posición en la ciudad donde está montada la forja
+300	Cuando esto se activa, los enemigos a # pies o menos reciben #d# de daño de fuego.
+301	Al lanzarla, la hoja vuelve al instante a la mano del portador.
+302	Cuando se acaba el tiempo, se suman los niveles de todos los objetos terminados a tiempo.
+303	Cuando se activa, el renacer es espectacular
+304	Cuando te curan, sueltas un pulso de # pies: los enemigos reciben daño de trueno igual a los PG curados (máx. #).
+305	Cuando eres el único de tu grupo que sigue en pie, tus ataques tienen ventaja.
+306	Cuando pides una tirada, la TV hace una cuenta atrás y el móvil del jugador vibra y le avisa cuando se acaba el tiempo.
+307	Cuando lanzas un conjuro de nivel # o superior, tira un d#: con un # recuperas el espacio; con un # tira en la tabla de Oleada de magia salvaje.
+308	Cuando lanzas un conjuro de nivel # o superior, puedes tirar en la tabla de Oleada de magia salvaje para sumar +#d# a su daño o curación.
+309	Cuando lanzas un conjuro con un espacio, tira un d#: con un # el espacio no se gasta.
+310	Cuando continúas tras una técnica, hay la misma probabilidad de que una carta de Encrucijada interrumpa, como mucho dos veces por forja.
+311	Cuando haces un crítico con daño de relámpago o trueno, tira un d#: con # o más, vuelves a hacer el daño.
+312	Cuando haces daño de fuego, una criatura aleatoria a # pies o menos del objetivo también recibe #d# de fuego.
+313	Cuando mueres, estallas en llamas y te levantas # asalto después con la mitad de tus PG (una vez, luego pasa a ser una vez cada # días).
+314	Cuando dejas a una criatura a # PG, recuperas #d# PG y tu siguiente impacto hace +#d# necrótico.
+315	Cuando caes a # PG, estallas en llamas: #d# de fuego a las criaturas a # pies o menos, y te quedas a # PG en su lugar (una vez por descanso largo).
+316	Cuando caes a # PG, explotas: #d# de fuego en # pies (CD # Des. mitad), una vez por descanso largo.
+317	Cuando caes a # PG, tira un d#: con # o más, te quedas a # PG en su lugar.
+318	Cuando caes a # PG, en su lugar recuperas puntos de golpe (Reaviva: la mitad de tus PG máximos; Renacer: todos) y estallas en llamas (Renacer añade una Bola de fuego centrada en ti).
+319	Cuando caes a # puntos de golpe mientras lo sostienes, te quedas a # en su lugar (una vez por descanso largo).
+320	Cuando curas a una criatura, un muerto viviente a # pies o menos recibe ese daño radiante.
+321	Cuando curas a una criatura, también gana PG temporales iguales a tu bonificador por competencia y se cura de un veneno o enfermedad.
+322	Cuando ayudas a levantarse a un aliado desde # PG, recupera #d# PG extra.
+323	Cuando impactas, un aliado a # pies o menos gana #d# PG temporales.
+324	Cuando impactas, el fuego salta a una segunda criatura a # pies o menos del objetivo por #d# de fuego.
+325	Cuando impactas, tira un d#: con un #, haces +#d# de daño de un tipo aleatorio (fuego, frío, relámpago, trueno, ácido o fuerza).
+326	Cuando impactas, puedes lanzar un truco a través de la hoja como acción adicional.
+327	Cuando impactas, tú o un aliado a # pies o menos recuperáis PG iguales a la mitad del daño hecho (una vez por turno).
+328	Cuando impactas, recuperas PG iguales a la mitad del daño.
+329	Cuando dejas a una criatura a # PG, eliges dejarla inconsciente, y tú o un aliado a # pies o menos recuperáis #d# PG.
+330	Cuando dejas a una criatura a # PG, recuperas #d#
+331	Cuando dejas a una criatura a # PG, ganas PG temporales iguales a #d#
+332	Cuando devuelves PG a una criatura, recupera # PG extra (sustituye el #).
+333	Cuando devuelves PG a una criatura, recupera # PG extra.
+334	Cuando sacas un # natural, lanzas gratis un conjuro aleatorio de nivel #.
+335	Cuando sacas un # natural, vuelve a tirar.
+336	Cuando sacas un # natural, puedes repetirlo una vez por descanso largo.
+337	Cuando tiras en la tabla de Oleada de magia salvaje, tira dos veces y elige.
+338	Cuando tiras el d# del Caos, haces el bonificador con un # o un #.
+339	Cuando haces un impacto crítico, un relámpago golpea al objetivo por #d# radiante extra.
+340	Cuando gastas dados de golpe para curarte, recuperas +# PG por dado.
+341	Cuando empiezas una forja, cada uno aparece al final de la tabla de materiales (★ trofeo, ✦ mítico); forjar con él lo gasta.
+342	Cuando haces un descanso corto, tú y hasta cinco aliados recuperáis #d# PG extra.
+343	Cuando recibes daño, haz una salvación de Sab. CD # o ataca a la criatura más cercana en tu siguiente turno.
+344	Cuando recibes daño de fuego, ganas PG temporales iguales a la mitad.
+345	Cuando recibes daño de fuego, tu siguiente impacto hace +#d# de fuego.
+346	Cuando recibes daño de relámpago, ganas #d# PG temporales.
+347	Cuando recibes daño de relámpago, ganas esa misma cantidad de PG temporales.
+348	Cuando recibes daño de relámpago, recuperas #d# PG.
+349	Cuando recibes daño de relámpago, tu siguiente impacto hace +#d# de relámpago.
+350	Cuando fueras a caer a # PG, te quedas a # y recuperas #d# PG (una vez por descanso largo).
+351	Cada vez que recibe un ataque, el portador se teletransporta al azar #-# pies a un lugar seguro.
+352	Cada vez que su dueño mata, recupera #d# PG.
+353	De dónde vino un objeto y lo que salió de él
+354	Donde otro plano se acerca a Eberron, la forja es más fuerte.
+355	¿Dónde estábamos?
+356	Qué partes de qué monstruo vale la pena llevarse a casa.
+357	Mientras una luna está llena, cada técnica o material que lleva una de sus esencias suma # más de esa esencia.
+358	Mientras estás por encima de la mitad de PG, resistencia al daño contundente, perforante y cortante.
+359	Mientras estás por debajo de la mitad de PG, recuperas #d# PG al inicio de cada turno.
+360	Mientras estás en luz tenue u oscuridad, los ataques contra ti tienen desventaja.
+361	Mientras eres invisible así, tu primer impacto hace +#d# de daño.
+362	Mientras dure, tienen +# en cada prueba de forja.
+363	Mientras la forja está en una de estas ciudades, cada forja empieza con +# a las esencias de la zona y el objeto terminado recibe un pequeño don planar.
+364	Mientras haya tres o más criaturas a # pies o menos de ti, tienes ventaja en las tiradas de ataque.
+365	Mientras tocas tierra o piedra no se te puede mover ni derribar.
+366	Mientras estás por encima de la mitad de tus PG, tú y los aliados a # pies o menos hacéis +# de daño con ataques de arma.
+367	Mientras estás consciente caes solo # pies por asalto y no recibes daño por caída.
+368	Mientras lo llevas, los aliados a # pies o menos no pueden caer por debajo de # PG de un solo impacto mientras están por encima de la mitad de PG.
+369	Mientras no te mueves, pareces exactamente una estatua y tienes resistencia al daño no mágico.
+370	Mientras no te hayas movido este turno, no se te puede mover, hechizar ni asustar contra tu voluntad.
+371	Mientras no te hayas movido este turno, los aliados a # pies o menos ganan +# CA.
+372	Mientras no te hayas movido este turno, resistencia al daño contundente, perforante y cortante.
+373	Mientras no hayas hablado en una hora, tienes +# CA y +# a las tiradas de salvación.
+374	Mientras haces guardia en silencio no se te puede sorprender, y los aliados a # pies o menos tienen +# a la Percepción pasiva.
+375	Mientras cantas, el objeto es un canalizador mágico que no necesita manos.
+376	Corazón de remolino (≈※ϟ)
+377	Corazón de remolino (≈◉※)
+378	El plegado susurrante crea placas imposiblemente finas y flexibles.
+379	Madera susurrante trabajada con tono silencioso
+380	Cristal de sal blanca (◎∅)
+381	Saco de aliento de sierpe blanca (❄✥♔ϟ)
+382	Quién anda por aquí hoy depende del azar; los ayudantes que confían en ti siempre vienen.
+383	¿Quién enseñó a tu personaje a valorar algo bien hecho?
+384	Los portadores con Fuerza inferior a # tienen desventaja en todas las tiradas de ataque porque el peso del arma desvía cada golpe.
+385	Salvaje (-# a las tiradas de ataque).
+386	Flujo salvaje
+387	Asta de la Cacería Salvaje (✥※❃✠)
+388	Oleada de magia salvaje +#, truco aleatorio cada turno
+389	Las Oleadas de magia salvaje se activan con un modificador de +#, produciendo efectos espectaculares e impredecibles.
+390	Forma salvaje (VD #) una vez por descanso largo; +#d# de fuego en tus conjuros
+391	Forma salvaje (VD #) una vez por descanso largo; +#d# de veneno en tus conjuros
+392	Forma salvaje (VD #) una vez por descanso largo; +#d# de trueno en tus conjuros
+393	Forma salvaje (VD #) una vez por descanso largo; +#d# a las curaciones que das
+394	Forma salvaje (VD #) una vez por descanso largo; ventaja en las salvaciones contra la confusión
+395	Forma salvaje (VD #) una vez por descanso largo; los enemigos a los que impactas tienen -# en su siguiente salvación
+396	Forma salvaje (VD #) una vez por descanso largo; Inmovilizar persona una vez por descanso largo
+397	Forma salvaje (VD #) una vez por descanso largo; inspirar: da a un aliado +#d# una vez por descanso corto
+398	Forma salvaje (VD #) una vez por descanso largo; te vuelve a crecer un dedo o un ojo perdido en una semana
+399	Forma salvaje (VD #) una vez por descanso largo; oleada salvaje con un crítico (puedes elegir conservarla)
+400	Las Oleadas salvajes se activan con un modificador de +#.

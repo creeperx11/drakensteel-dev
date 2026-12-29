@@ -1,0 +1,400 @@
+1	un riesgo roto, la penalización de un paso fallido, una Cicatriz, una rareza o una maldición empeoran cuanto más tarde se forjan, así que una forja de etapa alta es una apuesta mayor.
+2	una portada, el índice, y luego una página por objeto con su dibujo, poderes, crecimiento, Ecos y maldición.
+3	una grieta más fina que un cabello.
+4	una maldición pasa del objeto al linaje del herrero
+5	una carcasa gris y muerta sin propiedades mágicas.
+6	un yunque lejano (Arma), viento (A distancia), malla que tintinea (Armadura) o campanillas relucientes (Arcano) mientras forjas
+7	una marca divina que impone desventaja en todas las pruebas.
+8	una escama de dragón, el acero de tu ciudad, una técnica que solo conoce un maestro, un suministro que se vende en un solo pueblo.
+9	una velocidad volando igual a tu velocidad caminando.
+10	una velocidad volando de # pies, inmunidad al daño por caída, y una vez por descanso largo tú y hasta cinco aliados ganáis una velocidad volando de # pies durante # hora.
+11	un material común gratis.
+12	una línea aún no revelada
+13	una línea de luz radiante devastadora.
+14	un material fija las esencias iniciales del objeto.
+15	un material usado tres veces revela una propiedad oculta.
+16	un material, una técnica arriesgada, una fila casera.
+17	se quema un recuerdo como combustible para la forja
+18	una clasificación mensual de las forjas que deciden unirse.
+19	un # natural arranca una, un objeto hecho añicos deja tres.
+20	un # natural en una prueba arranca una, un objeto hecho añicos deja tres, y una Bolsa de polvo estelar del Taller da dos.
+21	ahora se puede dar un tatuaje nuevo a su primer portador (solo está bloqueado pasarlo a otra persona)
+22	un canalizador físico para su poder psiónico.
+23	los objetos, el diario y las notas de un jugador vuelven en cualquier móvil con su código, y se guardan solos cada pocos minutos.
+24	una criatura envenenada a la que impactas recibe #d# de veneno al inicio de su siguiente turno.
+25	un material de trofeo aleatorio va a la cámara de la forja.
+26	un rito de un culto que adoraba a la propia forja
+27	un roguelike en la TV.
+28	una tabla de tiradas de objetos forjados
+29	una astilla del arma de un dios muerto, engastada en el trabajo
+30	una postura tan completa que ningún ataque físico puede atravesarla.
+31	una racha de éxitos da +# a las pruebas con # y sube el siguiente éxito un nivel con #.
+32	un total de +# CA contra un ataque por asalto.
+33	un recorrido de dos minutos por cómo funciona la forja, con una tirada de práctica
+34	una guerra quiere Hierro, una plaga quiere Bálsamo.
+35	se deshace un lugar entero para alimentar la forja
+36	más o menos # paso de cada # brilla en dorado
+37	unos dos objetos de rango Encantado.
+38	suma # a una esencia de tu elección.
+39	sistemas avanzados ocultos
+40	sistemas avanzados ocultos 🎬 La introducción se está reproduciendo en la TV
+41	sistemas avanzados ocultos 🎬 La introducción se está reproduciendo en la TV El tiempo y la temporada parecen incorrectos
+42	ventaja en las pruebas de Destreza (Sigilo) contra criaturas que dependen del oído.
+43	ventaja en las pruebas de Supervivencia para rastrear.
+44	tras un Fallo el herrero salva (CD # Sab.) o tiene −# en la siguiente prueba.
+45	tras un Fallo, el herrero debe hacer una salvación de Sabiduría CD # o la siguiente prueba tiene −#.
+46	tras cada combate, encuentras #d# piezas de oro extra.
+47	aeronaves, carros de guerra y máquinas de asedio con estadísticas de casco y puestos de tripulación.
+48	aliados +# a las tiradas de ataque, +#d# de trueno
+49	los aliados ganan # PG temporales cada asalto en combate
+50	los aliados dentro tienen ventaja en las salvaciones, y los atacantes tienen desventaja contra ellos; los infernales y muertos vivientes que los impactan quedan cegados.
+51	los aliados lo ven desde lejos
+52	los aliados que lo oyen ganan +# a las tiradas de ataque hasta tu siguiente turno.
+53	los aliados a # pies o menos vuelan # pies durante # minuto una vez por descanso largo; +#d# de relámpago.
+54	los aliados a # pies o menos recuperan #d# PG al inicio de cada uno de sus turnos mientras están por debajo de la mitad de PG.
+55	un yunque animado en la esquina de la TV.
+56	el último aliento de un dragón anciano atado al metal
+57	una esencia de tu elección baja a #, y ganas +# puntos.
+58	un objeto de los niveles altos sube la confianza de todos los que ayudaron; un objeto hecho añicos la baja.
+59	a veces un objeto intenta cambiar de forma
+60	a veces un objeto intenta cambiar de forma a mitad de forja.
+61	un objeto cuya esencia principal llegó al nivel IV o V saltó directamente al nivel más alto de su forja.
+62	y cada uno se puede subir al nivel #.
+63	y solo se manifiesta cuando sacas un # natural con el objeto.
+64	y tira su prueba.
+65	y el objeto gana un gran poder que crece con el nivel del grupo.
+66	cualquier arma de metal que lo toca recibe una sacudida, y el campo electromagnético suma +# CA.
+67	las flechas se curvan hacia un objetivo visto, +#d# psíquico
+68	arterias, articulaciones, huecos en la armadura.
+69	como Comprensión idiomática.
+70	como Detectar pensamientos sobre una criatura a la que impactas.
+71	como Marca del cazador una vez al día.
+72	como Pasar sin rastro una vez al día.
+73	como Agarre electrizante.
+74	como Hablar con las plantas y Hablar con los animales.
+75	como Visión verdadera.
+76	como reacción, pueden imponer desventaja en un ataque contra un aliado cercano.
+77	como el conjuro Flecha relampagueante.
+78	al amanecer, si ayer no hiciste sangrar a nadie, recibes #d# necrótico.
+79	en cada nivel un objeto gana un nuevo epíteto de su esencia principal, que se muestra en la TV cuando ocurre.
+80	en cada paso de técnica la forja señala las opciones que completan una fusión o que encajan con tus elecciones anteriores, y avisa de los choques.
+81	los ataques contra ti tienen desventaja hasta que recibes daño, y vuelve al inicio de tu siguiente turno.
+82	los ataques atraviesan la parte sombría, dando un +# CA efectivo.
+83	antes de una prueba, un ayudante tira d#
+84	al mejor de tres, cada ronda un d# más el nivel y la fama del objeto.
+85	entre sesiones (o cuando avanza el tiempo) y las pujas cambian: algunos compradores se van, llegan otros nuevos.
+86	cegado # asalto (salvación de Con.).
+87	ambos acaban con su hoja en el objetivo.
+88	ambos lados con #+: un poder raro, +# de Inestabilidad.
+89	ambos lados de una pareja opuesta con #+: +# de Inestabilidad.
+90	comprado a un gremio de envenenadores con un nombre falso
+91	respira agua, velocidad nadando de # pies, Tsunami una vez a la semana.
+92	respira agua, una velocidad nadando de # pies, y una vez por descanso largo invoca tentáculos que apresan hasta # criaturas a # pies o menos (CD # Fue., #d# contundente por turno).
+93	destila un Frasco eterno que se rellena al amanecer.
+94	construye un constructo o un cuerpo de forjado (necesita un enclave Cannith)
+95	hecho para responder al objeto de un jugador
+96	excava a través de tierra y piedra a # pies.
+97	puede separarlos.
+98	no se puede romper ni destruir por medios normales.
+99	no puede llegar a ningún servidor de retransmisión (revisa internet, o un cortafuegos).
+100	lo llevaba un señor de la guerra que nunca perdió un duelo
+101	lanza Detectar magia o Identificar cuando quieras.
+102	lanza Restablecimiento mayor #/d.
+103	lanza Acelerar sobre ti #/d.
+104	lanza Acelerar una vez por descanso corto.
+105	lanza Agarre electrizante (o el conjuro de relámpago indicado) gratis una vez por turno.
+106	los celestiales y los infernales te tratan como a un enemigo.
+107	cambia la condición para que encaje con tu historia, y luego desbloquéala en el momento justo.
+108	ajustes del canal → Integraciones → Webhooks → Nuevo webhook → Copiar URL del webhook
+109	comprobado en cada página; la página del DM en una pantalla ancha trabaja menos en segundo plano.
+110	las pruebas y las bonificaciones del Despertar se aplican solas; las recompensas ✍ son para que las recuerdes en la mesa.
+111	las mellas, abolladuras y grietas se reparan solas en minutos.
+112	elige un material, golpea, despierta, quédate el objeto.
+113	código #R#Q
+114	frío cuando debería estar caliente, pesado cuando debería ser ligero.
+115	colores, arte de fondo y letras.
+116	crea un estado etéreo parcial permanente que permite al portador ignorar la gravedad en superficies verticales.
+117	tallado de un corazón de hielo que nunca se derrite
+118	daño Con.).
+119	visión en la oscuridad de # pies, y una vez por descanso corto pasa de sombra a sombra.
+120	el tejido muerto no se puede envenenar.
+121	decide el resultado de cada paso para un momento de la historia.
+122	desventaja en las pruebas de Percepción que usan la vista, más allá de # pies.
+123	dominante con #+ y ninguna otra esencia con #: +# y el nombre gana "Puro".
+124	el doble de daño a objetos y estructuras.
+125	el doble de renombre por los objetos terminados hoy.
+126	soñado por un herrero que durmió cien años
+127	polvo, anillos, relámpagos, runas, rayos dorados y un agujero negro para los artefactos.
+128	cada Éxito excelente o Crítico también suma # de Inestabilidad.
+129	cada objeto que forjas puede tener un poder de canción (el DM añade uno)
+130	en cada paso, una ráfaga puede dispersar las esencias (la esencia dominante puede cambiar).
+131	cada vez que la haces sonar, un aliado (a elección del DM) también queda envenenado durante una hora.
+132	elfo
+133	termina un conjuro a # pies o menos, #/día; contraconjuro una vez por descanso corto
+134	termina un conjuro a # pies o menos, #/día; Detectar pensamientos a voluntad
+135	termina un conjuro a # pies o menos, #/día; invisible durante # asalto tras recibir un impacto, #/descanso
+136	termina un conjuro a # pies o menos, #/día; ve a través de ilusiones a # pies o menos
+137	termina un conjuro a # pies o menos, #/día; Guardianes espirituales una vez por descanso largo
+138	incluso las criaturas normalmente inmunes al miedo sienten un impulso primario de huir.
+139	ahora se puede cosechar cada monstruo del SRD, más el resto del Manual de Monstruos y los monstruos de Eberron
+140	cada aliado gana #d#, #/descanso largo; ventaja en las salvaciones contra el sueño y las ilusiones
+141	cada aliado gana #d#, #/descanso largo; Detectar pensamientos a voluntad
+142	cada aliado gana #d#, #/descanso largo; Restablecimiento mayor una vez por descanso largo
+143	cada aliado gana #d#, #/descanso largo; afortunado: # puntos de suerte por descanso largo
+144	cada aliado gana #d#, #/descanso largo; repite una salvación fallida, #/descanso
+145	cada aliado gana #d#, #/descanso largo; Revivir una vez por descanso largo
+146	cada aliado gana #d#, #/descanso largo; Guardianes espirituales una vez por descanso largo
+147	cada CD de prueba −# y las forjas empiezan con # de Inestabilidad menos.
+148	cada prueba de esta forja es # más difícil
+149	cada jugador conectado trabaja un paso por turnos, y el objeto se convierte en una reliquia del grupo con un poder para cada uno.
+150	cada minijuego de artesanía es un nivel de dificultad más fácil.
+151	cada esencia que ya tienes crece en #.
+152	cada objeto terminado suma experiencia de forja (más para los niveles altos).
+153	cada forja empieza con # de Inestabilidad más.
+154	cada forja empieza con +# Puntos de Forja y +# en el Despertar.
+155	cada objeto forjado, el mejor momento de cada jugador y los grandes eventos.
+156	cada material tiene dureza, peso, flexibilidad, conductividad mágica y un punto de fusión.
+157	cada material, método y reliquia del grupo en un solo sitio, con búsqueda y filtros.
+158	cada menú y cada regla, incluido el calor, las condiciones de la forja, las técnicas prohibidas, el precio del poder y el grupo rival.
+159	cada tirada va por su cuenta.
+160	cada éxito vale un punto más, pero un # o un # es un desastre.
+161	cada vez que caen a # PG, la llama del fénix los reaviva al instante con toda su salud y una Bola de fuego.
+162	cada vez que vences a uno, practica y vuelve +# más fuerte (hasta +#); cuando él te vence, se relaja otra vez.
+163	todos forjan un objeto a la vez, cada uno con un papel (fuelles, martillo, temple, tenazas) y un juego rápido en su móvil en cada paso de modelado.
+164	todos están de buen humor, la siguiente prueba fallida se puede repetir.
+165	todo lo forjado, cada # y # natural, listo para pegar o publicar.
+166	todo queda a la mitad.
+167	más rápido que desenvainar un arma.
+168	favores, recompensas, visitantes, amenazas.
+169	archivo (de la misma carpeta); lo abren y escriben el código.
+170	fuego, frío, ácido, relámpago, fuerza, psíquico, necrótico, radiante, contundente, perforante, cortante, todo.
+171	fuego, frío, ácido, relámpago, veneno
+172	fuego, frío, ácido, relámpago, veneno.
+173	fuego, frío, relámpago, ácido, trueno, radiante, necrótico, veneno.
+174	las llamas brotan del cuerpo del portador mientras se levanta, restablecido.
+175	vuelo de # pies; la columna también cura #d# a los aliados que estén dentro.
+176	plegado diez mil veces por un herrero que nunca durmió
+177	fuerza en un radio de # pies (CD # Des. mitad).
+178	ayudantes de forja (contrata hasta dos)
+179	forjado con una mano ganadora engastada en la empuñadura
+180	lugares de fragmentos en un mapa, fantasmas de herreros legendarios y # técnicas prohibidas (desactivadas hasta que las actives).
+181	encuadra un objeto o la forja #D, elige un aspecto y un marco, guarda o comparte la imagen.
+182	esencia gratis ϟ Tormenta
+183	esencia gratis ≈ Marea
+184	esencia gratis ▣ Orden
+185	esencia gratis ◆ Piedra
+186	esencia gratis ◐ Sueño
+187	esencia gratis ☀ Radiante
+188	esencia gratis ☾ Sombra
+189	esencia gratis ✠ Perdición
+190	esencia gratis ✦ Éter
+191	esencia gratis ✹ Llama
+192	desde Maestro herrero en adelante, cada CD de prueba es más alta, como muestra la insignia de CD de la barra superior.
+193	equipa a un jefe y sus esbirros a la vez
+194	da a un aliado +#d# una vez por descanso corto
+195	da a otro DM un código para compartir (o el texto del paquete) e instala tus materiales, técnicas y suministros.
+196	da monedas a los jugadores desde ⚿ Herramientas del DM, aunque no estén conectados.
+197	lo regaló un fénix a un herrero que salvó su huevo
+198	vidrio que recuerda los sueños de quien lo sostiene
+199	las grandes forjas dejan piezas en el yunque (núcleos, protecciones, empuñaduras, blasones y gemas, # en total, # de ellas legendarias).
+200	le crecen aletas bajo el agua, le brota aislamiento con frío extremo, forma camuflaje en los bosques y se vuelve reflectante con el calor del desierto.
+201	la mitad del VD: #-# la pieza se estropea.
+202	mediano
+203	ritmo de martillo (Arma), campanas (Armadura), cuerdas de arco (A distancia), destellos (Arcano).
+204	ocurre en el juego: márcalo en el arsenal.
+205	reforjas de reliquias familiares y forjas a partir de un Remanente fundido.
+206	sus fallos solo cuestan un punto, y nunca pifia.
+207	CD más alta y un fallo duro, pero un resultado máximo mucho más fuerte.
+208	brillo holográfico en los objetos raros, recompensas del grupo y un diario en personaje (pestaña ⚔ Objetos)
+209	las criaturas hostiles a # pies o menos tienen desventaja en los ataques contra ti.
+210	cómo los objetos llegan a amar, u odiar, a sus dueños.
+211	cómo escribir runas que no exploten.
+212	un poder enorme, un precio permanente para el herrero (desactivado hasta que lo actives)
+213	si se llama a un jugador para una prueba con ayuda, su pantalla dice quién le ayuda, y tira dos d#.
+214	ignora toda cobertura y la resistencia a tu daño de arma.
+215	ignora toda cobertura; una vez por descanso largo, una línea de relámpago de # pies por #d# (CD # Des. mitad).
+216	inmune a la enfermedad y a la condición envenenado.
+217	las inmunidades no importan porque la fuente del daño no existe dentro del marco cosmológico normal.
+218	inmunidad al frío y al fuego; la congelación cura #d# a los aliados en su lugar.
+219	inmunidad al frío, e ignoras el terreno difícil.
+220	inmunidad a los impactos críticos; una vez por descanso corto, convierte un impacto que iba a acertar en un fallo.
+221	inmunidad al fuego, el frío y el relámpago; una vez por descanso largo, te salen alas y vuelas # pies durante # minutos.
+222	inmunidad al fuego, tus impactos hacen +#d# de fuego, y las criaturas que te agarran o te impactan cuerpo a cuerpo reciben #d# de fuego.
+223	inmunidad al veneno, a la condición envenenado y a quedar hechizado o asustado.
+224	inmunidad al tipo de daño del dragón, +#d# de ese tipo en cada impacto, y una vez por descanso largo un arma de aliento de #d# (cono de # pies, CD # Des. mitad).
+225	imposible de predecir, imposible de atravesar.
+226	en Chrome y Edge, los servidores de Google o Microsoft convierten la voz en texto, así que lo que oye el micrófono mientras esto está activado se les envía.
+227	en Hatheril
+228	en Port Krez
+229	en Sharn
+230	en Starilaskur
+231	en el arsenal: paga monedas (# por etapa) y saca +# o más en un juego de artesanía de la forja del objeto.
+232	en el modelado y el núcleo
+233	en tu servidor de Discord y el bot responde con lo que hay en tu yunque y en el arsenal.
+234	brazos, blindaje y hojas integrados que siguen formando parte de su portador.
+235	queda anulado por completo.
+236	queda destruido para siempre.
+237	queda desactivado para siempre.
+238	lo amplifica con la fuerza de la manada.
+239	se convierte en una estrella contenida.
+240	se convierte en un absoluto metafísico.
+241	se puede curar con magia curativa
+242	no se puede apagar.
+243	no puede recuperar PG hasta que termine un descanso largo (CD # Con.).
+244	lo corrompe.
+245	crea un pozo de gravedad localizado en el punto de impacto que aplasta y distorsiona todo lo que toca.
+246	desaparece de los menús (🔎 Buscar una herramienta lo sigue encontrando).
+247	no necesita combustible.
+248	se come uno de tus recuerdos en cada descanso largo (el DM elige).
+249	existe a la temperatura mínima teórica.
+250	explota en miles de esquirlas afiladas.
+251	se siente como mala suerte.
+252	revela a la fuerza su verdadera forma mientras hace un daño radiante devastador.
+253	gana "Espíritu atado: una vez por descanso largo, invoca un elemental o infernal atado (VD #) durante # minuto que te obedece".
+254	recibe un título y un poder.
+255	es la mesa, y los jugadores se desconectan si la cierras.
+256	hace que cada golpe sea técnicamente perfecto.
+257	se multiplica.
+258	supera toda resistencia e inmunidad, y una vez por descanso largo hace el daño máximo con un impacto.
+259	recupera su forma completa cada amanecer.
+260	invierte la propia muerte para el portador.
+261	prende el tejido vivo desde dentro.
+262	golpea el ÚNICO punto verdadero.
+263	prospera, volviéndose más denso y duro con la infusión de agua.
+264	lo acoge.
+265	cuando el portador sacia su hambre (# y # alimentaciones profundizan el vínculo).
+266	es fuego infernal, sacado de los Planos Inferiores.
+267	nivel del objeto: el éxito añade una propiedad nueva, y el objeto se repara en cualquier caso.
+268	nivel, nivel de objeto y número de poderes.
+269	los objetos vuelven a tener unos # poderes de media (habían subido hasta #).
+270	los objetos ya no lanzan conjuros de D&D.
+271	su nivel, por monedas, un hallazgo o un Fragmento Estelar.
+272	su nombre, sus poderes y su nivel vienen de todo lo anterior.
+273	sus propias CD, una bonificación en el Despertar, una esencia gratis, un peligro en cada paso y un poder planar en el objeto terminado.
+274	su dueño siempre actúa primero en combate, y una vez por descanso largo puede hacer una segunda acción.
+275	la habilidad de Forja de su dueño).
+276	sus jugadores, objetos, renombre, monedas, código de mesa, guardado en la nube y
+277	sus poderes llegan a todos los aliados que pueden verlo.
+278	mantén el metal en la zona perfecta que se mueve
+279	deja inconsciente en vez de matar, +#d#
+280	aprende dos de esos conjuros; cada uno se puede lanzar una vez por descanso largo.
+281	aprendido en el borde del cráter de una estrella muerta
+282	aprendido de un gigante de escarcha que esperó mil años
+283	aprendido de un danzarín de la espada elfo bajo la luna llena
+284	aprendido del último herrero de una ciudad quemada
+285	sal antes de que se apague para conservar el botín.
+286	trofeos legendarios, hallazgos de expedición y míticos, piezas de monstruo, fichas de patrón
+287	enlaza tu forja con la de otro DM para enseñar objetos, enviaros objetos y hablar entre mesas.
+288	la magia como Ver invisibilidad o Visión verdadera no te revela.
+289	los menús se pliegan, una barra inferior para Forja, Tiradas, Jugadores, Arsenal y Menús, y los menús se abren como hojas a todo el ancho.
+290	modificador
+291	modificador) contra CD #, más # por cada transmutación anterior de ese objeto.
+292	debe hacer una tirada de salvación de Sabiduría para hablar con calma
+293	n# # KB, mm # KB, tasas # KB
+294	sin Discord
+295	sin huecos, sin puntos débiles, solo una cobertura perfecta que da +# CA.
+296	ninguna magia, ningún veneno, ningún miedo puede afectarles.
+297	sin ruido; lanza Silencio #/d y eres invisible mientras no te mueves (Hushmail).
+298	nadie puede recordarlo, y la magia que les apunta por su nombre falla.
+299	no ocurren eventos aleatorios durante la forja, y los dados varían menos (las tiradas por debajo de # cuentan como #).
+300	sin eventos aleatorios, y las tiradas por debajo de # cuentan como #.
+301	ninguna restricción, ninguna fricción, ningún agarre puede retenerle.
+302	nada de eso importa.
+303	ni una maniobra de desarme, ni un conjuro, ni la intervención de un dios
+304	no algo que arde, sino el concepto de arder hecho realidad.
+305	ni con Detectar magia, ni con Visión verdadera, ni con vista ciega.
+306	no quitando restricciones, sino haciendo la armadura parte del cuerpo del portador.
+307	ni rompiéndola, ni con magia, ni con ninguna fuerza.
+308	no lo bastante para una precognición completa, pero sí para ajustar las defensas en el último momento.
+309	ni siquiera con efectos mágicos de óxido como la antena del monstruo corrosivo o un conjuro de Agarre oxidante.
+310	no por la potencia, sino por no desperdiciar ningún movimiento.
+311	no solo luz, sino que responde a la intención.
+312	no escondido por magia, sino físicamente ausente del espectro visible.
+313	todavía no
+314	de una forja: # esquirlas por +# a una esencia (dos veces por forja), o # esquirla por un reactivo extra.
+315	al impactar, puedes atraerte hacia el objetivo o atraer al objetivo # pies hacia ti.
+316	con un # natural con él, se agrieta (−# a sus bonificaciones hasta que se repare).
+317	con un # natural, decapita al objetivo (una tirada de salvación de Constitución CD # lo evita).
+318	en cualquier objeto terminado: +# PX (#), despierta un Eco latente (#) o repara una Cicatriz (#).
+319	en cada paso hay una probabilidad de que el yunque se mueva (−# a esa prueba).
+320	en su propio dispositivo, se une a la mesa con su nombre, y luego pulsa
+321	en su propio tipo de paso tienen +# para ayudar, y suman +# al minijuego de ese paso solo por estar ahí.
+322	activado, cada jugador responde en su móvil y tú ves las respuestas aquí.
+323	una vez por descanso largo, un cono de fuerza psíquica de # pies: #d# psíquico y aturdido durante # minuto (CD # Int., salvación cada turno).
+324	una vez por descanso largo, una línea de # pies de #d# de relámpago.
+325	una vez por descanso largo, una criatura a # pies o menos que pueda verte hace una tirada de salvación de Constitución CD # o queda petrificada durante # minuto (salvación al final de cada turno).
+326	una vez por descanso largo, lanza Curar (cura # PG) con un toque.
+327	una vez por descanso largo, lanza Mendbalm (nivel #; nivel # a nivel #) (cura # PG) con un toque.
+328	una vez por descanso largo, cada criatura que elijas a # pies o menos hace una tirada de salvación de Constitución CD # o cae a # PG (si tiene éxito recibe #d# psíquico).
+329	una vez por descanso largo, proyecta un cono de antimagia de # pies durante # minuto (puedes moverlo cada turno).
+330	una vez por descanso largo, invoca un elemental atado (VD #) durante # hora.
+331	una vez por descanso largo, cuando caes a # PG, te levantas con la mitad de tus PG máximos en un estallido de fuego (#d# de fuego a los enemigos a # pies o menos, CD # Des. mitad).
+332	una vez al día el DM puede hacer que repitas una mentira que te dice la máscara.
+333	una vez al día, cuando caes a # PG, te levantas con la mitad de PG.
+334	una vez por forja repite en silencio un fallo.
+335	una vez por forja, tras un Fallo, la siguiente prueba tiene +# (el DM te lo recuerda)
+336	una vez por forja, repite una prueba fallida (pídeselo al DM).
+337	una vez por forja, mira la CD de cada opción en el siguiente paso
+338	una vez por objeto, un Fallo en el cuarto paso cuenta como Éxito básico
+339	una vez por descanso largo lanza Kindlecraft (nivel #; nivel # a nivel #)
+340	una vez por descanso largo lanza Mendbalm (nivel #; nivel # a nivel #), y no puedes caer por debajo de # PG una vez al día
+341	una vez por descanso largo lanza Pathcrossing (nivel #; nivel # a nivel #), y Windleap (nivel #) dos veces por descanso corto
+342	una vez por descanso largo lanza Sigilcraft (nivel #; nivel # a nivel #), y eres inmune a quedar hechizado
+343	una vez por descanso largo lanza Sigilwork (nivel #; nivel # a nivel #), y entiendes todos los idiomas escritos
+344	una vez por descanso largo lanza Willsnare (nivel #; nivel # a nivel #), y las bestias a # pies o menos son amistosas salvo que las ataquen
+345	una vez por descanso largo, #d# de daño de un elemento que elijas en un radio de # pies a # pies o menos (una salvación de Destreza CD # lo reduce a la mitad).
+346	una vez por descanso largo, Thrallsnare (nivel #, CD #; nivel # a nivel #) mientras el objeto arde en colores.
+347	una vez por descanso largo, Thunderwall (nivel #; nivel # a nivel #) sin concentración durante # minuto.
+348	una vez por descanso largo, Willbind (nivel #, CD #; nivel # a nivel #) sin concentración durante el primer asalto.
+349	una vez por descanso largo, una nube de ceniza ardiente de # pies durante # minuto: muy oscurecida, #d# de fuego a las criaturas que empiezan su turno dentro (tú eres inmune).
+350	una vez por descanso largo, un cubo de arena arremolinada de # pies durante # minuto: muy oscurecido, y las criaturas dentro quedan cegadas salvo que se protejan los ojos.
+351	una vez por descanso largo, una línea de agua de # pies empuja # pies a cada criatura que alcanza y la derriba (salvación de Fuerza CD #).
+352	una vez por descanso largo, un radio de hielo de # pies: terreno difícil, y las criaturas allí tienen la velocidad a la mitad (salvación de Constitución CD #).
+353	una vez por descanso largo, una esfera de silencio total de # pies centrada en ti durante # minuto.
+354	una vez por descanso largo, un arma de aliento (#d# de tu elemento más fuerte, cono de # pies, CD # Des. mitad), y resistencia a ese elemento.
+355	una vez por descanso largo, una criatura que puedas ver recibe #d# de daño psíquico y queda aturdida hasta el final de su siguiente turno (una salvación de Sabiduría CD # reduce el daño a la mitad y evita el aturdimiento).
+356	una vez por descanso largo, una criatura a la que impactas debe seguir una regla de tu historia (CD # Sab.).
+357	una vez por descanso largo, una onda expansiva derriba a todas las criaturas a # pies o menos (salvación de Fuerza CD #) y ganas # PG temporales.
+358	una vez por descanso largo, un enjambre te rodea durante # minuto: las criaturas que terminan su turno a # pies o menos reciben #d# perforante.
+359	una vez por descanso largo, después de que tire una criatura que puedas ver, puedes hacerle repetir la tirada y usar el resultado que elijas.
+360	una vez por descanso largo, después de ver el resultado de una tirada, puedes volver a tirarla y quedarte con el resultado nuevo.
+361	una vez por descanso largo, los aliados que pueden oírte suman #d# a cada tirada de ataque y de salvación durante # minuto.
+362	una vez por descanso largo, el arma o la armadura de un aliado gana +# a sus tiradas de ataque o CA durante # hora.
+363	una vez por descanso largo, haz caer un meteoro (#d# de fuego y #d# contundente, radio de # pies, CD # Des. mitad).
+364	una vez por descanso largo, lanza un teletransporte corto (hasta # pies) como acción adicional.
+365	una vez por descanso largo, hechiza a una criatura que te impacta (CD # Sab.) hasta el final de su siguiente turno.
+366	una vez por descanso largo, las criaturas que elijas a # pies o menos que puedan entenderte deben obedecer una orden de una palabra (salvación de Sabiduría CD #).
+367	una vez por descanso largo, termina las condiciones agarrado, apresado o paralizado sobre ti y sobre cada aliado a # pies o menos.
+368	una vez por descanso largo, cada aliado que pueda oírte recupera #d# PG.
+369	una vez por descanso largo, cada criatura a # pies o menos debe superar una salvación de Sabiduría CD # o no podrá atacar durante # asalto.
+370	una vez por descanso largo, vuela # pies durante # minuto, y las criaturas junto a las que pasas a # pies o menos reciben #d# radiante.
+371	una vez por descanso largo, durante # minuto tú y los aliados a # pies o menos ganáis ventaja en las tiradas de ataque contra una criatura que alguno de vosotros ya haya impactado este turno.
+372	una vez por descanso largo, durante # minuto tienes +# pies de velocidad y el primer impacto que haces cada turno hace +#d# de daño.
+373	una vez por descanso largo, durante # minuto tus ataques hacen impactos críticos con #-#.
+374	una vez por descanso largo, cura #d# puntos de golpe a una criatura que toques.
+375	una vez por descanso largo, marca a una criatura durante # minuto: tus ataques contra ella hacen +#d# de daño.
+376	una vez por descanso largo, abre un portal entre dos puntos a # pies o menos durante # asalto.
+377	una vez por descanso largo, las plantas y criaturas en un cono de # pies reciben #d# de daño necrótico (una salvación de Constitución CD # lo reduce a la mitad).
+378	una vez por descanso largo, atrae # pies hacia un punto que elijas a cada criatura a # pies o menos (salvación de Fuerza CD #).
+379	una vez por descanso largo, repite un d# que tires con este objeto.
+380	una vez por descanso largo, haz sonar el objeto: las criaturas que elijas a # pies o menos quedan asustadas de ti durante # minuto (salvación de Sabiduría CD #).
+381	una vez por descanso largo, las raíces sujetan a cada enemigo a # pies o menos de ti (apresado, una salvación de Fuerza CD # lo termina al final de cada turno).
+382	una vez por descanso largo, envía un mensaje a la mente de hasta cinco criaturas que conozcas; pueden responder al instante.
+383	una vez por descanso largo, pronuncia una palabra de mando (como el conjuro Orden imperiosa, CD #) a hasta cinco criaturas que puedas ver.
+384	una vez por descanso largo, entra en la niebla y reaparece a hasta # pies en otro banco de niebla o de agua.
+385	una vez por descanso largo, cambia una de tus tiradas de d# por una tirada hecha por una criatura que puedas ver.
+386	una vez por descanso largo, intercambia el lugar con una ilusión o un reflejo de ti a # pies o menos, y el siguiente ataque contra ti tiene desventaja.
+387	una vez por descanso largo, haz una acción extra en tu turno.
+388	una vez por descanso largo, brotan tentáculos en un cuadrado de # pies (CD # Fue. o apresado durante # minuto).
+389	una vez por descanso largo, tres motas golpean a criaturas que puedas ver a # pies o menos por #d# radiante cada una.
+390	una vez por descanso largo, trata un d# de # o menos como un #.
+391	una vez por descanso largo, trata una tirada de d# de # o menos como un #.
+392	una vez por descanso largo, convierte el día en noche (o la noche en día) en un radio de # pies durante # minuto.
+393	una vez por descanso largo, cuando tú o un aliado a # pies o menos fuerais a caer a # PG, os quedáis a # PG en su lugar.
+394	una vez por descanso largo, tú y hasta cinco aliados a # pies o menos recuperáis #d# PG.
+395	una vez por descanso largo, tu arma se convierte en una estrella fugaz durante # minuto: +#d# radiante y cada crítico aturde.
+396	una vez por sesión, un Fallo te da Inspiración
+397	una vez por descanso corto, apresa a una criatura a # pies o menos y hazle #d# contundente cada turno (CD # Fue.).
+398	una criatura tiene desventaja en todo durante # min, #/día; +# CA contra el primer impacto de cada asalto
+399	una criatura tiene desventaja en todo durante # min, #/día; los aliados a # pies o menos ganan +# a las salvaciones
+400	una criatura tiene desventaja en todo durante # min, #/día; ata a una criatura con cadenas espectrales (apresada # min), #/descanso

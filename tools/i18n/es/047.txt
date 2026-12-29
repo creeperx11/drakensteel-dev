@@ -1,0 +1,400 @@
+1	La esencia de agua innata del material de mar profundo rezuma humedad sin cesar, lo que apaga el fuego del pliegue ardiente.
+2	El material de mar profundo, templado en agua, activa su adaptación latente a la presión.
+3	Hierro profundo (⚒∅)
+4	Derrota a una criatura que no puede morir por medios corrientes.
+5	Derrota a un enemigo con mejor equipo que el tuyo.
+6	Acabado deicida
+7	El tallado delicado con calidad legendaria adelgaza el material hasta la frontera entre planos.
+8	El tallado delicado con calidad mítica adelgaza el arma hasta la frontera entre planos.
+9	El tallado delicado del vidrio etéreo con precisión microscópica crea un arco que existe en parte en el Plano Etéreo.
+10	El tallado delicado quita demasiado material de los componentes de acero, creando puntos de tensión.
+11	Desmagnetizado (-# a las tiradas de ataque).
+12	Las técnicas exigentes no añaden Inestabilidad.
+13	Icor de demonio trabajado con calavera y huesos
+14	Cuerno de príncipe demonio (✠♔ϟ)
+15	Seda de demonio (※ϡ)
+16	Seda de la reina araña demoníaca (ϡ∞☾✠)
+17	Las cadenas demoníacas con calidad legendaria crean un escudo de fuego defensivo permanente.
+18	La tripa de demonio con calidad legendaria canaliza fuego infernal.
+19	La tripa de demonio con calidad mítica canaliza todo el poder infernal.
+20	El icor de demonio con calidad legendaria crea un fuego infernal tan puro que ignora la resistencia normal al fuego.
+21	Juramento de Deneith
+22	Selva densa de hombres lagarto, cultos dracónicos y fragmentos de dragón de Eberron.
+23	Las abolladuras se alisan.
+24	Leche de cactus del desierto trabajada con infusión en arena
+25	Ocre del desierto trabajado con líneas de duna
+26	Cristal de rosa del desierto (⁂✿)
+27	Piedra solar del desierto (☀✹⁂)
+28	Desesperación
+29	La desesperación se filtra en el metal.
+30	Destruye a un muerto viviente o infernal cuyo VD sea al menos tu nivel.
+31	Detectar magia a voluntad.
+32	Detectar magia siempre activo a # pies.
+33	Detectar pensamientos a voluntad; afortunado: # punto de suerte por descanso largo
+34	Detectar pensamientos a voluntad; Zona de verdad una vez por descanso largo
+35	Devastador contra los lanzadores enemigos.
+36	Destreza +# e Invisibilidad #/día: además, el portador puede volverse invisible una vez al día durante hasta # hora.
+37	La Destreza sustituye por completo a la Fuerza.
+38	Destreza a la CA +#: las correas de cuero legendarias se ajustan y responden tan bien que traducen los reflejos del portador directamente en posición defensiva, sacando CA extra de la agilidad.
+39	Mena de diadema (♔✹)
+40	Diamante trabajado con campo de pavé: su esencia compartida fluye fiel.
+41	Cámara de dados (función de prueba, móviles): actívala en los ajustes de pantalla del móvil y luego toca 📷 Dado real para leer tu d# real.
+42	Excava, trepa o abre tu propio camino tras quedar atrapado.
+43	Se atenúa (-# a las tiradas de daño).
+44	Pelaje de lobo terrible (✥❄)
+45	Corteza de endecha (✠❄)
+46	Perla de endecha (✠)
+47	Desventaja en las pruebas de Perspicacia para resistir la compulsión.
+48	Desventaja en todas las tiradas.
+49	Desventaja en la primera tirada de ataque contra ti.
+50	La Discordia no añade Inestabilidad, y una Paradoja solo añade +#.
+51	Los hongos simbióticos de la madera consumen las enfermedades.
+52	Desintegrar una vez al mes añade la capacidad destructiva definitiva.
+53	Disipa todas las ilusiones a # pies o menos.
+54	Desplazamiento
+55	Los ajustes de pantalla y sonido son compartidos.
+56	Disuelve la armadura no mágica al impactar (CA -# durante # minuto).
+57	Distante y curioso.
+58	El Vínculo divino da el poder divino para activarlo del todo.
+59	Martilleo divino
+60	Reprensión divina
+61	Visión divina una vez al día.
+62	Testigo divino
+63	La unión divina, consagrada con agua bendita, crea una armadura literalmente bendecida por un poder superior.
+64	Los grabados divinos se oponen directamente a la naturaleza infernal de la tripa de demonio.
+65	El grabado divino con calidad básica canaliza poder sagrado al canalizador.
+66	El grabado divino con calidad excelente canaliza poder divino a cada conjuro.
+67	El grabado divino con calidad legendaria convierte el canalizador en un recipiente divino.
+68	El grabado divino con calidad mítica trasciende el encantamiento mortal.
+69	El poder divino rechaza la naturaleza necrótica del hueso.
+70	Esquirla de la lámpara del djinn (✦ϟ✤※♔)
+71	No lo sueltes.
+72	No te muevas.
+73	¡Haz la rara!
+74	¿Importa?
+75	Dominar persona una vez por descanso largo; afortunado: # puntos de suerte por descanso largo
+76	Dominar persona una vez por descanso largo; ves a través de las ilusiones a # pies o menos
+77	Dominar persona una vez por descanso.
+78	Dominar persona una vez por semana.
+79	Ponerse la armadura lleva un minuto extra, porque las correas deben colocarse con cuidado para que no se rompan.
+80	Umbral
+81	Corazón doble (◈◐※❥)
+82	Las dosis saben a fuego
+83	Daño doble a objetos y estructuras.
+84	Doble alcance, vuelo permanente, y la propiedad Buscadora asegura que cada flecha dé en el blanco.
+85	La doble infusión de vacío crea una barrera dimensional alrededor del portador.
+86	La doble infusión de vacío satura la madera de energía antirrealidad, haciendo que resista la misma fuerza que la creó.
+87	Descarga ahora un archivo de copia y guárdalo en un lugar seguro.
+88	Gema de la filacteria del dracoliche (✠❃♔❧)
+89	Arrastra para mover, desplaza o pellizca para ampliar, haz clic en una ciudad.
+90	Sangre de dragón trabajada con infusión de bestia
+91	Hueso de dragón (✠♔)
+92	Cáscara de huevo de dragón (✿◆)
+93	Bisel de escama de dragón trabajado con engaste de corona: su esencia compartida fluye fiel.
+94	Lasca de escama de dragón (✹◆)
+95	La sangre de dragón con calidad legendaria da inmunidad total al fuego y transforma al lanzador en un dragón.
+96	El hueso de dragón canaliza la energía del alma del dragón de la infusión de sangre de dragón.
+97	El laminado de hueso de dragón despierta la esencia elemental latente de su interior, añadiendo el elemento del aliento del dragón a cada disparo.
+98	Escama de dragón
+99	Tensión del dragón
+100	Corazón de dragón
+101	Una armadura de escamas de dragón cubre su piel y le da triple inmunidad elemental.
+102	Forja con aliento de dragón
+103	Fuego de dragón en el viento
+104	Piel de dragón
+105	Los dragones te consideran de su sangre; ventaja en Persuasión con ellos.
+106	Los dragones te tratan como de su sangre.
+107	Placas de escamas de dragón
+108	Los fragmentos de dragón son los tres tipos de poder cristalizado de Eberron.
+109	Ascua del alma de dragón (✹♔❃✥)
+110	Drena # PG/turno.
+111	Dramático y cálido.
+112	Tela de sueño trabajada con mano sanadora
+113	Corazón de sueño trabajado con voluntad curiosa
+114	Plegado forjado en sueños
+115	Junco de sueño trabajado con tallado de sueño
+116	Visión onírica
+117	Plata tejida en sueños (◐◈∅✦)
+118	Sangre de dragón seca (❥✹)
+119	Se reseca (-# a las tiradas de daño).
+120	Abandona la forja en curso de este banco y empieza un objeto nuevo
+121	Lágrima del dios ahogado (≈❃✠)
+122	Campana del templo sumergido (≈❃♪)
+123	Corazón que se ahoga
+124	Somnoliento (-# a las tiradas de ataque).
+125	Somnoliento y caprichoso.
+126	Parche de tambor de yak trabajado con cuerpo hueco
+127	Seco y terco.
+128	Hoja de dríade (✿◐)
+129	Duramen de dríade (✿✥✚)
+130	Las dos propiedades de fuego alcanzan la masa crítica y trascienden la vulnerabilidad.
+131	Seda de doble fase
+132	Forja del duelista
+133	Hierro duergar (⚒◈)
+134	Las cuotas se pagan en cada descanso largo; saltarse dos seguidas cuesta posición.
+135	Mordisco embotado (-# a las tiradas de daño).
+136	Embotado (-# a las tiradas de ataque).
+137	Esquirla de duna (⁂)
+138	Colmillo de sierpe de las dunas (⁂✥ϡ)
+139	Hoja de duna / Arco de tormenta de arena / Malla de reloj de arena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena / Canalizador moldeaarena
+140	Tabla de botín de mazmorra
+141	Durante cualquier tormenta, el portador puede volar sobre corrientes electromagnéticas, cabalgando el relámpago por el cielo.
+142	Esquirla de ocaso (☾)
+143	Vidrio de polvo (⁂∅)
+144	Polvo del anillo de fragmentos de dragón del cielo
+145	El polvo de las eras con calidad legendaria da la magia temporal definitiva.
+146	Acero enano trabajado con montura de balista
+147	Cada # puntos es un nivel con una recompensa.
+148	Cada Fusión vale +# en el Despertar en lugar de +#.
+149	Cada criatura agarrada recibe #d# de daño contundente al principio de cada turno por las cadenas que la oprimen.
+150	Cada logro añade #, y un encargo cumplido añade su recompensa.
+151	Cada acto tiene un objetivo, la sesión en la que debería terminar, la etapa de campaña en la que debería estar la forja y el momento de forja que lo corona.
+152	Cada flecha lleva una bolsa de vacío que desgarra la realidad al impactar.
+153	Cada etapa de campaña tiene su propia lista de CD, hecha a partir de la primera CD impresa de cada técnica.
+154	Cada uno se puede recoger una vez por temporada.
+155	Cada uno cambia una regla para toda la forja y concede un único
+156	Cada capítulo tiene una escena para leer en voz alta y un objetivo que la forja comprueba por sí misma.
+157	Cada hijo va debajo de su padre.
+158	Cada ciudad tiene su propio orden de eventos.
+159	Cada ciudad tiene materiales y técnicas que encajan con sus esencias y las de sus vecinas; faltan los materiales y técnicas de las esencias opuestas.
+160	Cada color corresponde a un efecto de conjuro distinto.
+161	Cada aportación es la prueba de un jugador en el yunque (CD #); tras # aportaciones, termínalo en el yunque: la siguiente forja se convierte en la gran obra, con +# a su Despertar por cada éxito y un regalo de cada contribuyente.
+162	Cada copia empuña una versión fantasmal del arma.
+163	Cada criatura recibe daño de arma
+164	Cada maldición tiene una desventaja real y una hazaña que la levanta; márcala en el arsenal.
+165	Cada amanecer, tira un d#: con un #, el objeto pierde # de sus bonificadores hasta que se repare.
+166	Cada amanecer, tira un d#: con un #, tienes desventaja en tu primer ataque, prueba y salvación del día.
+167	Cada objeto terminado gana # monedas más, pero la forja empieza con # de Inestabilidad.
+168	Cada pie de movimiento a través de un objeto sólido cuesta # pie extra.
+169	Cada forja tiene cuatro juegos propios, y cada técnica saca al azar uno de tres de ellos; el patio de prácticas te deja probarlos todos.
+170	Cada forja tiene el suyo.
+171	Cada forja que un jugador termina (y guarda en el arsenal) da PX de oficio en esa forja: Forjador de armas, Flechero, Armero o Encantador.
+172	Cada forja contada como un cuento breve para leer en voz alta
+173	Cada uno tiene un precio.
+174	Cada uno tiene una regla, una bendición de una vez por forja, un favor que crece con cada objeto y un desafío semanal (📖 Info → Desafíos de patrones).
+175	Cada uno tiene sus propios jugadores, objetos, código de mesa y Discord
+176	Cada impacto añade un +#d# al azar de un tipo de daño al azar.
+177	Cada impacto hace +#d# de un tipo de daño al azar, y con un # natural, tira dos veces en la tabla de magia salvaje y elige uno.
+178	Cada impacto drena #d# de fuerza vital y aplica un efecto marchitador que debilita al objetivo para siempre.
+179	Cada criatura hostil que pueda ver al portador debe superar una tirada de salvación de Sabiduría o quedar asustada durante # minuto.
+180	Cada imagen impactada explota haciendo #d# de fuego al atacante.
+181	Cada objeto puede llevar una inscripción de tres runas.
+182	Cada objeto muestra su sinergia en la página de su portador.
+183	Cada objeto sugiere aventuras.
+184	Cada objeto que empiezas gana # de esencia, y se ignora la primera Inestabilidad que gana
+185	Cada descanso largo tiene más hambre.
+186	Cada uno hace las pruebas de su parte con su propia habilidad de Forja, y los tres nombres aparecen en el objeto terminado.
+187	Cada día de mercado los compradores quieren con ganas unos pocos monstruos y pagan el doble.
+188	Cada material que se compra sube la demanda de sus esencias; cada uno que se vende la baja.
+189	Cada ataque cuerpo a cuerpo drena #d# puntos de golpe del objetivo y se los transfiere al portador.
+190	La luna de cada mes está llena los días # a #.
+191	Cada luna crece en su propio ciclo.
+192	Cada nuevo día de mercado, los precios siguen a la demanda (hasta +#% o hasta −#%), y luego la demanda se enfría un #%.
+193	Cada presagio cambia las reglas solo para esa forja: alimenta ciertas esencias, cambia el rango de los # naturales, hace que las fusiones valgan más, etc.
+194	Cada uno viene de un objeto que deshiciste (🔓 Deshacer en el arsenal).
+195	Cada uno se gasta al usarlo.
+196	Cada uno sin gastar añade +# al despertar.
+197	Cada uno enseña una técnica única que se une para siempre a la tabla de técnicas de una forja.
+198	Cada grupo tiene su propio guardado
+199	Cada patrón pone un desafío por semana.
+200	Cada uno paga a cada jugador una vez.
+201	Cada elección va a los materiales propios de ese jugador.
+202	Cada plano cambia las reglas
+203	Cada jugador construye su propio rincón de la forja con monedas de la forja.
+204	Cada jugador puede formar a un aprendiz.
+205	Cada jugador gana puntos de habilidad
+206	Cada jugador recibe un papel (fuelle, martillo, temple, tenazas) y un juego de # segundos en el móvil.
+207	Cada jugador recibe un papel y un juego rápido en su móvil en cada paso de modelado: 💨 el fuelle mantiene el calor, 🔨 el martillo sigue el ritmo, 💧 el temple elige el momento, 🗜 las tenazas sujetan el metal.
+208	Cada jugador tiene una habilidad de Forja que crece al forjar: +# PX de habilidad por prueba de técnica (+# con un resultado Excelente o mejor) y +# por objeto terminado.
+209	Cada jugador ve el suyo en su página.
+210	La habilidad de Forja de cada jugador, que crece con el uso; las CD suben por etapa
+211	El mejor momento de cada jugador esta noche, del registro de la sesión.
+212	El mejor momento de cada jugador esta noche, en la TV y los móviles
+213	El poder forjado de cada jugador frente a lo que espera la etapa de campaña
+214	El poder forjado de cada jugador comparado con lo que espera la etapa de campaña (Aprendiz).
+215	El yunque, la plantilla, la mesa, el fuelle y el estante de herramientas propios de cada jugador
+216	Cada rareza tiene su propia revelación en la TV
+217	Cada rayo tiene un efecto distinto, lo que hace el conjuro totalmente impredecible.
+218	Cada recompensa se desbloquea en su porcentaje
+219	En cada ronda ambos herreros juegan al mismo juego de artesanía con la misma dificultad, y la puntuación más alta se lleva la ronda.
+220	Cada fila de la tabla muestra qué vínculos crearía.
+221	Cada fila muestra sus esencias, los vínculos que formaría con tu creación (★ sinergia, ⚠ riesgo) y cuántos más podría formar después.
+222	Cada runa grabada en el canalizador aumenta su eficiencia para canalizar magia.
+223	En cada sesión una condición pesa sobre la forja y cambia una regla.
+224	Cada disparo deja un rastro de brasas.
+225	Cada disparo devuelve energía psíquica demoníaca al portador.
+226	Cada aspecto toca la banda sonora con su propio instrumento
+227	Cada herrero tiene un bonificador de habilidad de Forja que crece al forjar.
+228	Los objetos, # naturales, título y esencia favorita de cada herrero
+229	Cada conjuro lleva daño divino que abrasa a los muertos vivientes y a las criaturas malvadas.
+230	Cada conjuro lanzado lleva daño de fuego extra del metal fundido.
+231	Cada conjuro lanzado alimenta el fragmento de alma y refuerza su vínculo.
+232	Cada impacto de conjuro genera un tipo de daño al azar.
+233	Cada conjuro se crea a partir del método, la esencia o la fusión que lo dio (un Temple del pozo lunar con fuego da un Moonwell Kilnfield), con su propio nivel, alcance y efecto.
+234	Cada uno permanece latente hasta que su prueba ocurre en la mesa.
+235	Cada paso
+236	Cada golpe lleva daño contundente extra por la pura diferencia de masa.
+237	Cada golpe no solo impacta
+238	Cada golpe cansa al herrero.
+239	Cada éxito seguido añade una llama (un # natural llena las tres).
+240	Cada fila de la tabla muestra los vínculos que formaría ahora (★ / ⚠) y cuántos podría formar aún después.
+241	Cada uno acepta un trabajo, el grupo le paga en oro, y entrega tras un número de descansos largos (haz un descanso largo desde ⚔ Noche de juego, o pulsa Terminar ya).
+242	Cada técnica puede sacar tres de los doce juegos de su forja; la tabla de técnicas muestra cuáles.
+243	Cada vez que trabajas una técnica, ellos tiran la suya (d#
+244	Cada vez, gana un nivel de cansancio.
+245	Cada vez, el DM anota una hazaña oscura en el objeto.
+246	Cada toque puede matar al instante si se falla una tirada de salvación de Constitución, haciendo #d#+# de daño necrótico.
+247	Cada toque hace #d# de daño necrótico por los fragmentos de hueso.
+248	Cada toque es potencialmente letal, y hace #d# de daño necrótico.
+249	Cada toque es potencialmente letal.
+250	Cada trofeo que das al grupo va a la cámara; mientras eliges un material, los trofeos que tienes aparecen al final de la tabla de materiales.
+251	Cada uso es indetectable y silencioso, perfecto para lanzadores de conjuros sigilosos.
+252	Cada villano tiene su propio arsenal, y cuando el grupo gana puedes dar un objeto a un jugador (maldito si quieres).
+253	Cada uno despierta cuando su
+254	Sincero y protector.
+255	Deslizarse por la tierra
+256	Deslizarse por la tierra # pies; una vez al día, Sentir tesoros a # pies o menos.
+257	Corazón de la Madre Tierra (◆✿◷❃✚)
+258	Vidrio de alivio (✚)
+259	Escama de alivio (✚◆)
+260	El plano del fuego de Eberron, cercano cuando está coterminal.
+261	Cuarzo del eco (♪∅)
+262	Sombra del eco (❃☾)
+263	Esquirla del eco (♪)
+264	Piedra del eco (♪◆◎)
+265	Hilo del eco (♪)
+266	Canalizador del eclipse
+267	Temple del eclipse
+268	Filo de la revelación / Buscaverdades / Placas de la visión clara / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo / Canalizador del oráculo
+269	Escama del edicto (▣)
+270	Editar renombre, monedas y bolsas (necesita tu código de DM)
+271	Los efectos de este objeto no se pueden contrarrestar ni disipar.
+272	Tinta de kraken anciano (≈◈☾✠)
+273	Duramen de roble anciano (✿✥▣◷)
+274	Polvo de vampiro anciano (❥✠♔)
+275	Alambre de electro trabajado con nudos de la suerte
+276	Ataduras elementales trabajadas con lanza de relámpago: su esencia compartida fluye fiel.
+277	Furia elemental
+278	Mena de corazón de ascua (✹⚒)
+279	Corazón de ascua trabajado con remachado de hierro
+280	Lingote de ascua (✹⁂)
+281	Diadema de la Reina de las Ascuas (✹♔♪☀)
+282	Escama de ascua (✹)
+283	Esquirla de ascua (✹☀)
+284	Cola de zorro de ascuas (✹✤✥)
+285	Brasas en los móviles en las revelaciones Legendarias, 📜 un estandarte con el nombre y 🪧 el cartel de la forja en la TV, trofeos raros que brillan, 🖌 cuatro estilos de imagen y tres aspectos de temporada.
+286	Llueven brasas en los móviles en una revelación Legendaria o mejor
+287	Malla del emperador
+288	Vidrio del cielo vacío (∅◉⁂◷)
+289	Los encantamientos se desvanecen.
+290	Equipo para el encuentro
+291	Runa final
+292	Terminar envía el resumen a cada jugador, guarda una instantánea y (en la página de Claude) guarda en la nube.
+293	Terminar sesión (Sesión → Después de la noche): un botón para cerrar la noche.
+294	Termina la zona de pruebas para volver.
+295	Terminar la sesión borra el resumen de esta noche y empieza la siguiente: el mundo vivo sigue adelante (objetos que viajan, clientes, la ciudad).
+296	Perla de la oscuridad sin fin (◉☾∅✠)
+297	Los enemigos tienen desventaja en los ataques contra tus aliados mientras estés a # pies o menos de ellos.
+298	Los enemigos dudan antes de entrar en combate.
+299	Los enemigos literalmente no pueden acortar distancias sin peligro.
+300	Los enemigos deben hacer tiradas de salvación de Sabiduría para tomar al portador como objetivo de ataques o conjuros dañinos.
+301	Los enemigos perciben un único golpe imposiblemente rápido, pero el daño se duplica.
+302	Los enemigos ven un borrón de movimiento.
+303	Los enemigos que terminan su turno a # pies o menos de ti deben superar una salvación de Des. CD # o caer derribados.
+304	Los enemigos a # pies o menos no pueden teletransportarse.
+305	Los enemigos a # pies o menos que te oigan tienen desventaja en las salvaciones de muerte y en las salvaciones contra ser asustados.
+306	Los enemigos dentro del alcance deben salvarse o quedar asustados, y todos los impactos hacen daño necrótico.
+307	Los enemigos a los que impactas reciben -# a su siguiente salvación
+308	La transferencia de energía se reduce, costando #d# de daño en cada disparo.
+309	Ingenieros que construyen el objeto como una máquina, engranaje a engranaje.
+310	Introduce tu código de DM para editar el renombre, las monedas, los Fragmentos Estelares y las bolsas de los jugadores.
+311	Emplumado de entropía
+312	La Atadura de esencia captura energía mágica pura.
+313	La atadura de esencia con calidad legendaria crea un pozo de magia caótica que desencadena oleadas de magia salvaje con un modificador de +#.
+314	La atadura de esencia con calidad mítica captura magia salvaje tan poderosa que puede conceder Deseo una vez al año.
+315	Esencia de furia sin fin (❥※ϟ)
+316	Orbes de esencia que giran y se funden en fusiones
+317	Las tormentas de esencia golpean aproximadamente en un paso de técnica de cada #. 🌍 Mundo → Leyendas invoca un evento legendario, o una tormenta a petición.
+318	Las esencias tienen ahora # niveles: I con #, II con #, III (Firma) con #, IV (Ascendente) con #, V (Cumbre) con #.
+319	Hilo de éter (✦◉)
+320	El vidrio etéreo no sobrevive a la soldadura por calor.
+321	El vidrio etéreo es increíblemente frágil.
+322	El vidrio etéreo es demasiado frágil para los grabados de mira con runas.
+323	El vidrio etéreo refracta la luz de forma impredecible a través de los grabados de mira simples, creando un deslumbramiento cegador en cualquier entorno iluminado.
+324	La existencia parcial del vidrio etéreo en el Plano Etéreo, realzada por el corte de fase o las cuerdas etéreas, permite al lanzador pasar entre planos.
+325	El vidrio etéreo, cortado en fase como un apoyaflechas que existe entre planos, permite al portador parpadear distancias cortas como acción adicional entre disparos.
+326	Visión etérea.
+327	Excursión etérea #/día: el núcleo de jaula de espíritu libera la naturaleza etérea del espíritu atado, envolviendo al portador en energía fantasmal que lo saca por completo del plano material.
+328	Aunque se destruya en el Plano Etéreo, se vuelve a formar en el Plano Material tras #d# días.
+329	Incluso los miembros cortados empiezan a regenerarse.
+330	Las tiradas de evento tienen −#, pero consigues un cuarto reactivo.
+331	Los pasos de evento tiran un d#.
+332	Cada # puntos bajan las tiradas de evento en #.
+333	Cada # sesiones gana un nuevo poder pequeño o cambia uno.
+334	Cada # de confianza añade +# a su ayuda.
+335	Cada impacto crítico se convierte en un crítico devastador.
+336	Cada Fusión y Paradoja que forja tu mesa queda anotada aquí, con quién la encontró.
+337	Cada flecha estalla en llamas al soltarla e ilumina la zona.
+338	Todos los relojes del mundo se paran durante una hora.
+339	Cada jugador conectado debe tener éxito, y dos # naturales rompen el ritual.
+340	Cada jugador conectado vota en su página quién debería quedarse cada uno.
+341	Todos los perros del valle aúllan a la vez y la luna se vuelve gris.
+342	Cada esencia gana +# en cada éxito, pero cada técnica añade +# de Inestabilidad.
+343	Cada esencia tiene un espíritu con su propio carácter.
+344	Todo combate necesita un coro.
+345	Cada objeto terminado
+346	Cada objeto terminado queda anotado aquí.
+347	Cada objeto terminado hace más felices a unas facciones y más recelosas a otras, según sus esencias principales.
+348	Cada planta es nueva, las plantas más profundas guardan hallazgos más raros (piezas, materiales míticos), y la lámpara es tu reloj: cada sala gasta aceite.
+349	Toda forja empieza con un material.
+350	Cada conjuro de forja tiene su texto completo en la tarjeta del objeto, en los móviles y en el códice, en ✦ Conjuros de forja.
+351	Cada forja da renombre igual a su puntuación final (# a #).
+352	Todo regalo tiene un precio.
+353	Cada impacto roba #d# de fuerza vital.
+354	Cada objeto que forja un miembro de un gremio da puntos a su gremio este mes.
+355	Cada objeto que forjó un herrero recibe una página escrita, hecha con lo que de verdad pasó en el yunque.
+356	Cada objeto da puntos de temporada a su herrero (más en los niveles altos, +# por usar las esencias de esta temporada).
+357	Cada objeto recibe un sello dibujado a partir de su perfil de esencias, así que no hay dos creaciones iguales.
+358	Cada objeto lleva inscritas tres runas del alfabeto de un viejo herrero.
+359	Cada objeto de rango Legendario o mejor guarda un poder secreto.
+360	Cada objeto que llega a rareza legendaria, al nivel # o al final de su misión legendaria revela una línea de la Profecía (una vez por objeto).
+361	Cada objeto que ha forjado la mesa, con placas; muéstralo en la TV
+362	Cada objeto que ha hecho la mesa es una carta, enmarcada según su nivel.
+363	Cada objeto que forjan en las forjas del gremio da posición (más en los niveles altos).
+364	Cada objeto que ha forjado esta mesa, con su placa.
+365	Cada objeto, para D&D Beyond, Foundry VTT o Roll#
+366	Cada junta se mueve a la perfección, cada placa se desplaza en el momento justo.
+367	Cada tipo de paso tiene su propio sonido en la TV, y los # naturales se repiten a cámara lenta después del Despertar.
+368	Cada vida que termina la hoja fluye de vuelta a través del vacío hacia el portador como vitalidad pura.
+369	Todas las cerraduras de la ciudad se abren a la vez.
+370	Cada material es un metal con Dureza, Peso, Flexibilidad, Conductividad y Punto de fusión.
+371	Cada material, método y reliquia que tiene el grupo, con búsqueda y filtros
+372	Cada sección del menú
+373	Cada monstruo tiene tres piezas propias; lo que se corta va a la cámara de trofeos como material.
+374	Todos los interruptores de la forja en un solo lugar.
+375	Cada uno aparece al final de la tabla de materiales cuando empiezas una forja.
+376	Cada jugador puede diseñar un movimiento personal en su móvil (pestaña Renombre) y usarlo una vez por forja.
+377	Cada jugador tiene # segundos para tirar un d# en su móvil (más su habilidad de Forja); # o más ayuda.
+378	Cada jugador tiene una historia propia de tres capítulos, que se revela en su móvil a medida que forja: capítulo # tras su primer objeto (+# monedas), capítulo # tras # objetos (un material gratis), capítulo # tras # (+# de renombre, y su siguiente objeto lleva el poder de la historia).
+379	Cada poder de un objeto (encantamientos, poderes de esencia, Firmas, Fusiones, Paradojas, vínculos de sinergia, Dones y Ecos) escala con la etapa en la que se forjó.
+380	Todos los prisioneros quedan libres.
+381	Cada compra sube tu rivalidad con ellos, y cada # de rivalidad les da +# a sus tiradas cuando forjan contra ti (hasta +#).
+382	Todos los líquidos de temple conocidos, de la salmuera a la sangre de dragón.
+383	Todos los reflejos de la forja se giran para mirarte, y uno de ellos sale.
+384	Cada remache es un punto de integridad estructural perfecta.
+385	Todas las runas se agrietan, todos los conductos se rompen.
+386	Todas las tiradas de salvación parecen fallar en el peor momento.
+387	Cada disparo lleva daño de fuego extra del calor atrapado en el metal o la madera.
+388	Cada disparo lleva el frío del vacío entre las estrellas.
+389	En cada turno, se activa automáticamente un truco al azar.
+390	Todos los herreros que conoce el grupo.
+391	Todos los herreros que conoces
+392	Todos los sonidos de la ciudad se detienen.
+393	Cada material especial encontrado alguna vez, colección a colección (con recompensas por colección)
+394	Cada conjuro tiene ahora su propio nombre.
+395	Cada tormenta recuerda mi nombre.
+396	Cada correa se aprieta en el momento justo, cada junta se flexiona con precisión.
+397	Cada golpe drena +#d# de daño necrótico del objetivo.
+398	Cada golpe libera un estallido de luz celestial equivalente a apretar un símbolo sagrado contra un muerto viviente.
+399	Todo éxito tiene un precio
+400	Todo éxito se gana.

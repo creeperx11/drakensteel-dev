@@ -1,0 +1,400 @@
+1	Planta el objeto en tierra viva durante la noche y despiértate para encontrarlo enraizado.
+2	Las plantas y las bestias te tratan como a un amigo salvo que les hagas daño primero.
+3	Las plantas y las bestias no te atacarán primero.
+4	Las plantas y las criaturas marinas a # pies o menos son amistosas.
+5	El modelado de placas crea superficies rígidas y fijas.
+6	Placas que cantan al ser golpeadas.
+7	Placas, malla y el arte perdido del escudo vivo.
+8	Ponlo en la TV, o guárdalo como archivo para compartirlo en Discord (el texto también se copia).
+9	Reproduce la escena del Despertar (aquí y en la pantalla de TV)
+10	Reproduce la cinemática de apertura en la TV, con los nombres de los jugadores
+11	Recompensas de jugadores y 👀 un enlace para espectadores (Durante la partida)
+12	Los jugadores y la TV no ven nada, y cuando terminas la zona de pruebas la forja vuelve exactamente a como estaba (la página se recarga).
+13	Los jugadores lo piden desde un objeto en su móvil.
+14	Los jugadores consultan a la forja desde tu servidor de Discord: /forge status, party, item, gazette, roll
+15	Los jugadores se sintonizan en su propia página (hasta #).
+16	Los jugadores compran los mismos en su propio Taller con las monedas que les das.
+17	Los jugadores pueden comprar y vender desde su propia página.
+18	Los jugadores también pueden comprar mejoras desde su móvil (⚒ Mis oficios).
+19	Los jugadores pueden retarse entre sí en sus móviles; empieza cuando ambos han retado.
+20	Los jugadores pueden hacer esto en sus móviles desde la pestaña Objetos.
+21	Los jugadores pueden recolectar una vez al día desde su móvil (mina, bosque, costa o ruinas)
+22	Los jugadores pueden echar una mano o apostar en un paso desde sus móviles, dos herreros pueden compartir las técnicas, y el dueño da al objeto un pulido final en su móvil.
+23	Los jugadores pueden poner sus propios objetos a la venta y aceptar ofertas desde su página; las monedas van al dueño del objeto.
+24	Los jugadores pueden contar un momento de la historia de su objeto (un # natural, la muerte de un jefe).
+25	Los jugadores no lo ven.
+26	Los jugadores ganan un sobre por cada objeto que terminan y uno por sesión; cada sobre trae # cartas, y los objetos más fuertes son más raros.
+27	Los jugadores los ganan con grandes forjas y en la mina; el DM también puede darlos.
+28	Los jugadores financian caravanas que vuelven con mercancías, o que sufren asaltos
+29	Los jugadores tienen # segundos para deshacer su última elección en el móvil.
+30	Los jugadores tienen sus propios fragmentos y su propio altar en su página.
+31	Los jugadores se unen a un gremio de herreros.
+32	Los jugadores suben de nivel como Armero de armas, Flechero, Armero o Encantador
+33	Los jugadores nombran un objeto soñado en su página (📝 Pedir un objeto a la forja), con una forja, una esencia y una rareza objetivo.
+34	Los jugadores publican trabajos para los demás desde sus móviles (pestaña ⚔ Objetos).
+35	Los jugadores ponen monedas en una caravana (en sus móviles, o aquí).
+36	Hasta entonces los jugadores lo ven como "aún terminándose".
+37	Los jugadores lo ven en sus móviles (pestaña Mercado) y pueden comprar o regatear (d#: #+ es un #% de descuento, #+ es un #% de descuento, # o menos cuesta un #% más).
+38	Los jugadores lo ven en modo de solo lectura en sus móviles.
+39	Los jugadores ven sus gangas en sus móviles mientras está abierto, cada una una vez por noche.
+40	Los jugadores ven el tablón en sus móviles.
+41	Los jugadores ven el nombre nuevo en el yunque.
+42	Los jugadores ven la oferta en sus móviles, pero no quién la envió.
+43	Los jugadores ven los suyos en sus móviles.
+44	Los jugadores venden sus propias piezas desde su móvil (pestaña Mercado).
+45	Los jugadores gastan monedas en su propio Taller.
+46	Los jugadores apuestan monedas; el ganador se lleva el bote.
+47	Los jugadores empiezan una desde un objeto en su página (🏛 Subasta).
+48	Los jugadores aceptan uno en 🎓 Aprendices.
+49	Los jugadores eligen materiales por turnos de un fondo común
+50	Los jugadores marcan las cargas en su página; los descansos largos y cortos (⚔ Noche de juego) las renuevan.
+51	Los jugadores votan entre tres nombres para el objeto terminado
+52	Los jugadores votan las salas; la lámpara es el reloj.
+53	Los jugadores votan la siguiente sala en sus móviles.
+54	Los jugadores votan la siguiente sala.
+55	Jura cada forja a un patrón (# originales y las # casas dracomarcadas).
+56	Punto sin retorno (ofrece seguir o parar con Inestabilidad alta)
+57	El remojo en veneno con calidad mítica crea un miasma tóxico permanente.
+58	Rociada venenosa hace #d#, #/descanso; los enemigos a los que impactas reciben -# a su siguiente salvación
+59	Rociada venenosa hace #d#, #/descanso; Inmovilizar persona una vez por descanso largo
+60	Rociada venenosa hace #d#, #/descanso; Zona de verdad una vez por descanso largo
+61	Una armadura empapada en veneno combinada con un núcleo de cuerno de demonio crea un aura tóxica tan potente que desvía los ataques físicos.
+62	Las criaturas envenenadas tienen desventaja en las salvaciones contra ti.
+63	Las criaturas envenenadas a las que impactas reciben #d# extra.
+64	La antigua biología de la raíz neutraliza los venenos.
+65	Los venenos que aplicas al objeto duran una hora en lugar de un minuto.
+66	El temple reforzado con arma de asta amplía el alcance defensivo de la armadura.
+67	Posee a una criatura una vez al día (una tirada de salvación de Sabiduría lo anula, # minuto de duración).
+68	Publica un encargo (o tira uno al azar), deja que un jugador lo acepte, forja algo que encaje y luego entrégalo desde aquí.
+69	Publica un objeto que quieres que se haga.
+70	Publica objetos y registros de sesión en un canal de Discord
+71	Publica objetos y registros de sesión en el canal de tu grupo.
+72	Las recompensas publicadas aparecen como 🎯 en el mapa y en la página de mapa de los jugadores.
+73	El plegado de potencia comprime la estructura cristalina de la hoja hasta una densidad imposible.
+74	El adamantino con plegado de potencia es tan denso que se vuelve casi inamovible sin una fuerza física inmensa.
+75	Cuenta de oración (❃✤)
+76	El plegado de precisión alinea a la perfección cada fractura.
+77	El plegado de precisión crea un filo que encuentra cada hueco y debilidad.
+78	El plegado de precisión crea uniones delicadas en un material que nunca se pensó para ellas.
+79	El plegado de precisión crea microcanales en la escama de dragón que exponen las capas internas más blandas al elemento del que las escamas suelen proteger.
+80	Las runas de precisión con calidad legendaria crean flechas que se guían solas y no pueden fallar.
+81	Las runas de precisión canalizan energía a través de la culata de gema hacia cada flecha.
+82	El temple de precisión asegura que cada superficie tenga la forma óptima.
+83	Prepara el mercado, las recompensas, el tesoro y los eventos de una vez
+84	Pulsa
+85	Pulsa "Pedir la prueba" en una técnica: el jugador tira en su móvil y juega su minijuego.
+86	Pulsa 🎵 en la TV una vez para permitir el sonido.
+87	El precio del poder
+88	El precio del poder (desactivado por defecto, ⚙ Todos los ajustes): los resultados más fuertes piden un sacrificio.
+89	Precios, regateo y cómo vender una espada dos veces.
+90	Núcleo del caos primordial (※ϟ✹❄◉)
+91	Escoria primordial (✹※◆)
+92	Polvo de estrellas primordial (✦✿※)
+93	Imprímelo o cópialo para el jugador.
+94	Imprímelo, o guárdalo y pásalo.
+95	Esquirla de prisma (☀✦)
+96	Corazón de cieno prismático (❧※❥)
+97	Rociada prismática se puede desatar a voluntad sin límite, lanzando ocho rayos de destrucción prismática en un cono de # pies.
+98	Privacidad
+99	Notas privadas del DM en cada objeto (nunca se envían a los jugadores).
+100	Profanado (-# a las tiradas de ataque).
+101	Los perfiles se rellenan a medida que forjan los jugadores.
+102	Como es debido.
+103	Tocado por la Profecía
+104	Sueños proféticos en los móviles al principio de cada sesión
+105	Protégelos.
+106	Orgulloso y generoso.
+107	Psy = psíquico, Lgt = relámpago, Psn = veneno, Ele = elemental, SA = daño de Ataque furtivo, Spd = velocidad, Lvl = nivel, Atks = ataques, Imm = inmune a, Darkvis = visión en la oscuridad, See Inv = ver criaturas invisibles, Tele = teletransporte, Prot Evil = Protección contra el bien y el mal, Prof = competencia. "Sin competencia": no sumas tu bonificador de competencia con él.
+108	Corteza de la psique (◈◎✠)
+109	Perla del viento psíquico (◈ϟ✦)
+110	Publícalo en los móviles de los jugadores y en la TV, o guárdalo como página.
+111	Retrocede.
+112	Piedra pómez (✹≈)
+113	Titiritero una vez por semana da control mental permanente sobre un objetivo.
+114	La ingravidez sobrenatural del mithral puro hace que no se necesiten gestos para lanzar conjuros.
+115	Pon el muro en la TV entre forjas.
+116	Pon a subasta los objetos que no quieres y los compradores PNJ pujan por ellos.
+117	Poner ambos archivos en una web (por ejemplo, GitHub Pages) te da un enlace en su lugar.
+118	Lingote de pira (✹)
+119	Ala de quasit (※☾)
+120	Templado (-# a las tiradas de daño).
+121	Los temples son perfectos.
+122	Forja rápida
+123	La plata rápida con calidad legendaria crea reflejos sobrenaturales.
+124	Vidrio callado (∅♪)
+125	Escama callada (∅)
+126	Radiante # o más, y nada de Sombra.
+127	El daño radiante se convierte en necrótico.
+128	Lluvia, nieve, tormentas, niebla y aspectos de temporada sobre la forja de la TV
+129	Lluvia, tormentas con relámpagos, nieve, niebla y ceniza sobre la forja de la TV, además de aspectos de temporada (hojas que caen, pétalos, nieve, motas de verano).
+130	Esquirla del Puente del Arcoíris (☀✦✤)
+131	Cría a una criatura desde su nacimiento o semilla hasta su plena fuerza.
+132	Sello del rajá
+133	Las forjas a distancia y de armadura tienen # pasos: su primer paso fallido ya no deja un defecto.
+134	Los ataques a distancia que haces ignoran la desventaja a distancia larga.
+135	Solo a distancia
+136	Rango # (# de posición): sus técnicas son # más fáciles.
+137	Rango # (#): cada objeto que forjan lleva la marca de la tradición.
+138	Rango # (#): sus tres técnicas características se unen a cada paso de técnica.
+139	El rango suma al Despertar en esas forjas: Oficial +#, Maestro +#, Maestro del gremio +#.
+140	Emplumado de rapaz
+141	Recetas raras encontradas como botín.
+142	Momentos raros de la historia que puedes invocar sobre una forja, una vez por forja.
+143	Herramientas raras que cambian una regla de la forja mientras están equipadas
+144	Herramientas raras que cambian una regla de la forja mientras están equipadas.
+145	La rareza y la sintonización siguen las reglas de #, el texto de los objetos usa la redacción de #, y los límites opcionales de rareza de D&D mantienen los objetos dentro de la guía de la GDM (Reglas de forja).
+146	Marcos de rareza en los dibujos de los objetos (madera, hierro, dorado, cristal, forjado en estrella), un primer plano al pulsar un dibujo, y 📸 tarjetas de imagen para guardar y compartir.
+147	En lugar de absorber y redirigir la fuerza como debería, la hoja desarrolla microfracturas en cada punto de tensión, haciendo el arma poco fiable al parar.
+148	Ratas en el almacén de carbón
+149	Traquetea y se niega a que lo guarden hasta que alguien le habla.
+150	Cálamo de cuervo (☾◈)
+151	Alcance de # pies con esta arma.
+152	Llega a # en una esencia para desbloquear su Firma (nivel III).
+153	Alcance +# pies; al impactar, atrae al objetivo # pies.
+154	Propiedad Alcance.
+155	Reacción cuando te impactan cuerpo a cuerpo
+156	Léelo otra vez.
+157	Lee una en voz alta cuando el grupo entre en la ciudad.
+158	Lee los pensamientos superficiales de cualquier criatura en tu línea de visión.
+159	Lee los pensamientos superficiales de cualquiera que veas; ventaja en Perspicacia y Engaño.
+160	Leer las runas de un objeto ahora despierta un poder oculto, no tres.
+161	Lee los # objetos que llevan tus jugadores y sugiere cómo ajustar los encuentros para que los combates sigan siendo justos e interesantes.
+162	Lee los objetos del grupo (su esencia dominante se convierte en un tipo de daño) y sugiere criaturas que resisten o ignoran aquello en lo que se apoya el grupo.
+163	Metales reales
+164	Esquirla del filo del segador (✠⚒∅)
+165	Falange del segador (✠❃❥)
+166	Reequilibrado a partir de una simulación de cada etapa de campaña: una mejora de resultado por prueba, pruebas más difíciles al final del juego, y un mínimo de habilidad de recuperación para los jugadores que se unen tarde.
+167	El Renacimiento se activa cuando el canalizador fuera a ser destruido.
+168	Recupera un espacio de conjuro de nivel # al día.
+169	El trabajo Temerario añade # menos de Inestabilidad.
+170	Retrocede (-# a las tiradas de ataque).
+171	Códigos de recuperación
+172	Musgo rojo (❧❥)
+173	El rojo significa que un jugador se está adelantando.
+174	Movimiento reducido (en ⚙ Pantalla) desactiva los efectos en movimiento.
+175	Plegado de reflejo
+176	Escama de reflejo (◐◎)
+177	Reforja un objeto guardado en uno nuevo.
+178	Reforja una reliquia familiar, o funde un objeto y forja con su Remanente.
+179	Recupera # PG al principio de cada turno salvo que hayas recibido daño de fuego o de ácido desde tu último turno.
+180	Recupera # PG al principio de cada turno mientras estés por debajo de un cuarto de tus PG.
+181	Recupera # PG al principio de cada turno mientras tengas al menos # PG.
+182	Recupera # PG al principio de tu turno salvo que hayas recibido daño de fuego desde tu último turno.
+183	Recupera # PG al principio de tu turno salvo que hayas recibido daño de fuego o de ácido desde tu último turno.
+184	Recupera # PG cada turno mientras tengas más de # PG (no a la luz del sol); una vez por descanso largo, Whisperbind (nivel #, CD #).
+185	Recupera # PG cada turno mientras tengas más de # PG y te estés concentrando.
+186	Recupera # PG cuando haces un impacto crítico.
+187	Recupera # PG cuando haces un descanso corto
+188	Recupera #d# PG al principio de cada uno de tus turnos mientras tengas al menos # PG (el fuego o el ácido lo detienen durante un asalto).
+189	Recupera #d# PG al principio de cada turno mientras estés por debajo de la mitad de tus PG.
+190	Recupera #d# PG al principio de cada turno mientras estés malherido; los aliados a # pies o menos ganan +# a las salvaciones
+191	Recupera #d# PG al principio de cada turno mientras estés malherido; Orden imperiosa una vez por descanso corto
+192	Recupera #d# PG al principio de cada turno mientras estés malherido; Restablecimiento mayor una vez por descanso largo
+193	Recupera #d# PG al principio de cada turno mientras estés malherido; Rociada venenosa hace #d#, #/descanso
+194	Recupera #d# PG al principio de cada turno mientras estés malherido; resistencia al veneno y a las enfermedades
+195	Recupera #d# PG al principio de cada turno mientras estés malherido; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+196	Recupera #d# PG al principio de cada turno mientras estés malherido; Forma salvaje (VD #) una vez por descanso largo
+197	Recupera #d# PG al principio de tu turno mientras estés por debajo de la mitad de tus PG.
+198	Recupera #d# PG al principio de tu turno mientras tengas al menos # PG.
+199	Recupera #d# PG al principio de tu turno mientras estés dentro del fuego.
+200	Recupera #d# PG cada turno mientras estés dentro del agua.
+201	Recupera #d# PG cuando terminas un descanso corto.
+202	Recupera #d# PG extra cuando gastas Dados de Golpe.
+203	Recupera un espacio de nivel #, #/descanso largo; +#d# radiante contra infernales y muertos vivientes
+204	Recupera un espacio de nivel #, #/descanso largo; +#d# de trueno en tus conjuros
+205	Recupera un espacio de nivel #, #/descanso largo; ventaja en las tiradas de salvación de Sabiduría contra el hechizo
+206	Recupera un espacio de nivel #, #/descanso largo; ventaja en las salvaciones contra la confusión
+207	Recupera un espacio de nivel #, #/descanso largo; destierra a una criatura # asalto si falla la salvación, #/descanso
+208	Recupera un espacio de nivel #, #/descanso largo; Sueño una vez por descanso largo
+209	Recupera un espacio de nivel #, #/descanso largo; afortunado: # punto de suerte por descanso largo
+210	Recupera un espacio de nivel #, #/descanso largo; oleada salvaje con un crítico (puedes elegir conservarla)
+211	Recupera un espacio de nivel #, #/descanso largo; Zona de verdad una vez por descanso largo
+212	Corteza regia (♔✹)
+213	Lingote regio (♔◆◉)
+214	Escama regia (♔≈)
+215	Temple regio
+216	El puerto cambiante de Regalport está tocado por Kythri, el Caos Revuelto
+217	Regenera # PG por turno y da Zancada arbórea una vez por descanso.
+218	Regeneración de # PG por turno.
+219	Regeneración #/turno: el núcleo de forro de madera con calidad legendaria late con una fuerza vital abrumadora, cerrando heridas al doble de velocidad que una regeneración menor.
+220	Regeneración #/turno: los antiguos hilos espectrales cosen activamente las heridas, reparando tanto la armadura como al portador.
+221	Haz que vuelva a crecer un dedo o un ojo perdido en una semana
+222	La madera normal se parte bajo las fuerzas combinadas.
+223	Rechazado (-# a las tiradas de daño).
+224	Te rechaza (desventaja en las tiradas de ataque).
+225	Escama del remedio (✚✿✿)
+226	Esquirla del remedio (✚◆)
+227	Recuérdame descargar una copia una vez por semana
+228	Elimina todo lo que esta forja guarda sobre un jugador: bolsa, renombre, habilidades, habilidad de Forja, trofeos, historia, rivalidades y otros registros.
+229	Renómbralos o muévelos en tu historia como quieras.
+230	El renombre se guarda en este navegador.
+231	La reparación cuesta unas # po por muesca y nivel del objeto.
+232	Repara el objeto con tus propias manos después de que se rompa.
+233	El mecanismo de repetición con calidad legendaria crea un mecanismo de disparo rápido perfectamente fiable.
+234	El mecanismo de repetición con calidad mítica crea el sistema de disparo rápido definitivo.
+235	Los informes no están activados en este sitio.
+236	La reputación sube lo que está en juego
+237	Repite los # y los # en los dados de daño de los conjuros de fuego.
+238	Repite los # en los Dados de Golpe.
+239	Repite un # natural en un ataque con este arco.
+240	Repite una salvación fallida, #/descanso; +# a la CD de salvación de conjuros
+241	Repite una salvación fallida, #/descanso; +#d# de fuego en tus conjuros
+242	Repite una salvación fallida, #/descanso; +#d# a la curación que das
+243	Repite una salvación fallida, #/descanso; ventaja en las pruebas de Carisma con nobles
+244	Repite una salvación fallida, #/descanso; Inmovilizar persona una vez por descanso largo
+245	Repite una salvación fallida, #/descanso; inspirar: da a un aliado +#d# una vez por descanso corto
+246	Repite una salvación fallida, #/descanso; velocidad nadando igual a la velocidad caminando
+247	Repite una salvación fallida, #/descanso; Zona de verdad una vez por descanso largo
+248	Reiniciar (abajo a la derecha) o abrir la página con ?reset borra solo la forja en curso. ↶ Deshacer (o Ctrl+Z) deshace el último paso.
+249	Reiniciar borra solo la forja en curso.
+250	Resiste un hechizo o una posesión que se llevó a un amigo.
+251	Resistencia al veneno y a las enfermedades; +#d# a la curación que das
+252	Resistencia al veneno y a las enfermedades; los enemigos a los que impactas reciben -# a su siguiente salvación
+253	Resistencia al veneno y a las enfermedades; Inmovilizar persona una vez por descanso largo
+254	Resistencia a todo daño contundente, perforante y cortante.
+255	Resistencia a lo contundente y lo perforante.
+256	Resistencia a lo contundente, perforante y cortante de ataques no mágicos mientras estás quieto.
+257	Resistencia a lo contundente, perforante y cortante de ataques no mágicos.
+258	Resistencia a lo contundente, perforante y cortante.
+259	Resistencia tanto a lo radiante como a lo necrótico.
+260	Resistencia a ambos.
+261	Resistencia al frío y al fuego.
+262	Resistencia al frío; caminas sobre el hielo sin resbalar.
+263	Resistencia al daño de conjuros.
+264	Resistencia al fuego y a lo contundente.
+265	Resistencia al fuego y al veneno.
+266	Resistencia al daño de fuego mientras lo sostienes, y las runas brillan cuando hay enemigos a # pies o menos.
+267	Resistencia al fuego; cuando curas a una criatura, también gana resistencia al fuego hasta tu siguiente turno.
+268	Resistencia al relámpago y al trueno.
+269	Resistencia al daño necrótico y de veneno, pero la curación mágica solo devuelve la mitad.
+270	Resistencia al daño necrótico y psíquico.
+271	Resistencia al daño necrótico, y el envejecimiento mágico no te afecta.
+272	Resistencia al daño necrótico.
+273	Resistencia a lo necrótico; una vez por descanso largo, Balmrekindle (nivel #; nivel # a nivel #) sin materiales.
+274	Resistencia a lo contundente, perforante y cortante no mágico.
+275	Resistencia a lo contundente no mágico.
+276	Resistencia a las armas no mágicas y no plateadas durante # minuto una vez al día.
+277	Resistencia a un tipo de daño elegido al forjar, y ventaja en las salvaciones contra armas de aliento.
+278	Resistencia a un elemento.
+279	Resistencia al veneno y a lo necrótico.
+280	Resistencia al daño psíquico mientras no hayas hablado desde tu último turno.
+281	Resistencia a lo psíquico.
+282	Resistencia a ese elemento.
+283	Inquieto y ruidoso.
+284	Restaurado
+285	Halo restaurado
+286	Restaurar sustituye todo lo que ha pasado desde entonces.
+287	Apresado # min, #d# para ti
+288	Apresado por el hielo, +#d# de daño de frío, y Cono de frío una vez al día.
+289	Retira uno desde su tarjeta del arsenal (🏛).
+290	Mena de ensueño (◈▣)
+291	Reveriechain (nivel #) el agua a # pies o menos; respiras bajo el agua; una vez por descanso largo, invoca una ola de # pies (#d#, CD #).
+292	Revivir una vez por descanso largo; +#d# de veneno en tus conjuros
+293	Revivir una vez por descanso largo; +#d# radiante contra infernales y muertos vivientes
+294	Revivir una vez por descanso largo; ventaja en las pruebas de Carisma con nobles
+295	Revivir una vez por descanso largo; inspirar: da a un aliado +#d# una vez por descanso corto
+296	Revivir una vez por descanso largo; Restablecimiento menor una vez por descanso largo
+297	Revivir una vez por descanso largo; haz que vuelva a crecer un dedo o un ojo perdido en una semana
+298	Las recompensas se desbloquean al llegar a su porcentaje.
+299	Cristacero de Riedra trabajado con molde de sueño
+300	Sal de grieta (※◉)
+301	Cicatriz de grieta
+302	Hiendegrietas / Grieta del buscador / Armadura de fase / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta / Canalizador de grieta
+303	Vidrio de grieta (※◉◷✤)
+304	Derecho a gobernar
+305	Rígido (-# a las tiradas de daño).
+306	Fragmento de hoja de escarcha (❄⚒✠)
+307	Hielo de corazón de escarcha (❄◷)
+308	Esquirla del anillo del Rey de las Profundidades (♔◆∞✠)
+309	Cristal del motín (※)
+310	Corriente de resaca / Arco de la resaca / Égida de coral / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas / Canalizador del llamamareas
+311	Forja ritual a medianoche, con luna llena o con tormenta
+312	Los herreros rivales venden tres materiales en la ciudad donde están, que cambian cada sesión.
+313	Los rivales forjan a tu lado cuando los retas en el paso de material.
+314	Los rivales con los que haces amistad dejan de competir.
+315	Lingote de remache (⚒∞)
+316	Mena de remache (⚒)
+317	Metralla de remaches
+318	Las uniones remachadas canalizan y descargan a tierra esta energía a la perfección.
+319	Las costuras remachadas añaden pesados cierres metálicos que contradicen todo lo que representa la seda astral.
+320	Los remaches son puntos fijos rígidos que contradicen esta flexibilidad.
+321	Los remaches concentran la tensión en puntos fijos.
+322	Pluma de viento de roc (ϟ✥)
+323	Tira un d# al lanzar: con un # no se gasta el espacio (#/día).
+324	Tira un d#; una Inestabilidad alta baja la tirada.
+325	Tíralo desde la tarjeta de la mesa de abajo.
+326	Tíralo.
+327	Tira en la tabla de Oleada de magia salvaje #/día (a tu elección).
+328	Tira una vez por día de forja, o cuando la forja necesite un giro.
+329	Tira el d# o pulsa una fila.
+330	Las tiradas por encima quedan selladas en ese nivel.
+331	Las salas se pagan del fondo del grupo (ahora
+332	Raíz de un árbol más antiguo que las Cinco Naciones, del Eldeen
+333	Fibras crecidas de raíz trabajadas con crecido en cuba: su esencia compartida fluye fiel.
+334	Mástil de palisandro trabajado con afinación salvaje
+335	Podredumbre en los campos
+336	Se pudre (-# a las tiradas de daño).
+337	El tallado tosco de la rama de fresno crea un filo dentado y agresivo que se engancha en los huecos de la armadura.
+338	El tallado tosco con calidad legendaria crea un filo crudo y agresivo que, de algún modo, logra un equilibrio perfecto.
+339	El tallado tosco con calidad mítica crea un filo tan salvaje que los impactos críticos en el rango #-# pueden decapitar a los objetivos.
+340	El tallado tosco crea una superficie irregular que hace vibrar y temblar la mira larga, arruinando la puntería e imponiendo desventaja.
+341	El tallado tosco es demasiado burdo para las delicadas cuerdas de seda.
+342	El temple tosco con martillo es el tratamiento más burdo posible.
+343	Mena de ruina (✠☾)
+344	Escama de ruina (✠❃≈)
+345	Escama de ruina (✠❥≈)
+346	Las reglas existen para que sobrevivamos.
+347	Lleva varios grupos desde una forja, cada uno con sus jugadores, objetos, código de mesa y Discord
+348	Maneja la forja con la voz (desactivado hasta que lo actives)
+349	Maneja la forja con la voz, sin manos.
+350	¡A por ellos!
+351	Corre con una manada o un rebaño durante todo un día.
+352	El tallado de runas con calidad básica graba circuitos mágicos en el canalizador que suben la CD de conjuros en +#.
+353	El tallado de runas con calidad excelente mejora la CD de conjuros del canalizador en +#.
+354	El tallado de runas con calidad legendaria crea runas autosuficientes que amplían la CD de conjuros del canalizador en +# y hacen las runas inmunes a Contraconjuro.
+355	Runa de atadura, Escritura de protección, Plegado de glifos
+356	Rastros de runas tras los golpes, 🦎 una criatura de la forja, 🪟 una ventana del clima, 🔮 orbes de esencia que se funden en fusiones, 💀 formas en el humo de los fallos y 🕯 una forja nocturna después de las # pm.
+357	La mira rúnica con calidad legendaria se convierte en un dispositivo de visión verdadera que atraviesa todas las ilusiones, la invisibilidad y los cambios de forma a # pies o menos y detecta criaturas invisibles a # pies.
+358	La mira rúnica con calidad mítica da visión verdadera permanente a # pies y la capacidad de Detectar magia a voluntad.
+359	Las runas se apagan.
+360	La escritura rúnica da el lenguaje mágico de base.
+361	Podredumbre de óxido
+362	Oxidándose (-# a las tiradas de daño).
+363	Se oxida (-# a las tiradas de daño).
+364	Sabotaje
+365	Llama sagrada hace daño radiante extra a los muertos vivientes y las criaturas malvadas.
+366	Resina sagrada (❃✚)
+367	Seguro o Audaz, leer el metal, un precio de sangre, la apuesta del herrero, y un golpe de Eco tras un # natural.
+368	Lingote del sabio (◈▣)
+369	Último aliento de un santo (❃☀✚✿)
+370	Misericordia del santo
+371	Sudario del santo trabajado con símbolo sagrado
+372	Núcleo del rey salamandra (✹✥✿)
+373	Corona de sal de las profundidades (≈♔▣❄)
+374	Perla de ungüento (✚)
+375	Los mismos objetos, renombre y configuración; código de mesa nuevo, sin Discord ni guardado en la nube
+376	Corazón de arena trabajado con modelado de arcilla
+377	Patines de deslizador de arena trabajados con armazón de trineo de arena: su esencia compartida fluye fiel.
+378	Sonajero de reloj de arena trabajado con caja de relojería: su esencia compartida fluye fiel.
+379	Una tormenta de arena oculta al grupo durante # hora, #/día; Relámpago una vez por descanso corto
+380	Una tormenta de arena oculta al grupo durante # hora, #/día; Piel pétrea una vez por descanso largo
+381	Una tormenta de arena oculta al grupo durante # hora, #/día; haz una acción extra, #/descanso largo
+382	Una tormenta de arena oculta al grupo durante # hora, #/día; expulsar muertos vivientes como un clérigo de nivel #, #/descanso
+383	Fauces de gusano de arena (⁂✥❥ϡ)
+384	Polvo de savia (✿)
+385	Esquirla de savia (✿◐)
+386	Hilo de savia (✿✚)
+387	Zafiro trabajado con líneas de ola
+388	Tomo saciado
+389	Primero guarda un objeto en el arsenal y luego forja su gemelo.
+390	Guarda un objeto en el arsenal con el nombre de un herrero.
+391	Guárdalo y compártelo con tus jugadores (por Discord, correo o una carpeta compartida).
+392	Los objetos guardados ganan PX en el arsenal (+# por un combate, +# por una gran hazaña, +# por un momento legendario).
+393	Los objetos guardados ganan PX, niveles, Ecos, caminos y encantamientos a medida que avanza la campaña.
+394	Guardado en este ordenador.
+395	Guardado por grupo.
+396	Di lo que quieres decir.
+397	El blindaje de escamas aplicado a la escama de dragón crea un caparazón dracónico sin juntas que reconoce su propio elemento.
+398	El blindaje de escamas crea placas superpuestas.
+399	Caparazón de la reina escarabajo (⁂✥✿)
+400	Cristal abrasador (✹☀)

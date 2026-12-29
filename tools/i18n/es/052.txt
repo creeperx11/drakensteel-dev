@@ -1,0 +1,400 @@
+1	No hay peticiones de reparación.
+2	Aún no hay rivalidades.
+3	Aún no hay herreros.
+4	Sin sigilo mientras está desenvainado.
+5	Aún no hay sinergias.
+6	Sin trucos.
+7	Aún no hay villanos.
+8	Aún no hay componentes de forjado.
+9	Nadie lo ve nunca.
+10	Nadie ha oído hablar todavía de la forja.
+11	Nadie lo vio.
+12	Cristal de cabezada (◐)
+13	Polvo de cabezada (◐✿∞)
+14	Brújula estelar nómada (◎⁂✤)
+15	Los escudos no mágicos golpeados por esta arma se agrietan y se hacen añicos al impactar
+16	Las armas no mágicas siguen conectando, pero la matriz remachada absorbe la fuerza antes de que llegue al portador.
+17	Las armas de metal no mágicas que te impactan se corroen (-# al daño, acumulable).
+18	Esquirla de la Estrella Polar (❄☀◎◷)
+19	No todo el mundo tiene que morir hoy.
+20	Eso no.
+21	Todavía no.
+22	Nada sobre tus jugadores.
+23	Nada puede retenerlos.
+24	Aquí no hay nada todavía.
+25	Nada se oculta a esta mira.
+26	Aún no hay nada guardado.
+27	De vez en cuando (# de cada # pruebas de técnica) un desastre golpea la forja.
+28	¡Ahora!
+29	Perla nula (◉)
+30	Corazón del oasis (✿≈⁂✚)
+31	Guardajuramentos
+32	Los objetos de la zona se ven afectados de la misma forma.
+33	Vidrio de obsidiana (✹☾)
+34	Corazón de obsidiana del pico (◆✹✠)
+35	La obsidiana se fractura a nivel molecular en un filo monomolecular.
+36	Los filos cortantes como navajas de la obsidiana, enfocados con la precisión del corte láser, crean flechas que lo atraviesan todo.
+37	Engrásame esta noche.
+38	Aceite de las eras (◷✚)
+39	Una armadura cubierta de aceite expuesta al aire de los fuelles es una catástrofe a punto de ocurrir.
+40	La historia antigua más allá de las últimas # entradas se recorta automáticamente cuando el guardado crece mucho.
+41	Emplumado del presagio
+42	Con un impacto crítico, abre una grieta para desterrar al objetivo (una tirada de salvación de Sabiduría lo anula, #/descanso).
+43	Con un impacto crítico, atrae al objetivo # pies y lo apresa (tirada de salvación de Fuerza para escapar).
+44	En D&D Beyond, abre un objeto mágico, selecciona su nombre, su línea de tipo y su descripción, cópialos y pégalos aquí.
+45	Con un # o más, se convierte en un # natural.
+46	Con un impacto crítico el objetivo queda apresado por el hielo hasta el final de su siguiente turno.
+47	Con un impacto crítico, un objetivo por debajo de # PG debe hacer una tirada de salvación de Constitución CD # o quedarse a # PG.
+48	Con un impacto crítico, la masa concentrada del pomo da una sacudida que aturde al objetivo.
+49	Con un impacto crítico, la grieta se abre de par en par e intenta desterrar al objetivo por completo.
+50	Con un impacto crítico, la singularidad se activa
+51	Con un crítico el objetivo queda encerrado en hielo (apresado; prueba de Fue. CD # para liberarse).
+52	Con un impacto crítico el objetivo queda apresado por el hielo, y cada criatura a # pies o menos de él recibe #d# de frío.
+53	Con un impacto crítico, haz #d# de daño extra y el objetivo hace una salvación de Con. CD # o queda aturdido hasta el final de su siguiente turno.
+54	Con un impacto crítico, atraviesa los cuellos como si no estuvieran ahí.
+55	Con un impacto crítico, o #/descanso corto con cualquier impacto, un objetivo Grande o menor cae derribado (salvación de Fue. CD #).
+56	Al impactar, el objetivo queda cegado hasta el principio de tu siguiente turno (CD # Con. lo anula, una vez por objetivo y turno).
+57	Con un # natural, la hoja atraviesa al objetivo como si no estuviera ahí.
+58	Con un # natural con él, recibes #d# de daño de fuerza.
+59	Con un # natural, tira un d#: un # da un ataque extra.
+60	Con un # natural, tira en la tabla de magia salvaje y elige el mejor de dos resultados.
+61	En un móvil, cambia entre el diseño de móvil y el diseño completo de escritorio
+62	Con cada impacto, tira un d#: # +#d# de fuego, # +#d# de frío, # +#d# de relámpago, # el objetivo se teletransporta # pies a un espacio que elijas.
+63	Con cada muerte, el mango roba #d# PG máximos a la víctima y se los suma al portador para siempre, hasta +# PG máximos adicionales.
+64	Cada luna nueva tararea el nombre de un desconocido.
+65	Al impactar, la electricidad salta hasta # objetivos adicionales a # pies o menos, haciendo la mitad del daño a cada uno.
+66	Al impactar, se forman cristales de escarcha en las articulaciones y la armadura del objetivo, que pueden dejarlo inmóvil.
+67	Al impactar, el ácido corroe la armadura no mágica, reduciendo la CA del objetivo en # durante # minuto.
+68	Al impactar, la hoja puede disolver un objeto mágico que el objetivo lleve puesto o encima (una tirada de salvación de Destreza CD # lo anula).
+69	Al matar, roba #d# PG máximos para siempre (tope +#).
+70	En los días de mercado pueden comprar materiales y cobrar recompensas antes que tú.
+71	Sobre los metales que cayeron del cielo, y cómo escucharlos.
+72	En oferta (se compran para la cámara con las monedas de la forja: #)
+73	En los móviles
+74	Sobre leer el calor por el color, y por qué el herrero apresurado arruina el buen acero.
+75	El día #, el gremio que va en cabeza gana el favor de la ciudad: sus miembros tienen +# en el Despertar todo el mes.
+76	En la propia web de la forja el dueño puede activarlos; hasta entonces, copia el error del recuadro rojo al final de la página y envíaselo a quien lleve la forja.
+77	En esta página no hay servidor, así que compártelo como texto de paquete para pegar (en la propia web de la forja también obtienes un código corto para compartir).
+78	Una vez al día suma #d# o resta #d# (a tu elección después de la tirada)
+79	Una vez al día un aliado cerca de él repite un #
+80	Una vez al día convierte cualquier tirada en un # natural; los aliados a # pies o menos ganan +# a las salvaciones
+81	Una vez al día convierte cualquier tirada en un # natural; Orden imperiosa una vez por descanso corto
+82	Una vez al día convierte cualquier tirada en un # natural; maximiza un conjuro, #/descanso largo
+83	Una vez al día convierte cualquier tirada en un # natural; recupera un espacio de nivel #, #/descanso largo
+84	Una vez al día convierte cualquier tirada en un # natural; Revivir una vez por descanso largo
+85	Una vez al día convierte cualquier tirada en un # natural; Forma salvaje (VD #) una vez por descanso largo
+86	Cuando un jugador ha usado una técnica # veces, puede hacerla su técnica característica y ponerle nombre (en su móvil, pestaña Renombre, o aquí).
+87	Una vez por temporada, todos forjan para un concurso con jurado.
+88	Cuando una mesa ha visto una, queda registrada aquí.
+89	Una vez por descanso largo, Aetherundoing (nivel #, CD #; nivel # a nivel #).
+90	Una vez por descanso largo, Animar árboles: dos ents luchan por ti durante # minuto.
+91	Una vez por descanso largo, Animar árboles: dos árboles luchan a tu lado durante # minuto.
+92	Una vez por descanso largo, Arcchain (nivel #, CD #; nivel # a nivel #) sin concentración.
+93	Una vez por descanso largo, Arcundoing (nivel #, CD #) que además hace #d# de veneno a las criaturas atrapadas en él.
+94	Una vez por descanso largo, Arcundoing (nivel #, CD #); las telarañas nunca te retienen.
+95	Una vez por descanso largo, Arcunravel (nivel #, CD #; nivel # a nivel #) con forma de jaula de luz.
+96	Una vez por descanso largo, Balmbalm (nivel #; nivel # a nivel #).
+97	Una vez por descanso largo, Balmrekindle (nivel #; nivel # a nivel #) sobre una criatura muerta hace como mucho # día.
+98	Una vez por descanso largo, Balmrekindle (nivel #; nivel # a nivel #) sobre una criatura muerta hace como mucho # minuto, sin componente material.
+99	Una vez por descanso largo, Balmrekindle (nivel #; nivel # a nivel #) sin componentes.
+100	Una vez por descanso largo, Balmsong (nivel #; nivel # a nivel #).
+101	Una vez por descanso largo, Bastionmask (nivel #).
+102	Una vez por descanso largo, Bastionshell (nivel #; nivel # a nivel #) durante # minuto.
+103	Una vez por descanso largo, Grito de batalla: los aliados a # pies o menos tienen ventaja en los ataques durante # asalto.
+104	Una vez por descanso largo, Frenesí: dos ataques por turno y +#d# de daño durante # minuto.
+105	Una vez por descanso largo, Bonecall (nivel #; nivel # a nivel #) sobre hasta cuatro cuerpos sin tiempo de lanzamiento; sirven durante # hora.
+106	Una vez por descanso largo, Bulwarkmantle (nivel #; nivel # a nivel #).
+107	Una vez por descanso largo, Bulwarkrally (nivel #; nivel # a nivel #) sobre ti durante # hora.
+108	Una vez por descanso largo, Bulwarkrally ligero: ventaja en los ataques durante # minuto.
+109	Una vez por descanso largo, Cinderspear (nivel #; nivel # a nivel #).
+110	Una vez por descanso largo, Driftleap (nivel #; nivel # a nivel #) durante # minuto.
+111	Una vez por descanso largo, Driftleap (nivel #; nivel # a nivel #) durante # minutos.
+112	Una vez por descanso largo, Duskwane (nivel #, CD #; nivel # a nivel #).
+113	Una vez por descanso largo, Emberlash (nivel #, CD #; nivel # a nivel #).
+114	Una vez por descanso largo, Erupción: #d# de fuego en un radio de # pies a # pies o menos (CD # Des. mitad).
+115	Una vez por descanso largo, Eyereading (nivel #; nivel # a nivel #) sin componentes.
+116	Una vez por descanso largo, vuela # pies durante # hora y ve con claridad a # milla.
+117	Una vez por descanso largo, Foldcrossing (nivel #; nivel # a nivel #) y Driftleap (nivel #; nivel # a nivel #).
+118	Una vez por descanso largo, Foldstep (nivel #; nivel # a nivel #) ligero: envía tus sentidos hasta # milla de distancia durante # minutos.
+119	Una vez por descanso largo, Foldway (nivel #) sobre hasta tres criaturas.
+120	Una vez por descanso largo, Presencia aterradora (CD #, # pies) y no puedes quedar asustado.
+121	Una vez por descanso largo, Gateleap (nivel #; nivel # a nivel #) a # pies o menos hasta otro anillo de setas o flores que hayas visto.
+122	Una vez por descanso largo, Gatestride (nivel #; nivel # a nivel #) y Windstep (nivel #; nivel # a nivel #) a # pies durante # hora.
+123	Una vez por descanso largo, Gleamrally (nivel #) sobre hasta cinco aliados.
+124	Una vez por descanso largo, Gleamsurge (nivel #; nivel # a nivel #) durante # minuto.
+125	Una vez por descanso largo, Gleamsurge (nivel #; nivel # a nivel #).
+126	Una vez por descanso largo, Toque sanador: #d#+# y cura todo veneno y enfermedad, y Disipar el mal.
+127	Una vez por descanso largo, Kilnfield (nivel #, CD #; nivel # a nivel #) y Foldcrossing (nivel #; nivel # a nivel #) al Plano del Fuego.
+128	Una vez por descanso largo, Kilnfield (nivel #, CD #; nivel # a nivel #) desde el objeto.
+129	Una vez por descanso largo, Kilnfield (nivel #, CD #; nivel # a nivel #).
+130	Una vez por descanso largo, Kilnnova (nivel #, CD #; nivel # a nivel #) que puedes moldear para excluir hasta tres criaturas.
+131	Una vez por descanso largo, Loreomen (nivel #) sin concentración.
+132	Una vez por descanso largo, Loresight (nivel #; nivel # a nivel #).
+133	Una vez por descanso largo, Lullbind (nivel #, CD #; nivel # a nivel #).
+134	Una vez por descanso largo, Lullhush (nivel #; nivel # a nivel #).
+135	Una vez por descanso largo, Lullyoke (nivel #, CD #; nivel # a nivel #) sobre cualquier criatura.
+136	Una vez por descanso largo, Mendsong (nivel #; nivel # a nivel #) sobre ti.
+137	Una vez por descanso largo, Explosión mental: cono de # pies, #d# psíquico y aturdido durante # asalto (CD # Int.).
+138	Una vez por descanso largo, Mistsight (nivel #, CD #; nivel # a nivel #) sobre cualquier criatura que conozcas.
+139	Una vez por descanso largo, Mistsight (nivel #; nivel # a nivel #) o Balmbalm (nivel #; nivel # a nivel #).
+140	Una vez por descanso largo, Mornlash (nivel #; nivel # a nivel #); el objetivo brilla y los ataques contra él tienen ventaja durante # minuto.
+141	Una vez por descanso largo, Mossfield (nivel #; nivel # a nivel #).
+142	Una vez por descanso largo, Moteburst (nivel #, CD #; nivel # a nivel #) en un cono de # pies.
+143	Una vez por descanso largo, Moteburst (nivel #, CD #; nivel # a nivel #).
+144	Una vez por descanso largo, Motechange (nivel #) sin concentración.
+145	Una vez por descanso largo, Murkshroud (nivel #) que ni la visión mágica puede atravesar; tú ves a través de él.
+146	Una vez por descanso largo, Murkveil (nivel #; nivel # a nivel #) sobre ti durante # minuto.
+147	Una vez por descanso largo, Pathcrossing (nivel #; nivel # a nivel #) a cualquier círculo que hayas visto (sin coste material).
+148	Una vez por descanso largo, Pyrenova (nivel #; nivel # a nivel #) o Willbind (nivel #, CD #; nivel # a nivel #).
+149	Una vez por descanso largo, Pyreshell (nivel #; nivel # a nivel #) durante # minutos.
+150	Una vez por descanso largo, Pyreshell (nivel #; nivel # a nivel #) durante # minutos; al morir, explotas por #d# de fuego (CD # Des. mitad).
+151	Una vez por descanso largo, Reveriechain (nivel #) hasta cinco criaturas (CD #).
+152	Una vez por descanso largo, Reveriechain (nivel #, CD #) sobre hasta cinco criaturas.
+153	Una vez por descanso largo, Reveriechain (nivel #, CD #).
+154	Una vez por descanso largo, Reveriehush (nivel #, CD #; nivel # a nivel #) sin concentración durante # minuto.
+155	Una vez por descanso largo, Reveriesnare (nivel #, CD #; nivel # a nivel #) en una esfera de tinta negra de # pies.
+156	Una vez por descanso largo, Reverieyoke (nivel #, CD #; nivel # a nivel #).
+157	Una vez por descanso largo, Reverieyoke (nivel #; nivel # a nivel #) tres veces (CD #).
+158	Una vez por descanso largo, Rotbane (nivel #, CD #; nivel # a nivel #) y ve a través del ojo desde cualquier lugar.
+159	Una vez por descanso largo, Rotbane (nivel #, CD #; nivel # a nivel #) sin concentración durante # minuto.
+160	Una vez por descanso largo, Rotbane (nivel #, CD #; nivel # a nivel #) sin concentración durante # hora.
+161	Una vez por descanso largo, Rotlash (nivel #; nivel # a nivel #) sin concentración durante # minuto.
+162	Una vez por descanso largo, Rotlash (nivel #; nivel # a nivel #).
+163	Una vez por descanso largo, Runeomen (nivel #; nivel # a nivel #) sin componentes.
+164	Una vez por descanso largo, Sagegaze (nivel #; nivel # a nivel #).
+165	Una vez por descanso largo, Salverekindle (nivel #; nivel # a nivel #) sin componentes.
+166	Una vez por descanso largo, Seergaze (nivel #; nivel # a nivel #) sobre cualquier cadáver, que responde con la verdad.
+167	Una vez por descanso largo, Seergaze (nivel #; nivel # a nivel #).
+168	Una vez por descanso largo, Seerreading (nivel #, CD #; nivel # a nivel #).
+169	Una vez por descanso largo, Shadeshroud (nivel #; nivel # a nivel #).
+170	Una vez por descanso largo, Sigilblessing (nivel #; nivel # a nivel #) sobre ti sin concentración; actúas el primero en combate.
+171	Una vez por descanso largo, Sigilblessing (nivel #; nivel # a nivel #) sobre ti sin concentración.
+172	Una vez por descanso largo, Sleetwall (nivel #, CD #; nivel # a nivel #).
+173	Una vez por descanso largo, Sleetwall (nivel #; nivel # a nivel #), y una criatura con resistencia al frío te obedece durante # minuto (CD # Sab.).
+174	Una vez por descanso largo, Sparkburst (nivel #, CD #).
+175	Una vez por descanso largo, Sparklash (nivel #, CD #; nivel # a nivel #).
+176	Una vez por descanso largo, Squallring (nivel #, CD #; nivel # a nivel #) sin concentración durante # minuto.
+177	Una vez por descanso largo, Squallring (nivel #; nivel # a nivel #); no te hace daño.
+178	Una vez por descanso largo, Starbloom (nivel #; nivel # a nivel #).
+179	Una vez por descanso largo, Starguard (nivel #).
+180	Una vez por descanso largo, Stonebloom (nivel #; nivel # a nivel #) (pequeño, # pies) o Mendbalm (nivel #; nivel # a nivel #) sobre un aliado.
+181	Una vez por descanso largo, Stonenova (nivel #; nivel # a nivel #) y Thunderwall (nivel #; nivel # a nivel #) a la vez.
+182	Una vez por descanso largo, Sunbloom (nivel #, CD #; nivel # a nivel #).
+183	Una vez por descanso largo, Sunchain (nivel #, CD #; nivel # a nivel #).
+184	Una vez por descanso largo, Sunwall (nivel #) sin concentración durante # minuto, que hace frío en lugar de radiante.
+185	Una vez por descanso largo, Sunwall (nivel #; nivel # a nivel #) sin concentración.
+186	Una vez por descanso largo, Thornfield (nivel #; nivel # a nivel #).
+187	Una vez por descanso largo, Thrallchain (nivel #) sobre hasta tres criaturas (CD # Sab.).
+188	Una vez por descanso largo, Thrallhush (nivel #) sin concentración.
+189	Una vez por descanso largo, Thrallsnare (nivel #, CD #; nivel # a nivel #) hecho de sonido; las criaturas sordas son inmunes.
+190	Una vez por descanso largo, Thunderfield (nivel #; nivel # a nivel #): las criaturas a # pies reciben #d# y salen despedidas # pies (CD # Fue.).
+191	Una vez por descanso largo, Thunderring (nivel #) en cuatro direcciones a la vez (CD # Fue.).
+192	Una vez por descanso largo, Thunderwall (nivel #; nivel # a nivel #) sin concentración durante # minutos.
+193	Una vez por descanso largo, Thunderwall (nivel #; nivel # a nivel #) sin concentración.
+194	Una vez por descanso largo, Tidebeckon (nivel #; nivel # a nivel #) sin concentración durante # minuto.
+195	Una vez por descanso largo, Tidebeckon (nivel #; nivel # a nivel #).
+196	Una vez por descanso largo, Tidefield (nivel #; nivel # a nivel #), y Thunderwall (nivel #; nivel # a nivel #) sin concentración.
+197	Una vez por descanso largo, Tidewall (nivel #, CD #; nivel # a nivel #).
+198	Una vez por descanso largo, Tidewall (nivel #; nivel # a nivel #).
+199	Una vez por descanso largo, Tañido: cada enemigo a # pies o menos hace una tirada de salvación de Sabiduría CD # o queda asustado durante # minuto.
+200	Una vez por descanso largo, Vitalmend (nivel #) y #d# de curación sobre una criatura.
+201	Una vez por descanso largo, Vitalsong (nivel #; nivel # a nivel #).
+202	Una vez por descanso largo, Wardguard (nivel #; nivel # a nivel #) sin concentración.
+203	Una vez por descanso largo, Weaveshift (nivel #, CD #; nivel # a nivel #) sin concentración durante # minuto.
+204	Una vez por descanso largo, Engullir: hasta dos criaturas envueltas y apresadas (CD # Fue.), #d# cada turno.
+205	Una vez por descanso largo, Whisperbind (nivel #) sobre tres criaturas (CD #).
+206	Una vez por descanso largo, Whisperchain (nivel #; nivel # a nivel #) ligero: una criatura debe obedecer una orden durante # hora (CD # Sab.).
+207	Una vez por descanso largo, Whisperhush (nivel #; nivel # a nivel #) sobre una criatura marina (CD #).
+208	Una vez por descanso largo, Willbind (nivel #, CD #; nivel # a nivel #) mientras el hielo cubre al objetivo.
+209	Una vez por descanso largo, Willbind (nivel #, CD #; nivel # a nivel #) sobre una criatura que esté en el agua o tocando el suelo.
+210	Una vez por descanso largo, Willbind (nivel #, CD #; nivel # a nivel #); la criatura retenida recibe #d# de fuego cada turno.
+211	Una vez por descanso largo, Willchain (nivel #, CD #) mientras el hielo ata al objetivo.
+212	Una vez por descanso largo, Willnova (nivel #, CD #; nivel # a nivel #).
+213	Una vez por descanso largo, Willsnare (nivel #, CD #; nivel # a nivel #) sobre cualquier criatura marina.
+214	Una vez por descanso largo, Willsnare (nivel #, CD #; nivel # a nivel #).
+215	Una vez por descanso largo, Willsnare (nivel #; nivel # a nivel #) sobre un reptil o serpiente (CD #).
+216	Una vez por descanso largo, Willyoke (nivel #, CD #; nivel # a nivel #) como una ola de pavor helado.
+217	Una vez por descanso largo, Willyoke (nivel #, CD #; nivel # a nivel #).
+218	Una vez por descanso largo, Windcrossing (nivel #; nivel # a nivel #) durante # hora solo sobre ti.
+219	Una vez por descanso largo, Windstep (nivel #; nivel # a nivel #) durante # minutos sobre ti o un aliado.
+220	Una vez por descanso largo, Windstride (nivel #; nivel # a nivel #) hasta # pies, o Foldcrossing (nivel #; nivel # a nivel #) sobre ti.
+221	Una vez por descanso largo, Witherwane (nivel #, CD #; nivel # a nivel #).
+222	Una vez por descanso largo, una zona de # pies de silencio y quietud totales: las criaturas dentro quedan ralentizadas (CD # Sab.).
+223	Una vez por descanso largo, una ventisca de # pies durante # minuto: muy oscurecida, #d# de frío a las criaturas que empiecen un turno dentro (tú eres inmune).
+224	Una vez por descanso largo, una nube de tinta de # pies (muy oscurecida) que hace #d# de relámpago a las criaturas dentro.
+225	Una vez por descanso largo, un cono de luz cegadora de # pies: #d# radiante y cegado (CD # Con.).
+226	Una vez por descanso largo, un cono de vapor hirviente de # pies: #d# de fuego (CD # Con. mitad).
+227	Una vez por descanso largo, un cono de # pies donde la magia queda suprimida durante # asalto.
+228	Una vez por descanso largo, un huracán de # pies: #d# contundente, empujado # pies (CD # Fue.).
+229	Una vez por descanso largo, una esfera de la nada de # pies durante # asalto: todo lo que hay dentro recibe #d# de fuerza (CD # Des. mitad).
+230	Una vez por descanso largo, una esfera de noche verdadera de # pies: los enemigos dentro quedan cegados (CD # Con.), tú ves a través.
+231	Una vez por descanso largo, un remolino de # pies atrae a las criaturas a # pies o menos y las apresa (CD # Fue.).
+232	Una vez por descanso largo, un remolino de # pies: las criaturas son atraídas # pies y reciben #d# contundente (CD # Fue. mitad).
+233	Una vez por descanso largo, un aliento de fuego de #d# (cono de # pies, CD # Des. mitad).
+234	Una vez por descanso largo, un aliento psíquico de #d# (cono de # pies, CD # Sab. mitad).
+235	Una vez por descanso largo, un rayo radiante de #d# x # (línea de # pies, CD # Des. mitad).
+236	Una vez por descanso largo, una mirada cegadora (CD # Con.) y Balmreturn (nivel #; nivel # a nivel #) sin componentes.
+237	Una vez por descanso largo, un arma de aliento de ese tipo (cono de # pies, #d#, CD #).
+238	Una vez por descanso largo, una ola rompiente: #d# contundente en una línea de # pies (CD # Fue. mitad, derribado si falla).
+239	Una vez por descanso largo, una criatura que te ha mentido hoy queda apresada por cadenas doradas (CD #).
+240	Una vez por descanso largo, una criatura a la que impactas no puede recuperar PG durante # minuto (CD # Con. lo anula).
+241	Una vez por descanso largo, una criatura a la que impactas olvida su propio nombre durante # minuto (desventaja en las tiradas de salvación de Sabiduría y Carisma).
+242	Una vez por descanso largo, una criatura a la que impactas queda envenenada durante # minuto (CD # Con.).
+243	Una vez por descanso largo, una criatura a la que impactas es tragada por la oscuridad: cegada y #d# necrótico cada turno durante # minuto (CD # Con. lo termina).
+244	Una vez por descanso largo, una criatura a la que impactas recibe #d# de veneno y queda envenenada durante # minuto (CD # Con. mitad y no envenenada).
+245	Una vez por descanso largo, un abrazo aplastante: #d# contundente y agarrado (CD #).
+246	Una vez por descanso largo, una mirada que petrifica a una criatura durante # minuto (CD # Con.).
+247	Una vez por descanso largo, un impacto puede cortar el vínculo de una criatura con otro plano (queda desterrada, CD # Car.).
+248	Una vez por descanso largo, un impacto hace +#d# de daño y recuperas la mitad.
+249	Una vez por descanso largo, un impacto hace +#d# de trueno y derriba al objetivo.
+250	Una vez por descanso largo, un impacto que te dejaría a # PG te deja a # PG.
+251	Una vez por descanso largo, una línea de relámpago (#d#, # pies, CD # Des. mitad).
+252	Una vez por descanso largo, una línea de relámpago: #d# (CD # Des. mitad).
+253	Una vez por descanso largo, una explosión psíquica hace #d# psíquico en un cono de # pies (CD # Int. mitad, aturdido si falla).
+254	Una vez por descanso largo, un vendaval psíquico hace #d# psíquico en un cono de # pies (CD # Int. mitad).
+255	Una vez por descanso largo, un chillido hace #d# de trueno en un cono de # pies (CD # Con. mitad).
+256	Una vez por descanso largo, un lamento hace #d# psíquico a las criaturas a # pies o menos (CD # Sab. mitad).
+257	Una vez por descanso largo, un lamento deja a las criaturas a # PG (CD # Con., #d# psíquico si tienen éxito).
+258	Una vez por descanso largo, un arma que tocas se vuelve mágica y hace +#d# de fuego durante # hora.
+259	Una vez por descanso largo, una telaraña de seda infernal apresa a cada enemigo a # pies o menos (CD # Des.).
+260	Una vez por descanso largo, después de que un enemigo supere una salvación, debe repetirla y usar el resultado más bajo.
+261	Una vez por descanso largo, los aliados a # pies o menos ganan +# CA durante # minuto.
+262	Una vez por descanso largo, un aliento de frío de #d# (cono de # pies, CD # Con. mitad).
+263	Una vez por descanso largo, una línea de ácido (# pies, #d#, CD # Des. mitad).
+264	Una vez por descanso largo, una línea de ácido (#d#, # pies, CD # Des. mitad).
+265	Una vez por descanso largo, una avalancha: #d# de frío en una línea de # pies (CD # Des. mitad).
+266	Una vez por descanso largo, una erupción: #d# de fuego en un radio de # pies (CD # Des. mitad).
+267	Una vez por descanso largo, una hora de descanso pasa para ti en un solo minuto.
+268	Una vez por descanso largo, anima dos árboles como aliados durante # minuto.
+269	Una vez por descanso largo, hazle al DM una pregunta sobre el pasado o el futuro; la respuesta es cierta.
+270	Una vez por descanso largo, hazle al DM una pregunta de sí o no y recibe una respuesta cierta.
+271	Una vez por descanso largo, conviértete en un lobo terrible durante # hora (como Weaveshift (nivel #; nivel # a nivel #) sobre ti).
+272	Una vez por descanso largo, conviértete en un lobo terrible durante # hora (como Weaveshift (nivel #; nivel # a nivel #), sobre ti).
+273	Una vez por descanso largo, conviértete en una copia perfecta de una criatura que puedas ver durante # hora.
+274	Una vez por descanso largo, conviértete en fuego durante # minuto: #d# de fuego a las criaturas que atravieses.
+275	Una vez por descanso largo, vuélvete inmune a todo daño hasta el final de tu siguiente turno.
+276	Una vez por descanso largo, vuélvete incorpóreo durante # minuto: atraviesas criaturas y objetos, resistencia a todo daño salvo de fuerza y radiante.
+277	Una vez por descanso largo, vuélvete invisible durante # hora o lanza Frostbloom (nivel #, CD #; nivel # a nivel #).
+278	Una vez por descanso largo, vuélvete invisible durante # minuto y Consumir vida sobre una criatura a # PG.
+279	Una vez por descanso largo, vuélvete invisible durante # minuto.
+280	Una vez por descanso largo, vuélvete invisible durante # minutos.
+281	Una vez por descanso largo, vuélvete invisible en la oscuridad hasta que ataques.
+282	Una vez por descanso largo, vuélvete invisible hasta que ataques (# minuto).
+283	Una vez por descanso largo, conviértete en humo durante # minuto: resistencia al daño no mágico y puedes pasar por huecos de # pulgada.
+284	Una vez por descanso largo, tócalo: los infernales de VD # o menos a # pies o menos deben servirte durante # hora.
+285	Una vez por descanso largo, invoca una estrella fugaz: #d# radiante en un radio de # pies a # pies o menos (CD # Des. mitad).
+286	Una vez por descanso largo, lanza Aetherundoing (nivel #, CD #; nivel # a nivel #) sin gastar espacio.
+287	Una vez por descanso largo, lanza Destierro (CD #) sin gastar espacio.
+288	Una vez por descanso largo, lanza Whisperyoke (nivel #) sin gastar espacio.
+289	Una vez por descanso largo, lanza cualquier conjuro de mago de nivel # sin gastar espacio.
+290	Una vez por descanso largo, lanza cualquier conjuro de nivel # o inferior sin gastar espacio (el DM puede poner un precio).
+291	Una vez por descanso largo, lanza cualquier conjuro de nivel # o inferior sin gastar espacio.
+292	Una vez por descanso largo, carga # pies y derriba a un objetivo (CD # Fue.).
+293	Una vez por descanso largo, elige aliento de fuego (#d#, CD #) o aliento debilitante (desventaja en Fuerza durante # minuto).
+294	Una vez por descanso largo, aliento de frío: #d# en un cono de # pies (CD # Con. mitad).
+295	Una vez por descanso largo, controla el clima en una milla.
+296	Una vez por descanso largo, da órdenes a hasta tres criaturas que vivan bajo tierra (Orden imperiosa, CD #).
+297	Una vez por descanso largo, las criaturas que elijas a # pies o menos quedan hechizadas por una luz resplandeciente durante # minuto (CD # Sab.).
+298	Una vez por descanso largo, las criaturas que ven la luz quedan hechizadas por ti durante # minuto (CD # Sab.).
+299	Una vez por descanso largo, haz #d# necrótico a una criatura a # pies o menos y recupera esos PG (CD # Con. mitad).
+300	Una vez por descanso largo, drena la moneda para #d# de curación y ventaja en todas las salvaciones durante # minuto.
+301	Una vez por descanso largo, encierra en hielo a un aliado a # PG: queda estable y no recibe daño durante # asalto.
+302	Una vez por descanso largo, termina una condición sobre ti como reacción.
+303	Una vez por descanso largo, termina la condición asustado sobre ti.
+304	Una vez por descanso largo, envuelve a una criatura: apresada y #d# de ácido cada turno (CD # Des.).
+305	Una vez por descanso largo, cada aliado a # pies o menos gana #d# PG temporales y velocidad volando de # pies durante # minuto.
+306	Una vez por descanso largo, aliento de fuego (#d#, cono de # pies, CD # Des. mitad) y dos ataques.
+307	Una vez por descanso largo, aliento de fuego: #d# en un cono de # pies (CD # Des. mitad).
+308	Una vez por descanso largo, vuela # pies y respira bajo el agua durante # hora.
+309	Una vez por descanso largo, vuela # pies y haz #d# de trueno a cada criatura que sobrevueles (CD # Con. mitad).
+310	Una vez por descanso largo, vuela # pies durante # hora y agarra en vuelo a una criatura Enorme.
+311	Una vez por descanso largo, vuela # pies durante # minutos.
+312	Una vez por descanso largo, vuela # pies durante # minutos; mientras vuelas, tu primer impacto de cada turno hace +#d# radiante.
+313	Una vez por descanso largo, congela a una criatura en el sitio (CD # Con.) durante # asalto.
+314	Una vez por descanso largo, congela el tiempo alrededor de una criatura: queda paralizada durante # asalto (CD # Con.).
+315	Una vez por descanso largo, gana # PG temporales y ventaja en las pruebas de Fuerza durante # minuto.
+316	Una vez por descanso largo, gana # PG temporales.
+317	Una vez por descanso largo, crece a tamaño Grande durante # minuto (como Motechange (nivel #)) y gana velocidad volando de # pies.
+318	Una vez por descanso largo, salta el triple de lejos durante # minuto.
+319	Una vez por descanso largo, aliento paralizante: un cono de # pies, CD # Con. o paralizado durante # minuto.
+320	Una vez por descanso largo, petrifica a una criatura que te vea (CD # Con., apresada y luego piedra).
+321	Una vez por descanso largo, aliento venenoso (#d#, # pies, CD # Con.).
+322	Una vez por descanso largo, aliento venenoso: #d# en un cono de # pies (CD # Con. mitad).
+323	Una vez por descanso largo, empuja o atrae # pies a cada criatura a # pies o menos (CD # Fue. lo anula).
+324	Una vez por descanso largo, entra en furia durante # minuto: +# al daño, resistencia a lo contundente, perforante y cortante.
+325	Una vez por descanso largo, levanta a un humanoide caído como un zombi que te obedece.
+326	Una vez por descanso largo, levanta tres necrófagos que te obedecen durante # hora.
+327	Una vez por descanso largo, levanta dos criaturas muertas como zombis fúngicos bajo tu control durante # hora.
+328	Una vez por descanso largo, levanta dos zombis que te siguen durante # hora.
+329	Una vez por descanso largo, repite una tirada de salvación fallida.
+330	Una vez por descanso largo, repite cualquier d# y suma un d#.
+331	Una vez por descanso largo, repite cualquier d# y quédate con cualquiera de los dos resultados.
+332	Una vez por descanso largo, revive con # PG a una criatura que haya muerto este asalto.
+333	Una vez por descanso largo, rebobina seis segundos: deshaz un ataque o una salvación que acaba de ocurrir.
+334	Una vez por descanso largo, tócala: las criaturas que elijas a # pies o menos reciben #d# de trueno y se prenden fuego (#d# de fuego cada turno, CD # Des. lo termina).
+335	Una vez por descanso largo, ruge: asustado, luego ensordecido, luego aturdido (CD # Sab.) en secuencia.
+336	Una vez por descanso largo, tira un d# al amanecer y guarda el resultado; ese día puedes sustituir con él cualquier tirada de d#.
+337	Una vez por descanso largo, ve un instante futuro: repite cualquier tirada en el siguiente minuto.
+338	Una vez por descanso largo, prende el objeto durante # minuto: +#d# de fuego.
+339	Una vez por descanso largo, habla con una criatura muerta durante # minuto.
+340	Una vez por descanso largo, estabiliza a una criatura moribunda con un toque como acción adicional.
+341	Una vez por descanso largo, aliento de vapor: #d# en un cono de # pies (CD # Con. mitad).
+342	Una vez por descanso largo, entra en una sombra y sal de otra a # pies o menos.
+343	Una vez por descanso largo, viaja por las sombras hasta un punto a # pies o menos.
+344	Una vez por descanso largo, invoca una montura grifo que sirve durante # horas.
+345	Una vez por descanso largo, invoca seis soldados espectrales durante # minuto (como Gleamhost (nivel #), cada uno).
+346	Una vez por descanso largo, invoca tres sombras que te obedecen durante # minuto.
+347	Una vez por descanso largo, traga a una criatura Mediana: queda cegada y apresada, #d# de ácido cada turno (CD # Fue. para escapar).
+348	Una vez por descanso largo, haz un turno completo extra justo después de este.
+349	Una vez por descanso largo, haz una reacción extra este asalto.
+350	Una vez por descanso largo, teletranspórtate # pies y haz un ataque.
+351	Una vez por descanso largo, teletranspórtate # pies como acción adicional.
+352	Una vez por descanso largo, brotan tentáculos: hasta # criaturas apresadas (CD # Fue.) y #d# contundente cada turno.
+353	Una vez por descanso largo, el suelo en un radio de # pies se vuelve terreno difícil y las criaturas allí caen derribadas (CD # Des.).
+354	Una vez por descanso largo, el objetivo arde por #d# al principio de cada uno de sus turnos durante # minuto (CD # Con. lo termina).
+355	Una vez por descanso largo, atrapa el alma de una criatura moribunda y hazle tres preguntas antes de que se marche.
+356	Una vez por descanso largo, los muertos vivientes a # pies o menos son expulsados (CD # Sab.) mientras la campana tañe bajo el agua.
+357	Una vez por descanso largo, los muertos vivientes a # pies o menos son destruidos si tienen # PG o menos, si no, son expulsados (CD # Sab.).
+358	Una vez por descanso largo, cuando un aliado a # pies o menos muere, vuelve a la vida con # PG al final de tu siguiente turno.
+359	Una vez por descanso largo, cuando te reducen a # PG te quedas a # en su lugar.
+360	Una vez por descanso largo, cuando caes a # PG te levantas con la mitad de tus PG y haces #d# de fuego a las criaturas a # pies o menos.
+361	Una vez por descanso largo, cuando caes a # PG, te levantas con todos tus PG.
+362	Una vez por descanso largo, cuando caes a # PG, te quedas a # PG en su lugar y te vuelves invisible hasta el final de tu siguiente turno.
+363	Una vez por descanso largo, cuando fueras a morir, vuelves con la mitad de tus PG # minuto después.
+364	Una vez por descanso largo, envuelve el objeto en llamas: +#d# de fuego durante # minuto.
+365	Una vez por descanso largo, tú y una criatura voluntaria entráis en el Plano Etéreo durante # minuto.
+366	Una vez por descanso largo, tú y un aliado voláis # pies durante # minutos.
+367	Una vez por descanso largo, puedes colarte por cualquier hueco de # pulgada de ancho durante # minuto.
+368	Una vez por descanso largo, tu armadura lucha sola: un arma espiritual durante # minuto.
+369	Una vez por descanso largo, tu cuerpo arde: #d# de fuego a las criaturas a # pies o menos cada turno durante # minuto.
+370	Una vez por descanso corto, ventaja en una tirada de ataque.
+371	Una vez por descanso corto, Arcundoing (nivel #, CD #); las telarañas nunca te retienen.
+372	Una vez por descanso corto, Retirada o Esconderse como acción adicional.
+373	Una vez por descanso corto, Windleap (nivel #) dejando un rastro de chispas inofensivas.
+374	Una vez por descanso corto, una carga que hace +#d#.
+375	Una vez por descanso corto, una criatura que te ve hace una tirada de salvación de Constitución CD # o queda paralizada durante # asalto.
+376	Una vez por descanso corto, una criatura a la que impactas queda paralizada hasta el final de su siguiente turno (CD # Con. lo anula).
+377	Una vez por descanso corto, un golpe en picado hace +#d# de daño y derriba al objetivo.
+378	Una vez por descanso corto, un impacto paraliza a un no elfo durante # asalto (CD # Con.).
+379	Una vez por descanso corto, un impacto apresa al objetivo (CD # Fue.).
+380	Una vez por descanso corto, un salto: las criaturas donde aterrizas caen derribadas y reciben #d# (CD # Fue.).
+381	Una vez por descanso corto, un muerto viviente de VD # o menos obedece una orden de una palabra (CD # Sab.).
+382	Una vez por descanso corto, aliento de frío: #d# en un cono de # pies (CD # Des. mitad).
+383	Una vez por descanso corto, aliento de fuego: #d# en un cono de # pies (CD # Des. mitad).
+384	Una vez por descanso corto, dispara uno de tres rayos oculares: sueño, lentitud o #d# de fuerza (CD #).
+385	Una vez por descanso corto, dispara tres púas (#d# cada una, # pies).
+386	Una vez por descanso corto, cornada: #d# perforante, empujado # pies y derribado.
+387	Una vez por descanso corto, lanza una roca: #d# contundente, # pies.
+388	Una vez por descanso corto, entra en un árbol y sal de otro a # pies o menos.
+389	Una vez por descanso corto, convierte un ataque fallado en un impacto.
+390	Una vez por campaña, durante una forja, la forja puede invocar a cada leyenda: +# en el Despertar y +# a su esencia.
+391	Una vez por criatura y día, sabes cuándo te miente una criatura a # pies o menos.
+392	Una vez al día cada una, el portador puede volar por el espacio del vacío y teletransportarse # pies saliendo por un instante de la realidad.
+393	Una vez al día, Agresivo: muévete hasta tu velocidad hacia un enemigo como acción adicional.
+394	Una vez al día, Arcchain (nivel #, CD #; nivel # a nivel #).
+395	Una vez al día, Bastionshell (nivel #; nivel # a nivel #) durante # minuto.
+396	Una vez al día, Gloamveil (nivel #) y Mistshroud (truco).
+397	Una vez al día, Mistshroud (truco) de mayor tamaño.
+398	Una vez al día, Mistsight (nivel #; nivel # a nivel #).
+399	Una vez al día, Mossmask (nivel #) o Windleap (nivel #).
+400	Una vez al día, Moteunravel (nivel #; nivel # a nivel #).

@@ -1,0 +1,400 @@
+1	Una vez al día, Rotbane (nivel #, CD #; nivel # a nivel #).
+2	Una vez al día, Santuario los hace intocables.
+3	Una vez al día, Paso sombrío hasta cualquier destino oscuro, y las flechas llevan un daño necrótico devastador.
+4	Una vez al día, Stonecrossing (nivel #; nivel # a nivel #).
+5	Una vez al día, Thundernova (nivel #; nivel # a nivel #).
+6	Una vez al día, Willsnare (nivel #; nivel # a nivel #) sobre una criatura marina (CD #).
+7	Una vez al día, Windleap (nivel #) a través de una sombra.
+8	Una vez al día, Windway (nivel #) sin gastar espacio.
+9	Una vez al día, una nube de arena de # pies ciega a una criatura (tirada de salvación de Constitución).
+10	Una vez al día, una nube de tinta: radio de # pies muy oscurecido bajo el agua.
+11	Una vez al día, una nube de vapor (como Mossmask (nivel #)).
+12	Una vez al día, una moneda que gastas vuelve a tu bolsa al amanecer.
+13	Una vez al día, una criatura debe tratarte como a la nobleza durante # hora (tirada de salvación de Sabiduría).
+14	Una vez al día, una criatura que te sostiene la mirada queda apresada (CD # Con.).
+15	Una vez al día, una criatura a la que impactas hace una tirada de salvación de Constitución CD # o empieza a ahogarse (incapacitada durante # asalto).
+16	Una vez al día, un impacto reduce los PG máximos del objetivo en la cantidad de daño.
+17	Una vez al día, una cerradura no mágica que tocas se abre sola.
+18	Una vez al día, aparece un estanque que cura #d# a todos los que beben.
+19	Una vez al día, una protección resplandeciente da +# CA contra un ataque.
+20	Una vez al día, una bellota lanzada hace #d# contundente.
+21	Una vez al día, un toque oxida un objeto de metal no mágico.
+22	Una vez al día, un lamento: las criaturas a # pies o menos reciben #d# psíquico.
+23	Una vez al día, un torbellino: las criaturas en un cilindro de # pies quedan apresadas (CD # Fue.).
+24	Una vez al día, actúa el primero en el orden de iniciativa.
+25	Una vez al día, suma #d# a una tirada después de verla.
+26	Una vez al día, los aliados que lo oyen ganan +#d# a su siguiente ataque.
+27	Una vez al día, una flecha puede detonar como una Bola de fuego completa.
+28	Una vez al día, hazle una pregunta al mar; el DM responde con la verdad en una palabra.
+29	Una vez al día, hazle a un espíritu una pregunta de sí o no.
+30	Una vez al día, vuélvete etéreo hasta el final de tu turno.
+31	Una vez al día, vuélvete invisible hasta el final de tu siguiente turno.
+32	Una vez al día, canta una canción que da #d# PG temporales a # aliados.
+33	Una vez al día, cubre el objeto de veneno: el siguiente impacto envenena (tirada de salvación de Constitución).
+34	Una vez al día, invisibilidad completa.
+35	Una vez al día, crea # galones de agua dulce.
+36	Una vez al día, vuela # pies durante # minuto.
+37	Una vez al día, vuela # pies durante # minutos.
+38	Una vez al día, gana ventaja en una prueba cualquiera.
+39	Una vez al día, gana resistencia a un tipo de daño durante # minuto.
+40	Una vez al día, gana PG temporales iguales a tu nivel.
+41	Una vez al día, puede absorber un conjuro de nivel # o inferior, anulándolo por completo.
+42	Una vez al día, sabes si una criatura miente.
+43	Una vez al día, sabes si una afirmación es mentira.
+44	Una vez al día, parece un objeto durante # hora.
+45	Una vez al día, plántalo: crece un arbolito que da cobertura.
+46	Una vez al día, devuelve un ataque de conjuro (como Aegisguard (nivel #)).
+47	Una vez al día, recupera #d# PG como acción adicional.
+48	Una vez al día, recupera PG iguales a la mitad del daño de un impacto.
+49	Una vez al día, libera un Estallido solar centrado en la hoja.
+50	Una vez al día, repite una tirada hecha contra ti.
+51	Una vez al día, ruge: las criaturas a # pies o menos deben salvar (CD # Sab.) o quedan asustadas.
+52	Una vez al día, ve a través de las ilusiones durante # minuto.
+53	Una vez al día, envía un cuervo con un mensaje (como Mensajero animal).
+54	Una vez al día, envía un breve mensaje en sueños a alguien que conozcas.
+55	Una vez al día, brotan alas sombrías y el portador puede volar.
+56	Una vez al día, silencia una zona de # pies durante # minuto.
+57	Una vez al día, aparecen alas espectrales y el portador puede volar.
+58	Una vez al día, divide un conjuro de rayo para impactar a un segundo objetivo.
+59	Una vez al día, estabiliza a distancia a una criatura moribunda.
+60	Una vez al día, intercambia el sitio con una criatura voluntaria a # pies o menos.
+61	Una vez al día, haz la acción de Esquivar como acción adicional.
+62	Una vez al día, teletranspórtate # pies con un aliado voluntario.
+63	Una vez al día, la armadura puede cambiar de forma para adaptarse a cualquier situación
+64	Una vez al día, el cristal puede liberar la energía prismática almacenada como una devastadora rociada de siete rayos de colores, cada uno con un efecto distinto.
+65	Una vez al día, el ojo puede canalizar poder suficiente para un único conjuro de nivel #
+66	Una vez al día, el escarabajo excava y encuentra un paso oculto en una pared o el suelo.
+67	Una vez al día, el portador puede lanzar Orden imperiosa como si fuera un ser divino, con una voz de autoridad absoluta.
+68	Una vez al día, el portador puede lanzar Bola de fuego a través del conducto demoníaco de la armadura.
+69	Una vez al día, el portador puede lanzar un conjuro almacenado de hasta nivel #.
+70	Una vez al día, el portador puede liberar un cono de cero absoluto de # pies que congela por completo todo lo que toca.
+71	Una vez al día, el portador puede liberar este frío almacenado como un devastador cono de cero absoluto de # pies.
+72	Una vez al día, el portador puede pasar por completo al Plano Etéreo, volviéndose invisible e intangible para las criaturas materiales.
+73	Una vez al día, el portador puede usar Paso sombrío por la oscuridad hasta cualquier destino.
+74	Una vez al día, el portador puede liberar un Cono de frío.
+75	Una vez al día, el portador puede liberar un Rayo de sol
+76	Una vez al día, el portador puede usar la hoja para poseer a una criatura y controlar su cuerpo.
+77	Una vez al día, pueden lanzar Invocar relámpago desde el cielo.
+78	Una vez al día, este frío se puede liberar como un devastador Cono de frío.
+79	Una vez al día, vuélvete invisible hasta que ataques o lances un conjuro.
+80	Una vez al día, hasta tres aliados pueden moverse # pies como reacción.
+81	Una vez al día, cuando caes a # PG, te quedas a # en su lugar (CD #
+82	Una vez al día, cuando impactas, recupera #d# PG: la sangre recuerda.
+83	Una vez al día, cuando recibes daño cortante, gana #d# PG temporales.
+84	Una vez al día, cuando fueras a morir, te quedas a # PG en su lugar.
+85	Una vez por forja un # natural cuenta como un fallo normal; −# de Inestabilidad en el Despertar.
+86	Una vez por forja, una técnica fallida que tires tú se vuelve a tirar.
+87	Una vez por forja, ignora # de Inestabilidad de una runa
+88	Una vez por forja; solo materiales.
+89	Una vez por objeto, un Éxito básico se convierte en un Éxito excelente.
+90	Una vez por objeto, una prueba de técnica fallida se convierte en un Éxito básico.
+91	Una vez por objeto, un # natural en una prueba de técnica es solo un fallo.
+92	Una vez por descanso largo, Duskwane (nivel #; nivel # a nivel #) sobre una criatura a la que impactas.
+93	Una vez por descanso largo, una ola de # pies sale de ti: salvación de Fue. o empujado # pies y derribado.
+94	Una vez por descanso largo, un círculo de plaga de # pies: las plantas se marchitan y los enemigos dentro reciben #d# necrótico cada turno durante # minuto.
+95	Una vez por descanso largo, una criatura que puedes ver hace una salvación de Sab. o queda aturdida hasta el final de su siguiente turno.
+96	Una vez por descanso largo, una criatura a la que impactas olvida el último minuto (salvación de Sab.).
+97	Una vez por descanso largo, una criatura que tocas recupera #d# puntos de golpe y pierde un nivel de cansancio.
+98	Una vez por descanso largo, una nota ensordecedora: #d# de trueno en un cono de # pies (salvación de Con. mitad, ensordecido si falla).
+99	Una vez por descanso largo, un impacto contra una criatura por debajo de un cuarto de sus PG la mata (una criatura de VD superior a tu nivel hace en su lugar una salvación de Con. CD #).
+100	Una vez por descanso largo, un impacto hace #d# de daño de fuego extra; una criatura inmune al fuego recibe la mitad en su lugar.
+101	Una vez por descanso largo, un impacto obliga a una salvación de Con.: si falla, el objetivo queda paralizado durante # minuto (salvación al final de cada turno).
+102	Una vez por descanso largo, un pequeño terremoto (radio de # pies, CD # Des. o derribado).
+103	Una vez por descanso largo, después de impactar con él, te vuelves invisible hasta el final de tu siguiente turno.
+104	Una vez por descanso largo, un aliado a # pies o menos puede respirar bajo el agua durante # hora.
+105	Una vez por descanso largo, un aliado a # pies o menos recupera #d# PG más tu nivel.
+106	Una vez por descanso largo, el susurro de un antepasado te da ventaja en una prueba de Sabiduría.
+107	Una vez por descanso largo, como reacción cuando un conjuro solo te tiene a ti como objetivo, tira un d#: con #–# apunta a su lanzador.
+108	Una vez por descanso largo, como reacción, da a un aliado a # pies o menos +# CA contra un ataque.
+109	Una vez por descanso largo, hazle una pregunta a un espíritu ancestral; puedes ver criaturas invisibles a # pies o menos.
+110	Una vez por descanso largo, pregúntale al DM si una decisión llevará a la muerte de alguien.
+111	Una vez por descanso largo, hazle al objeto una pregunta sobre una criatura que puedas ver.
+112	Una vez por descanso largo, conviértete en un pilar de luz durante # minuto: das luz brillante en # pies y los enemigos que empiezan su turno en ella reciben #d# de daño radiante.
+113	Una vez por descanso largo, conviértete en una tormenta durante # minuto: vuelas # pies, y las criaturas que te impactan reciben #d# de relámpago.
+114	Una vez por descanso largo, vuélvete incorpóreo durante # minuto: resistencia a todo daño.
+115	Una vez por descanso largo, conviértete en piedra durante # minuto: resistencia a todo daño.
+116	Una vez por descanso largo, invoca # espíritus ancestrales durante # minuto: cada uno da a un aliado ventaja en los ataques.
+117	Una vez por descanso largo, haz caer un rayo sobre una criatura a # pies o menos: #d# de relámpago (CD # Des. mitad).
+118	Una vez por descanso largo, invoca una estrella fugaz: #d# radiante en un radio de # pies (salvación de Des. mitad).
+119	Una vez por descanso largo, invoca un vendaval: las criaturas que elijas a # pies o menos son empujadas # pies y derribadas (salvación de Fue.).
+120	Una vez por descanso largo, lanza Calmar emociones (CD #) a través del objeto.
+121	Una vez por descanso largo, lanza Calmar emociones a través del objeto.
+122	Una vez por descanso largo, lanza Hechizar persona a través del objeto.
+123	Una vez por descanso largo, lanza Detectar pensamientos a través del objeto.
+124	Una vez por descanso largo, lanza Disfrazarse a través del objeto sin gastar espacio de conjuro.
+125	Una vez por descanso largo, lanza Buenas bayas a través del objeto sin gastar espacio de conjuro.
+126	Una vez por descanso largo, lanza Imagen mayor a través del objeto.
+127	Una vez por descanso largo, lanza Crecimiento vegetal a través del objeto.
+128	Una vez por descanso largo, lanza Hablar con los muertos a través del objeto.
+129	Una vez por descanso largo, cambia tu aspecto como con Disfrazarse durante # hora.
+130	Una vez por descanso largo, da órdenes a hasta # criaturas a # pies o menos (como un conjuro de Orden imperiosa de nivel #, salvación de Sab.).
+131	Una vez por descanso largo, crea una esfera de silencio total de # pies durante # minutos en la que solo tú puedes hablar.
+132	Una vez por descanso largo, cortina de luces: los enemigos a # pies o menos quedan cegados hasta el final de su siguiente turno (salvación de Con.).
+133	Una vez por descanso largo, declara una ley en una zona de # pies: las criaturas que la rompen reciben #d# radiante.
+134	Una vez por descanso largo, termina toda enfermedad, veneno y maldición en hasta # criaturas a # pies o menos, y cada una recupera #d# PG.
+135	Una vez por descanso largo, termina sobre ti la condición agarrado o apresado.
+136	Una vez por descanso largo, entra en erupción: #d# de fuego en un radio de # pies a tu alrededor (salvación de Des. mitad); tú eres inmune.
+137	Una vez por descanso largo, hazlo destellar: cada enemigo a # pies o menos hace una salvación de Con. o queda cegado hasta el final de su siguiente turno.
+138	Una vez por descanso largo, congela por completo un cubo de # pies durante # minuto.
+139	Una vez por descanso largo, congela por completo a una criatura durante # asalto (salvación de Con.).
+140	Una vez por descanso largo, gana resistencia al daño de fuerza y ventaja en las salvaciones contra conjuros durante # minuto.
+141	Una vez por descanso largo, lanza un grito de ánimo: hasta seis aliados recuperan #d# PG.
+142	Una vez por descanso largo, da a un aliado a # pies o menos ventaja en una prueba, ataque o salvación.
+143	Una vez por descanso largo, da a un aliado a # pies o menos hasta # de tus PG.
+144	Una vez por descanso largo, da una orden (como un encantamiento de nivel #) a cualquier número de criaturas a # pies o menos que puedan oírte.
+145	Una vez por descanso largo, deja a su dueño revivir cualquier momento: repite un d# después de ver el resultado y quédate con cualquiera.
+146	Una vez por descanso largo, averigua si una criatura que puedes ver miente.
+147	Una vez por descanso largo, eleva contigo por el aire hasta # aliados durante # minutos.
+148	Una vez por descanso largo, haz una poción que cura #d#
+149	Una vez por descanso largo, haz una tirada con ventaja; si aun así falla, tu siguiente tirada tiene desventaja.
+150	Una vez por descanso largo, crea una ilusión tan real como quieras a # pies o menos durante # minuto: las criaturas deben salvar (Int.) para notarlo.
+151	Una vez por descanso largo, marca a una criatura: si está por debajo de # PG al final de tu siguiente turno, muere (salvación de Con. para resistir; si tiene éxito recibe #d# necrótico).
+152	Una vez por descanso largo, muévete hasta tu velocidad cuando se tire la iniciativa.
+153	Una vez por descanso largo, un impacto se convierte en impacto crítico.
+154	Una vez por descanso largo, abre un túnel de # pies de ancho y # pies de largo a través de la piedra.
+155	Una vez por descanso largo, sume un radio de # pies en una oscuridad mágica a través de la que solo tú puedes ver, durante # minuto.
+156	Una vez por descanso largo, levanta una ola de # pies: #d# contundente (salvación de Fue. mitad) y las criaturas son empujadas # pies.
+157	Una vez por descanso largo, levanta un remolino de # pies de ancho durante # minuto: las criaturas en él reciben #d# contundente cada turno y quedan apresadas (salvación de Fue.).
+158	Una vez por descanso largo, lee los pensamientos superficiales de cada criatura a # pies o menos durante # minuto.
+159	Una vez por descanso largo, reduce el daño de un impacto en #d#.
+160	Una vez por descanso largo, recupera un espacio de conjuro de nivel # o inferior (o gana #d#+# PG temporales si no lanzas conjuros).
+161	Una vez por descanso largo, recupera un espacio de conjuro de hasta nivel #.
+162	Una vez por descanso largo, repite una prueba de Carisma fallida.
+163	Una vez por descanso largo, repite una prueba de Inteligencia o Sabiduría fallida.
+164	Una vez por descanso largo, repite una prueba de Sabiduría fallida.
+165	Una vez por descanso largo, repite una tirada de salvación fallida: un viejo herrero te sostiene.
+166	Una vez por descanso largo, repite todos los dados de daño de fuego de un impacto y quédate con cualquiera de los resultados.
+167	Una vez por descanso largo, revive con # PG a un aliado caído.
+168	Una vez por descanso largo, tócala: los enemigos a # pies o menos quedan envenenados y reciben #d# de veneno (CD # Con.).
+169	Una vez por descanso largo, ve lo que pasó en un lugar hasta un día antes.
+170	Una vez por descanso largo, di su nombre: vuelve a tu mano y recuperas una capacidad del objeto ya usada.
+171	Una vez por descanso largo, detén el tiempo durante # asalto: haz un turno completo extra.
+172	Una vez por descanso largo, invoca # lobos terribles que luchan por ti durante # hora.
+173	Una vez por descanso largo, intercambia dos resultados de dados que puedas ver, tuyos o de otros.
+174	Una vez por descanso largo, haz una reacción antes de que una criatura resuelva su ataque.
+175	Una vez por descanso largo, haz un turno completo extra justo después de este.
+176	Una vez por descanso largo, el DM te cuenta una cosa oculta cercana.
+177	Una vez por descanso largo, convierte una salvación de Destreza fallida en un éxito.
+178	Una vez por descanso largo, convierte un impacto contra ti en un fallo; recibes #d# de daño necrótico.
+179	Una vez por descanso largo, camina sobre el agua y el hielo como si fueran suelo firme durante # minuto.
+180	Una vez por descanso largo, cuando un ataque te impacta, vuélvete invisible hasta el principio de tu siguiente turno.
+181	Una vez por descanso largo, cuando caes a # PG, estallas en llamas: las criaturas a # pies o menos reciben #d# de fuego.
+182	Una vez por descanso largo, cuando fueras a caer a # PG, te quedas a # en su lugar.
+183	Una vez por descanso largo, puedes volverte invisible durante # minuto (concentración).
+184	Una vez por descanso largo, puedes teletransportarte hasta # pies a un espacio que puedas ver como acción adicional.
+185	Una vez al mes, se puede lanzar Curar en masa a través del conducto divino de la armadura, devolviendo hasta # PG a todos los aliados.
+186	Una vez al mes, libera un Estallido solar.
+187	Una vez al mes, el portador puede liberar un Estallido solar que hace un devastador daño radiante en un radio de # pies.
+188	Una vez por descanso, todo el poder de la entropía se puede desatar como Desintegrar.
+189	Una vez por descanso.
+190	Una vez por asalto, el portador puede usar una reacción para sumar +# CA contra un único ataque, creando una guardia perfecta momentánea.
+191	Una vez por descanso corto, una línea de viento de # pies empuja a las criaturas # pies (salvación de Fue.).
+192	Una vez por descanso corto, salta de él un rayo: #d# de relámpago en una línea de # pies (salvación de Des. mitad).
+193	Una vez por descanso corto, una criatura a la que impactas hace una salvación de Car. o queda desterrada a un plano vacío hasta el final de su siguiente turno.
+194	Una vez por descanso corto, un impacto hace #d# de daño de trueno extra y empuja al objetivo # pies.
+195	Una vez por descanso corto, un chorro de agua empuja a una criatura # pies.
+196	Una vez por descanso corto, suma #d# a una tirada después de verla.
+197	Una vez por descanso corto, como reacción, da a un aliado a # pies o menos +# CA contra un ataque.
+198	Una vez por descanso corto, como reacción, da +# CA a un aliado a # pies o menos contra un ataque.
+199	Una vez por descanso corto, ciega a las criaturas en un cono de # pies (salvación de Con.).
+200	Una vez por descanso corto, exhala un cono de # pies de él: #d# de daño (salvación de Des. mitad).
+201	Una vez por descanso corto, encadena a una criatura a la que impactas: no puede teletransportarse, volar ni alejarse más de # pies de ti durante # minuto (salvación de Fue. al final de cada turno).
+202	Una vez por descanso corto, marca a una criatura durante # minuto: tus impactos le hacen +#d# de daño y sabes dónde está.
+203	Una vez por descanso corto, marca una presa: siempre sabes dónde está durante # horas y tus impactos le hacen +#d# de daño.
+204	Una vez por descanso corto, atrae a una criatura # pies hacia ti y derríbala (salvación de Fue.).
+205	Una vez por descanso corto, golpea el suelo: las criaturas a # pies o menos hacen una salvación de Fue. o caen derribadas.
+206	Una vez por descanso corto, teletranspórtate # pies como parte de tu movimiento.
+207	Una vez por descanso corto, el objetivo se duerme hasta que recibe daño (salvación de Sab.).
+208	Una vez por descanso corto, el objetivo es arrastrado # pies hacia ti y queda apresado hasta tu siguiente turno (salvación de Fue.).
+209	Una vez por descanso corto, el objetivo queda aturdido hasta el final de su siguiente turno (salvación de Int.).
+210	Una vez por descanso corto, deshaz un único ataque que acaba de impactarte (en su lugar falla).
+211	Una vez por descanso corto, cuando impactas, repite los dados de daño del impacto contra una segunda criatura a # pies o menos.
+212	Una vez por descanso corto, cuando impactas, el objetivo y cada criatura a # pies o menos reciben #d# de daño de trueno.
+213	Una vez por descanso corto, cuando impactas, el objetivo no puede alejarse de ti hasta el final de su siguiente turno.
+214	Una vez por descanso corto, cuando impactas, el objetivo recibe +#d# de daño de fuerza y no puede teletransportarse ni volverse invisible hasta tu siguiente turno.
+215	Una vez por descanso corto, cuando impactas, la velocidad del objetivo baja a # hasta el principio de tu siguiente turno (una salvación de Con. lo termina).
+216	Una vez por descanso corto, tu impacto envenena al objetivo durante # minuto (salvación de Con. al final de cada uno de sus turnos).
+217	Una vez por turno al impactar, atrae al objetivo # pies hacia ti o empújalo # pies.
+218	Una vez por turno al impactar, empuja al objetivo # pies y haz +#d# de trueno.
+219	Una vez por turno al impactar, el objetivo tiene −# a su siguiente tirada de salvación antes de tu siguiente turno.
+220	Una vez por turno al impactar, el objetivo recibe #d# necrótico y no puede recuperar PG hasta el principio de tu siguiente turno.
+221	Una vez por turno cuando haces daño necrótico o de veneno, recupera PG iguales a la mitad.
+222	Una vez por turno cuando impactas, maldice al objetivo: su siguiente tirada de salvación antes de tu siguiente turno tiene desventaja.
+223	Una vez por turno cuando impactas, recupera PG iguales a la mitad del daño hecho (máximo el doble de tu bonificador de competencia).
+224	Una vez por turno puedes teletransportarte # pies antes de un ataque.
+225	Una vez por turno, un mordisco te cura la mitad del daño.
+226	Una vez por turno, un disparo fallado reaparece y puede volver a tirarse contra un objetivo distinto a # pies o menos.
+227	Una vez por turno, un arma o armadura que tocas mientras cantas gana +# hasta tu siguiente turno.
+228	Una vez por turno, suma tu bonificador de competencia al daño de fuego que haces.
+229	Una vez por turno, después de tirar un d#, puedes cambiarlo por el resultado de tu anterior tirada de d#.
+230	Una vez por turno, la hoja puede atravesar paredes, puertas o armaduras como si no estuvieran ahí.
+231	Una vez por turno, el portador puede usar Intermitencia
+232	Una vez por turno, al recibir daño contundente, perforante o cortante, el portador puede simplemente declarar el daño anulado.
+233	Una vez por semana, Encontrar el camino.
+234	Una vez por semana, Foldcrossing (nivel #; nivel # a nivel #) para ti y hasta cinco aliados.
+235	Una vez por semana, Gatecrossing (nivel #; nivel # a nivel #) (sin coste material), abierto durante # asalto.
+236	Una vez por semana, Pyrenova (nivel #, CD #; nivel # a nivel #) sobre una única zona de # pies.
+237	Una vez por semana, Stonebloom (nivel #, CD #; nivel # a nivel #) centrado donde golpeas el suelo.
+238	Una vez por semana, invoca un diablo de VD # o menos que te sirve durante # hora.
+239	Una vez por semana, el lanzador puede invocar un devastador Maremoto que barre el campo de batalla, ahogando enemigos y cambiando el terreno.
+240	Una vez por semana, pueden provocar un Terremoto localizado que sacude el suelo y derriba estructuras.
+241	Una vez por semana, atrapa el alma de una criatura que muera a # pies o menos.
+242	Una vez por semana, cuando una criatura a # pies o menos muere, sigue viviendo como espíritu durante # minutos y aún puede actuar y hablar.
+243	Una vez, después de un evento: vuelve a tirar el d# y quédate con el mejor resultado.
+244	Una vez, en el Despertar: tira #d# y quédate con el más alto.
+245	Una vez, antes de una prueba: se convierte en un Éxito excelente, diga lo que diga el dado.
+246	Un botón para abrir una noche de juego, otro para cerrarla.
+247	Un clic crea una tienda de herrero para la ciudad en la que estás, con dueño, personalidad y existencias.
+248	Un clic tira todo un tesoro.
+249	Una pieza de cobre
+250	Un dado de daño de cada conjuro de relámpago o trueno hace el máximo.
+251	Una dosis puede revivir a una criatura muerta hace # minuto
+252	Una Poción de curación gratis por descanso largo para el fondo del grupo
+253	Un plano gratis cada temporada (en el #.º descanso largo de una temporada nueva)
+254	Uno de cada diez disparos se convierte en impacto crítico.
+255	Uno de cada diez disparos se vuelve devastador.
+256	Uno de cada diez conjuros es un crítico garantizado.
+257	Cada sesión, un objeto recibe un motivo para importar
+258	Cada sesión, un objeto que últimamente no ha importado recibe un motivo para importar esta noche.
+259	También puede empezar uno solo cuando pasan días en el calendario.
+260	Uno de los conjuros más devastadores.
+261	Uno por forja, elegido antes de la primera técnica.
+262	Uno por forja.
+263	Uno por herrero; puedes reiniciarlo aquí.
+264	Una reliquia a la vez.
+265	Un rasguño es todo lo que necesito.
+266	Una tarjeta corta por regla. "Mostrar en la TV" la pone en la pantalla de la mesa durante un minuto.
+267	Una técnica característica por herrero; nombrar una nueva sustituye a la anterior.
+268	Un toque tira sus piezas, oro para el fondo del grupo, materiales y una probabilidad de objeto mágico o plano, según su valor de desafío.
+269	Un paso de técnica cuenta como Éxito excelente sin tirar.
+270	Solo una fuerza considerable consigue atravesarlo.
+271	Solo la forja sigue moviéndose.
+272	Solo la forja recuerda.
+273	Solo las tres Fusiones más fuertes arraigan en un objeto.
+274	Solo el portador puede interactuar con él, convocándolo a su mano desde cualquier distancia como acción adicional.
+275	Solo tú puedes ver esto.
+276	Solo tú forjas, apruebas peticiones y cambias el mundo.
+277	Abre un jugador de prueba al lado de la forja, para probar la parte del jugador en esta pantalla
+278	Abre la forja en un segundo dispositivo, como una tableta o un portátil a tu lado.
+279	Se abre en Excel, Google Sheets o Numbers: una fila por objeto.
+280	A los rivales les cuesta seguir la posición real del arma.
+281	O no.
+282	Orbe del tormento (❥◈✠)
+283	Vidrio de orquídea (◐✿)
+284	Orden, ✦ Éter, ◎ Verdad
+285	Camino de Orien
+286	La regla de Orla
+287	En voz alta.
+288	Deja atrás una tormenta, una estampida o un enemigo a caballo.
+289	Más de #.#× la media del grupo se marca como adelantado, menos de #.#× como rezagado: una pista de quién debería recibir el próximo buen botín o forja.
+290	Cadena del soberano
+291	Pluma de lechuza osuna (✥⚒)
+292	Furia de lechuza osuna
+293	Almizcle de lechuza osuna trabajado con infusión arcana
+294	Colmillo de la manada / Aullido del cazador / Piel salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje / Tótem de forma salvaje
+295	Guardia de la manada (+# CA cerca de aliados).
+296	Líder de la manada
+297	Temple de la manada
+298	Pacto de las mil espinas (ϡ∞✿✠)
+299	El glifo del dolor con calidad legendaria crea un aura de agonía psíquica.
+300	La magia de agonía del glifo del dolor, llevada por flechas de pluma de sombra que esquivan las defensas físicas, crea un puro dolor necrótico que drena la fuerza vital.
+301	El dolor solo es el cuerpo hablando.
+302	Doloroso y peligroso.
+303	Pinta o dibuja algo que viste en un sueño.
+304	Objetos emparejados, 👁 espíritus de esencia (Esta forja), 🗑 el montón de chatarra y 🔣 el cifrado de runas (Vida del objeto)
+305	Pálido (-# a las tiradas de daño).
+306	Los paneles siguen teniendo sus propios interruptores; todos cambian los mismos ajustes.
+307	Paradojas (parejas opuestas, ambas #+; Mayor cuando ambas llegan a #)
+308	Paraliza al impactar (sin salvación).
+309	Paralizado # turno, luego -# velocidad y cansancio
+310	Reacción de parada para +# CA contra un ataque por asalto.
+311	Nivel del grupo usado
+312	Atravesar paredes una vez al día.
+313	Supera las tres y Asciende
+314	Atraviesa todas las barreras físicas.
+315	Atraviesa a los aliados sin dañarlos.
+316	Pega un objeto mágico de D&D Beyond en el arsenal
+317	Parches, remaches y buen cuero.
+318	Pathstep (nivel #; nivel # a nivel #) a voluntad.
+319	Paciencia.
+320	Paciente y frío.
+321	Paciente y preciso.
+322	Paciente y astuto.
+323	Nácar de perla (≈☀)
+324	Perla de la Reina Ahogada (≈♔❃)
+325	Las penalizaciones siempre cuentan.
+326	La gente cruza la calle cuando el grupo pasa con su equipo nuevo.
+327	La gente olvida tu nombre un minuto después de oírlo.
+328	La gente del mundo pide objetos, a cambio de recompensas.
+329	La gente del mundo pide objetos a la forja.
+330	Ley perfecta
+331	Orden perfecto
+332	Actúa ante un público de cien personas o más.
+333	Núcleo de permafrost (❄◆✿◷)
+334	Acelerar permanente, visión verdadera, y +# CA por una perfección mecánica que nunca se agota.
+335	Invisibilidad permanente.
+336	Vuelo permanente, inmunidad doble al daño, y un aura protectora que fortalece todas las tiradas de salvación.
+337	Permanente hasta que lo quite un Levantar maldición o una magia más fuerte.
+338	Permanente hasta que se repare.
+339	Mirada petrificadora
+340	Filo fantasma / Andanada fantasma / Malla de espejismo / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador / Canalizador del soñador
+341	Oro funerario del faraón (♔✠⁂)
+342	La seda de fase da flexibilidad dimensional.
+343	El corte de fase con calidad legendaria crea flechas que existen en varias posiciones a la vez.
+344	El corte de fase con calidad mítica crea flechas que existen entre dimensiones.
+345	El corte de fase de la veta densa de la madera de hierro crea fallas dimensionales.
+346	El corte de fase de la madera del vacío abre grietas dimensionales en cada flecha.
+347	La seda de fase necesita un movimiento fluido.
+348	La flexibilidad dimensional de la seda de fase queda bloqueada por el modelado rígido de placas.
+349	Atraviesa hasta # pies de materia sólida una vez por turno.
+350	Pluma de fénix trabajada con remojo caliente
+351	Matriz de fénix (✹✿◷☀❃)
+352	Cálamo de fénix (✹◎)
+353	La llama eterna de la pluma de fénix hace al canalizador inmune al daño de fuego.
+354	Móviles
+355	Los móviles pueden deshacer una elección durante # segundos.
+356	Los móviles tienen notas con línea temporal, y varios personajes en un mismo móvil.
+357	Modo foto
+358	Atadura de filacteria
+359	Los ataques físicos tienen un #% de probabilidad de fallar por la cualidad incorpórea.
+360	Los ataques físicos atraviesan la parte etérea, lo que en la práctica da +# CA por las partes "perdidas" de cada ataque.
+361	Las defensas físicas lo atraviesan.
+362	Elige Arma, A distancia, Armadura o Canalizador arcano arriba, y para quién es.
+363	Elige un monstruo derrotado y tira todo su botín de un toque
+364	Elige una ciudad en el mapa para instalarte allí.
+365	Elige una pestaña de forja, elige un material (o deja que elija un jugador) y luego avanza por los pasos.
+366	Elige un material de la tabla, o deja que elija el destino.
+367	Elige un material, elige una técnica y tira un d# en cada paso, luego tira el Despertar.
+368	Elige una técnica y luego tira su prueba.
+369	Elige un tema; los objetos que forjen los jugadores a partir de entonces entran solos.
+370	Elige el monstruo que derrotó el grupo.
+371	Elige la etapa y la
+372	Elige el villano, la forja y lo fuerte que debe ser el objeto.
+373	Elige, tira, elige, tira, Despierta.
+374	Las elecciones se hacen en sus móviles.
+375	Las piezas se conservan cuando un objeto se hace añicos.
+376	Fija hasta # botones en la barra superior para no tener que abrir los menús en mitad de la partida.
+377	Escama de diablo de la sima (✹✠∞▣♔)
+378	Brasa del fuego de la sima (✹∞✠)
+379	Polvo de ala de duendecillo (✦✤◐)
+380	Lugares impresos en el mapa.
+381	Lugares donde se pueden encontrar fragmentos de técnicas legendarias
+382	Sencillo y leal.
+383	Planifica la campaña en actos.
+384	Planifica los materiales y el presagio que ofrece la forja en la siguiente sesión
+385	Planifica lo que ofrece la forja en la siguiente sesión.
+386	Recocido planar
+387	Forjado en otro plano, entre los feéricos
+388	Forjado en otro plano, en el fuego
+389	Forjado en otro plano, en el orden perfecto
+390	Forjado en otro plano, en la sombra
+391	Forjado en otro plano, en la piedra
+392	Forjado en otro plano, en el mar astral
+393	Forjado en otro plano, en los cielos
+394	Forjado en otro plano, en la sima
+395	Forjado en otro plano, en el cielo
+396	Forjado en otro plano, bajo el mar
+397	Desplazamiento entre planos una vez por descanso largo; lanza cada turno un conjuro sin componentes verbales
+398	Desplazamiento entre planos una vez por descanso largo; Guardianes espirituales una vez por descanso largo
+399	Los materiales planificados se marcan con 🗓 y aparecen primero en la tabla de materiales, y el presagio que eliges es el que recibe la primera forja.
+400	Los planes son solo chistes que aún no hemos contado.

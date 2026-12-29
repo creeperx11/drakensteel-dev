@@ -1,0 +1,400 @@
+1	Paso de espejo
+2	Los disparos fallados se teletransportan y se convierten en impactos.
+3	Los disparos fallados se teletransportan e impactan de todos modos.
+4	Mistmark (nivel #) a voluntad.
+5	Visiones de Mistsight (nivel #; nivel # a nivel #) en cada nueva sesión
+6	Paso brumoso y un conjuro de nivel # una vez al día cada uno.
+7	Filigrana de mithral trabajada con grabado de sellos: su esencia compartida fluye fiel.
+8	Alambre de mithral trabajado con cuerpo hueco
+9	El mithral es increíblemente ligero.
+10	El mithral es demasiado blando para el remachado tradicional.
+11	La flexibilidad del mithral es su mayor fuerza.
+12	Las mayores ventajas del mithral quedan totalmente anuladas.
+13	La legendaria ligereza del mithral se convierte en una debilidad fatal cuando se templa en agua.
+14	La legendaria ligereza del mithral queda totalmente anulada por un remachado pesado que añade muchísimo peso.
+15	La legendaria ligereza del mithral, modelada con la técnica etérea del Plegado susurrante, crea una armadura que se mueve como la seda.
+16	Mezcla un segundo material con el material elegido.
+17	Mezclar añade # de Inestabilidad.
+18	El moldeado fundido con calidad básica satura el canalizador de energía de fuego.
+19	El moldeado fundido con calidad excelente satura por completo el canalizador de energía de fuego.
+20	El moldeado fundido con calidad legendaria infunde al canalizador un fuego de forja permanente.
+21	Corteza del instante (◷▣✚)
+22	Hoja del instante / Arco de reloj de arena / Cronoplacas / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena / Canalizador de reloj de arena
+23	El impulso crece el doble de rápido, pero cada fallo cuesta # punto extra.
+24	Monjes que guardan un fragmento y ponen a prueba a quien pregunte.
+25	Temperamental y rítmico.
+26	Musgo lunar (◐✿)
+27	Sangre de luna
+28	Ribete de plata lunar trabajado con escudos de protección: su esencia compartida fluye fiel.
+29	Asta de cervatillo lunar (✥☀✤)
+30	Pétalos de flor de luna trabajados con infusión sagrada: su esencia compartida fluye fiel.
+31	Leche de luna trabajada con aguja de sueño
+32	Plata de pétalo lunar (◐✿)
+33	Piedra de marea lunar (≈◷▣)
+34	Piedra lunar (☀◐)
+35	Más de # pies activa una resistencia dimensional que causa daño de fuerza.
+36	Musgo de la tumba de un héroe (✿❃✚)
+37	Mossguard (nivel #; nivel # a nivel #) en agua dulce.
+38	Mossmask (nivel #) a voluntad.
+39	La mayoría vuelven con el doble o más en monedas y materiales; algunas apenas cubren gastos; a otras las asaltan y se pierden.
+40	A la mayoría de etapas les sigue un d#
+41	Moteburst (nivel #; nivel # a nivel #) #/día.
+42	Escama de moho (❧)
+43	Pulso de la montaña
+44	Rompemontañas / Tensión de asedio / Manto de la montaña / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra / Hablante de la tierra
+45	Fragmento de las Tierras Lúgubres trabajado con atadura de sombra: su esencia compartida fluye fiel.
+46	Boca del vacío (◉✠❥)
+47	Se pueden dominar varios objetivos a la vez.
+48	Vendas del señor momia (✠⁂❧∞)
+49	Murkglow (truco) a voluntad; una vez al día, Mistmark (nivel #).
+50	Polvo de musa (◈)
+51	Enfoque de la musa
+52	¿Tiene que morir? ...Muy bien.
+53	Cristal mudo (∅☾◐)
+54	Amortiguado (-# a las tiradas de daño).
+55	Golpe amortiguado
+56	Mi favorito.
+57	Los glifos místicos sobre cuero crean una superficie mágica inestable que atrapa y distorsiona la luz de forma impredecible.
+58	Los glifos místicos dan la superficie mágica reflectante.
+59	Mítico (#-#, uno de #): Plata astral (✦◈⚒◉)
+60	Mítico (#-#, uno de #): Cáliz de la Reina de Sangre (❥♔✠✿)
+61	Mítico (#-#, uno de #): Página del Códice Mágico (◈✦◎▣◷)
+62	Mítico (#-#, uno de #): Esquirla del caldero del aquelarre (✠◐※❧)
+63	Mítico (#-#, uno de #): Cuerno del príncipe demonio (※✠✹♔❥)
+64	Mítico (#-#, uno de #): Corazón de dragón anciano (✹♔✠◷✥)
+65	Mítico (#-#, uno de #): Piedra de forja del gigante de fuego (✹◆⚒♔)
+66	Mítico (#-#, uno de #): Anillo del rey gigante (◆♔⚒▣)
+67	Mítico (#-#, uno de #): Ojo de la abuela saga (✠◐◎※)
+68	Mítico (#-#, uno de #): Corazón del invierno (❄◷✠∅)
+69	Mítico (#-#, uno de #): Gema del corazón de la montaña (◆✦☀♔▣)
+70	Mítico (#-#, uno de #): Corazón del rey de la montaña (✹◆⚒♔)
+71	Mítico (#-#, uno de #): Corazón del océano (≈✿✤♔❃)
+72	Mítico (#-#, uno de #): Fragmento de mente colmena (◈◉♔∞)
+73	Mítico (#-#, uno de #): Perla de la corona del kraken (≈♔◈✥)
+74	Mítico (#-#, uno de #): Esquirla de filacteria de liche (✠❃◷✦)
+75	Mítico (#-#, uno de #): Muelle del reloj maestro (◷▣⚒◎)
+76	Mítico (#-#, uno de #): Lágrima de la Reina de la Luna (☀◐♔❃)
+77	Mítico (#-#, uno de #): Hilo lunar de la reina (◐♔♪✤)
+78	Mítico (#-#, uno de #): Esquirla del trono del Rey de la Sal (◎♔⁂▣)
+79	Mítico (#-#, uno de #): Broche del manto del Rey Sombra (☾♔◉✠)
+80	Mítico (#-#, uno de #): Corazón del santuario de un dios perdido (☀❃▣♔✿)
+81	Mítico (#-#, uno de #): Punta del tridente del Señor de las Tormentas (ϟ≈♔⚒)
+82	Mítico (#-#, uno de #): Máscara del Faraón Sol (♔☀⁂◷)
+83	Mítico (#-#, uno de #): Esquirla del Espejo Verdadero (◎◈☀◷)
+84	Mítico (#-#, uno de #): Corazón del Rey del Trueno (ϟ♔◆♪)
+85	Mítico (#-#, uno de #): Corazón de pájaro del trueno (ϟ✥☀❃)
+86	Mítico (#-#, uno de #): Duramen de ent (✿⚒◆◷)
+87	Mítico (#-#, uno de #): Corona de hierro del señor de la guerra (♔⚒▣✠)
+88	Mítico (#-#, uno de #): Corazón de la Vid del Mundo (✿✥◷✚)
+89	Los herreros PNJ forjan en el yunque de al lado, en directo en la TV.
+90	Los herreros PNJ forjan para el grupo mientras este se va de aventuras
+91	Los herreros PNJ forjan para el grupo mientras este se va de aventuras.
+92	Los PNJ publican recompensas por piezas de monstruo, ajustadas a la etapa de campaña.
+93	Nombra a la criatura Se empezó de nuevo la forja Se empezó de nuevo la forja
+94	Nombra tu mesa, elige la etapa de campaña y la dificultad, configura los menús e invita a los jugadores
+95	Configuraciones con nombre
+96	Esquirla de lápida sin nombre (∅✠◆)
+97	# natural: #d# de fuerza a uno mismo.
+98	# natural: Envejecido (envejeces #d# años)
+99	# natural: Anemia: PG máximos -# hasta un descanso largo
+100	# natural: Espíritu furioso (te ataca)
+101	# natural: Contragolpe arcano: #d# de fuerza para ti
+102	# natural: Retroalimentación arcana: #d# de fuerza, desventaja en las tiradas de ataque de conjuro, -# CA
+103	# natural: Arrogancia: desventaja en Persuasión hoy
+104	# natural: Mala suerte (# natural con #-#)
+105	# natural: Mala suerte: desventaja en la primera salvación
+106	# natural: Mala suerte: # natural con #-#
+107	# natural: Mal presagio (desventaja en la #.ª salvación)
+108	# natural: Mal presagio: desventaja en la #.ª salvación
+109	# natural: Mal presagio: desventaja en la primera tirada de ataque
+110	# natural: Calvo.
+111	# natural: Atadura: velocidad #
+112	# natural: Muerde de vuelta: #d# para ti
+113	# natural: Plaga: el objeto se come # po de metal cada día
+114	# natural: Ciego #.
+115	# natural: Resplandor cegador.
+116	# natural: Cegado.
+117	# natural: Bocazas: no puedes mentir durante # hora
+118	# natural: Podredumbre de ciénaga: envenenado # h
+119	# natural: Atado (velocidad #)
+120	# natural: Atado: quedas apresado # asalto
+121	# natural: Se rompe (estético).
+122	# natural: Rotura quebradiza: #d# perforante/turno, vulnerabilidad a lo contundente, -# velocidad
+123	# natural: Quebradizo.
+124	# natural: Miembro roto.
+125	# natural: Juramento roto: desventaja en Car.
+126	# natural: Magullado (#d# para ti)
+127	# natural: Magullado: #d# para ti
+128	# natural: Quemado #d#.
+129	# natural: Quemado (#d# de fuego)
+130	# natural: Quemado (#d# para ti)
+131	# natural: Quemado vivo: #d# de fuego para ti
+132	# natural: Manos quemadas: desventaja en las tiradas de ataque # h
+133	# natural: Piel quemada: #d# para ti
+134	# natural: Quemado.
+135	# natural: Quemado: #d# de fuego para ti
+136	# natural: Duda ardiente: desventaja en Perspicacia
+137	# natural: Zumbido: desventaja en concentración
+138	# natural: Ceniza asfixiante: desventaja en Con. # h
+139	# natural: Consumido (daño necrótico)
+140	# natural: Consumido.
+141	# natural: Corroído.
+142	# natural: Corrompido.
+143	# natural: Armazón aplastado: -# velocidad, carga muy pesada, -# CA
+144	# natural: Aplastado (fallo en salvación de Fue.)
+145	# natural: Articulaciones aplastadas: paralizado # turno, luego -# velocidad y cansancio
+146	# natural: Maldito (desventaja en todo)
+147	# natural: Congelación profunda: #d# de frío/turno, velocidad # (congelado) # asaltos, luego lento
+148	# natural: Devorado: ciego # h
+149	# natural: Desventaja en las salvaciones.
+150	# natural: Desventaja en Juego de manos.
+151	# natural: Desventaja en la iniciativa.
+152	# natural: Desventaja en las tiradas de ataque.
+153	# natural: Discordia: desventaja en Interpretación hoy
+154	# natural: Reprensión divina: #d# radiante para ti, aturdido # asalto
+155	# natural: Dominio: paralizado # min
+156	# natural: Drena # PG/turno.
+157	# natural: Drena # PG.
+158	# natural: Pavor (asustado # asalto)
+159	# natural: Pavor: asustado # asalto
+160	# natural: Sueltas el arma.
+161	# natural: Corazón ahogado: #d# para ti, no puedes respirar # asalto
+162	# natural: Pensamientos que resuenan: desventaja en Int.
+163	# natural: Eclipsado: cegado # h, #d# necrótico
+164	# natural: Enemigo +# CA.
+165	# natural: Hilo enredador: velocidad #, apresado, desventaja en salvaciones de Des.
+166	# natural: Horizonte de sucesos: #d# de fuerza para ti, atraído # pies
+167	# natural: Cansancio #.
+168	# natural: Explosión (#d#)
+169	# natural: Salvaje: debes hacer una tirada de salvación de Sabiduría para hablar con calma
+170	# natural: Fiebre: envenenado # día
+171	# natural: Maldición feérica.
+172	# natural: Llamarada: #d# de fuego, quemado, aceitoso (vulnerabilidad al fuego)
+173	# natural: Fusión de carne: velocidad -# pies, vulnerable al fuego, no puedes quitarte la armadura
+174	# natural: Vuelo #.
+175	# natural: Frito (#d# de relámpago)
+176	# natural: Congelación.
+177	# natural: Congelación: #d# de frío para ti
+178	# natural: Congelación: -# pies de velocidad hoy
+179	# natural: Congelado: #d# de frío para ti
+180	# natural: Quemadura de escarcha: #d# para ti
+181	# natural: Vapores: inconsciente
+182	# natural: Pegado a la mano.
+183	# natural: Resplandor (cegado # asalto)
+184	# natural: Resplandor: cegado # asalto
+185	# natural: Resplandor: cegado # asalto
+186	# natural: Estallido de vidrio (#d# para ti, cegado # asalto)
+187	# natural: Estallido de vidrio: #d# para ti, cegado # asalto
+188	# natural: Fiebre del oro: desventaja en Sab.
+189	# natural: Frío de tumba: #d# necrótico para ti
+190	# natural: Podredumbre de tumba (#d# para ti)
+191	# natural: Podredumbre de tumba: #d# necrótico para ti
+192	# natural: Podredumbre de tumba: #d# para ti
+193	# natural: Codicia (hechizado por el oro)
+194	# natural: Arenilla: desventaja en tu siguiente ataque
+195	# natural: Crece salvaje: -# pies de velocidad
+196	# natural: Corte en la mano.
+197	# natural: Embrujado: oyes susurros, desventaja en Percepción
+198	# natural: Corazón pesado: -# pies de velocidad
+199	# natural: Pesado: -# pies de velocidad
+200	# natural: Vacío: -# a las salvaciones hoy
+201	# natural: Fuego sagrado: #d# radiante/turno
+202	# natural: Mal presagio: desventaja en las salvaciones # h
+203	# natural: Mal presagio: -# a todas las tiradas durante # hora
+204	# natural: Llamarada infernal: #d# de fuego para ti
+205	# natural: Infierno: #d# de fuego/turno
+206	# natural: Dentado: #d# perforante/turno
+207	# natural: Atascado (pierdes un turno)
+208	# natural: Atascado.
+209	# natural: Atascado: pierdes un turno
+210	# natural: Gafe: tu siguiente tirada tiene desventaja
+211	# natural: Retraso: actúas el último en la siguiente iniciativa
+212	# natural: Escamas sueltas: #d# perforante de sangrado/turno, vulnerabilidad a lo perforante, -# CA
+213	# natural: Pierdes #d# PG/turno.
+214	# natural: Perdido en la sombra (cegado # asalto)
+215	# natural: Perdido en la sombra: cegado # asalto
+216	# natural: Perdido en las historias: desventaja en Int. # h
+217	# natural: Magnetizado: el arma se pega a la armadura
+218	# natural: Fuga de maná.
+219	# natural: Fuga de maná: #d# de fuerza/turno, no puedes lanzar conjuros de concentración, desventaja en Int.
+220	# natural: Quemadura de maná: pierdes tu espacio de conjuro más bajo
+221	# natural: Migraña: desventaja en las tiradas de salvación de Inteligencia hoy
+222	# natural: Mente abrasada: aturdido # asalto, #d# psíquico
+223	# natural: Quemadura de luz lunar.
+224	# natural: Mudo: no puedes lanzar conjuros verbales durante # asalto
+225	# natural: Terror nocturno (asustado # h, #d# psíquico)
+226	# natural: Terror nocturno: asustado # h, #d# psíquico
+227	# natural: Sin competencia.
+228	# natural: Entumecido: desventaja en las pruebas de Des. durante # hora
+229	# natural: Mal medido: -# a las tiradas de ataque
+230	# natural: Sobrecocido: -# a las tiradas de ataque
+231	# natural: Sobreprotector: desventaja en tus propios ataques # asalto
+232	# natural: Abrumado: aturdido # asalto, #d# psíquico
+233	# natural: Poseído: te ataca
+234	# natural: Aplastamiento por presión: apresado, #d# de fuerza/turno, -# CA
+235	# natural: Impostor: desventaja en Persuasión
+236	# natural: Pinchado: #d# para ti
+237	# natural: Pinchado: envenenado # h
+238	# natural: Atracción: vulnerabilidad a la fuerza
+239	# natural: Teletransporte aleatorio.
+240	# natural: Sarpullido: # de daño cada amanecer hasta que se quite
+241	# natural: Reflejo: los enemigos tienen ventaja contra ti
+242	# natural: Inquieto: no obtienes beneficio de tu siguiente descanso corto
+243	# natural: Cicatriz de grieta: #d# de daño de fuerza por cada # pies movidos, desventaja en la iniciativa
+244	# natural: Rígido: no puedes hacer reacciones el siguiente asalto
+245	# natural: Pitido en los oídos: ensordecido # asalto
+246	# natural: Pitido: ensordecido # h
+247	# natural: Metralla de remaches: #d# perforante al portador, aturdido # asalto, -# CA
+248	# natural: Podredumbre de óxido: #d# necrótico/turno, desventaja en las tiradas de ataque, las cadenas se vuelven polvo si te impactan
+249	# natural: Óxido: -# CA hoy
+250	# natural: Piel oxidada: #d# necrótico/turno, desventaja en Fue., vulnerable al relámpago
+251	# natural: Ceguera de arena: cegado # asalto
+252	# natural: Merma: pierdes #d# puntos de golpe
+253	# natural: Quemadura de escamas: #d# de fuego para ti
+254	# natural: Quemadura de escamas: #d# para ti
+255	# natural: Chamuscado: #d# de fuego para ti
+256	# natural: Nervios chamuscados: #d# de fuego/turno, desventaja en salvaciones de Con., vulnerable al frío
+257	# natural: Chamuscado: #d# de fuego para ti
+258	# natural: Atrapado (apresado # asalto)
+259	# natural: Atrapado: apresado # asalto
+260	# natural: Dolor propio.
+261	# natural: Inseguridad: desventaja en Perspicacia
+262	# natural: Autoenvenenado (envenenado # h)
+263	# natural: Autoenvenenado: envenenado # h
+264	# natural: Autoenvenenado: envenenado durante # hora
+265	# natural: Mordido por la sombra: desventaja en Percepción hoy
+266	# natural: Hecho añicos (sin magia)
+267	# natural: Lente rota: cegado, #d# radiante/turno, vulnerabilidad a la fuerza
+268	# natural: Electrocutado (#d# para ti)
+269	# natural: Electrocutado: #d# de relámpago para ti
+270	# natural: Llama chillona: ensordecido # asalto
+271	# natural: Chillidos (ensordecido # asalto)
+272	# natural: Chillidos: ensordecido # asalto
+273	# natural: Sonámbulo: inconsciente # asalto, #d# psíquico
+274	# natural: Cortado (sangrando)
+275	# natural: Castigo (daño radiante)
+276	# natural: Castigo: #d# radiante
+277	# natural: Enganches: -# a las tiradas de ataque
+278	# natural: Muelle roto: #d# para ti
+279	# natural: Rebota: #d# para ti
+280	# natural: Muesca en el alma: PG máximos -# hasta un descanso largo
+281	# natural: Derramado (velocidad #)
+282	# natural: Presa asustada: desventaja en Percepción
+283	# natural: Esporas: envenenado # h
+284	# natural: Miedo escénico: desventaja en Car.
+285	# natural: Quemadura estelar: #d# radiante para ti
+286	# natural: Quemadura estelar: #d# radiante para ti, cegado # asalto
+287	# natural: Estática: #d# de relámpago para ti
+288	# natural: Estrangulado (velocidad #)
+289	# natural: Estrangulamiento: aturdido # asalto, envenenado, #d# de ácido/turno
+290	# natural: Picado: envenenado # h
+291	# natural: Aturdido # turno.
+292	# natural: Asfixia: velocidad -# pies, desventaja en Con., #d# necrótico/turno
+293	# natural: Quemadura de azufre: #d# de fuego para ti
+294	# natural: Enredo.
+295	# natural: Enredado: apresado # asalto
+296	# natural: Aterrado: desventaja en las tiradas de ataque
+297	# natural: Atado: no puedes moverte más de # pies, apresado, #d# de fuerza si te obligan
+298	# natural: El vacío te devuelve la mirada
+299	# natural: El vacío te devuelve la mirada (desventaja en las salvaciones)
+300	# natural: El vacío te devuelve la mirada: desventaja en las salvaciones # h
+301	# natural: La cadena muerde: apresado # min, #d# para ti
+302	# natural: Las cadenas atrapan: apresado # min, #d# para ti
+303	# natural: Las profundidades responden: #d# necrótico para ti, asustado # h
+304	# natural: La pala latiguea de vuelta: #d# para ti, derribado
+305	# natural: Las runas te deshacen: #d# de fuerza, -# PG máximos para siempre hasta un Restablecimiento mayor
+306	# natural: La escritura se come la luz: cegado # asalto
+307	# natural: La escritura te lee a ti: #d# psíquico, asustado # h
+308	# natural: El árbol te rechaza: #d# para ti, apresado # asalto
+309	# natural: El árbol te recuerda: #d# para ti, apresado # asalto
+310	# natural: La cuba explota: #d# para ti
+311	# natural: Desliz temporal (pierdes un turno)
+312	# natural: Desliz temporal: pierdes un turno
+313	# natural: Desliz temporal: pierdes tu siguiente turno
+314	# natural: Demasiado suave: -# a las tiradas de daño
+315	# natural: Demasiado blando: -# CA
+316	# natural: Desgarrado: #d# para ti
+317	# natural: Resaca (#d# para ti, derribado)
+318	# natural: Resaca: #d# para ti, derribado
+319	# natural: Impío: #d# necrótico/turno
+320	# natural: Desafortunado (# natural con #-#)
+321	# natural: Desafortunado: desventaja en la #.ª salvación
+322	# natural: Desafortunado: desventaja en la primera salvación
+323	# natural: Desafortunado: # natural con #-#
+324	# natural: Tiempo que se deshace: velocidad a la mitad, -# CA/turno (mín. #), vulnerable a lo psíquico
+325	# natural: Maldición del usurpador (desventaja en Car. # semana)
+326	# natural: Maldición del usurpador: desventaja en Car. # semana
+327	# natural: Usurpador: desventaja en Car. # día
+328	# natural: Vampirismo: -# PG máximos
+329	# natural: Implosión del vacío: #d# de fuerza, desventaja en Fue., velocidad -# pies
+330	# natural: Tocado por el vacío (vulnerabilidad a lo necrótico)
+331	# natural: Vulnerabilidad al ácido.
+332	# natural: Vulnerabilidad al frío.
+333	# natural: Vulnerabilidad a los críticos.
+334	# natural: Vulnerabilidad al fuego.
+335	# natural: Vulnerabilidad a la fuerza.
+336	# natural: Vulnerabilidad a lo cortante.
+337	# natural: Vulnerabilidad al trueno.
+338	# natural: Empapado: desventaja en las pruebas de Des.
+339	# natural: Flujo salvaje: #d# de fuerza/turno, desventaja en salvaciones contra magia, no puedes lanzar conjuros
+340	# natural: Oleada salvaje sobre ti
+341	# natural: Oleada salvaje sobre ti, #d# para ti
+342	# natural: Oleada salvaje.
+343	# natural: Oleada salvaje: tira en la tabla de oleadas
+344	# natural: Herida demasiado apretada: aturdido # asalto, #d# para ti
+345	# natural: Ira: #d# radiante
+346	# natural: Bloqueo del escritor: desventaja en Car.
+347	Los # y los # naturales son extremos.
+348	Los # naturales ocurren con un # o un #.
+349	Seda de nebulosa (✦☾◐)
+350	Las propiedades innatas de absorción de conjuros de la nebulita, guiadas por un plegado de precisión que crea una superficie reflectante perfectamente lisa, convierten la hoja en un espejo de conjuros.
+351	Las propiedades de absorción de magia de la nebulita alimentan el poder psiónico del alma de azotamentes, creando un bucle de retroalimentación.
+352	Las propiedades de absorción de magia de la nebulita, enfocadas mediante un glifo de Visión verdadera, dan al portador una visión permanente del espectro invisible.
+353	Las propiedades de absorción de conjuros de la nebulita se funden con la superficie reflectante del glifo místico para crear una defensa mágica casi impenetrable.
+354	El daño necrótico no puede reducir tus PG máximos.
+355	La energía necrótica corrompe la luz solar atrapada de la madera solar, invirtiéndola.
+356	La energía necrótica apaga el resplandor solar del acero solar.
+357	La energía necrótica azota la esencia divina de la pluma de ángel.
+358	El foso necrótico con calidad mítica crea un arma de pura muerte.
+359	El temple necrótico la alimenta de energía oscura.
+360	Los conjuros necróticos hacen +# por dado contra objetivos por debajo de la mitad de sus PG.
+361	Necesita un enclave Cannith (Sharn, Korth, Fairhaven), Creación o favor # de la Casa Cannith
+362	Las runas vecinas que forman una palabra conocida dan un poder.
+363	Ni tú tampoco.
+364	Objeto némesis
+365	Lingote de ortiga (ϡ)
+366	Nunca admite un golpe fallado.
+367	Nunca se ha copiado a un archivo
+368	Nunca se oxida; +# al daño contra cienos y plantas.
+369	Nunca.
+370	Desafíos nuevos cada semana.
+371	Nuevas opciones en el yunque
+372	Nuevo encargo
+373	Nueva forja (barra superior) abandona la forja en curso y empieza un objeto nuevo.
+374	Los objetos nuevos necesitan días de juego antes de que despierten sus poderes
+375	Las mesas nuevas empiezan en Estándar.
+376	La sesión más reciente primero.
+377	Hierro nocturno (☾⚒)
+378	Mena nocturna (☾∅)
+379	Forja nocturna después de las # pm (luz de velas y brasas más brillantes)
+380	Flor nocturna (◐☾)
+381	Colmillo nocturno / Vuelo fantasma / Malla de mortaja / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche / Grimorio de la noche
+382	Raíz de belladona trabajada con remojo de sombra
+383	Sin bonificador a la CD, sin efecto, esfuerzo perdido.
+384	Sin sigilo.
+385	Ninguna fuerza puede romperlos.
+386	No hay subastas en marcha.
+387	Aún no hay copia.
+388	No necesita concentración.
+389	Aún no hay linajes.
+390	Sin fuerza
+391	Sin evento de forja
+392	Ningún objeto ha llegado aún a su nivel más alto (nivel #).
+393	Aún no se ha forjado ningún objeto.
+394	Aún no hay objetos con ciudad de forja.
+395	No hay enlace que mostrar
+396	No hay ninguna luna llena.
+397	Nadie más puede sintonizarse con él mientras vivas, y cuando estás por debajo de la mitad de tus PG tus impactos hacen +#d# de daño.
+398	Nadie los ha oído hablar.
+399	Sin la correa del patrón +#
+400	No hay jugadores conectados, así que una llamada se quedaría esperando.

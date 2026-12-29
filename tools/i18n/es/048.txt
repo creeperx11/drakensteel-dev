@@ -1,0 +1,400 @@
+1	Cada paso de técnica tiene su propio minijuego opcional, que vale hasta +# en esa prueba
+2	Cada vez que empiezas una sesión nueva, la forja también guarda una copia aparte en la nube, para que puedas volver a como estaba todo antes de anoche.
+3	Se limpian todas las propiedades tóxicas.
+4	Cada dos niveles por encima del primero dan +# en el Despertar (ahora +#).
+5	Cada componente forjado del arsenal, agrupado por portador, con sus números de juego.
+6	Todos forjan a la vez contra el reloj.
+7	Todos forjan el objeto juntos.
+8	Todos tienen # segundos para tirar en su móvil (d#
+9	Todo acaba rompiéndose.
+10	Todo termina.
+11	Todo tiene un precio.
+12	Todo está más caliente
+13	Todo se cifra con el código del enlace, así que la web no puede leerlo.
+14	Todo vive en este navegador.
+15	Todo lo que han pedido los jugadores, en una lista: cambios de nombre, hazañas, mejoras, pruebas de Eco, intercambios y más.
+16	Todo lo que tiene la forja
+17	Todo lo que recuerda la forja, en orden: objetos forjados, hazañas, retiros y grandes momentos.
+18	Todo lo que ha traído el grupo.
+19	Las criaturas malvadas tienen en la práctica -# CA contra el portador.
+20	Ejecutar (crítico contra <#/# PG).
+21	Aquí cambian de manos los materiales de expedición; cada compra sube el precio #.
+22	Las expediciones (🧭), las cosechas de monstruos (🦴) y el suministro de la Caza de trofeos la llenan.
+23	Exportar añade un diario de Foundry VTT y una hoja de cálculo (CSV)
+24	Exporta objetos para D&D Beyond, Foundry VTT y Roll# (Arsenal).
+25	Expuesto (-# a las tiradas de ataque).
+26	El daño extra contra criaturas grandes lo convierte en un matagigantes.
+27	El frío extremo hace que la tinta rúnica se contraiga y se agriete.
+28	El temple de frío extremo hace añicos el vidrio etéreo sin posible reparación.
+29	Lente del tirano ocular (◈◉✠◎※)
+30	Ojo de la ventisca (❄ϟ※)
+31	Ojo del Dios Ardiente (✹☀◎✠)
+32	Ojo del huracán (ϟ∅◷✦)
+33	Las facciones reaccionan a cada objeto terminado, y 📣 los eventos del mundo hacen que se busquen algunos objetos durante una semana.
+34	Fuego feérico a voluntad.
+35	Si fallas, el patrón te guarda rencor
+36	Falla una y las pruebas vuelven a empezar.
+37	Los pasos fallidos dejan defectos que puedes corregir después, y los objetos terminados se pueden sobreforjar, con un riesgo.
+38	Los fallos no añaden nada.
+39	Los fallos y las elecciones arriesgadas añaden Inestabilidad.
+40	Precios justos.
+41	Oro feérico (✤◐)
+42	Oro feérico que se queda (✤♔▣)
+43	Espora de anillo de hadas (◐✿※)
+44	Pluma de ángel caído (☀❃✦)
+45	Pluma del ángel caído (☀❃✠ϟ▣)
+46	Gracia caída
+47	Acero del caballero caído (⚒▣)
+48	Piedra estelar caída (✦◉)
+49	Fundición de hojas caídas
+50	Estrellas fugaces
+51	Los escombros que caen resbalan.
+52	La fama sube lo que pagan los compradores y trae clientes famosos.
+53	Los objetos famosos cambian cómo tratan los PNJ a sus dueños.
+54	Los objetos famosos atraen a los ladrones.
+55	Armas famosas de la Última Guerra, encontradas rotas.
+56	Cristal de colmillo (✥ϡ)
+57	Cristal de colmillo (✥✿)
+58	Hilo de colmillo (ϡ✥☾)
+59	Más rápido
+60	Más rápido.
+61	Destinado contra los viejos enemigos
+62	El favor sube cuando les compras y entregas sus encargos, y cuando un portador de su marca la usa en la forja.
+63	Barra de favoritos
+64	Aura de miedo
+65	El miedo trae clientes oscuros y aleja a los ladrones.
+66	El emplumado de plumas con calidad legendaria crea un vuelo de flecha perfectamente silencioso e invisible.
+67	El emplumado de plumas con calidad mítica crea flechas que existen por completo en el Plano Etéreo durante el vuelo, atravesando todas las barreras físicas, muros incluidos.
+68	El emplumado de plumas combinado con flechas plegadas con alma crea proyectiles guiados por la intención espiritual, que encuentran huecos en la armadura con precisión sobrenatural.
+69	El emplumado de plumas sobre nebulita crea una superficie cargada de estática que crepita y cruje sin cesar, haciendo imposible el sigilo.
+70	Salvaje (-# a las tiradas de ataque).
+71	Esquirla de grillete (∞)
+72	Temple de fiebre
+73	Pocos menús y sin reglas extra.
+74	Pacto feérico
+75	Tocado por los feéricos.
+76	El polvo feérico con calidad legendaria crea un encanto permanente que trasciende los límites normales.
+77	La hebra feérica con calidad legendaria captura una astilla de magia salvaje feérica lo bastante poderosa para conceder Deseo una vez al año, más +# CA y el rasgo Tocado por los feéricos.
+78	A los seres feéricos les encantan los pactos.
+79	Capricho feérico
+80	Bendecido por los feéricos
+81	El pesado diseño entrelazado de la armadura de placas de campaña es demasiado para la estructura orgánica de la madera de bronce.
+82	Colorete del beso infernal (◈❥✤)
+83	A los infernales y muertos vivientes les resulta físicamente doloroso acercarse.
+84	Los infernales y muertos vivientes que te muerden o drenan tu vida reciben #d# radiante.
+85	Los infernales no pueden moverse voluntariamente a # pies o menos de ti.
+86	Los infernales no te atacarán salvo que ataques tú primero.
+87	Lucha ahora.
+88	Busca un material, un pasivo o una esencia (# materiales)
+89	Buscar es ahora la lupa al final de la barra de menús (Ctrl+K sigue funcionando).
+90	Los hallazgos van para quien tiró.
+91	Termina una Forja rápida en los niveles medios o mejor.
+92	Coral de fuego (✹✿)
+93	Inmunidad al fuego.
+94	La resistencia al fuego hace al lanzador totalmente inmune a todo daño de fuego.
+95	Resistencia al fuego.
+96	El fuego y el ácido bañan la armadura sin todo su efecto, con la energía dispersada por la estructura molecular perfectamente unida.
+97	El fuego quema las propiedades dimensionales de la seda astral, debilitando la cuerda y reduciendo la potencia del arco en #d# de daño.
+98	El fuego no puede dañarte las manos en la forja
+99	El fuego no puede dañar al fuego.
+100	El fuego carboniza la culata de madera, debilitando su agarre de la flecha.
+101	El fuego destruye por completo el emplumado de hielo.
+102	El fuego evapora por completo la esencia de agua del material de mar profundo.
+103	El daño de fuego se reduce a la mitad (mínimo #), y no se pueden aplicar efectos como Quemadura.
+104	El fuego te cura en lugar de dañarte.
+105	El calentado al fuego antes del curvado al vapor crea fuerzas contradictorias en la madera.
+106	El calentado al fuego chamusca el emplumado de plumas, creando un crepitar y un humo constantes que hacen imposible el sigilo.
+107	El fuego mata la conexión de la raíz viva con el árbol del mundo.
+108	El fuego mata las propiedades regenerativas de la savia viva.
+109	El temple al fuego a este nivel infunde a la hoja un fuego de forja que nunca se apaga.
+110	El temple al fuego chamusca y endurece las correas de cuero.
+111	Fuego, frío, ácido, relámpago, fuerza, psíquico, necrótico, radiante, contundente, perforante, cortante
+112	Fuego, viento, agua y piedra luchan en el cielo sobre la forja durante toda una noche.
+113	Las capacidades basadas en el fuego que normalmente tienen usos limitados se pueden recargar con el suministro infernal sin fin del cuerno de demonio.
+114	Bola de fuego se puede lanzar un número ilimitado de veces.
+115	Bola de fuego una vez por descanso largo; +# CA contra el primer impacto de cada asalto
+116	Bola de fuego una vez por descanso largo; Orden imperiosa una vez por descanso corto
+117	Bola de fuego una vez por descanso largo; Detectar pensamientos a voluntad
+118	Bola de fuego una vez por descanso largo; Relámpago una vez por descanso corto
+119	Bola de fuego una vez por descanso largo; maximiza un conjuro, #/descanso largo
+120	Bola de fuego una vez por descanso largo; Rociada venenosa hace #d#, #/descanso
+121	Bola de fuego una vez por descanso largo; resistencia al veneno y a las enfermedades
+122	Bola de fuego una vez por descanso largo; Revivir una vez por descanso largo
+123	Bola de fuego una vez por descanso largo; Guardianes espirituales una vez por descanso largo
+124	Bola de fuego una vez por descanso largo; Forma salvaje (VD #) una vez por descanso largo
+125	Bola de fuego una vez al día.
+126	Colócalas y cámbialas en objetos que ya tienes, desde la tarjeta del objeto o desde un móvil.
+127	Cinco capítulos cortos que guían a un DM nuevo por la forja.
+128	Arreglar
+129	Arreglado
+130	Se descascara (-# a las tiradas de daño).
+131	Arma lengua de fuego (cualquier espada), rara (requiere sintonización) Puedes usar una acción adicional
+132	Arma lengua de fuego (cualquier espada), rara (requiere sintonización) Puedes usar una acción adicional para encender o apagar las llamas...
+133	La Llama y lo Radiante ganan +# en cada éxito.
+134	La Llama y la Tormenta ganan +# en cada éxito.
+135	La Llama gana +# en cada éxito, y la forja sigue Serena hasta # más de Inestabilidad.
+136	Las llamas mueren al tocar la superficie.
+137	Hierro tocado por la llama trabajado con fundido al sol
+138	Fuego relámpago
+139	Fusión de carne
+140	Flexibilidad #/#
+141	Parpadea (-# a las tiradas de ataque).
+142	Vuelo # pies; una vez por descanso largo, un pilar de luz de # pies (#d# radiante, CD #).
+143	Cristal de pedernal (◆✹)
+144	Mena de pedernal (◆)
+145	Flota; puedes estar de pie sobre el agua durante # minuto una vez al día.
+146	Fluye a su alrededor.
+147	Vidrio de flujo (※◉◷)
+148	Vuela # pies una vez al día.
+149	Vuela # pies durante las tormentas.
+150	Vuela # pies durante # minutos una vez por descanso largo; la CD de salvación de tus conjuros +#.
+151	Volar #/día: el núcleo de pluma de ángel libera su esencia de vuelo celestial, que se manifiesta como alas luminosas de luz pura que llevan al portador por el cielo.
+152	Volar #/día: la congelación al vacío ha creado bolsas de antigravedad dentro de la armadura que se pueden liberar a voluntad.
+153	Volar #/día, +# CA contra el mal, Curar en masa #/mes
+154	Volar #/día, robo de vida #d#, resistencia a lo necrótico
+155	Volar a voluntad.
+156	Velocidad volando de # pies mientras no lleves armadura pesada.
+157	Velocidad volando de # pies.
+158	Velocidad volando igual a tu velocidad caminando.
+159	El canalizador queda muerto durante #d# días; el lanzador recibe #d# psíquico.
+160	Remachado envuelto en niebla
+161	Pliega las piezas de un objeto hecho añicos en la forja en curso.
+162	Pliega las piezas de un objeto hecho añicos en esta forja
+163	Mapa planar plegado (✦◎▣)
+164	La comida y los cuerpos que se guardan con el objeto nunca se pudren.
+165	Comida.
+166	Engaña a una multitud con una historia que no es cierta.
+167	Por cada aliado a # pies o menos, la hoja hace +#d# de daño adicional.
+168	Para cada premio, los nominados aparecen en la TV y cada móvil vota; tú revelas el ganador (+# de renombre).
+169	Para jugadores nuevos o mesas que priorizan la historia.
+170	Para mesas nuevas.
+171	Durante un instante, algo inmenso observa el trabajo, y lo aprueba.
+172	Durante un instante, la hoja y su portador dejan de interactuar con los fotones.
+173	Solo por una noche, un mercado de otro mundo monta sus puestos en tu calle.
+174	Durante tres noches el cielo nunca se oscurece.
+175	Durante tres turnos, el portador existe en un bucle temporal cerrado
+176	Fuerza una salvación fallida #/día, repetir #/día
+177	El daño de fuerza aprovecha estas fracturas y hace el arco peligrosamente frágil.
+178	El daño de fuerza queda totalmente anulado.
+179	Corona de astas del Rey del Bosque (✿♔✥▣❃)
+180	Golpe predicho
+181	Ambiente de la forja
+182	Forja un objeto y pulsa "Guardar en el arsenal".
+183	Forja un objeto unido a uno que ya está en el arsenal
+184	Forja un objeto cuando la historia lo pida; el grupo puede encontrarlo, robarlo o destruirlo.
+185	Forja un objeto con # o más vínculos de sinergia activos.
+186	Forja un objeto con una Fusión o una Paradoja para empezar el libro.
+187	Forja otro objeto a la vez, para otro jugador
+188	Forja cualquier cosa en secreto para probar una idea
+189	Previsión de la forja, 🔦 foco en un objeto, ⚔ ajuste de encuentros y 🗣 reacciones de la ciudad (menús de Esta noche)
+190	Los ayudantes de forja son PNJ que ayudan en la forja.
+191	El calor de forja con calidad legendaria infunde al arma un fuego de forja permanente.
+192	El calor de forja con calidad mítica infunde al arma la velocidad de la propia forja.
+193	El calor de forja templa como es debido los componentes de acero de la ballesta, endureciéndolos para crear un armazón más protector.
+194	El temple con calor de forja lo prende desde dentro.
+195	El calor de forja deforma la veta natural del tejo, haciendo el arco pesado y torpe.
+196	El calor de forja, la calidad del material, las técnicas maestras, las herrerías personales, los oficios y la Profecía comparten este tope en el Despertar.
+197	Forja en su punto +#
+198	Música de forja mientras trabajas
+199	Forja en otro plano.
+200	Forja uno con su reliquia rota como material para restaurarlo: conserva el poder de la reliquia.
+201	Aspectos de forja (Salón enano, Forja lunar élfica, Foso infernal, Taller de relojería, Forja de glaciar helado) que siguen los móviles y la TV.
+202	Forja objetos fuertes para tus villanos en un clic.
+203	Forja el siguiente objeto como pareja de uno antiguo
+204	Forja el siguiente objeto como pareja de uno ya hecho: hojas gemelas, una espada y su vaina, un escudo y su yelmo.
+205	Tradiciones de forja, 📜 búsquedas de recetas legendarias y 🏛 la gran obra, un artefacto del grupo forjado a lo largo de varias sesiones (Esta forja)
+206	Forja dos objetos que van juntos.
+207	Forja con el teclado
+208	Forja tu primer objeto en esta forja.
+209	Forja › En el yunque
+210	Forja › Tradiciones
+211	Forja → 🎬 Sesión: Empezar saca el clima, abre un nuevo día de mercado, publica dos encargos y borra el resumen.
+212	Forjado en Daanvi
+213	Forjado en Fernia
+214	Forjado en Mabar
+215	Forjado en Thelanis
+216	Lasca del yunque del Padre de la Forja (⚒✹♔)
+217	El metal de corazón de forja necesita calor atmosférico para mantener su densidad mejorada.
+218	El metal de corazón de forja, calentado con la propia Canción de la Creación, canaliza la energía creadora de la forja al portador, mejorando cada aspecto de su ser.
+219	El metal de corazón de forja, modelado con el plegado adecuado, alcanza una densidad molecular que simplemente se niega a aceptar daños menores.
+220	Forjando para" asigna un banco a un jugador: solo él tira por él, y lo ve completo en su página.
+221	Forjar en otro plano cambia las reglas y añade un poder planar al objeto.
+222	La habilidad de Forja está activada (toca para desactivarla)
+223	habilidad de Forja, # o más).
+224	habilidad de Forja, contra d#
+225	Forjar con un artefacto maldito es una purificación: sobrevive sin que se haga añicos ni llegue a calor Crítico y la maldición se convierte en un poder fuerte.
+226	Perjuro (-# a las tiradas de ataque).
+227	Corteza de fortuna (✤❃◎)
+228	Favor de la fortuna / Tiro largo / Malla de la suerte / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna / Canalizador de la fortuna
+229	Canalizador de la fortuna
+230	Trato de la fortuna
+231	Encontrado
+232	Se encuentran solos a partir de los objetos del grupo: los objetos de dos jugadores cuyas esencias dominantes se fusionan (como en la tabla de fusiones), y cualquier esencia que lleven tres o más jugadores.
+233	Los objetos encontrados o robados dan # de renombre a ese jugador.
+234	Se encuentra mediante una misión, un maestro mítico, o reuniendo # fragmentos (un # natural en el Despertar, o un objeto de rango Legendario o mejor, da uno).
+235	Temple cuádruple
+236	Pacto del espíritu zorro (✤◐∞)
+237	Fragmentos sobre la forja donde los dioses hicieron el mundo.
+238	Hay fragmentos de técnicas legendarias en lugares lejanos.
+239	Los fragmentos aparecen en la escoria de las forjas terminadas (aproximadamente # de cada #) o como tesoro que reparte el DM.
+240	Carga gratuita, +# ataques extra, y Acelerar cada turno para una velocidad sobrenatural.
+241	Libertad de movimiento en todo momento.
+242	Aura de presencia aterradora.
+243	De una veta que se movía mientras los mineros dormían
+244	De antes de las Cinco Naciones
+245	De un vidrio que recuerda los sueños de quien lo sostiene
+246	De un metal que crece de los huesos de un dios muerto
+247	De una plata que crece y mengua con la luna
+248	Escarcha # o más, y nada de Llama.
+249	Escarcha (las técnicas con ella son # más fáciles)
+250	El Temple de escarcha lo estabiliza y lo contiene.
+251	Costilla del titán de escarcha (❄◆⚒✥)
+252	La Escarcha y lo Radiante ganan +# en cada éxito.
+253	La escarcha no puede hacer más fría la escarcha.
+254	La Escarcha gana +# en cada éxito.
+255	Escarcha de la Corte del Invierno (❄♔∞)
+256	El temple de escarcha crea una contracción térmica extrema.
+257	El temple de escarcha congela los hilos hasta que se agrietan y se parten.
+258	El temple de escarcha los vuelve quebradizos.
+259	Carbón de la forja helada (❄✹⚒)
+260	El frío sobrenatural del pino de escarcha, amplificado por un emplumado de hielo que nunca se derrite, crea una lluvia de proyectiles helados que enfrían todo lo que tocan.
+261	Golpe del momento congelado
+262	Cúmplelo y el objeto queda bendecido, cada jugador gana # monedas y # de renombre, el herrero #.
+263	Vidrio de fulgurita (ϟ◆)
+264	Corona fúngica (❧✿◈✥)
+265	Furioso sabotea, Alegre bendice.
+266	Diente del dios del horno (✹⚒❃♔)
+267	Funde un segundo material en esta forja.
+268	Funde dos materiales en una aleación nueva.
+269	Fusiones (una esencia con #+, la otra con #+; como mucho tres por objeto)
+270	Gana # PG temporales tras cada descanso corto.
+271	Gana una rareza volátil.
+272	Cristal de vendaval (ϟ)
+273	Vidrio de vendaval (ϟ✦)
+274	Lingote de apuesta (✤)
+275	Asesino de gargantuescos añade un daño enorme contra los enemigos más grandes, y Andanada permite al portador impactar a varios objetivos.
+276	Asesino de gargantuescos, +#d# de daño contra grandes o mayores, y Monstruo de asedio para destruir fortificaciones a distancia.
+277	Asesino de gargantuescos.
+278	Granate trabajado con nudos de la suerte
+279	Gatestep (nivel #) a voluntad.
+280	Tope de bonificador de equipo y el nivel más alto por etapa de campaña
+281	Engranajes del tamaño de ciudades, orden perfecto, reglas perfectas.
+282	La incrustación de gemas da un punto de enfoque cristalino.
+283	La culata de gema con calidad legendaria crea una matriz cristalina que absorbe conjuros.
+284	La culata de gema con calidad mítica se convierte en un cristal devorador de conjuros de poder inmenso.
+285	El engaste de gemas con calidad básica crea un efecto de luz sencillo.
+286	El engaste de gemas con calidad excelente crea una rociada de tres colores que recorre distintos tipos de daño.
+287	El engaste de gemas con calidad legendaria crea una superficie prismática refractante que libera un devastador daño de arcoíris.
+288	El engaste de gemas con calidad mítica crea una matriz prismática autosuficiente que libera devastadores rayos de siete colores.
+289	Música generada en la pantalla de TV (Player.html?tv).
+290	Amable y terco.
+291	Núcleo de geoda (◆✤)
+292	Prepara la forja antes de que lleguen los jugadores.
+293	Bienvenida de Ghallanda
+294	Lingote fantasmal (❃≈⁂)
+295	Encaje fantasmal (❃∅)
+296	Estandarte de la legión fantasmal (❃✠▣∞♔)
+297	Orquídea fantasma trabajada con infusión de tumba
+298	Los remaches fantasmales anclan la armadura en la sombra.
+299	Los remaches fantasmales anclan la armadura en parte en el Plano Etéreo, mientras la seda de fase extiende esa etereidad parcial.
+300	Hoja fantasmal / Emplumado espiritual / Protección espiritual / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium / Canalizador del médium
+301	Aullidos fantasmales acompañan cada golpe.
+302	Los fantasmas de grandes herreros rondan las forjas donde trabajaron
+303	Garra del rey necrófago (❧❥✠)
+304	El hueso de gigante, modelado con una culata de nudillo de gigante, aumenta mucho el alcance de la honda.
+305	La cuerda de tripa de gigante sobre madera de perdición de gigantes añade masa y fuerza de impacto a cada disparo, creando un componente contundente que hace tambalearse a los objetivos.
+306	El nudillo de gigante con calidad legendaria crea un núcleo que busca activamente objetivos grandes, añadiendo la propiedad Matagigantes y +#d# de daño contra ellos.
+307	El nudillo de gigante con calidad mítica crea el arma antigigantes definitiva.
+308	El hueso de nudillo de gigante es demasiado pesado para el vidrio etéreo.
+309	La culata de hueso de nudillo de gigante sobre madera de perdición de gigantes crea una resonancia que transfiere la fuerza del puñetazo de un gigante a cada disparo.
+310	La madera de perdición de gigantes, tensada con una técnica de tensión pesada pensada para penetrar objetivos enormes, crea flechas que encuentran los órganos vitales incluso de los enemigos más grandes.
+311	Poder de gigante
+312	Clavo de gigante (⚒◆)
+313	Sal de gigante (◆✚)
+314	El hueso de gigante lleva la fuerza sobrenatural de su dueño original.
+315	El hueso de gigante está hecho para la fuerza bruta, no para la precisión.
+316	El hueso de gigante, modelado en placas enormes que repiten las proporciones del gigante original, lleva su propia fuerza sobrenatural.
+317	Atolondrado e impredecible.
+318	Los regalos suben la confianza (# estrellas lo convierten en amigo).
+319	Da a un jugador una marca de dragón (🐉 Marcas de dragón) para ver aquí su posición en su casa.
+320	Da cualquier material especial, para probar o como recompensa.
+321	Dale uno a un jugador; cuando forje, úsalo aquí.
+322	Da libros a los jugadores en tu historia y luego fija cuánto ha leído cada jugador.
+323	Segador glacial / Andanada de escarcha / Guardia de escarcha / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno / Escritura del invierno
+324	Plegado de glaciar
+325	Alma de glaciar (❄❃✿✚◷)
+326	Corazón del glaciar (❄◆◷)
+327	Velo de encanto (◐◈◎)
+328	Acero de vidrio trabajado con fundido al sol
+329	Vidrio de las eras (◷⁂✦)
+330	Temple de viento de vidrio
+331	Polvo de destello (☀◎)
+332	Lingote de destello (☀)
+333	Hilo de destello (☀)
+334	Atisbo
+335	Cristal de penumbra (☾✠◈)
+336	Gloamveil (nivel #) a voluntad.
+337	Vidrio de penumbra (☾◐)
+338	Runas brillantes flotan del yunque tras cada golpe
+339	Musgo luminoso (✿☾)
+340	Brilla cerca de las ilusiones.
+341	Los grabados de glifos en esta superficie endurecida crean protecciones adicionales.
+342	Vuelve a antes de cualquiera de los últimos # cambios
+343	Vuelve a justo antes de cualquiera de ellos.
+344	Pasa desapercibido un día entero en una ciudad que te persigue.
+345	Los grabados divinos imponen el orden divino a la naturaleza salvaje de la cuerda espiritual.
+346	Marcado por un dios
+347	Chispa divina
+348	La energía divina del Toque divino choca con la naturaleza del espíritu atado.
+349	La energía divina del Toque divino se opone directamente a la naturaleza infernal del cuerno de demonio.
+350	La energía divina del Toque divino rechaza con violencia las propiedades vampíricas del temple en sangre.
+351	Las runas del Toque divino con calidad mítica canalizan verdadero poder divino.
+352	Las runas del Toque divino canalizan energía divina que choca de raíz con la naturaleza elemental del dragón.
+353	Las runas del Toque divino canalizan energía divina a través de la armadura.
+354	Hierro forjado por los dioses (⚒☀♔▣❃)
+355	Herrero de los dioses
+356	Corazón de oro trabajado con cultivo de cristales
+357	Hilo de oro trabajado con escudo de la casa
+358	El oro te encuentra
+359	La incrustación de oro con calidad básica llena el canalizador de un deseo abrumador de quedárselo.
+360	La incrustación de oro con calidad excelente crea una poderosa compulsión mental que afecta a multitudes enteras.
+361	La incrustación de oro con calidad legendaria crea un poder permanente que afecta a la mente.
+362	La incrustación de oro con calidad mítica crea un poder permanente que afecta a la mente y supera la resistencia del objetivo.
+363	El pan de oro con calidad legendaria crea reflectores parabólicos que concentran la luz en cada flecha.
+364	El pan de oro con calidad mítica crea flechas de luz solar pura concentrada.
+365	Oro, materiales, trofeos y objetos forjados para un valor de desafío
+366	Melena de león dorado (♔✥☀)
+367	Protección dorada
+368	Dorado, del Anillo de Siberys: poder arcano puro.
+369	El fuego de oro crea una dilatación térmica extrema.
+370	Núcleo de gólem
+371	Bien.
+372	Granos del primer reloj de arena (⁂◷▣)
+373	Gran maestro herrero de Corazón de gólem
+374	Gran maestro herrero de Piezas forjadas
+375	Lingote de granito (◆✚♪)
+376	Da resistencia o inmunidad a un tipo de elemento.
+377	Los agarres resbalan, las telarañas se disuelven, y los efectos que apresan simplemente no encuentran dónde agarrarse en la superficie siempre lubricada de la armadura.
+378	Los agarres resbalan.
+379	Sello del emperador de las tumbas (♔✠❧∞)
+380	Vidrio de tumba (✠)
+381	Oro de tumba (✠♔)
+382	Mena de tumba (✠❄)
+383	Los Éxitos excelentes son más difíciles (−# con un # natural o un # no cambia la CD, pero cada Crítico añade una Perla de las Profundidades).
+384	Las grandes forjas dejan una pieza.
+385	El buen trabajo le agrada; los fallos, el calor Crítico y los objetos hechos añicos lo enfadan.
+386	Restablecimiento mayor una vez por descanso largo; +#d# de fuego en tus conjuros
+387	Restablecimiento mayor una vez por descanso largo; +#d# a la curación que das
+388	Restablecimiento mayor una vez por descanso largo; Sueño una vez por descanso largo
+389	Restablecimiento mayor una vez por descanso largo; afortunado: # punto de suerte por descanso largo
+390	Ceniza gris y corazones grises.
+391	Cae ceniza gris durante todo un día.
+392	Pluma de grifo (✥ϟ)
+393	Corazón de la reina grifo (✥✦♔)
+394	Sombrío y paciente.
+395	Desgástalos.
+396	Rechina (-# a las tiradas de ataque).
+397	Cristal de cartílago (❥)
+398	Protocolo Groot (autocuración).
+399	Conectado a tierra (-# a las tiradas de daño).
+400	Forja en grupo
