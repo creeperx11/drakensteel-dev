@@ -1440,3 +1440,10 @@ One sellable file, three tiers. Your own forge (with the setting) is always Full
 How it works: `U6K` lists the menu tools for Free and Basic; anything not listed is Full. Tools above the tier are hidden from the menus (class `u6x`, so beginner view still works). Calling one any other way (search, shortcuts) shows the ⭐ upgrade card, which has a key box. Forge tabs above the tier are locked.
 
 The tier comes from the license key. With `LICENSE_PROVIDER` unset on the server, everything stays open, as before. With it set, no key means Free. `LICENSE_PRODUCT` is the Full product and the new `LICENSE_PRODUCT_BASIC` is the Basic product (Gumroad: product ids; Lemon Squeezy: product ids). `/api/license` now returns `tier: 'full'|'basic'`, and keys saved before this change count as Full. To test a tier from a local file, set `localStorage['grandforge.u6test']` to 0, 1 or 2. Test: `tests/batchU6.js`.
+
+## Batch V1: the anvil
+
+- **❓ Unknown materials (2):** about 1 forging in 6 (switch: ❓ Unknown materials), `S.v1u` hides the material. The TV shows "Unknown material". Three tests (d20, 10+ reveals an essence clue), then a guess among 4 names: right gives +2 FP and +1 at the Awakening, wrong gives +1 Instability.
+- **🕯 Oaths (3):** 12 vows in `REN.v1o`. While an oath holds, the smith gets +1 on every check (through `roomCheck`). When the DM marks it broken: −2 for the next 3 forgings.
+- **🔓 Reverse forging (5):** 🔓 Unmake in the armory destroys an item and stores its last power in `REN.v1l`. Using it in a forging gives +2 at the Awakening and the power, at the cost of +1 Instability.
+- **⛓ Strike chains (8):** three great, critical or natural-20 results in a row offer one of 5 special moves; the item gets the move and +1 at the Awakening. Test: `tests/batchV1.js`.
