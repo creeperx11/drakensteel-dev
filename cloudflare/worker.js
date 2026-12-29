@@ -15,8 +15,11 @@
  *                        private GitHub repo. Off until REPORT_REPO (owner/name) and the secret
  *                        GH_REPORT_TOKEN are set on this Worker.
  *   /api/license         license keys for the sellable edition: POST {key} is checked with the store
- *                        (LICENSE_PROVIDER = gumroad or lemonsqueezy, LICENSE_PRODUCT = the store's
- *                        product id). Off until LICENSE_PROVIDER is set.
+ *                        (LICENSE_PROVIDER = gumroad or lemonsqueezy, LICENSE_PRODUCT = the Full product
+ *                        id(s), LICENSE_PRODUCT_BASIC = the Basic product id(s), comma-separated).
+ *                        Subscriptions: keys are checked again every LICENSE_RECHECK_DAYS (default 7).
+ *                        Optional: LICENSE_STORE, LICENSE_BUY_URL, LICENSE_BUY_URL_BASIC,
+ *                        LICENSE_PORTAL_URL, LICENSE_TRIAL_DAYS, LICENSE_PROMO. Off until LICENSE_PROVIDER is set.
  *   /api/league          the forge league: monthly scores from tables that opt in (GET top 50, POST a score)
  *   /api/link/<room>     linked tables: a small feed of posts sealed with the shared link code
  *   /api/bot/<id>        the Discord bot: the DM page publishes what the bot may show (PUT) and makes link codes
@@ -157,36 +160,63 @@ async function handleReport(request, env, url) {
 /* ------------------------------------------------------------------ */
 /* License keys for the sellable edition                               */
 /* ------------------------------------------------------------------ */
+// Subscriptions: a key is checked again every LICENSE_RECHECK_DAYS (7), so a subscription that ends
+// locks within a week. Products may list several ids (comma-separated), e.g. a monthly and a yearly one.
+function licIds(v) { return String(v || '').split(',').map(x => x.trim()).filter(Boolean); }
+function licInfo(env) {
+  return {
+    buy: env.LICENSE_BUY_URL || '', basicBuy: env.LICENSE_BUY_URL_BASIC || '', portal: env.LICENSE_PORTAL_URL || '',
+    trial: Math.max(0, Math.min(60, parseInt(env.LICENSE_TRIAL_DAYS || '0', 10) || 0)),
+    promo: String(env.LICENSE_PROMO || '').slice(0, 160),
+  };
+}
 async function handleLicense(request, env, url) {
   const prov = (env.LICENSE_PROVIDER || '').toLowerCase();
-  if (request.method === 'GET') return json({ on: !!prov });
+  if (request.method === 'GET') return json(Object.assign({ on: !!prov }, prov ? licInfo(env) : {}));
   if (request.method !== 'POST') return json({ error: 'method' }, 405, { Allow: 'GET, POST' });
   if (!prov) return json({ ok: true, off: true });
   if (!sameSite(request, url)) return json({ error: 'origin' }, 403);
   let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad body' }, 400); }
   const key = String(b.key || '').trim().slice(0, 100);
-  if (!/^[A-Za-z0-9-]{8,100}$/.test(key)) return json({ ok: false, why: 'That does not look like a license key.' });
-  let ok = false, why = 'The store does not know this key.', tier = 'full';
+  const info = licInfo(env);
+  if (!/^[A-Za-z0-9-]{8,100}$/.test(key)) return json(Object.assign({ ok: false, why: 'That does not look like a license key.' }, info));
+  const days = Math.max(1, Math.min(30, parseInt(env.LICENSE_RECHECK_DAYS || '7', 10) || 7));
+  const full = licIds(env.LICENSE_PRODUCT), basicIds = licIds(env.LICENSE_PRODUCT_BASIC);
+  let ok = false, why = 'The store does not know this key.', tier = 'full', ended = false, plan = '';
   try {
     if (prov === 'gumroad') {
-      // LICENSE_PRODUCT is the Full edition; LICENSE_PRODUCT_BASIC (optional) is the Basic edition.
-      for (const [prod, t] of [[env.LICENSE_PRODUCT || '', 'full'], [env.LICENSE_PRODUCT_BASIC || '', 'basic']]) {
-        if (!prod && t === 'basic') continue;
+      const list = full.map(p => [p, 'full']).concat(basicIds.map(p => [p, 'basic']));
+      if (!list.length) list.push(['', 'full']);
+      for (const [prod, t] of list) {
         const f = new URLSearchParams({ product_id: prod, license_key: key, increment_uses_count: 'false' });
         const r = await fetch('https://api.gumroad.com/v2/licenses/verify', { method: 'POST', body: f });
         const d = await r.json(); const pu = d.purchase || {};
-        ok = !!d.success && !pu.refunded && !pu.chargebacked && !pu.disputed; if (d.success && !ok) why = 'This purchase was refunded or disputed.';
-        if (d.success) { tier = t; break; }
+        if (!d.success) continue;
+        tier = t;
+        const past = v => v && Date.parse(v) <= Date.now();
+        if (pu.refunded || pu.chargebacked || pu.disputed) why = 'This purchase was refunded or disputed.';
+        else if (past(pu.subscription_ended_at) || past(pu.subscription_failed_at)) { ended = true; why = 'Your subscription has ended. Renew it to unlock the ' + (t === 'basic' ? 'Basic' : 'Full') + ' edition again; your forge is kept.'; }
+        else ok = true;
+        plan = String(pu.recurrence || '');
+        break;
       }
     } else if (prov === 'lemonsqueezy') {
       const r = await fetch('https://api.lemonsqueezy.com/v1/licenses/validate', { method: 'POST', headers: { Accept: 'application/json' }, body: new URLSearchParams({ license_key: key }) });
-      const d = await r.json(); const pid = d.meta && String(d.meta.product_id || '');
-      const basic = env.LICENSE_PRODUCT_BASIC && pid === String(env.LICENSE_PRODUCT_BASIC);
-      ok = !!d.valid && (!env.LICENSE_PRODUCT || pid === String(env.LICENSE_PRODUCT) || basic); if (d.valid && !ok) why = 'This key is for a different product.';
-      tier = basic ? 'basic' : 'full';
+      const d = await r.json(); const m = d.meta || {}, lk = d.license_key || {};
+      const pid = String(m.product_id || ''), st = String(lk.status || '');
+      const store = env.LICENSE_STORE ? String(m.store_id || '') === String(env.LICENSE_STORE) : true;
+      const isBasic = basicIds.indexOf(pid) >= 0, isFull = full.indexOf(pid) >= 0 || (!full.length && !isBasic);
+      tier = isBasic ? 'basic' : 'full';
+      plan = String(m.variant_name || '').slice(0, 40);
+      if (!pid && !d.valid) why = 'The store does not know this key.';
+      else if (!store || !(isFull || isBasic)) why = 'This key is for a different product.';
+      else if (st === 'expired') { ended = true; why = 'Your subscription has ended. Renew it to unlock the ' + (isBasic ? 'Basic' : 'Full') + ' edition again; your forge is kept.'; }
+      else if (st === 'disabled') why = 'The store turned this key off (a refund or a cancelled order).';
+      else ok = !!d.valid;
     } else why = 'Licensing is set to an unknown store.';
-  } catch (e) { return json({ ok: false, retry: true, why: 'The store could not be reached. Try again in a minute.' }, 502); }
-  return json(ok ? { ok: true, tier, exp: Date.now() + 30 * 864e5 } : { ok: false, why });
+  } catch (e) { return json(Object.assign({ ok: false, retry: true, why: 'The store could not be reached. Try again in a minute.' }, info), 502); }
+  if (ok) return json(Object.assign({ ok: true, tier, plan, exp: Date.now() + days * 864e5 }, info));
+  return json(Object.assign({ ok: false, why, ended, tier }, info));
 }
 
 /* ------------------------------------------------------------------ */

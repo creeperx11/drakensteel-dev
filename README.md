@@ -1486,3 +1486,36 @@ All three need the forge website (the Cloudflare Worker); from a file they say s
 - Phones, TV and DM forge: 97–99% of the words on screen. What stays in English is names (places, invented spell names, the product name).
 - The worker locks `GrandForge.es` like `GrandForge`; the core edition drops any translation that names the setting.
 - Test: `tests/batchV6.js`.
+
+## Subscriptions with Lemon Squeezy
+
+The sellable edition can be sold as a monthly or yearly subscription. Suggested prices: **Basic $8/month or $80/year, Full DM $15/month or $150/year**, with Free at $0.
+
+**In Lemon Squeezy**
+1. Create two subscription products: **Grand Forge Basic** and **Grand Forge Full DM**. Give each a monthly and a yearly variant.
+2. Switch on **Generate license keys** for both, and set the key length to match the subscription, so a key expires when its subscription ends.
+3. Optional: add a free trial (e.g. 14 days) to the variants, and a discount code for founder pricing (e.g. 50% off, limited to 100 uses).
+
+**In Cloudflare (the Worker's settings → Variables)**
+
+| Variable | What to put |
+|---|---|
+| `LICENSE_PROVIDER` | `lemonsqueezy` |
+| `LICENSE_PRODUCT` | the Full DM product id (several ids may be separated by commas) |
+| `LICENSE_PRODUCT_BASIC` | the Basic product id |
+| `LICENSE_STORE` | your store id (only keys from your store are accepted) |
+| `LICENSE_BUY_URL` | the Full DM checkout link |
+| `LICENSE_BUY_URL_BASIC` | the Basic checkout link |
+| `LICENSE_PORTAL_URL` | your customer portal link (e.g. `https://yourstore.lemonsqueezy.com/billing`) |
+| `LICENSE_TRIAL_DAYS` | e.g. `14`, shown on the upgrade card (the trial itself is set in Lemon Squeezy) |
+| `LICENSE_PROMO` | optional line on the upgrade card, e.g. `Founder price: half off with code FOUNDER` |
+| `LICENSE_RECHECK_DAYS` | optional, default `7` |
+
+**How it behaves**
+- The DM page checks the key with the store again every 7 days. If the store cannot be reached, the edition stays unlocked for 3 more days.
+- When a subscription ends, the forge drops to Free but keeps the key and **all the DM's data**. A card explains this and links to the portal to renew. The key is checked again every 6 hours, so renewing unlocks the forge by itself.
+- Refunded or disabled keys are removed, and the forge goes to Free.
+- Gumroad memberships are handled the same way (ended or failed payments lock; a cancelled membership stays open until its paid time runs out).
+- The upgrade card shows the subscribe buttons, the trial, the promo line and the key on this device, with a way to remove it.
+
+Test: `tests/batchW1.js`.

@@ -32,6 +32,13 @@ var SITE = (function () {
     return fetch(base + 'api/license', { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: String(key || '') }) })
       .then(function (r) { return r.json(); }).catch(function () { return { ok: false, retry: true, why: 'The site could not be reached.' }; });
   };
+  /* store links for the upgrade card: buy, renew/manage, trial days, promo text */
+  var licInfoP = null;
+  S.licenseInfo = function () {
+    if (!licInfoP) licInfoP = !web ? Promise.resolve({}) : fetch(base + 'api/license', { cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+    return licInfoP;
+  };
 
   /* ---- Own relay -------------------------------------------------- */
   S.relayUrl = function (topic) {
