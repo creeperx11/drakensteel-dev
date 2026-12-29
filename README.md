@@ -1468,3 +1468,11 @@ All three need the forge website (the Cloudflare Worker); from a file they say s
 - **Linked tables** (🔗): both DMs enter the same link code. Posts go to `/api/link/<room>`, sealed with AES-GCM from the code, so the server can't read them. Each table can show an item, send an item (it leaves the sender's armory; the receiver can take it once), and chat. Polled every 25 s. Up to 5 links.
 - **Forge league** (🏆): opt-in. A table sends its forge name and this month's numbers to `/api/league`, which keeps a secret-checked id per table. Points: 1 per item, 25 per Legendary, 10 per Very Rare, 2 per natural 20, 5 per rarity step of the best item. Sent again after each armory save.
 - Test: `tests/batchV4.js`. From a file it checks the panels; with `V4URL=http://localhost:8799 V4KEY=key.json` against `wrangler dev` it runs everything end to end, including signed Discord requests.
+
+## Batch V5: suggestions, edition tour, dice camera, speed check
+
+- **Suggestions** (💡, Forge rules): at a technique step the forge tries each row in the background (it puts the pick back afterwards). It lists up to 3 rows that complete a new fusion, match an earlier pick's `syn` text ("If Fold uses X"), or are an easy check while Instability is 6+. Rows that an earlier pick's `risk` text warns about are shown in red. `REN.v5sugOff` turns them off.
+- **Tour of my edition** (🧭, Help): highlights the forges, the step table, suggestions, players, rolls, armory and menus this edition shows, then names what the next edition adds. It starts once by itself for a brand-new DM on the website.
+- **Dice camera** (phones, off by default): a 🧪 switch in the phone's display settings (`grandforge.v5cam`) adds 📷 Real die beside the roll button. The phone reads the number with the browser's own `TextDetector` where one exists; the player always taps the number to confirm or correct it. The roll is sent with `cam:1` (and `camfix` when the reading was corrected).
+- **Speed check**: from a file, the DM page loads in about 0.3 s and the phone page in 0.1 s. Background work stays under 2% CPU, and each forging action takes 50 ms or less. The phone bottom-bar check now skips wide screens.
+- Test: `tests/batchV5.js` (uses Chromium's fake camera).
