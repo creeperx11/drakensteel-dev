@@ -732,7 +732,8 @@ const CORE_WORDS = require('./core-words.js');
 const coreDir = path.join(ROOT, 'core');
 fs.mkdirSync(coreDir, { recursive: true });
 const coreText = (t) => { CORE_WORDS.replace.forEach(([re, to]) => { t = t.replace(re, to); }); return t; };
-const coreData = coreText(data);
+// Forges that belong to the setting (f.eb) stay out of the core edition.
+const coreData = coreText(JSON.stringify(Object.fromEntries(Object.entries(forges).filter(([k, f]) => !f.eb))).replace(/</g, '\\u003c'));
 const coreDm = coreText(inlinePeer(coreEd(tplSrc).replace(/var EDITION='full'/g, "var EDITION='core'").replace('/*__CORE_SHIMS__*/', () => fs.readFileSync(path.join(ROOT, 'src', 'core-shims.js'), 'utf8')).replace('/*__FORGE_DATA__*/null', () => asParse(coreData))).replace('/*__QRCODE__*/', () => QRCODE).replace('__KHORIMG__', ''));
 const corePl = coreText(inlinePeer(coreEd(PSRC_RAW).replace(/var EDITION='full'/g, "var EDITION='core'")).replace('/*__MAPDATA__*/null', 'null').replace('__KHORIMG__', ''));
 let left = [];

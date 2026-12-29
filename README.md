@@ -1447,3 +1447,7 @@ The tier comes from the license key. With `LICENSE_PROVIDER` unset on the server
 - **🕯 Oaths (3):** 12 vows in `REN.v1o`. While an oath holds, the smith gets +1 on every check (through `roomCheck`). When the DM marks it broken: −2 for the next 3 forgings.
 - **🔓 Reverse forging (5):** 🔓 Unmake in the armory destroys an item and stores its last power in `REN.v1l`. Using it in a forging gives +2 at the Awakening and the power, at the cost of +1 Instability.
 - **⛓ Strike chains (8):** three great, critical or natural-20 results in a row offer one of 5 special moves; the item gets the move and +1 at the Awakening. Test: `tests/batchV1.js`.
+
+## Batch V2: five new forges
+
+`tools/newforges2.js` adds Vehicle, Golem Heart, Potion Still and Banner, plus Warforged Parts in the full forge only (`eb: true`, left out of the core forge data by `build.js`). Each has 30 materials, 4 steps of 12 techniques (normal skills only) and 12 events, built like the Jewelry forge. On top of the essence powers, `v2Extra()` gives each finished item its forge's rules: vehicle AC, hull points, speed and crew stations by rarity; the golem heart's construct bonus and a personality from its main essence; the still's Everflask (doses refill at dawn); the banner's ally radius; and warforged parts integrated (bound) into their bearer. `tools/itemart.js` draws each one: ship or airship, arm, heart, flask, banner. Test: `tests/batchV2.js`.

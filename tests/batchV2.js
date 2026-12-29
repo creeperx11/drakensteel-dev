@@ -1,0 +1,11 @@
+const __P=require('path');const ROOT=process.env.FORGE_ROOT||(__P.join(__dirname,'..')+'/');const CORE=/core\/$/.test(ROOT);
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const errs=[],bad=[];const p=await b.newPage({viewport:{width:1400,height:900}});p.on('pageerror',e=>errs.push(e.message));await p.goto('file://'+ROOT+'GrandForge.html');await p.waitForTimeout(3000);
+const r=await p.evaluate((CORE)=>{SND.on=false;REN.pnrOff=1;REN.vcOff=1;REN.accOff=1;REN.mutOff=1;window.askConfirm=function(t,f){f()};window.showDice=function(n,cb){cb(n===10?5:14)};const o={};
+ const want=CORE?['vehicle','golem','still','banner']:['vehicle','warforged','golem','still','banner'];o.keys=want.every(k=>!!DATA[k])&&(CORE?!DATA.warforged:true);
+ const tag={vehicle:/Crew stations/,warforged:/Integrated part/,golem:/Personality/,still:/Everflask/,banner:/Rallying banner/};
+ want.forEach(k=>{try{const st=DATA[k].stages;o[k+'Shape']=st[0].rows.length===30&&st.filter(s=>s.kind==='method').length===4&&st.filter(s=>s.kind==='method').every(s=>s.rows.length===12&&s.rows.every(r=>/^(Str|Dex|Con|Int|Wis|Cha) \((Athletics|Acrobatics|Sleight of Hand|Stealth|Arcana|History|Investigation|Nature|Religion|Animal Handling|Insight|Medicine|Perception|Survival|Deception|Intimidation|Performance|Persuasion)\)$/.test(r.check)));
+  setForge(k,true);o[k+'Tab']=S.forge===k;demoForge('Ann',k);const rec=S.done&&(S.done.rec||armRecord());o[k+'Done']=!!rec&&(rec.pw||[]).some(p=>tag[k].test(p.t));
+  const pic=itemPic({forge:DATA[k].title,name:rec.name,c:rec.c,wt:rec.wt});o[k+'Pic']=typeof pic==='string'&&pic.length>50;const pay=itemPayload(Object.assign({owner:'Ann',xp:0},rec));o[k+'Pay']=!!pay&&JSON.stringify(pay).indexOf(String(rec.name).split(',')[0])>=0}catch(e){o[k+'Err']=e.message}});
+ o.fee=FEE_BASE.vehicle===600&&FEE_NAMES.banner==='Banner';o.bound=!CORE?!!DATA.warforged.bound:true;
+ return o},CORE);
+console.log(JSON.stringify(r));Object.keys(r).forEach(k=>{if(r[k]!==true)bad.push(k)});console.log(bad.length?'FAIL '+bad.join(', '):'pass');console.log('errs',JSON.stringify(errs));await b.close()})();

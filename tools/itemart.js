@@ -24,6 +24,11 @@ function iartKind(forge, t, h) {
   if (/jewel/.test(f)) return /amulet|pendant|locket|charm|pearl|bell/.test(t) ? 'amulet' : /ring|band|signet|torc|wire|coil|setting/.test(t) ? 'ring' : (h % 2 ? 'amulet' : 'ring');
   if (/instrument/.test(f)) return /drum|gong|skin|rattle|snare/.test(t) ? 'drum' : /horn|conch|flute|pipe|reed|bell|harmonica/.test(t) ? 'horn' : /string|fret|neck|body|top|wood|oak|pine|willow/.test(t) ? 'lute' : ['lute', 'drum', 'horn'][h % 3];
   if (/tattoo/.test(f)) return 'sigil';
+  if (/vehicle/.test(f)) return 'ship';
+  if (/ parts$/.test(f)) return 'arm';
+  if (/golem/.test(f)) return 'heart';
+  if (/still|potion/.test(f)) return 'flask';
+  if (/banner/.test(f)) return 'banner';
   if (/arcane|focus/.test(f)) return /wand|feather/.test(t) ? 'wand' : /amulet|pendant|holy|symbol|locket|talisman|medallion|reliquary/.test(t) ? 'amulet' : /totem|idol|mask|skull|antler/.test(t) ? 'totem' : /\brod\b|sceptre|scepter|mace/.test(t) ? 'rod' : /shard|prism|quartz|crystal(?! ball)|geode/.test(t) ? 'crystal' : /\borb\b|sphere|crystal ball|pearl|\beye\b|heart|core|diamond|mana|vial|phylactery/.test(t) ? 'orb' : /tome|book|grimoire|codex|dust|sand/.test(t) ? 'tome' : /\bring\b|\bband\b|signet|charm|rope/.test(t) ? 'ring' : /staff|stave|root|willow|bone/.test(t) || !h ? 'staff' : ['staff', 'wand', 'orb', 'tome', 'ring', 'amulet', 'crystal', 'rod', 'totem'][h % 9];
   if (/armor|armour/.test(f)) return /shield|buckler|aegis/.test(t) ? 'shield' : 'plate';
   if (/ranged/.test(f) || /\bbow\b|longbow|shortbow|crossbow|sling/.test(t)) return /crossbow/.test(t) ? 'crossbow' : 'bow';
@@ -505,6 +510,45 @@ function iartShape(kind, P) {
     g += '<ellipse cx="170" cy="132" rx="18" ry="30" transform="rotate(35 170 132)" fill="' + hm + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><ellipse cx="172" cy="130" rx="10" ry="20" transform="rotate(35 172 130)" fill="#1c1917"/><rect x="34" y="40" width="12" height="20" rx="3" fill="' + U('Av') + '"/>';
     for (var hb = 0; hb < 3; hb++) g += '<circle cx="' + [44, 70, 118][hb] + '" cy="' + [104, 146, 160][hb] + '" r="5" fill="' + c1 + '"/>';
     core = [118, 160]; axis = [[40, 50], [40, 120], [110, 160], [170, 132]]; strike = [170, 132]; spots.push([44, 104], [80, 154], [150, 166]);
+  } else if (kind === 'ship') {
+    var air = RS() > .4;
+    if (air) g += '<ellipse cx="100" cy="56" rx="70" ry="30" fill="' + U('Av') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M34,56 Q100,40 166,56" fill="none" stroke="#0c0a09" stroke-opacity=".35" stroke-width="2"/><path d="M40,64 Q100,80 160,64" fill="none" stroke="#0c0a09" stroke-opacity=".3" stroke-width="2"/>' + '<line x1="58" y1="80" x2="64" y2="120" stroke="#3f2a1a" stroke-width="2"/><line x1="142" y1="80" x2="136" y2="120" stroke="#3f2a1a" stroke-width="2"/><line x1="100" y1="86" x2="100" y2="120" stroke="#3f2a1a" stroke-width="2"/>';
+    else g += '<line x1="100" y1="30" x2="100" y2="124" stroke="#3f2a1a" stroke-width="5"/><path d="M104,36 L160,104 L104,104 Z" fill="#f5f0e1" stroke="#0c0a09" stroke-opacity=".5" stroke-width="2"/><path d="M96,44 L52,104 L96,104 Z" fill="#e7e0cc" stroke="#0c0a09" stroke-opacity=".5" stroke-width="2"/><path d="M100,30 l14,6 l-14,6 Z" fill="' + c1 + '"/>';
+    g += '<path d="M28,124 L172,124 L152,170 Q100,184 48,170 Z" fill="' + U('w') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M34,138 L166,138" stroke="#0c0a09" stroke-opacity=".3" stroke-width="2"/><path d="M40,152 L160,152" stroke="#0c0a09" stroke-opacity=".3" stroke-width="2"/>';
+    for (var pw = 0; pw < 5; pw++) g += '<circle cx="' + (56 + pw * 22) + '" cy="131" r="4" fill="#1c1917" stroke="' + U('Av') + '" stroke-width="1.5"/>';
+    g += '<path d="M172,124 L190,112 L184,128 Z" fill="' + U('Av') + '"/>' + (air ? '' : '<path d="M20,188 Q60,178 100,188 T180,188" fill="none" stroke="' + c1 + '" stroke-width="3" opacity=".7"/>');
+    core = [100, 146]; axis = [[28, 124], [100, 124], [172, 124], [100, 170]]; strike = [100, 146]; spots.push([60, 160], [140, 160], [100, 40]);
+  } else if (kind === 'arm') {
+    g += '<path d="M78,18 L122,18 L128,96 L72,96 Z" fill="' + U('h') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M84,30 L116,30 M82,50 L118,50 M80,70 L120,70" stroke="#0c0a09" stroke-opacity=".35" stroke-width="2"/>';
+    g += '<circle cx="100" cy="104" r="14" fill="' + U('Av') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><circle cx="100" cy="104" r="6" fill="' + c1 + '"/>';
+    g += '<path d="M74,114 L126,114 L122,170 L78,170 Z" fill="' + U('w') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M86,120 Q100,140 114,120" fill="none" stroke="' + c1 + '" stroke-width="2.4" opacity=".8"/><path d="M80,132 Q100,152 120,132" fill="none" stroke="#3f2a1a" stroke-width="1.5" opacity=".7"/>';
+    g += '<rect x="76" y="170" width="48" height="22" rx="6" fill="' + U('h') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/>';
+    for (var fg = 0; fg < 4; fg++) g += '<rect x="' + (77 + fg * 12) + '" y="190" width="9" height="' + (20 + (fg === 1 || fg === 2 ? 4 : 0)) + '" rx="4" fill="' + U('h') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="1.5"/>';
+    g += '<rect x="64" y="176" width="12" height="20" rx="5" fill="' + U('h') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="1.5"/>';
+    core = [100, 104]; axis = [[100, 18], [100, 104], [100, 210]]; strike = [100, 140]; spots.push([90, 40], [110, 150], [100, 196]);
+  } else if (kind === 'heart') {
+    g += '<path d="M100,186 C40,140 30,96 52,70 C72,48 96,58 100,78 C104,58 128,48 148,70 C170,96 160,140 100,186 Z" fill="' + U('h') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="3"/>';
+    g += '<path d="M100,170 C54,134 48,100 64,82 C78,66 96,74 100,92 C104,74 122,66 136,82 C152,100 146,134 100,170 Z" fill="' + c1 + '" opacity=".35"/>';
+    g += '<g>' + iartBob(-2, 1.6) + '<circle cx="100" cy="116" r="18" fill="' + c1 + '" opacity=".9"/><circle cx="100" cy="116" r="28" fill="none" stroke="' + c1 + '" stroke-width="2" opacity=".5"/></g>';
+    for (var rv = 0; rv < 8; rv++) { var ha = Math.PI * 2 * rv / 8; g += '<circle cx="' + F(100 + Math.cos(ha) * 44) + '" cy="' + F(116 + Math.sin(ha) * 40) + '" r="3" fill="' + U('Av') + '"/>'; }
+    g += '<path d="M88,62 L88,40 M112,62 L112,36 M100,70 L100,30" stroke="' + U('h') + '" stroke-width="7" stroke-linecap="round"/><path d="M88,40 L80,34 M112,36 L122,30" stroke="' + U('Av') + '" stroke-width="4" stroke-linecap="round"/>';
+    core = [100, 116]; axis = [[100, 30], [100, 116], [100, 186]]; strike = [100, 116]; spots.push([64, 96], [136, 96], [100, 170]);
+  } else if (kind === 'flask') {
+    g += '<rect x="88" y="20" width="24" height="16" rx="4" fill="#7c5a3a" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M90,36 L110,36 L110,74 L154,150 Q164,196 100,200 Q36,196 46,150 L90,74 Z" fill="#e7f0f5" fill-opacity=".35" stroke="#0c0a09" stroke-opacity=".6" stroke-width="3"/>';
+    g += '<path d="M64,126 L136,126 L154,154 Q162,192 100,194 Q38,192 46,154 Z" fill="' + c1 + '" opacity=".85"/><path d="M64,126 Q100,118 136,126" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>';
+    g += '<g>' + iartBob(-6, 2.2) + '<circle cx="84" cy="160" r="5" fill="#ffffff" opacity=".6"/><circle cx="110" cy="146" r="3.5" fill="#ffffff" opacity=".55"/><circle cx="120" cy="170" r="4" fill="#ffffff" opacity=".5"/></g>';
+    g += '<path d="M96,44 L96,74 L60,140" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/><rect x="86" y="80" width="28" height="18" rx="3" fill="#f5f0e1" stroke="#0c0a09" stroke-opacity=".5"/><path d="M92,89 L108,89" stroke="' + U('Av') + '" stroke-width="2"/>';
+    core = [100, 160]; axis = [[100, 20], [100, 74], [100, 196]]; strike = [100, 126]; spots.push([60, 170], [140, 170], [100, 28]);
+  } else if (kind === 'banner') {
+    g += '<line x1="56" y1="14" x2="56" y2="222" stroke="#3f2a1a" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="12" r="7" fill="' + U('Av') + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="1.5"/><line x1="56" y1="30" x2="164" y2="30" stroke="#3f2a1a" stroke-width="4"/>';
+    g += '<path d="M60,32 L162,32 Q168,96 160,150 L136,132 L112,154 L88,132 L60,152 Z" fill="' + c1 + '" stroke="#0c0a09" stroke-opacity=".6" stroke-width="2"/><path d="M60,32 L162,32 Q168,96 160,150" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="3"/>';
+    g += '<path d="M66,40 L156,40" stroke="' + U('Av') + '" stroke-width="3"/>';
+    v = Math.floor(RS() * 3);
+    if (v === 0) g += '<path d="M110,56 L122,84 L152,84 L128,102 L136,130 L110,112 L84,130 L92,102 L68,84 L98,84 Z" fill="' + U('Av') + '" stroke="#0c0a09" stroke-opacity=".4"/>';
+    else if (v === 1) g += '<path d="M110,54 L134,74 L134,104 Q134,122 110,132 Q86,122 86,104 L86,74 Z" fill="' + c2 + '" stroke="' + U('Av') + '" stroke-width="3"/><path d="M110,70 L110,116 M94,90 L126,90" stroke="' + U('Av') + '" stroke-width="4"/>';
+    else g += '<circle cx="110" cy="92" r="28" fill="none" stroke="' + U('Av') + '" stroke-width="4"/><path d="M96,104 Q110,64 124,104" fill="none" stroke="' + U('Av') + '" stroke-width="4"/><circle cx="110" cy="92" r="6" fill="' + U('Av') + '"/>';
+    for (var ts = 0; ts < 4; ts++) g += '<line x1="' + (84 + ts * 24) + '" y1="' + (ts % 2 ? 150 : 136) + '" x2="' + (84 + ts * 24) + '" y2="' + (ts % 2 ? 162 : 148) + '" stroke="' + U('Av') + '" stroke-width="2"/>';
+    core = [110, 92]; axis = [[56, 14], [56, 120], [56, 222]]; strike = [110, 92]; spots.push([140, 50], [80, 140], [56, 200]);
   } else if (kind === 'sigil') {
     g += '<rect x="26" y="26" width="148" height="160" rx="40" fill="#e7c9a9" stroke="#0c0a09" stroke-opacity=".4" stroke-width="2"/><rect x="26" y="26" width="148" height="160" rx="40" fill="' + c1 + '" opacity=".08"/>';
     v = Math.floor(RS() * 3);

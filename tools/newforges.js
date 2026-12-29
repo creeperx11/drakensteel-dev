@@ -149,12 +149,14 @@ const DEF = {
   tattoo: { title: 'Tattoo', points: 'Ink', nouns: ['Tattoo', 'Sigil', 'Mark', 'Brand'], icon: '🖋', mat: T_MAT, tech: T_TECH, ev: T_EV, bound: true },
 };
 
+Object.assign(DEF, require('./newforges2.js'));
 module.exports = function build(template, keywordsFor) {
   const out = {};
   const chaos = template.stages.find(s => s.id === 'chaos');
   Object.keys(DEF).forEach(key => {
     const d = DEF[key], f = { key, title: d.title, points: d.points, nouns: d.nouns, icon: d.icon, stages: [], awaken: JSON.parse(JSON.stringify(template.awaken)), bonds: [] };
     if (d.bound) f.bound = 1;
+    if (d.eb) f.eb = 1;
     f.stages.push({ id: 'material', kind: 'material', name: 'Material', title: 'Material', rows: d.mat.map((m, i) => { const ess = m[2].split(','); return { roll: i + 1, name: m[0], passive: m[1], syn: '', risk: '', lore: '', ess, kw: keywordsFor(m[0], ess) }; }) });
     Object.keys(d.tech).forEach((stName, si) => {
       const n = si + 2;
