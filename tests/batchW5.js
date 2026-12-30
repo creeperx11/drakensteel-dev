@@ -20,7 +20,10 @@ if(!crypto.subtle.timingSafeEqual)crypto.subtle.timingSafeEqual=(a,b)=>a.length=
  ck('cookie is HttpOnly',/HttpOnly; Secure/.test(r.headers.get('Set-Cookie')));
  ck('password not stored plainly',![...mem.values()].some(v=>JSON.stringify(v).includes('correct horse')));
  [r,j]=await go('/api/account/signup',{email:'dm@example.com',password:'another one'});ck('no duplicate account',r.status===409);
+ [r,j]=await go('/api/account/verify',{password:'wrong pass'});ck('verify wrong',r.status===401);
+ [r,j]=await go('/api/account/verify',{password:'correct horse'});ck('verify right',r.status===200&&j.ok===1);
  [r,j]=await go('/api/account/logout',{});ck('logout',r.status===200&&!cookie);
+ [r,j]=await go('/api/account/verify',{password:'correct horse'});ck('verify signed out',r.status===401&&j.signedOut===1);
  [r,j]=await go('/api/account/login',{email:'dm@example.com',password:'wrong password'});ck('wrong password',r.status===401&&!cookie);
  [r,j]=await go('/api/account/login',{email:'dm@example.com',password:'correct horse'});ck('sign in',r.status===200&&cookie);
  const uid=mem.get('u:dm@example.com').id;

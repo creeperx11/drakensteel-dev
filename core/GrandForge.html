@@ -2969,7 +2969,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "c68c42090927", api: null };
+  var S = { build: "b74f7cc8cea6", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -6543,7 +6543,7 @@ function sha256hex(str){
   return H.map(function(h){return('00000000'+(h>>>0).toString(16)).slice(-8)}).join('');
 }
 var DM_OK=false;try{DM_OK=sessionStorage.getItem('grandforge.dmok')===DM_KEY}catch(e){}
-function dmUnlock(){var v=(document.getElementById('dmCode').value||'').trim();if(sha256hex('dndforge-dm:'+v)===DM_KEY){DM_OK=true;try{sessionStorage.setItem('grandforge.dmok',DM_KEY)}catch(e){}sfx('chime');openDmTools()}else{toast('That is not the DM code',true);sfx('fail')}}
+function dmUnlock(){var v=(document.getElementById('dmCode').value||'').trim();var ok=function(){DM_OK=true;try{sessionStorage.setItem('grandforge.dmok',DM_KEY)}catch(e){}sfx('chime');openDmTools()},no=function(m){toast(m||'That is not the DM code or your account password',true);sfx('fail')};if(sha256hex('dndforge-dm:'+v)===DM_KEY)return ok();if(!v||!/^https?:$/.test(location.protocol))return no();fetch('/api/account/verify',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:v})}).then(function(r){return r.json().then(function(j){return[r.status,j]})}).then(function(x){if(x[0]===200&&x[1].ok)return ok();if(x[1]&&x[1].signedOut)return no('Sign in to your DRAKENSTEEL account first (drakensteel.com/account), or use the DM code');no(x[0]===429?x[1].error:'')}).catch(function(){no()})}
 function dmLock(){DM_OK=false;try{sessionStorage.removeItem('grandforge.dmok')}catch(e){}openDmTools()}
 function dmSet(field){
   if(!DM_OK)return;var v=Math.round(+document.getElementById('dm_'+field).value);if(!isFinite(v)||v<0){toast('Enter a number of 0 or more',true);return}
@@ -6566,7 +6566,7 @@ function dmAddPurse(){
 function openDmTools(){
   var h='';
   if(!DM_OK){
-    h='<p class="hint">Enter your DM code to edit renown, coin, Star Shards and players\' purses.</p><div class="row"><input type="password" id="dmCode" autocomplete="off" placeholder="DM code" style="text-align:left;font-size:16px" onkeydown="if(event.key===\'Enter\')dmUnlock()"><button class="b pr" style="flex:0 0 120px" onclick="dmUnlock()">Unlock</button></div>';
+    h='<p class="hint">Enter your DRAKENSTEEL account password (or your DM code) to edit renown, coin, Star Shards and players\' purses.</p><div class="row"><input type="password" id="dmCode" autocomplete="off" placeholder="Account password or DM code" style="text-align:left;font-size:16px" onkeydown="if(event.key===\'Enter\')dmUnlock()"><button class="b pr" style="flex:0 0 120px" onclick="dmUnlock()">Unlock</button></div>';
   }else{
     var k=rankOf(REN.xp);
     h+='<div class="pl" style="margin-bottom:10px"><span style="color:#34d399">Unlocked for this browser session</span><button class="nb" onclick="dmLock()">Lock</button></div>';

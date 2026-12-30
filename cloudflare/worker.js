@@ -813,6 +813,13 @@ async function handleAccount(request, env, url) {
   if (!s.user) return json({ error: 'Not signed in.', signedOut: 1 }, 401, tok ? { 'Set-Cookie': acctCookie('', 0) } : {});
   const u = s.user;
   if (op === 'me') return me(u);
+  if (op === 'verify' && request.method === 'POST') { // re-check the signed-in account's password (DM tools in the forge)
+    const r = await call('salt', { email: u.email });
+    if (r.locked) return json({ error: 'Too many tries. Wait 15 minutes.' }, 429);
+    const v = await call('check', { email: u.email, hash: await pwHash(pw, r.salt || 'none:' + u.email) });
+    if (v.error) { await new Promise(x => setTimeout(x, 600)); return json({ error: 'That is not your account password.' }, 401); }
+    return json({ ok: 1 });
+  }
   if (op === 'password' && request.method === 'POST') {
     const bad = pwBad(pw); if (bad) return json({ error: bad }, 400);
     if (await pwHash(String(b.old || ''), u.salt) !== u.hash) return json({ error: 'Your current password isn\u2019t right.' }, 401);
@@ -1152,6 +1159,15 @@ export class Accounts {
     if (op === 'salt') {
       const u = await user(a.email), f = (await st.get('f:' + a.email)) || { n: 0, t: 0 };
       return ok({ salt: u ? u.salt : '', locked: f.n >= 10 && now - f.t < 15 * 6e4 });
+    }
+    if (op === 'check') {
+      const u = await user(a.email);
+      if (!u || u.hash !== a.hash) {
+        const f = (await st.get('f:' + a.email)) || { n: 0, t: 0 };
+        await st.put('f:' + a.email, { n: now - f.t > 15 * 6e4 ? 1 : f.n + 1, t: now });
+        return ok({ error: 'bad' });
+      }
+      await st.delete('f:' + a.email); return ok({ ok: 1 });
     }
     if (op === 'login') {
       const u = await user(a.email);
