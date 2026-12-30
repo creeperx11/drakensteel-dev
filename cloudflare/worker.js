@@ -135,7 +135,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: paddleOn(env) && env.PADDLE_WEBHOOK_SECRET ? 'paddle' : lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -173,7 +173,9 @@ export default {
     if (p === '/login' || p === '/logout') return handleLogin(request, env, url);
     if (/^\/(account|app)\/?$/.test(p)) { // the buyer's account page, and the buyer's forge (the sellable edition; its plan comes from the account)
       const r = await env.ASSETS.fetch(new Request(new URL(p.startsWith('/account') ? '/account' : '/Demo', url), request));
-      const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
+      const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache');
+      if (p.startsWith('/account')) o.headers.set('Content-Security-Policy', "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.paddle.com; style-src 'self' 'unsafe-inline' https://cdn.paddle.com; img-src 'self' data: https://*.paddle.com; frame-src https://buy.paddle.com https://sandbox-buy.paddle.com; connect-src 'self' https://*.paddle.com; font-src 'self' data: https://cdn.paddle.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'");
+      return o;
     }
     if (/^\/demo\/?$/.test(p)) { // the public demo: the sellable edition, unlocked, in the sandbox
       const r = await env.ASSETS.fetch(new Request(new URL('/Demo' + url.search, url), request));
@@ -217,6 +219,7 @@ export default {
     if (p.startsWith('/api/account/')) return handleAccount(request, env, url);
     if (p === '/api/stripe') return handleStripe(request, env);
     if (p === '/api/lemon') return handleLemon(request, env);
+    if (p === '/api/paddle') return handlePaddle(request, env);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     if (/^\/p\/[a-f0-9]{16}\.js$/.test(p)) { const r = await env.ASSETS.fetch(request); const o = new Response(r.body, r); o.headers.set('Cache-Control', 'public, max-age=31536000, immutable'); return o; }
@@ -827,6 +830,20 @@ async function handleAccount(request, env, url) {
     return json({ ok: 1 });
   }
   if (op === 'checkout' && request.method === 'POST') {
+    if (paddleOn(env)) { // Paddle: the account page opens Paddle's checkout over the page; plan changes for payers go straight to Paddle
+      const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', price = paddlePrice(env, tier, period);
+      if (!price) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
+      const pn = planNow(u, env);
+      if (pn.active && u.plan && u.plan.provider === 'paddle' && u.plan.sub && pn.status !== 'cancelled') {
+        if (u.plan.price === price) return json({ error: 'You\u2019re already on that plan.' }, 400);
+        if (!env.PADDLE_API_KEY) return json({ error: 'To change plan, contact support for now.' }, 503);
+        try {
+          await paddleApi(env, 'subscriptions/' + encodeURIComponent(u.plan.sub), 'PATCH', { items: [{ price_id: price, quantity: 1 }], proration_billing_mode: 'prorated_immediately' });
+          return json({ changed: 1 });
+        } catch (e) { return json({ error: 'The plan change didn\u2019t go through: ' + e.message }, 502); }
+      }
+      return json({ paddle: { token: env.PADDLE_CLIENT_TOKEN, env: env.PADDLE_ENV === 'sandbox' ? 'sandbox' : 'production', price, email: u.email, account: u.id, success: url.origin + '/account?paid=1' } });
+    }
     if (lemonOn(env)) { // Lemon Squeezy: its checkout link, with the email filled in and the account id passed back to us in the webhook
       const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', link = lemonLink(env, tier, period);
       if (!link) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
@@ -858,6 +875,12 @@ async function handleAccount(request, env, url) {
     catch (e) { return json({ error: 'The checkout couldn\u2019t open: ' + e.message }, 502); }
   }
   if (op === 'portal' && request.method === 'POST') {
+    if (u.plan && u.plan.provider === 'paddle') {
+      if (!env.PADDLE_API_KEY || !u.plan.customer) return json({ error: 'The billing page isn\u2019t available right now. Use the link in your Paddle receipt email.' }, 503);
+      try { const r = await paddleApi(env, 'customers/' + encodeURIComponent(u.plan.customer) + '/portal-sessions', 'POST', u.plan.sub ? { subscription_ids: [u.plan.sub] } : {}); const g = r.data && r.data.urls && r.data.urls.general; if (g && g.overview) return json({ url: g.overview }); }
+      catch (e) { return json({ error: 'The billing page couldn\u2019t open: ' + e.message }, 502); }
+      return json({ error: 'The billing page couldn\u2019t open.' }, 502);
+    }
     if (u.plan && u.plan.provider === 'lemon') { const pu = await lemonPortal(env, u.plan); return pu ? json({ url: pu }) : json({ error: 'The billing page isn\u2019t available right now. Use the link in your Lemon Squeezy receipt email.' }, 502); }
     if (!env.STRIPE_SECRET_KEY || !(u.plan && u.plan.customer)) return json({ error: 'No billing yet: pick a plan first.' }, 400);
     try { const ps = await stripe(env, 'billing_portal/sessions', { customer: u.plan.customer, return_url: url.origin + '/account' }); return json({ url: ps.url }); }
@@ -865,7 +888,8 @@ async function handleAccount(request, env, url) {
   }
   return json({ error: 'unknown' }, 404);
 }
-function checkoutReady(env) { if (lemonOn(env)) return { fullM: !!lemonLink(env, 'full', 'm'), fullY: !!lemonLink(env, 'full', 'y'), basicM: !!lemonLink(env, 'basic', 'm'), basicY: !!lemonLink(env, 'basic', 'y'), provider: 'lemon' };
+function checkoutReady(env) { if (paddleOn(env)) return { fullM: !!paddlePrice(env, 'full', 'm'), fullY: !!paddlePrice(env, 'full', 'y'), basicM: !!paddlePrice(env, 'basic', 'm'), basicY: !!paddlePrice(env, 'basic', 'y'), provider: 'paddle' };
+  if (lemonOn(env)) return { fullM: !!lemonLink(env, 'full', 'm'), fullY: !!lemonLink(env, 'full', 'y'), basicM: !!lemonLink(env, 'basic', 'm'), basicY: !!lemonLink(env, 'basic', 'y'), provider: 'lemon' };
   const k = !!env.STRIPE_SECRET_KEY; return { fullM: k && !!priceOf(env, 'full', 'm'), fullY: k && !!priceOf(env, 'full', 'y'), basicM: k && !!priceOf(env, 'basic', 'm'), basicY: k && !!priceOf(env, 'basic', 'y') }; }
 // Stripe tells us about every subscription change here (signed with STRIPE_WEBHOOK_SECRET).
 async function stripeSigOk(raw, header, secret) {
@@ -899,6 +923,61 @@ async function handleStripe(request, env) {
   };
   if (o.cancel_at_period_end && plan.status === 'active') plan.status = 'cancelled';
   return json(await send({ id: String((o.metadata && o.metadata.account) || ''), customer: plan.customer, plan }));
+}
+// ---- Paddle (merchant of record: it handles sales tax and VAT) ----
+// PADDLE_CLIENT_TOKEN (text, the public client-side token), PADDLE_ENV ("sandbox" while testing), PADDLE_API_KEY (secret),
+// PADDLE_WEBHOOK_SECRET (secret, the notification destination's secret key), PADDLE_PRICE_BASIC_MONTHLY / _YEARLY,
+// PADDLE_PRICE_FULL_MONTHLY / _YEARLY (price ids, pri_...). Paddle is used whenever the client token and a price are set.
+function paddlePrice(env, tier, period) { const v = String(env['PADDLE_PRICE_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || ''); return /^pri_[a-z0-9]+$/i.test(v) ? v : ''; }
+function paddleOn(env) { return !!(env.PADDLE_CLIENT_TOKEN && (paddlePrice(env, 'full', 'm') || paddlePrice(env, 'full', 'y') || paddlePrice(env, 'basic', 'm') || paddlePrice(env, 'basic', 'y'))); }
+function paddleInfo(env, id) { for (const t of ['basic', 'full']) for (const per of ['m', 'y']) if (id && paddlePrice(env, t, per) === id) return [t === 'basic' ? 1 : 2, per]; return null; }
+async function paddleApi(env, path, method, body) {
+  const base = env.PADDLE_ENV === 'sandbox' ? 'https://sandbox-api.paddle.com/' : 'https://api.paddle.com/';
+  let last;
+  for (let i = 0; i < 3; i++) { // retry only connection errors and 5xx, with backoff
+    try {
+      const r = await fetch(base + path, { method: method || 'GET', headers: { Authorization: 'Bearer ' + env.PADDLE_API_KEY, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok) return j;
+      last = new Error((j.error && (j.error.detail || j.error.code)) || 'Paddle error ' + r.status);
+      if (r.status < 500) throw last;
+    } catch (e) { last = e; if (e.message && !/fetch|network|Paddle error 5/i.test(e.message) && i === 0 && last === e && e.name !== 'TypeError') throw e; }
+    await new Promise(x => setTimeout(x, 300 * (i + 1) * (i + 1)));
+  }
+  throw last;
+}
+async function paddleSigOk(raw, header, secret) {
+  const parts = {}; String(header || '').split(';').forEach(x => { const i = x.indexOf('='); if (i > 0) (parts[x.slice(0, i).trim()] = parts[x.slice(0, i).trim()] || []).push(x.slice(i + 1).trim()); });
+  const ts = (parts.ts || [])[0]; if (!ts || Math.abs(Date.now() / 1000 - +ts) > 300) return false;
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const want = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(ts + ':' + raw)))].map(x => x.toString(16).padStart(2, '0')).join('');
+  return (parts.h1 || []).some(v => sameText(v, want));
+}
+async function handlePaddle(request, env) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  if (!env.PADDLE_WEBHOOK_SECRET || !env.ACCOUNTS) return json({ error: 'not set up' }, 503);
+  const raw = await request.text();
+  if (!(await paddleSigOk(raw, request.headers.get('Paddle-Signature'), env.PADDLE_WEBHOOK_SECRET))) return json({ error: 'bad signature' }, 401);
+  let e; try { e = JSON.parse(raw); } catch (x) { return json({ error: 'bad json' }, 400); }
+  const type = String(e.event_type || ''), d = e.data || {};
+  if (!/^subscription\./.test(type)) return json({ ok: 1, ignored: type });
+  const item = (d.items || [])[0] || {}, price = (item.price && item.price.id) || item.price_id || '', pi = paddleInfo(env, price);
+  const interval = item.price && item.price.billing_cycle && item.price.billing_cycle.interval;
+  const sc = d.scheduled_change || null, cancelling = sc && sc.action === 'cancel';
+  let status = String(d.status || '');
+  if (status === 'canceled') status = 'expired'; else if (status === 'trialing') status = 'on_trial'; else if (cancelling && status === 'active') status = 'cancelled';
+  const plan = {
+    provider: 'paddle', sub: String(d.id || ''), customer: String(d.customer_id || ''), status, tier: pi ? pi[0] : 2, period: pi ? pi[1] : (interval === 'year' ? 'y' : 'm'), price: String(price),
+    renews: cancelling ? '' : (d.next_billed_at || ''), ends: cancelling ? (sc.effective_at || '') : (status === 'expired' ? (d.canceled_at || '') : ''),
+    trialEnds: status === 'on_trial' ? ((d.current_billing_period && d.current_billing_period.ends_at) || '') : '',
+    updatePay: (d.management_urls && d.management_urls.update_payment_method) || '', at: Date.now(), evAt: Date.parse(d.updated_at || e.occurred_at || '') / 1000 || 0
+  };
+  const custom = d.custom_data || {};
+  let email = '';
+  if (!custom.account && plan.customer && env.PADDLE_API_KEY) { try { const c = await paddleApi(env, 'customers/' + encodeURIComponent(plan.customer)); email = String((c.data && c.data.email) || '').toLowerCase(); } catch (x) {} }
+  const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+  const r = await A.fetch(new Request('https://acct/plan', { method: 'POST', body: JSON.stringify({ id: String(custom.account || ''), customer: plan.customer, email, plan }) }));
+  return json(await r.json());
 }
 // ---- Lemon Squeezy (merchant of record: it handles sales tax and VAT) ----
 // LEMON_CHECKOUT_FULL_MONTHLY / _YEARLY, LEMON_CHECKOUT_BASIC_MONTHLY / _YEARLY: the variants' checkout links

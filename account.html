@@ -76,7 +76,7 @@ details{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}summar
    <label for="upP">Password</label><input id="upP" type="password" autocomplete="new-password" minlength="8" required>
    <p class="small" style="text-align:left;margin-top:8px">At least 8 characters.</p>
    <button class="btn pri full" type="submit">Create account</button>
-   <p class="small">By creating an account you agree to our <a href="/privacy.html">privacy policy</a>.</p>
+   <p class="small">By creating an account you agree to our <a href="/terms.html">terms</a> and <a href="/privacy.html">privacy policy</a>.</p>
   </form>
   <form id="fForgot" class="hidden" onsubmit="return forgot(event)">
    <h1>Reset your password</h1><p class="sub">We'll email you a link to choose a new one.</p>
@@ -114,7 +114,7 @@ details{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}summar
      <div class="opt"><h3>Basic</h3><div class="p"><span data-m="$8" data-y="$80">$8</span> <small data-m="/month" data-y="/year">/month</small></div><ul><li>Players roll on their phones</li><li>TV display and 3D forge</li><li>All 11 forges, markets, harvest</li></ul><button class="btn ghost full" style="margin:0" onclick="buy('basic')">Choose Basic</button></div>
      <div class="opt" style="border-color:rgba(225,29,72,.55)"><h3>Full DM</h3><div class="p"><span data-m="$15" data-y="$150">$15</span> <small data-m="/month" data-y="/year">/month</small></div><ul><li>Everything in Basic</li><li>Living world, rivals, campaign</li><li>Legendary techniques, Discord bot</li></ul><button class="btn pri full" style="margin:0" onclick="buy('full')">Choose Full DM</button></div>
     </div>
-    <p class="small" style="text-align:left">Payments are handled securely by Lemon Squeezy, our reseller, which also takes care of sales tax and VAT. Your plan switches on a few seconds after you pay.</p>
+    <p class="small" style="text-align:left">Payments are handled securely by Paddle, our reseller and merchant of record, which also takes care of sales tax and VAT. Your plan switches on a few seconds after you pay. <a href="/refund.html">14-day money-back guarantee</a>.</p>
    </div>
   </div>
   <div class="card">
@@ -147,7 +147,12 @@ window.forgot=function(e){e.preventDefault();var f=e.target;busy(f,1);api('forgo
 var RT=(location.hash.match(/reset=([A-Za-z0-9_-]+)/)||[])[1];
 window.reset=function(e){e.preventDefault();var f=e.target;busy(f,1);api('reset',{token:RT,password:$('rsP').value}).then(function(j){busy(f,0);if(j.error)return msg('authMsg',j.error);history.replaceState(null,'','/account');signedIn(j)});return false};
 window.per=function(p){PER=p;document.querySelectorAll('.toggle button').forEach(function(b){b.classList.toggle('on',b.dataset.p===p)});document.querySelectorAll('[data-m]').forEach(function(e){e.textContent=e.dataset[p]})};
-window.buy=function(tier){msg('acctMsg','Opening the secure checkout\u2026',1);api('checkout',{tier:tier,period:PER}).then(function(j){if(j.error)return msg('acctMsg',j.error);location.href=j.url})};
+var PADDLE=null;
+function paddleLoad(cfg){return new Promise(function(ok,no){if(window.Paddle&&PADDLE)return ok(window.Paddle);var sc=document.createElement('script');sc.src='https://cdn.paddle.com/paddle/v2/paddle.js';sc.onload=function(){try{if(cfg.env==='sandbox')Paddle.Environment.set('sandbox');Paddle.Initialize({token:cfg.token,eventCallback:function(ev){if(ev&&ev.name==='checkout.completed'){msg('acctMsg','Thank you! Your plan switches on in a few seconds\u2026',1);var n=0,t=setInterval(function(){api('me').then(function(j){if(j&&j.ok){ME=j;show();if(j.plan&&j.plan.active||++n>15){clearInterval(t);if(j.plan&&j.plan.active)msg('acctMsg','Your plan is on. Enjoy the forge!',1)}}})},2000)}}});PADDLE=1;ok(Paddle)}catch(e){no(e)}};sc.onerror=function(){no(new Error('load'))};document.head.appendChild(sc)})}
+window.buy=function(tier){msg('acctMsg','Opening the secure checkout\u2026',1);api('checkout',{tier:tier,period:PER}).then(function(j){if(j.error)return msg('acctMsg',j.error);
+ if(j.changed){msg('acctMsg','Your plan is changed. Paddle charges or credits the difference.',1);setTimeout(function(){api('me').then(function(k){if(k&&k.ok){ME=k;show()}})},2500);return}
+ if(j.paddle){var c=j.paddle;paddleLoad(c).then(function(P){msg('acctMsg','');P.Checkout.open({items:[{priceId:c.price,quantity:1}],customer:{email:c.email},customData:{account:c.account},settings:{displayMode:'overlay',theme:'dark',successUrl:c.success,allowLogout:false}})},function(){msg('acctMsg','The checkout couldn\u2019t load. Turn off any ad blocker for this page and try again.')});return}
+ location.href=j.url})};
 window.portal=function(){msg('acctMsg','Opening your billing page\u2026',1);api('portal',{}).then(function(j){if(j.error)return msg('acctMsg',j.error);location.href=j.url})};
 window.chpw=function(e){e.preventDefault();var f=e.target;busy(f,1);api('password',{old:$('cpO').value,password:$('cpN').value}).then(function(j){busy(f,0);if(j.error)return msg('acctMsg',j.error);f.reset();msg('acctMsg','Password changed. Other devices have been signed out.',1)});return false};
 window.del=function(e){e.preventDefault();if(!confirm('Delete your DRAKENSTEEL account for good?'))return false;api('delete',{password:$('dlP').value}).then(function(j){if(j.error)return msg('acctMsg',j.error);ME=null;show();msg('authMsg','Your account is deleted. '+(j.note||''),1)});return false};

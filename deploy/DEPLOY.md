@@ -309,3 +309,21 @@ Lemon Squeezy is the merchant of record, so it collects and pays sales tax and V
 Webhook (Settings → Webhooks → +): URL `https://drakensteel.com/api/lemon`, events `subscription_created`,
 `subscription_updated`, `subscription_cancelled`, `subscription_resumed`, `subscription_expired`, `subscription_paused`,
 `subscription_unpaused`, `subscription_payment_failed`, `subscription_payment_success`.
+
+### Paddle (used whenever PADDLE_CLIENT_TOKEN and a PADDLE_PRICE_* are set; wins over Lemon Squeezy and Stripe)
+
+Paddle is the merchant of record (it collects sales tax and VAT). Pages it checks before approval: /#pricing, /terms.html,
+/refund.html, /privacy.html. Set on the drakensteel worker:
+
+| Name | Type | Value |
+|---|---|---|
+| PADDLE_ENV | Text | `sandbox` while testing; remove it (or `production`) to go live |
+| PADDLE_CLIENT_TOKEN | Text | Developer tools → Authentication → Client-side tokens (`test_…` or `live_…`) |
+| PADDLE_API_KEY | Secret | Developer tools → Authentication → API keys (permissions: subscriptions read+write, customers read+write, customer portal sessions write) |
+| PADDLE_WEBHOOK_SECRET | Secret | Developer tools → Notifications → your destination → secret key (`pdl_ntfset_…`) |
+| PADDLE_PRICE_BASIC_MONTHLY / _YEARLY | Text | price ids (`pri_…`) of Basic $8/month and $80/year |
+| PADDLE_PRICE_FULL_MONTHLY / _YEARLY | Text | price ids of Full DM $15/month and $150/year |
+
+Notification destination: URL `https://drakensteel.com/api/paddle`, events `subscription.created`, `subscription.updated`,
+`subscription.activated`, `subscription.canceled`, `subscription.past_due`, `subscription.paused`, `subscription.resumed`,
+`subscription.trialing`. Checkout settings → Website approval: add drakensteel.com. Default payment link: `https://drakensteel.com/account`.
