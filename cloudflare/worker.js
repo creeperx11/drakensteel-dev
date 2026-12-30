@@ -79,7 +79,7 @@ async function dmAllowed(request, env) {
   const passOk = sameText(dec.slice(i + 1), pw);
   return userOk && passOk;
 }
-function safeNext(n) { return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
+function safeNext(n) { if (n === '/api/discord/register') return n; return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
 function loginPage(next, bad) {
   const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" href="/favicon.ico"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
@@ -633,11 +633,20 @@ async function handleDiscord(request, env) {
   return dReply('Unknown command.', [], true);
 }
 async function handleDiscordRegister(request, env) {
+  if (!(await dmAllowed(request, env))) {
+    if (request.method === 'GET') return Response.redirect(new URL('/login?next=%2Fapi%2Fdiscord%2Fregister', request.url).toString(), 302);
+    return json({ error: 'dm only' }, 401);
+  }
+  if (request.method === 'GET') {
+    const st = k => env[k] ? '\u2705 set' : '\u274C missing';
+    const ready = env.DISCORD_PUBLIC_KEY && env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN;
+    return new Response('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DRAKENSTEEL bot setup</title><body style="font:16px system-ui;background:#111;color:#eee;max-width:560px;margin:40px auto;padding:0 16px"><h2>DRAKENSTEEL Discord bot</h2><p>DISCORD_PUBLIC_KEY: ' + st('DISCORD_PUBLIC_KEY') + '<br>DISCORD_APP_ID: ' + st('DISCORD_APP_ID') + '<br>DISCORD_BOT_TOKEN: ' + st('DISCORD_BOT_TOKEN') + '</p>' + (ready ? '<button id=b style="font-size:18px;padding:10px 18px">Register the /forge command</button><pre id=o style="white-space:pre-wrap"></pre><script>b.onclick=function(){o.textContent="Working\u2026";fetch("/api/discord/register",{method:"POST",credentials:"same-origin"}).then(function(r){return r.json()}).then(function(j){o.innerHTML=j.ok?"\u2705 Registered. Add the bot to your server: <a style=color:#fbbf24 href=\""+j.invite+"\">"+j.invite+"</a>":"\u274C Discord answered "+j.status+(j.detail?": "+j.detail:"")}).catch(function(e){o.textContent="Error: "+e})}</script>' : '<p>Add the three settings in Cloudflare first, then reload this page.</p>') + '</body>', { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+  }
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
-  if (!(await dmAllowed(request, env))) return json({ error: 'dm only' }, 401);
   if (!env.DISCORD_APP_ID || !env.DISCORD_BOT_TOKEN) return json({ error: 'not set up' }, 400);
   const r = await fetch('https://discord.com/api/v10/applications/' + env.DISCORD_APP_ID + '/commands', { method: 'PUT', headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(DISCORD_COMMANDS) });
-  return json({ ok: r.ok, status: r.status, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=applications.commands' });
+  let detail = ''; if (!r.ok) { try { detail = (await r.text()).slice(0, 300); } catch (e) {} }
+  return json({ ok: r.ok, status: r.status, detail, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=applications.commands' });
 }
 
 const LEAGUE_KEEP = 500;
