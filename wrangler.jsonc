@@ -31,6 +31,7 @@
   // Error reports are filed as issues here; they stay off until the secret GH_REPORT_TOKEN is set.
   // Paddle values here are public (client token and price ids). PADDLE_API_KEY and PADDLE_WEBHOOK_SECRET stay dashboard secrets.
   "vars": {
+    "GUMROAD_PRODUCT_URL": "https://ivantt.gumroad.com/l/drakensteel",
     "REPORT_REPO": "creeperx11/drakensteel-reports",
     "OLD_ORIGIN": "https://grandforge.grandforge-dndforge.workers.dev",
     "PADDLE_CLIENT_TOKEN": "live_3f79456d451bb19370fcc9c8fb7",
