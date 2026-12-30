@@ -49,6 +49,25 @@ details{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}summar
 .danger{background:#3f0d18;border-color:#7f1d1d}
 .hidden{display:none!important}
 @media (max-width:760px){.grid,.choose{grid-template-columns:1fr}header nav .hide-sm{display:none}}
+
+/* Guild Hall theme: carved stone, brass and emerald (matches the landing page) */
+:root{--card:#26292c;--line:#3a3f44;--mut:#a7a59e;--red:#c9a24a;--red2:#6ee7b7;--green:#6ee7b7}
+body{background:linear-gradient(180deg,#1f2124,#16181a);color:#f1efe9}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120'%3E%3Cpath d='M0 0H240M0 60H240M0 120H240M60 0V60M180 0V60M0 60V120M120 60V120M240 60V120' stroke='%23000' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E")}
+header,main{position:relative}
+header{border-bottom:3px solid #a8822f;max-width:none;padding:18px max(24px,calc(50% - 466px));background:linear-gradient(180deg,#2a2d30,#1f2124)}
+.logo{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;font-weight:700;letter-spacing:.14em}.logo b{color:#c9a24a}
+header nav a{color:#e5e1d6}
+.card,.opt{background:linear-gradient(180deg,#2c2f33,#232629);border:0;border-radius:0;box-shadow:inset 0 0 0 2px #3a3f44,0 6px 0 #111;clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 12px,100% calc(100% - 12px),calc(100% - 12px) 100%,12px 100%,0 calc(100% - 12px),0 12px)}
+h1,h2,.opt h3,.plan .tier,.opt .p{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;font-weight:700}
+.tabs,.toggle{background:#1a1c1e;border:0;border-radius:0;box-shadow:inset 0 0 0 2px #a8822f}.tabs button,.toggle button{border-radius:0}.tabs button.on,.toggle button.on{background:#0f3b2e;color:#fff;box-shadow:inset 0 0 0 1px #c9a24a}
+input{background:#121416;border:0;border-radius:0;box-shadow:inset 0 0 0 2px #3a3f44;color:#f1efe9}input:focus{outline:0;box-shadow:inset 0 0 0 2px #c9a24a}
+.btn{border-radius:0;border:0;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.pri{background:linear-gradient(180deg,#34d399,#059669 50%,#065f46);box-shadow:inset 0 0 0 2px #c9a24a;text-shadow:0 1px 0 rgba(0,0,0,.4)}
+.ghost{background:linear-gradient(180deg,#34383c,#25282b);box-shadow:inset 0 0 0 2px #a8822f}.ghost:hover{box-shadow:inset 0 0 0 2px #c9a24a}
+.err{background:rgba(185,28,28,.14);border-color:rgba(248,113,113,.45);color:#fecaca}
+.pill.off{background:#34383c}
+details{border-color:#3a3f44}
 </style>
 </head>
 <body>
