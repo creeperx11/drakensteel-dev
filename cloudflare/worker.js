@@ -547,7 +547,12 @@ async function handleBot(request, env, lid, sub) {
     const t = await request.text();
     if (t.length > 60000) return json({ error: 'too big' }, 413);
     try { JSON.parse(t); } catch (e) { return json({ error: 'bad json' }, 400); }
-    return json(await board(env, 'bot', 'snap', { lid, kh, snap: t }));
+    const r = await board(env, 'bot', 'snap', { lid, kh, snap: t });
+    let posted = 0;
+    if (r && r.ok && env.DISCORD_BOT_TOKEN && Array.isArray(r.fresh) && r.fresh.length && Array.isArray(r.chs) && r.chs.length) {
+      for (const ch of r.chs) for (const x of r.fresh) { if (await discordPostItem(env, ch, x, r.t)) posted++; }
+    }
+    return json({ ok: r && r.ok ? 1 : 0, posted, error: r && r.error });
   }
   return json({ error: 'method' }, 405);
 }
@@ -574,6 +579,23 @@ const DISCORD_COMMANDS = [{
   ]
 }];
 const RCOL = { Common: 0x9ca3af, Uncommon: 0x22c55e, Rare: 0x3b82f6, 'Very Rare': 0xa855f7, Legendary: 0xf59e0b, Artifact: 0xef4444 };
+const RAR_COLOR = { common: 0x9ca3af, uncommon: 0x22c55e, rare: 0x3b82f6, 'very rare': 0xa855f7, legendary: 0xf59e0b, artifact: 0xef4444, mythic: 0xec4899 };
+// Post one newly finished item to a linked channel as the bot. Mentions are switched off.
+async function discordPostItem(env, ch, x, forgeName) {
+  if (!/^\d{5,25}$/.test(String(ch))) return false;
+  const rar = cleanName(x.r, 16), pw = (Array.isArray(x.p) ? x.p : []).slice(0, 6).map(t => '\u2022 ' + cleanName(t, 200)).join('\n');
+  const embed = {
+    author: { name: '\u2692 ' + (cleanName(forgeName, 40) || 'DRAKENSTEEL') + ' \u00b7 a new item leaves the forge' },
+    title: '\u2694 ' + cleanName(x.n, 100),
+    description: [[rar, cleanName(x.f, 30)].filter(Boolean).join(' ') + (x.o ? ' \u00b7 forged for **' + cleanName(x.o, 40) + '**' : ''), pw].filter(Boolean).join('\n\n').slice(0, 3900),
+    color: RAR_COLOR[String(x.r || '').toLowerCase()] || 0xc9a24a,
+    footer: { text: 'Use /forge item to see it again' }
+  };
+  try {
+    const r = await fetch('https://discord.com/api/v10/channels/' + ch + '/messages', { method: 'POST', headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify({ embeds: [embed], allowed_mentions: { parse: [] } }) });
+    return r.ok;
+  } catch (e) { return false; }
+}
 function dReply(content, embeds, eph) { return json({ type: 4, data: { content: content || '', embeds: embeds || [], flags: eph ? 64 : 0, allowed_mentions: { parse: [] } } }); }
 async function handleDiscord(request, env) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
@@ -703,7 +725,25 @@ export class Board {
       const k = await st.get('k:' + a.lid);
       if (k && k !== a.kh) return json({ error: 'bad key' }, 403);
       if (!k) await st.put('k:' + a.lid, a.kh);
-      if (op === 'snap') { await st.put('s:' + a.lid, { snap: a.snap, at: now }); return json({ ok: 1 }); }
+      if (op === 'snap') {
+        const old = await st.get('s:' + a.lid);
+        await st.put('s:' + a.lid, { snap: a.snap, at: now });
+        // New items since the last sync (never on the very first sync, so linking doesn't flood the channel)
+        let fresh = [], chs = [];
+        try {
+          const N = JSON.parse(a.snap), O = old ? JSON.parse(old.snap) : null;
+          const key = x => String(x.n || '') + '|' + String(x.f || '') + '|' + String(x.o || '');
+          if (N && N.an !== 0 && O && Array.isArray(N.items) && Array.isArray(O.items)) {
+            const had = new Set(O.items.map(key));
+            fresh = N.items.filter(x => x && x.n && !had.has(key(x))).slice(0, 3);
+          }
+          if (fresh.length) {
+            const L = await st.list({ prefix: 'ch:' });
+            for (const [k, v] of L) if (v === a.lid && chs.length < 5) chs.push(k.slice(3));
+          }
+        } catch (e) { fresh = []; }
+        return json({ ok: 1, fresh, chs, t: (() => { try { return JSON.parse(a.snap).t || ''; } catch (e) { return ''; } })() });
+      }
       const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r = crypto.getRandomValues(new Uint8Array(8));
       const code = Array.from(r).map(x => A[x % A.length]).join('');
       await st.put('c:' + code, { lid: a.lid, exp: now + 15 * 60000 });

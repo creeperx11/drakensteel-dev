@@ -2976,7 +2976,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "55cc2aaaf7a2", api: null };
+  var S = { build: "bc8aa19528f4", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -14564,7 +14564,7 @@ function v4BotKey(){try{return localStorage.getItem('grandforge.botKey')||''}cat
 function v4Snap(){var sh=REN.v4share||{st:1,it:1,gz:1},o={t:v4Name()||'DRAKENSTEEL',at:Date.now()};
   if(sh.st){try{var st=cur(),L=stages();if(S.si>0&&!S.done&&st)o.f={item:(DATA[S.forge]?DATA[S.forge].title:'Item')+' in progress',forge:DATA[S.forge]?DATA[S.forge].title:'',step:st.name,n:S.si+1,of:L.length,fm:S.fp||0,inst:S.inst||0,who:S.owner||''}}catch(e){}}
   if(sh.it){o.items=armory().slice(0,60).map(function(x){var pw=[];try{pw=(armPowers(x)||[]).slice(0,6).map(function(p){return String((p.t||'')+(p.e?': '+p.e:'')).replace(/<[^>]*>/g,'').slice(0,190)})}catch(e){try{pw=(x.pw||[]).slice(0,6).map(function(p){return String(p.t||'')+(p.e?': '+p.e:'')})}catch(e2){}}return{n:e1Name(x),o:x.owner||'',r:v4Rar(x),f:x.forge||'',p:pw}})}
-  if(sh.gz)o.g=(REN.chron||[]).slice(-8).reverse().map(function(c){return String(c.t||'').slice(0,190)});
+  o.an=sh.an===0?0:1;if(sh.gz)o.g=(REN.chron||[]).slice(-8).reverse().map(function(c){return String(c.t||'').slice(0,190)});
   return o}
 function v4BotPush(force){var k=v4BotKey();if(!k||!v4On()||!SITE.api.bot)return Promise.resolve(0);var s=JSON.stringify(v4Snap());var sg=s.replace(/"at":\d+,?/,'');if(!force&&sg===V4D.sig)return Promise.resolve(0);
   return v4Sha('bot|'+k).then(function(h){return fetch(V4B+'bot/'+h.slice(0,32),{method:'PUT',credentials:'omit',headers:{Authorization:'Bearer '+k,'Content-Type':'application/json'},body:s})}).then(function(r){if(r.ok){V4D.sig=sg;V4D.at=Date.now()}return r.ok?1:0},function(){return 0})}
@@ -14584,7 +14584,7 @@ function openBot(){var h='<p class="hint" style="margin-top:0">Your players type
    '<div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><button class="nb" onclick="v4BotReg()"'+(A.botRegister?'':' disabled title="Add DISCORD_APP_ID and DISCORD_BOT_TOKEN first"')+'>'+(inv?'Register the command again':'Register the /forge command')+'</button>'+(inv?'<a class="nb" href="'+v4Esc(inv)+'" target="_blank" rel="noopener">Add the bot to a server ↗</a>':'')+'</div></div>';
   h+='<div class="inc" style="margin-top:8px"><b>2. Send your forge to the bot</b>';
   if(!k)h+='<p class="hint">Nothing is sent until you turn this on. What you choose below is stored on your forge website so the bot can read it.</p><button class="nb" onclick="v4BotStart()"'+(A.bot?'':' disabled')+'>Turn on</button>';
-  else{h+='<div class="row" style="gap:10px;flex-wrap:wrap;margin:6px 0"><label><input type="checkbox"'+(sh.st?' checked':'')+' onchange="v4BotShare(\'st\',this.checked)"> What is on the anvil</label><label><input type="checkbox"'+(sh.it?' checked':'')+' onchange="v4BotShare(\'it\',this.checked)"> The party\'s items and powers</label><label><input type="checkbox"'+(sh.gz?' checked':'')+' onchange="v4BotShare(\'gz\',this.checked)"> Latest news</label></div>'+
+  else{h+='<div class="row" style="gap:10px;flex-wrap:wrap;margin:6px 0"><label><input type="checkbox"'+(sh.st?' checked':'')+' onchange="v4BotShare(\'st\',this.checked)"> What is on the anvil</label><label><input type="checkbox"'+(sh.it?' checked':'')+' onchange="v4BotShare(\'it\',this.checked)"> The party\'s items and powers</label><label><input type="checkbox"'+(sh.gz?' checked':'')+' onchange="v4BotShare(\'gz\',this.checked)"> Latest news</label><label><input type="checkbox"'+(sh.an!==0?' checked':'')+' onchange="v4BotShare(\'an\',this.checked)"> Post each finished item in the channel</label></div>'+
    '<div class="hint">Name shown in Discord: <input value="'+v4Esc(v4Name())+'" maxlength="32" placeholder="DRAKENSTEEL" onchange="v4SetName(this.value);v4BotPush(true)"> · '+(V4D.at?'last sent '+new Date(V4D.at).toLocaleTimeString():'sends every minute when something changes')+'</div>'+
    '<div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><button class="nb" onclick="v4BotCode()">Make a link code</button><button class="nb" onclick="v4BotPush(true).then(function(o){toast(o?\'Sent to the bot\':\'Could not send\',!o)})">Send now</button><button class="nb" onclick="v4BotStop()">Turn off</button></div>'+
    (V4D.code?'<div class="inc" style="margin-top:8px;text-align:center">In the Discord channel, type<div style="font-size:1.4rem;font-weight:900;color:#fde68a;margin:6px 0;user-select:all">/forge link code:'+v4Esc(V4D.code)+'</div><small>The code works once, for 15 minutes. Only people who can manage the channel can link it.</small></div>':'')}
