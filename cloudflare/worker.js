@@ -1018,7 +1018,11 @@ async function handleGumroad(request, env, url) {
 async function gumSetup(request, env, url) {
   const key = String(env.GUMROAD_PING_KEY || '').trim();
   if (!key || !env.GUMROAD_ACCESS_TOKEN) return json({ error: 'Set GUMROAD_PING_KEY and GUMROAD_ACCESS_TOKEN first.' }, 503);
-  if (!sameText(url.searchParams.get('key') || '', key)) return json({ error: 'bad key' }, 401);
+  let given = url.searchParams.get('key');
+  if (request.method === 'POST') { try { given = String((await request.formData()).get('key') || ''); } catch (e) { given = ''; } }
+  if (given == null) return new Response('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connect Gumroad</title><body style="font-family:system-ui;background:#111;color:#eee;max-width:460px;margin:60px auto;padding:0 16px"><h2>Connect Gumroad</h2><p>Paste your GUMROAD_PING_KEY (the one saved in Cloudflare) and press Connect.</p><form method="post"><input name="key" type="password" autocomplete="off" style="width:100%;padding:10px;font-size:16px" autofocus><p><button style="padding:10px 18px;font-size:16px">Connect</button></p></form></body>', { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+  given = String(given).trim();
+  if (!sameText(given, key)) return json({ error: 'bad key', hint: given ? 'The key does not match GUMROAD_PING_KEY in Cloudflare (it has ' + key.length + ' characters, you sent ' + given.length + ').' : 'No key was sent.' }, 401);
   const out = {};
   for (const ev of GUM_EVENTS) {
     const post = url.origin + '/api/gumroad?key=' + encodeURIComponent(key) + '&ev=' + ev;
