@@ -547,7 +547,14 @@ body.cb-tr{--ok:#14b8a6;--bad:#ff4d4d}body.cb-tr .cb,body.cb-tr .cg{color:#99f6e
 body.cb-mono{--ok:#ffffff;--bad:#9a9a9a}body.cb-mono .cn,body.cb-mono .cf{color:#a3a3a3;text-decoration:underline wavy}body.cb-mono .cb,body.cb-mono .cg,body.cb-mono .cl,body.cb-mono .cm{color:#fff;font-weight:800}
 .matwrap{display:flex;gap:12px;align-items:flex-start}.matmain{flex:1;min-width:0}.matside{flex:0 0 230px;position:sticky;top:8px;border:1px solid #3b5b8a;background:rgba(59,91,138,.15);border-radius:10px;padding:8px}.matside .matl{grid-template-columns:1fr;max-height:52vh}@media(max-width:640px){.matwrap{flex-direction:column}.matside{flex:none;width:100%;box-sizing:border-box}}
 </style>
-</head>
+<style id="gfGuild">/* Guild Hall look (default): carved stone, brass and emerald. A skin from the Look menu replaces it. */
+:root{--bg:#1a1c1e;--panel:#202326;--card:#26292c;--card2:#2f3337;--accent:#10b981;--accent2:#047857;--text:#f1efe9;--muted:#a7a59e;--dim:#959289;--bdr:#3a3f44;--gold:#d6b25e;--glow:rgba(201,162,74,.28)}
+body:not([data-skin]),body[data-skin=""]{background:linear-gradient(180deg,#1f2124,#16181a) fixed}
+body:not([data-skin]):before,body[data-skin=""]:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.45;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120'%3E%3Cpath d='M0 0H240M0 60H240M0 120H240M60 0V60M180 0V60M0 60V120M120 60V120M240 60V120' stroke='%23000' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E")}
+body:not([data-skin]) nav,body[data-skin=""] nav,body:not([data-skin]) .pnav,body[data-skin=""] .pnav{background:linear-gradient(180deg,#2a2d30,#1f2124);border-bottom:3px solid #a8822f;box-shadow:0 6px 20px -10px rgba(0,0,0,.8)}
+body:not([data-skin]) .b.pr,body[data-skin=""] .b.pr{background:linear-gradient(180deg,#34d399,#059669 50%,#065f46);border-color:#c9a24a;box-shadow:inset 0 0 0 1px rgba(241,213,138,.35),0 4px 14px -6px rgba(16,185,129,.7)}
+body:not([data-skin]) .brand span,body[data-skin=""] .brand span{color:#d6b25e!important;-webkit-text-fill-color:#d6b25e!important;background:none!important;text-shadow:0 0 12px rgba(214,178,94,.35)}
+</style></head>
 <body class="player">
 <script>if(/[?&]dmpc\b/.test(location.search)){(function(){var P=Storage.prototype,g=P.getItem,st=P.setItem,r=P.removeItem,k=function(x){x=String(x);return x.indexOf("grandforge.")===0?"grandforge.dmpc."+x.slice(11):x};P.getItem=function(x){return g.call(this,k(x))};P.setItem=function(x,v){return st.call(this,k(x),v)};P.removeItem=function(x){return r.call(this,k(x))}})()}</script>
 <script>window.GF_TV=/[?&#]tv\b/.test(location.search+location.hash)||/\/tv(-[a-z]{2})?\/?$/.test(location.pathname);if(GF_TV){document.body.classList.add("tv");addEventListener("DOMContentLoaded",function(){var t=document.querySelector(".ptag");if(t)t.textContent="Table display"})}</script>
@@ -628,7 +635,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "fc2f0595cba9", api: null };
+  var S = { build: "55cc2aaaf7a2", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -1812,7 +1819,8 @@ function smithFace(name, mood, px) {
   return '<svg viewBox="0 0 64 64" width="' + sz + '" height="' + sz + '" style="display:inline-block;vertical-align:middle"><g><animateTransform attributeName="transform" type="translate" ' + bob + ' repeatCount="indefinite"/><circle cx="32" cy="34" r="22" fill="' + sk + '" stroke="#1c1917" stroke-width="1.5"/><path d="M10 30q2-20 22-20q20 0 22 20q-6-10-22-10q-16 0-22 10z" fill="' + hr + '"/>' + (beard ? '<path d="M14 40q4 20 18 20q14 0 18-20q-6 8-18 8q-12 0-18-8z" fill="' + hr + '"/>' : '') + brow + eyes + mouth + sweat + '<rect x="12" y="10" width="40" height="4" rx="2" fill="#78350f" opacity=".8"/></g></svg>';
 }
 // whole-page forge skins: colours, background art and fonts
-var GF_SKINS = [['', 'Classic forge', '', '', ''],
+var GF_SKINS = [['', 'Guild hall (default)', '', '', ''],
+  ['classic', 'Classic crimson', '--accent:#e11d48;--accent2:#be123c;--gold:#fbbf24;--bg:#09090b;--panel:#121215;--card:#1a1a1f;--card2:#24242a;--text:#f4f4f5;--muted:#a1a1aa;--dim:#93939c;--bdr:#2e2e35;--glow:#e11d48', '#09090b', "'Segoe UI',system-ui,sans-serif"],
   ['dwarf', 'Dwarven hall', '--accent:#d97706;--accent2:#92400e;--gold:#fbbf24;--bg:#0f0b07;--panel:#1a140d;--glow:rgba(217,119,6,.35)', "linear-gradient(#0f0b07cc,#0f0b07ee),url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cpath d='M0 0h80v40H0z' fill='%23140f0a'/%3E%3Cpath d='M0 20h80M40 0v20M20 20v20M60 20v20' stroke='%23332517' stroke-width='3'/%3E%3C/svg%3E\")", 'Georgia,"Times New Roman",serif'],
   ['moon', 'Elven moon-forge', '--accent:#a5b4fc;--accent2:#6366f1;--gold:#e0e7ff;--bg:#070814;--panel:#0e1022;--glow:rgba(165,180,252,.35)', "radial-gradient(circle at 80% 12%,#c7d2fe33 0,#c7d2fe11 6%,transparent 14%),radial-gradient(circle at 20% 80%,#6366f122,transparent 40%),url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23c7d2fe'%3E%3Ccircle cx='10' cy='20' r='1'/%3E%3Ccircle cx='70' cy='50' r='.8'/%3E%3Ccircle cx='100' cy='10' r='1.2'/%3E%3Ccircle cx='40' cy='95' r='.7'/%3E%3Ccircle cx='95' cy='100' r='1'/%3E%3C/g%3E%3C/svg%3E\"),#070814", '"Palatino Linotype","Book Antiqua",Palatino,serif'],
   ['hell', 'Infernal pit', '--accent:#ef4444;--accent2:#991b1b;--gold:#f97316;--bg:#0d0404;--panel:#1a0808;--glow:rgba(239,68,68,.4)', "radial-gradient(ellipse at 50% 110%,#dc262666 0,#7f1d1d33 30%,transparent 60%),url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 60L15 35L30 60L45 30L60 60' fill='none' stroke='%232a0a0a' stroke-width='3'/%3E%3C/svg%3E\"),#0d0404", 'Impact,"Arial Black",sans-serif'],
