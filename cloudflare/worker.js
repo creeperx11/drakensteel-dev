@@ -647,12 +647,12 @@ async function handleDiscordRegister(request, env) {
   if (!env.DISCORD_APP_ID || !env.DISCORD_BOT_TOKEN) return json({ error: 'not set up' }, 400);
   const r = await fetch('https://discord.com/api/v10/applications/' + env.DISCORD_APP_ID + '/commands', { method: 'PUT', headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(DISCORD_COMMANDS) });
   let detail = ''; if (!r.ok) { try { detail = (await r.text()).slice(0, 300); } catch (e) {} }
-  const invite = 'https://discord.com/oauth2/authorize?client_id=' + encodeURIComponent(env.DISCORD_APP_ID) + '&scope=applications.commands';
+  const invite = 'https://discord.com/oauth2/authorize?client_id=' + encodeURIComponent(env.DISCORD_APP_ID) + '&scope=bot+applications.commands&permissions=19456';
   if (/form/.test(request.headers.get('Content-Type') || '')) {
     const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
     return new Response('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DRAKENSTEEL bot setup</title><body style="font:16px system-ui;background:#111;color:#eee;max-width:560px;margin:40px auto;padding:0 16px"><h2>DRAKENSTEEL Discord bot</h2>' + (r.ok ? '<p>\u2705 The /forge command is registered.</p><p><a style="color:#fbbf24;font-size:18px" href="' + esc(invite) + '">Add the bot to your server</a></p>' : '<p>\u274C Discord answered ' + r.status + '</p><pre style="white-space:pre-wrap">' + esc(detail) + '</pre><p>' + (r.status === 401 ? 'The bot token is wrong. Reset it in the Discord portal (Bot tab), put the new one in DISCORD_BOT_TOKEN in Cloudflare, and Deploy.' : r.status === 404 ? 'The Application ID is wrong. Copy it again from General Information into DISCORD_APP_ID.' : '') + '</p><p><a style="color:#fbbf24" href="/api/discord/register">Back</a></p>') + '</body>', { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
   }
-  return json({ ok: r.ok, status: r.status, detail, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=applications.commands' });
+  return json({ ok: r.ok, status: r.status, detail, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=bot+applications.commands&permissions=19456' });
 }
 
 const LEAGUE_KEEP = 500;
