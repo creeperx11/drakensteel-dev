@@ -838,7 +838,8 @@ async function handleAccount(request, env, url) {
       const pn = planNow(u, env);
       if (pn.active && u.plan && u.plan.provider === 'gumroad' && pn.status !== 'cancelled') {
         if (u.plan.tier === (tier === 'basic' ? 1 : 2) && u.plan.period === period) return json({ error: 'You\u2019re already on that plan.' }, 400);
-        return json({ error: 'To switch plans, cancel your current one with Manage billing first, then choose the new plan here. You keep what you paid for until it ends.' }, 409);
+        const oneProduct = gumLink(env, 'basic') === gumLink(env, 'full');
+        return json({ error: oneProduct ? 'To switch plans, open Manage billing and change your tier or billing period there. Gumroad charges or credits the difference.' : 'To switch plans, cancel your current one with Manage billing first, then choose the new plan here. You keep what you paid for until it ends.' }, 409);
       }
       const q = new URLSearchParams({ wanted: 'true', email: u.email, account: u.id, recurrence: period === 'y' ? 'yearly' : 'monthly' });
       return json({ url: base + (base.includes('?') ? '&' : '?') + q.toString() });
