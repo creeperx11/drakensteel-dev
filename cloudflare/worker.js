@@ -641,7 +641,15 @@ async function handleDiscordRegister(request, env) {
   if (request.method === 'GET') {
     const st = k => env[k] ? '\u2705 set' : '\u274C missing';
     const ready = env.DISCORD_PUBLIC_KEY && env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN;
-    return new Response('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DRAKENSTEEL bot setup</title><body style="font:16px system-ui;background:#111;color:#eee;max-width:560px;margin:40px auto;padding:0 16px"><h2>DRAKENSTEEL Discord bot</h2><p>DISCORD_PUBLIC_KEY: ' + st('DISCORD_PUBLIC_KEY') + '<br>DISCORD_APP_ID: ' + st('DISCORD_APP_ID') + '<br>DISCORD_BOT_TOKEN: ' + st('DISCORD_BOT_TOKEN') + '</p>' + (ready ? '<form method=post action=/api/discord/register><button style="font-size:18px;padding:10px 18px">Register the /forge command</button></form>' : '<p>Add the three settings in Cloudflare first, then reload this page.</p>') + '</body>', { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+    let cmds = '';
+    if (ready) {
+      try {
+        const cr = await fetch('https://discord.com/api/v10/applications/' + encodeURIComponent(env.DISCORD_APP_ID) + '/commands', { headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN } });
+        if (cr.ok) { const l = await cr.json(); cmds = Array.isArray(l) && l.length ? '\u2705 Discord has these commands: /' + l.map(c => c.name + ' (' + ((c.options || []).map(o => o.name).join(', ')) + ')').join(', /') : '\u274C Discord has no commands for this bot yet: press Register below.'; }
+        else cmds = '\u274C Discord answered ' + cr.status + (cr.status === 401 ? ': the bot token is wrong.' : cr.status === 404 ? ': the Application ID is wrong.' : '');
+      } catch (e) { cmds = 'Could not ask Discord.'; }
+    }
+    return new Response('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>DRAKENSTEEL bot setup</title><body style="font:16px system-ui;background:#111;color:#eee;max-width:560px;margin:40px auto;padding:0 16px"><h2>DRAKENSTEEL Discord bot</h2><p>DISCORD_PUBLIC_KEY: ' + st('DISCORD_PUBLIC_KEY') + '<br>DISCORD_APP_ID: ' + st('DISCORD_APP_ID') + '<br>DISCORD_BOT_TOKEN: ' + st('DISCORD_BOT_TOKEN') + '</p>' + (cmds ? '<p>' + cmds.replace(/[<>&]/g, '') + '</p>' : '') + (ready ? '<form method=post action=/api/discord/register><button style="font-size:18px;padding:10px 18px">Register the /forge command</button></form>' : '<p>Add the three settings in Cloudflare first, then reload this page.</p>') + '</body>', { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
   }
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   if (!env.DISCORD_APP_ID || !env.DISCORD_BOT_TOKEN) return json({ error: 'not set up' }, 400);
