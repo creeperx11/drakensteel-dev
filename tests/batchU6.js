@@ -8,7 +8,7 @@ async function tier(t,core){const c=await b.newContext({viewport:{width:1400,hei
 const f=await tier(0,true),bs=await tier(1,true),fu=await tier(2,true),me=await tier(null,false);
 console.log(JSON.stringify({f,bs,fu,me}));
 const ck=(n,v)=>{if(!v)bad.push(n)};
-ck('free tier',f.T===0&&/Free/.test(f.badge));ck('free hides',!f.mine&&!f.harvest&&!f.homebrew&&f.practice);ck('free upgrade card',f.mineUp===1&&!f.jewel&&f.jUp===1&&f.armor);ck('free rules off',f.mut);
+ck('free tier',f.T===0&&/Free/.test(f.badge));ck('free hides',!f.mine&&f.harvest&&!f.homebrew&&f.practice);ck('free upgrade card',f.mineUp===1&&!f.jewel&&f.jUp===1&&f.armor);ck('free rules off',f.mut);
 ck('basic',bs.T===1&&!bs.mine&&bs.harvest&&bs.homebrew&&!bs.jewel&&bs.jUp===1&&bs.armor&&bs.mineUp===1&&bs.mut);
 ck('full',fu.T===2&&fu.mine&&fu.harvest&&fu.jewel&&fu.mineUp===0&&!fu.mut);
 ck('own forge',me.T===2&&me.mine&&me.jewel&&me.badge===''&&me.mineUp===0);

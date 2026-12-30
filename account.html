@@ -185,7 +185,7 @@ function show(){
  $('tier').textContent=names[p.tier||0];
  var pill=$('pill'),line='';
  if(p.status==='owner'){pill.className='pill on';pill.textContent='Owner';line='Everything is unlocked.'}
- else if(!p.active){pill.className='pill off';pill.textContent=p.status&&p.status!=='none'?'Ended':'No plan';line=p.status&&p.status!=='none'?'Your subscription has ended. Pick a plan to switch everything back on: your forge is still here.':'You\u2019re on the Free plan: the Weapon and Armor forges, rolled by you alone.'}
+ else if(!p.active){pill.className='pill off';pill.textContent=p.status&&p.status!=='none'?'Ended':'No plan';line=p.status&&p.status!=='none'?'Your subscription has ended. Pick a plan to switch everything back on: your forge is still here.':'You\u2019re on the Free plan: 4 forges, players on their phones and the TV, with 20 materials and 10 methods per step.'}
  else if(p.status==='on_trial'){pill.className='pill on';pill.textContent='Trial';line='Free trial until '+fmt(p.trialEnds)+'.'}
  else if(p.status==='past_due'){pill.className='pill warn';pill.textContent='Payment failed';line='Your last payment didn\u2019t go through. Update your card to keep your plan.'}
  else if(p.status==='cancelled'){pill.className='pill warn';pill.textContent='Cancelled';line='Your plan stays on until '+fmt(p.ends)+', then switches to Free.'}
