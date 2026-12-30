@@ -135,7 +135,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: paddleOn(env) && env.PADDLE_WEBHOOK_SECRET ? 'paddle' : lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, paddleMissing: ['PADDLE_CLIENT_TOKEN', 'PADDLE_PRICE_BASIC_MONTHLY', 'PADDLE_PRICE_BASIC_YEARLY', 'PADDLE_PRICE_FULL_MONTHLY', 'PADDLE_PRICE_FULL_YEARLY', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_API_KEY'].filter(k => /PRICE/.test(k) ? !paddlePrice(env, /BASIC/.test(k) ? 'basic' : 'full', /YEARLY/.test(k) ? 'y' : 'm') : !String(env[k] || '').trim()), billing: paddleOn(env) && env.PADDLE_WEBHOOK_SECRET ? 'paddle' : lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -731,7 +731,7 @@ function acctTok(request) { const m = (request.headers.get('Cookie') || '').matc
 function acctCookie(tok, days) { return ACCT_COOKIE + '=' + tok + '; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=' + Math.round(days * 86400); }
 function sameOrigin(request, url) { const o = request.headers.get('Origin'); return !o || o === url.origin; }
 const STRIPE_PRICES = { 'STRIPE_PRICE_FULL_MONTHLY': [2, 'm'], 'STRIPE_PRICE_FULL_YEARLY': [2, 'y'], 'STRIPE_PRICE_BASIC_MONTHLY': [1, 'm'], 'STRIPE_PRICE_BASIC_YEARLY': [1, 'y'] };
-function priceOf(env, tier, period) { return String(env['STRIPE_PRICE_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || ''); }
+function priceOf(env, tier, period) { return String(env['STRIPE_PRICE_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || '').trim(); }
 function priceInfo(env, id) { for (const k in STRIPE_PRICES) if (id && env[k] === id) return STRIPE_PRICES[k]; return null; }
 async function stripe(env, path, form, method) {
   const r = await fetch('https://api.stripe.com/v1/' + path, { method: method || (form ? 'POST' : 'GET'), headers: { Authorization: 'Bearer ' + env.STRIPE_SECRET_KEY, 'Content-Type': 'application/x-www-form-urlencoded' }, body: form ? new URLSearchParams(form).toString() : undefined });
@@ -842,7 +842,7 @@ async function handleAccount(request, env, url) {
           return json({ changed: 1 });
         } catch (e) { return json({ error: 'The plan change didn\u2019t go through: ' + e.message }, 502); }
       }
-      return json({ paddle: { token: env.PADDLE_CLIENT_TOKEN, env: env.PADDLE_ENV === 'sandbox' ? 'sandbox' : 'production', price, email: u.email, account: u.id, success: url.origin + '/account?paid=1' } });
+      return json({ paddle: { token: String(env.PADDLE_CLIENT_TOKEN).trim(), env: env.PADDLE_ENV === 'sandbox' ? 'sandbox' : 'production', price, email: u.email, account: u.id, success: url.origin + '/account?paid=1' } });
     }
     if (lemonOn(env)) { // Lemon Squeezy: its checkout link, with the email filled in and the account id passed back to us in the webhook
       const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', link = lemonLink(env, tier, period);
@@ -929,7 +929,7 @@ async function handleStripe(request, env) {
 // PADDLE_WEBHOOK_SECRET (secret, the notification destination's secret key), PADDLE_PRICE_BASIC_MONTHLY / _YEARLY,
 // PADDLE_PRICE_FULL_MONTHLY / _YEARLY (price ids, pri_...). Paddle is used whenever the client token and a price are set.
 function paddlePrice(env, tier, period) { const v = String(env['PADDLE_PRICE_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || ''); return /^pri_[a-z0-9]+$/i.test(v) ? v : ''; }
-function paddleOn(env) { return !!(env.PADDLE_CLIENT_TOKEN && (paddlePrice(env, 'full', 'm') || paddlePrice(env, 'full', 'y') || paddlePrice(env, 'basic', 'm') || paddlePrice(env, 'basic', 'y'))); }
+function paddleOn(env) { return !!(String(env.PADDLE_CLIENT_TOKEN || '').trim() && (paddlePrice(env, 'full', 'm') || paddlePrice(env, 'full', 'y') || paddlePrice(env, 'basic', 'm') || paddlePrice(env, 'basic', 'y'))); }
 function paddleInfo(env, id) { for (const t of ['basic', 'full']) for (const per of ['m', 'y']) if (id && paddlePrice(env, t, per) === id) return [t === 'basic' ? 1 : 2, per]; return null; }
 async function paddleApi(env, path, method, body) {
   const base = env.PADDLE_ENV === 'sandbox' ? 'https://sandbox-api.paddle.com/' : 'https://api.paddle.com/';
@@ -957,7 +957,7 @@ async function handlePaddle(request, env) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   if (!env.PADDLE_WEBHOOK_SECRET || !env.ACCOUNTS) return json({ error: 'not set up' }, 503);
   const raw = await request.text();
-  if (!(await paddleSigOk(raw, request.headers.get('Paddle-Signature'), env.PADDLE_WEBHOOK_SECRET))) return json({ error: 'bad signature' }, 401);
+  if (!(await paddleSigOk(raw, request.headers.get('Paddle-Signature'), String(env.PADDLE_WEBHOOK_SECRET).trim()))) return json({ error: 'bad signature' }, 401);
   let e; try { e = JSON.parse(raw); } catch (x) { return json({ error: 'bad json' }, 400); }
   const type = String(e.event_type || ''), d = e.data || {};
   if (!/^subscription\./.test(type)) return json({ ok: 1, ignored: type });
