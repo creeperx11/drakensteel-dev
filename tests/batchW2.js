@@ -14,7 +14,7 @@ const {chromium}=require('playwright');
  seen.length=0;r=await get('/forge');ck('forge page',r.status===200&&seen[0]==='/GrandForge');
  seen.length=0;r=await get('/tv');ck('tv page',r.status===200&&seen[0]==='/Player');
  seen.length=0;r=await get('/play-es?x=1');ck('play es page',seen[0]==='/Player.es?x=1');
- r=await W.fetch(new Request('https://drakensteel.com/forge'),Object.assign({DM_PASSWORD:'pw'},env),{});ck('dm lock on /forge',r.status===401);
+ r=await W.fetch(new Request('https://drakensteel.com/forge'),Object.assign({DM_PASSWORD:'pw'},env),{});ck('dm lock on /forge',r.status===302&&/^\/login\?next=/.test(r.headers.get('Location')||''));
  // ---- browser
  const OLD='https://grandforge.grandforge-dndforge.workers.dev',NEW='https://drakensteel.com';
  const DM=fs.readFileSync(ROOT+'GrandForge.html','utf8'),PL=fs.readFileSync(ROOT+'Player.html','utf8');

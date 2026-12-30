@@ -52,9 +52,23 @@ function sameText(a, b) {
   if (x.length !== y.length) { crypto.subtle.timingSafeEqual(x, x); return false; }
   return crypto.subtle.timingSafeEqual(x, y);
 }
-function dmAllowed(request, env) {
+// The DM lock. A signed cookie from the login page (/login) lets the DM in for 30 days.
+// The old browser password box (Basic auth) still works, for tools and old bookmarks.
+const DM_COOKIE = 'ds_dm', DM_DAYS = 30;
+async function dmSign(env, exp) {
+  const key = await crypto.subtle.importKey('raw', enc.encode('drakensteel-dm:' + env.DM_PASSWORD), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode('dm:' + exp)));
+  return btoa(String.fromCharCode(...sig)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function dmCookieOf(request) {
+  const m = (request.headers.get('Cookie') || '').match(/(?:^|;\s*)ds_dm=([0-9]+)\.([A-Za-z0-9_-]+)/);
+  return m ? { exp: +m[1], sig: m[2] } : null;
+}
+async function dmAllowed(request, env) {
   const pw = env.DM_PASSWORD;
   if (!pw) return true;
+  const c = dmCookieOf(request);
+  if (c && c.exp > Date.now() && sameText(c.sig, await dmSign(env, c.exp))) return true;
   const h = request.headers.get('Authorization') || '';
   if (!h.startsWith('Basic ')) return false;
   let dec = '';
@@ -64,6 +78,48 @@ function dmAllowed(request, env) {
   const userOk = sameText(dec.slice(0, i), env.DM_USER || 'dm');
   const passOk = sameText(dec.slice(i + 1), pw);
   return userOk && passOk;
+}
+function safeNext(n) { return /^\/(forge|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
+function loginPage(next, bad) {
+  const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
+    + '*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(closest-side at 50% 0,rgba(225,29,72,.22),transparent 70%),#09090b;color:#f4f4f5;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px}'
+    + '.card{width:100%;max-width:400px;background:#16161a;border:1px solid #26262c;border-radius:20px;padding:34px 30px;box-shadow:0 30px 90px -30px rgba(225,29,72,.45)}'
+    + '.logo{display:block;text-align:center;font:600 24px Georgia,serif;letter-spacing:.22em;color:#fff;text-decoration:none;margin-bottom:6px}.logo b{color:#e11d48;font-weight:600}'
+    + 'p{color:#a1a1aa;text-align:center;margin:0 0 24px;font-size:15px}label{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#a1a1aa;margin:0 0 8px}'
+    + 'input{width:100%;background:#000;border:1px solid #3f3f46;border-radius:12px;color:#fff;padding:13px 15px;font-size:16px}input:focus{outline:2px solid #fb7185;border-color:transparent}'
+    + '.row{display:flex;align-items:center;gap:8px;margin:14px 0 20px;color:#d4d4d8;font-size:15px}.row input{width:auto;accent-color:#e11d48}'
+    + 'button{width:100%;border:0;border-radius:12px;padding:14px;font:600 16px system-ui,sans-serif;color:#fff;background:linear-gradient(180deg,#f43f5e,#be123c);cursor:pointer;box-shadow:0 8px 30px -8px rgba(225,29,72,.7)}'
+    + '.bad{background:rgba(225,29,72,.12);border:1px solid rgba(225,29,72,.45);color:#fda4af;border-radius:10px;padding:10px 12px;margin:0 0 16px;font-size:14px;text-align:center}'
+    + '.foot{margin-top:22px;text-align:center;font-size:14px;color:#71717a}.foot a{color:#fda4af;text-decoration:none}'
+    + '</style></head><body><main class="card"><a class="logo" href="/">DRAKEN<b>STEEL</b></a><p>Sign in to your DM forge</p>'
+    + (bad ? '<div class="bad" role="alert">That password isn&#39;t right. Try again.</div>' : '')
+    + '<form method="post" action="/login"><input type="hidden" name="next" value="' + esc(next) + '">'
+    + '<input type="text" name="username" value="dm" autocomplete="username" hidden>'
+    + '<label for="pw">Password</label><input id="pw" type="password" name="password" autocomplete="current-password" required autofocus>'
+    + '<label class="row"><input type="checkbox" name="remember" checked> Keep me signed in for 30 days</label>'
+    + '<button type="submit">Sign in</button></form>'
+    + '<div class="foot">Just looking? <a href="/demo">Try the live demo</a> · <a href="/play">I&#39;m a player</a></div></main></body></html>';
+}
+async function handleLogin(request, env, url) {
+  const html = (body, status, extra) => new Response(body, { status: status || 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', ...SEC_HEADERS, ...(extra || {}) } });
+  if (url.pathname === '/logout') {
+    return new Response(null, { status: 302, headers: { Location: '/', 'Set-Cookie': DM_COOKIE + '=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax', 'Cache-Control': 'no-store', ...SEC_HEADERS } });
+  }
+  if (!env.DM_PASSWORD) return new Response(null, { status: 302, headers: { Location: safeNext(url.searchParams.get('next')), ...SEC_HEADERS } });
+  if (request.method === 'POST') {
+    let f; try { f = await request.formData(); } catch (e) { return html(loginPage('/forge', true), 400); }
+    const next = safeNext(String(f.get('next') || ''));
+    if (!sameText(String(f.get('password') || ''), env.DM_PASSWORD)) {
+      await new Promise(r => setTimeout(r, 800)); // slow down guessing
+      return html(loginPage(next, true), 401);
+    }
+    const exp = Date.now() + DM_DAYS * 864e5, keep = !!f.get('remember');
+    const cookie = DM_COOKIE + '=' + exp + '.' + (await dmSign(env, exp)) + '; Path=/; HttpOnly; Secure; SameSite=Lax' + (keep ? '; Max-Age=' + DM_DAYS * 86400 : '');
+    return new Response(null, { status: 303, headers: { Location: next, 'Set-Cookie': cookie, 'Cache-Control': 'no-store', ...SEC_HEADERS } });
+  }
+  if (await dmAllowed(request, env)) return new Response(null, { status: 302, headers: { Location: safeNext(url.searchParams.get('next')), ...SEC_HEADERS } });
+  return html(loginPage(safeNext(url.searchParams.get('next')), false));
 }
 
 /* ------------------------------------------------------------------ */
@@ -114,6 +170,7 @@ export default {
       const q = sp.toString().replace(/=(?=&|$)/g, '');
       return new Response(null, { status: 301, headers: { Location: '/' + name + (m[2] ? '-' + m[2].toLowerCase() : '') + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=3600', ...SEC_HEADERS } });
     }
+    if (p === '/login' || p === '/logout') return handleLogin(request, env, url);
     if (/^\/demo\/?$/.test(p)) { // the public demo: the sellable edition, unlocked, in the sandbox
       const r = await env.ASSETS.fetch(new Request(new URL('/Demo' + url.search, url), request));
       const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
@@ -128,11 +185,9 @@ export default {
       const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
     }
     if (dmJs || pageFile) {
-      if (!dmAllowed(request, env)) {
-        return new Response('The DM page needs the DM password.\n', {
-          status: 401,
-          headers: { 'WWW-Authenticate': 'Basic realm="DRAKENSTEEL DM", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', ...SEC_HEADERS }
-        });
+      if (!(await dmAllowed(request, env))) {
+        if (pageFile) return new Response(null, { status: 302, headers: { Location: '/login?next=' + encodeURIComponent(p + url.search), 'Cache-Control': 'no-store', ...SEC_HEADERS } });
+        return new Response('The DM page needs you to sign in at /login.\n', { status: 401, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', ...SEC_HEADERS } });
       }
       const res = await env.ASSETS.fetch(assetReq());
       const out = new Response(res.body, res);
@@ -567,7 +622,7 @@ async function handleDiscord(request, env) {
 }
 async function handleDiscordRegister(request, env) {
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
-  if (!dmAllowed(request, env)) return json({ error: 'dm only' }, 401);
+  if (!(await dmAllowed(request, env))) return json({ error: 'dm only' }, 401);
   if (!env.DISCORD_APP_ID || !env.DISCORD_BOT_TOKEN) return json({ error: 'not set up' }, 400);
   const r = await fetch('https://discord.com/api/v10/applications/' + env.DISCORD_APP_ID + '/commands', { method: 'PUT', headers: { Authorization: 'Bot ' + env.DISCORD_BOT_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(DISCORD_COMMANDS) });
   return json({ ok: r.ok, status: r.status, invite: 'https://discord.com/oauth2/authorize?client_id=' + env.DISCORD_APP_ID + '&scope=applications.commands' });
