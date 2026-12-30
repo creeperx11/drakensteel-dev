@@ -4,7 +4,7 @@ const srv=http.createServer((q,r)=>{const f=ROOT+decodeURIComponent(q.url.split(
 const {chromium}=require('playwright');(async()=>{await new Promise(r=>srv.listen(0,r));const port=srv.address().port;const b=await chromium.launch();const errs=[];
 const p=await b.newPage({viewport:{width:1500,height:900}});p.on('pageerror',e=>errs.push('dm: '+e.message));
 await p.goto('http://127.0.0.1:'+port+'/GrandForge.html');await p.waitForTimeout(1000);
-await p.click('button:has-text("🧪 DM PC")');
+await p.evaluate(()=>{try{ebClose()}catch(e){}dmpcToggle()}); // the DM PC button lives in a menu now
 await p.waitForFunction(()=>players().some(x=>x.presence.name==='DM PC'),null,{timeout:15000});
 const fr=p.frame({url:/dmpc=1/});fr.on&&0;
 const o={};o.joined=true;
