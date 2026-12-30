@@ -29,5 +29,14 @@
   // Keep variables added in the Cloudflare dashboard (e.g. LICENSE_PROVIDER) when a push deploys.
   "keep_vars": true,
   // Error reports are filed as issues here; they stay off until the secret GH_REPORT_TOKEN is set.
-  "vars": { "REPORT_REPO": "creeperx11/drakensteel-reports", "OLD_ORIGIN": "https://grandforge.grandforge-dndforge.workers.dev" }
+  // Paddle values here are public (client token and price ids). PADDLE_API_KEY and PADDLE_WEBHOOK_SECRET stay dashboard secrets.
+  "vars": {
+    "REPORT_REPO": "creeperx11/drakensteel-reports",
+    "OLD_ORIGIN": "https://grandforge.grandforge-dndforge.workers.dev",
+    "PADDLE_CLIENT_TOKEN": "live_3f79456d451bb19370fcc9c8fb7",
+    "PADDLE_PRICE_BASIC_MONTHLY": "pri_01mb2qp05s6qtbttkm89vzxg2a",
+    "PADDLE_PRICE_BASIC_YEARLY": "pri_01mb2qr5wvbcvx0dchnv9djszs",
+    "PADDLE_PRICE_FULL_MONTHLY": "pri_01mb2qs5kvtgac6kpnj6tskc5w",
+    "PADDLE_PRICE_FULL_YEARLY": "pri_01mb2qtwk5dhvfgdrtd3gb77z7"
+  }
 }
