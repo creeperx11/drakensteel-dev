@@ -42,7 +42,9 @@ put('tools/build.js', core(build));
   fs.readdirSync(D).filter(f => /-pat\.json$/.test(f)).forEach(f => put(rel(f), fs.readFileSync(path.join(D, f), 'utf8')));
 })();
 // Server, site files and deploy
-['cloudflare/worker.js', 'sw.js', 'manifest-player.webmanifest', 'manifest-dm.webmanifest', 'index.html', '_headers', 'deploy/ci/smoke.js', 'deploy/ci/check-and-go-live.yml'].forEach(f => put(f, core(text(f))));
+['cloudflare/worker.js', 'sw.js', 'manifest-player.webmanifest', 'manifest-dm.webmanifest', '_headers', 'deploy/ci/smoke.js', 'deploy/ci/check-and-go-live.yml'].forEach(f => put(f, core(text(f))));
+// The sellable edition's front door opens the player page; drakensteel.com has its own landing page.
+put('index.html', core(text('tools/index-core.html')));
 put('wrangler.jsonc', text('wrangler.core.jsonc').replace(/^\/\/.*\n/gm, '').replace('"directory": "core"', '"directory": "."'));
 put('.assetsignore', text('.assetsignore').split('\n').filter(l => l && !/^core$|wrangler\.core/.test(l)).join('\n') + '\n');
 // Store page for the sellable edition (served at /shop/)

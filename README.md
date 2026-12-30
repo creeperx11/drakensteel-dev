@@ -1461,7 +1461,7 @@ Everything is kept in `S.u2` (`u2()`). The bar above each step (`#u2Bar`, drawn 
 
 One sellable file, three tiers. Your own forge (with the setting) is always Full.
 
-- **Free:** the Weapon, Armor, Ranged and Arcane forges with every step, the Awakening, the armory, phones and the TV, settings, saving and help. Extra rules (mutations, accidents, disasters, ghosts, dreams, molds, chance legends, ticker) stay off.
+- **Free (DM only):** the Weapon and Armor forges with every step, the Awakening and the armory, rolled by the DM alone (no player phones or table display; those come with Basic), settings, saving and help. Extra rules (mutations, accidents, disasters, ghosts, dreams, molds, chance legends, ticker) stay off.
 - **Basic:** Free plus the Jewelry, Instrument and Tattoo forges, markets, harvest, expeditions, collection and recipes, homebrew and forge setups, session tools (Tonight, DM screen, timers, recaps), the museum, journals, cards, Discord, packs, the TV extras, the tablet and voice.
 - **Full:** everything else: the world, factions, the mine, planes, rivals, guilds, campaign tools.
 

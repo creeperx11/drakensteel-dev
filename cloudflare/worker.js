@@ -114,6 +114,10 @@ export default {
       const q = sp.toString().replace(/=(?=&|$)/g, '');
       return new Response(null, { status: 301, headers: { Location: '/' + name + (m[2] ? '-' + m[2].toLowerCase() : '') + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=3600', ...SEC_HEADERS } });
     }
+    if (/^\/demo\/?$/.test(p)) { // the public demo: the sellable edition, unlocked, in the sandbox
+      const r = await env.ASSETS.fetch(new Request(new URL('/Demo' + url.search, url), request));
+      const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
+    }
     const pretty = p.match(/^\/(forge|play|tv)(?:-([a-z]{2}))?\/?$/);
     const pageFile = pretty ? (pretty[1] === 'forge' ? 'GrandForge' : 'Player') + (pretty[2] ? '.' + pretty[2] : '') : '';
     const dmJs = /^\/dm\/[a-f0-9]{16}\.js$/.test(p);

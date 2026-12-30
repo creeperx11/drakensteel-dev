@@ -26,7 +26,7 @@ const {chromium}=require('playwright');
  const b=await chromium.launch();const c=await b.newContext({viewport:{width:1400,height:900}});const p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));
  await p.goto('file://'+ROOT+'core/GrandForge.html');await p.waitForTimeout(3500);
  const o=await p.evaluate(async()=>{const w=t=>new Promise(r=>setTimeout(r,t));const res={};let next={ok:false,ended:true,tier:'full',portal:'https://shop.example/billing',buy:'https://shop.example/full'};
-  window.SITE={ready:Promise.resolve({license:1}),license:async()=>next,licenseInfo:async()=>({on:1,trial:14,promo:'Founder price',buy:'https://shop.example/full',portal:'https://shop.example/billing'})};
+  window.SITE={ready:Promise.resolve({license:1}),relayUrl:()=>'wss://relay.invalid/t',license:async()=>next,licenseInfo:async()=>({on:1,trial:14,promo:'Founder price',buy:'https://shop.example/full',portal:'https://shop.example/billing'})};
   localStorage.setItem(LICK,JSON.stringify({key:'ABCD-1234-EFGH-5678',exp:Date.now()-1000,tier:'full'}));licGate();await w(400);
   const L1=licState();res.lapsed={T:U6T,ended:!!L1.ended,key:L1.key,dlg:/subscription has ended/i.test(document.body.innerText),renew:!!document.querySelector('a[href="https://shop.example/billing"]')};closeEb();
   // reload soon after: no new check, still Free, no second dialog

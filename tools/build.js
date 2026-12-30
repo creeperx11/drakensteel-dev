@@ -765,6 +765,8 @@ if (left.length) { console.log('CORE EDITION STILL NAMES THE SETTING:\n  ' + lef
 
 // The rest of the core site: the same app files as the full site (no map, no extension yet).
 ['sw.js', 'manifest-player.webmanifest', 'manifest-dm.webmanifest', 'version.json'].forEach(n => fs.copyFileSync(path.join(ROOT, n), path.join(coreDir, n)));
-fs.writeFileSync(path.join(coreDir, 'index.html'), coreText(fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')));
+fs.writeFileSync(path.join(coreDir, 'index.html'), coreText(fs.readFileSync(path.join(ROOT, 'tools', 'index-core.html'), 'utf8')));
 fs.mkdirSync(path.join(coreDir, 'icons'), { recursive: true });
 fs.readdirSync(path.join(ROOT, 'icons')).forEach(n => fs.copyFileSync(path.join(ROOT, 'icons', n), path.join(coreDir, 'icons', n)));
+// The public demo at drakensteel.com/demo is the sellable edition (it unlocks itself there, in the sandbox).
+fs.copyFileSync(path.join(coreDir, 'GrandForge.html'), path.join(ROOT, 'Demo.html'));
