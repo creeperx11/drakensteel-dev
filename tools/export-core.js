@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /*
  * Writes the sellable (core) edition as its own source tree, for the private product repo.
- *   node tools/export-core.js /path/to/grand-forge-core
+ *   node tools/export-core.js /path/to/drakensteel-core
  * The copy has no setting code: marked spans are cut, core-shims.js is inlined, stray names
  * are rewritten, and every file is checked for setting names and for the owner's site before
  * it is written. Its build (node tools/build.js) makes GrandForge.html and Player.html.

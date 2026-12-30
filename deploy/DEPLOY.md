@@ -29,11 +29,11 @@ The forge is a static site. nginx only serves the pages. Players still connect t
 2. Get the forge files. In a terminal (PowerShell on Windows):
 
    ```bash
-   git clone https://github.com/creeperx11/dnd-forge.git
+   git clone https://github.com/creeperx11/drakensteel.git
    ```
 
    ```bash
-   cd dnd-forge/deploy
+   cd drakensteel/deploy
    ```
 
 3. Start it:
@@ -142,7 +142,7 @@ Log out and back in so the group change applies.
 ### Step 4: Get the forge and set it up
 
 ```bash
-git clone https://github.com/creeperx11/dnd-forge.git && cd dnd-forge/deploy
+git clone https://github.com/creeperx11/drakensteel.git && cd drakensteel/deploy
 ```
 
 ```bash

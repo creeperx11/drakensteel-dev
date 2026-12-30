@@ -1,7 +1,7 @@
 # DRAKENSTEEL: one-step Docker Desktop setup for Windows.
 #
 # Open PowerShell (normal, not admin) and run:
-#   irm https://raw.githubusercontent.com/creeperx11/dnd-forge/main/deploy/setup-windows.ps1 | iex
+#   irm https://raw.githubusercontent.com/creeperx11/drakensteel/main/deploy/setup-windows.ps1 | iex
 #
 # What it does (run it again any time; it skips what is already done):
 #   1. Installs Docker Desktop with its program and data on D: (asks for admin once,
@@ -66,11 +66,11 @@ function Start-GrandForge {
     Say "Downloading the latest forge to $forge..."
     $zip = Join-Path $env:TEMP 'dnd-forge.zip'
     $tmp = Join-Path $env:TEMP 'dnd-forge-unzip'
-    Invoke-WebRequest 'https://github.com/creeperx11/dnd-forge/archive/refs/heads/main.zip' -OutFile $zip -UseBasicParsing
+    Invoke-WebRequest 'https://github.com/creeperx11/drakensteel/archive/refs/heads/main.zip' -OutFile $zip -UseBasicParsing
     if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
     Expand-Archive $zip $tmp -Force
     New-Item -ItemType Directory -Force -Path $forge | Out-Null
-    Copy-Item (Join-Path $tmp 'dnd-forge-main\*') $forge -Recurse -Force
+    Copy-Item (Join-Path $tmp 'drakensteel-main\*') $forge -Recurse -Force
     Remove-Item $tmp, $zip -Recurse -Force
 
     # 4. Build and start the forge.
