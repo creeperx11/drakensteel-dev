@@ -327,3 +327,20 @@ Paddle is the merchant of record (it collects sales tax and VAT). Pages it check
 Notification destination: URL `https://drakensteel.com/api/paddle`, events `subscription.created`, `subscription.updated`,
 `subscription.activated`, `subscription.canceled`, `subscription.past_due`, `subscription.paused`, `subscription.resumed`,
 `subscription.trialing`. Checkout settings → Website approval: add drakensteel.com. Default payment link: `https://drakensteel.com/account`.
+
+### Gumroad (used whenever a GUMROAD_PRODUCT_URL* is set; wins over Paddle, Lemon Squeezy and Stripe)
+
+Two membership products, each with Monthly and Yearly prices: DRAKENSTEEL Basic ($8 / $80) and DRAKENSTEEL Full DM ($15 / $150).
+Gumroad is the merchant of record (it collects sales tax and VAT). Set on the drakensteel worker:
+
+| Name | Type | Value |
+|---|---|---|
+| GUMROAD_PRODUCT_URL_BASIC | Text | the Basic product link, `https://NAME.gumroad.com/l/...` |
+| GUMROAD_PRODUCT_URL_FULL | Text | the Full DM product link |
+| GUMROAD_SELLER_ID | Text | optional: your seller id (shown in Settings → Advanced next to Ping) |
+| GUMROAD_PING_KEY | Secret | any long random text (it becomes part of the notice address) |
+| GUMROAD_ACCESS_TOKEN | Secret | Settings → Advanced → Applications → create an application → Generate access token |
+
+Then open `https://drakensteel.com/api/gumroad/setup?key=YOUR_PING_KEY` once: it registers the sale, refund, cancellation,
+subscription_updated, subscription_ended and subscription_restarted notices to `/api/gumroad`. Every sale notice is checked
+back with Gumroad's API before it counts, so a forged notice does nothing.

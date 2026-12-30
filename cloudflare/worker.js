@@ -135,7 +135,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, paddleMissing: ['PADDLE_CLIENT_TOKEN', 'PADDLE_PRICE_BASIC_MONTHLY', 'PADDLE_PRICE_BASIC_YEARLY', 'PADDLE_PRICE_FULL_MONTHLY', 'PADDLE_PRICE_FULL_YEARLY', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_API_KEY'].filter(k => /PRICE/.test(k) ? !paddlePrice(env, /BASIC/.test(k) ? 'basic' : 'full', /YEARLY/.test(k) ? 'y' : 'm') : !String(env[k] || '').trim()), billing: paddleOn(env) && env.PADDLE_WEBHOOK_SECRET ? 'paddle' : lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, gumroadMissing: gumOn(env) ? ['GUMROAD_PING_KEY', 'GUMROAD_ACCESS_TOKEN'].filter(k => !String(env[k] || '').trim()) : undefined, paddleMissing: ['PADDLE_CLIENT_TOKEN', 'PADDLE_PRICE_BASIC_MONTHLY', 'PADDLE_PRICE_BASIC_YEARLY', 'PADDLE_PRICE_FULL_MONTHLY', 'PADDLE_PRICE_FULL_YEARLY', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_API_KEY'].filter(k => /PRICE/.test(k) ? !paddlePrice(env, /BASIC/.test(k) ? 'basic' : 'full', /YEARLY/.test(k) ? 'y' : 'm') : !String(env[k] || '').trim()), billing: gumOn(env) && env.GUMROAD_PING_KEY && env.GUMROAD_ACCESS_TOKEN ? 'gumroad' : paddleOn(env) && env.PADDLE_WEBHOOK_SECRET ? 'paddle' : lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -220,6 +220,8 @@ export default {
     if (p === '/api/stripe') return handleStripe(request, env);
     if (p === '/api/lemon') return handleLemon(request, env);
     if (p === '/api/paddle') return handlePaddle(request, env);
+    if (p === '/api/gumroad') return handleGumroad(request, env, url);
+    if (p === '/api/gumroad/setup') return gumSetup(request, env, url);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     if (/^\/p\/[a-f0-9]{16}\.js$/.test(p)) { const r = await env.ASSETS.fetch(request); const o = new Response(r.body, r); o.headers.set('Cache-Control', 'public, max-age=31536000, immutable'); return o; }
@@ -830,6 +832,17 @@ async function handleAccount(request, env, url) {
     return json({ ok: 1 });
   }
   if (op === 'checkout' && request.method === 'POST') {
+    if (gumOn(env)) { // Gumroad: send the buyer to the product page; the sale notice links the plan to this account
+      const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', base = gumLink(env, tier);
+      if (!base) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
+      const pn = planNow(u, env);
+      if (pn.active && u.plan && u.plan.provider === 'gumroad' && pn.status !== 'cancelled') {
+        if (u.plan.tier === (tier === 'basic' ? 1 : 2) && u.plan.period === period) return json({ error: 'You\u2019re already on that plan.' }, 400);
+        return json({ error: 'To switch plans, cancel your current one with Manage billing first, then choose the new plan here. You keep what you paid for until it ends.' }, 409);
+      }
+      const q = new URLSearchParams({ wanted: 'true', email: u.email, account: u.id, recurrence: period === 'y' ? 'yearly' : 'monthly' });
+      return json({ url: base + (base.includes('?') ? '&' : '?') + q.toString() });
+    }
     if (paddleOn(env)) { // Paddle: the account page opens Paddle's checkout over the page; plan changes for payers go straight to Paddle
       const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', price = paddlePrice(env, tier, period);
       if (!price) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
@@ -875,6 +888,7 @@ async function handleAccount(request, env, url) {
     catch (e) { return json({ error: 'The checkout couldn\u2019t open: ' + e.message }, 502); }
   }
   if (op === 'portal' && request.method === 'POST') {
+    if (u.plan && u.plan.provider === 'gumroad') return u.plan.sub ? json({ url: 'https://app.gumroad.com/subscriptions/' + encodeURIComponent(u.plan.sub) + '/manage' }) : json({ error: 'Use the link in your Gumroad receipt email to manage your plan.' }, 400);
     if (u.plan && u.plan.provider === 'paddle') {
       if (!env.PADDLE_API_KEY || !u.plan.customer) return json({ error: 'The billing page isn\u2019t available right now. Use the link in your Paddle receipt email.' }, 503);
       try { const r = await paddleApi(env, 'customers/' + encodeURIComponent(u.plan.customer) + '/portal-sessions', 'POST', u.plan.sub ? { subscription_ids: [u.plan.sub] } : {}); const g = r.data && r.data.urls && r.data.urls.general; if (g && g.overview) return json({ url: g.overview }); }
@@ -888,7 +902,8 @@ async function handleAccount(request, env, url) {
   }
   return json({ error: 'unknown' }, 404);
 }
-function checkoutReady(env) { if (paddleOn(env)) return { fullM: !!paddlePrice(env, 'full', 'm'), fullY: !!paddlePrice(env, 'full', 'y'), basicM: !!paddlePrice(env, 'basic', 'm'), basicY: !!paddlePrice(env, 'basic', 'y'), provider: 'paddle' };
+function checkoutReady(env) { if (gumOn(env)) { const b = !!gumLink(env, 'basic'), f = !!gumLink(env, 'full'); return { fullM: f, fullY: f, basicM: b, basicY: b, provider: 'gumroad' }; }
+  if (paddleOn(env)) return { fullM: !!paddlePrice(env, 'full', 'm'), fullY: !!paddlePrice(env, 'full', 'y'), basicM: !!paddlePrice(env, 'basic', 'm'), basicY: !!paddlePrice(env, 'basic', 'y'), provider: 'paddle' };
   if (lemonOn(env)) return { fullM: !!lemonLink(env, 'full', 'm'), fullY: !!lemonLink(env, 'full', 'y'), basicM: !!lemonLink(env, 'basic', 'm'), basicY: !!lemonLink(env, 'basic', 'y'), provider: 'lemon' };
   const k = !!env.STRIPE_SECRET_KEY; return { fullM: k && !!priceOf(env, 'full', 'm'), fullY: k && !!priceOf(env, 'full', 'y'), basicM: k && !!priceOf(env, 'basic', 'm'), basicY: k && !!priceOf(env, 'basic', 'y') }; }
 // Stripe tells us about every subscription change here (signed with STRIPE_WEBHOOK_SECRET).
@@ -923,6 +938,97 @@ async function handleStripe(request, env) {
   };
   if (o.cancel_at_period_end && plan.status === 'active') plan.status = 'cancelled';
   return json(await send({ id: String((o.metadata && o.metadata.account) || ''), customer: plan.customer, plan }));
+}
+// ---- Gumroad (merchant of record: it handles sales tax and VAT) ----
+// GUMROAD_PRODUCT_URL_BASIC / GUMROAD_PRODUCT_URL_FULL (text: the membership product links, https://NAME.gumroad.com/l/...),
+// or one GUMROAD_PRODUCT_URL whose tiers are named "Basic" and "Full DM"; GUMROAD_PING_KEY (secret: any long random text, part
+// of the notice address); GUMROAD_ACCESS_TOKEN (secret: from a Gumroad application, used to check every sale with Gumroad and
+// to register the notices). Open /api/gumroad/setup?key=GUMROAD_PING_KEY once to register them. Wins over Paddle, Lemon, Stripe.
+const GUM_RE = /^https:\/\/([a-z0-9-]+\.)?gumroad\.com\/l\/[A-Za-z0-9_-]+\/?$/;
+function gumLink(env, tier) { const v = String(env['GUMROAD_PRODUCT_URL_' + (tier === 'basic' ? 'BASIC' : 'FULL')] || env.GUMROAD_PRODUCT_URL || '').trim(); return GUM_RE.test(v) ? v.replace(/\/$/, '') : ''; }
+function gumOn(env) { return !!(gumLink(env, 'basic') || gumLink(env, 'full')); }
+const GUM_EVENTS = ['sale', 'refund', 'cancellation', 'subscription_updated', 'subscription_ended', 'subscription_restarted'];
+function gumTier(env, productId, permalink, variantText) {
+  const ids = licIds(env.GUMROAD_PRODUCTS_BASIC);
+  if (productId && ids.includes(String(productId)) || permalink && ids.includes(String(permalink))) return 1;
+  const bl = gumLink(env, 'basic'), fl = gumLink(env, 'full');
+  if (bl && fl && bl !== fl && permalink) { if (bl.endsWith('/l/' + permalink)) return 1; if (fl.endsWith('/l/' + permalink)) return 2; }
+  return /basic/i.test(String(variantText || '')) ? 1 : 2;
+}
+async function gumApi(env, path, method, form) {
+  const u = 'https://api.gumroad.com/v2/' + path, body = new URLSearchParams(Object.assign({ access_token: String(env.GUMROAD_ACCESS_TOKEN).trim() }, form || {}));
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(method === 'GET' || !method ? u + '?' + body : u, method && method !== 'GET' ? { method, body } : {});
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.success !== false) return j;
+      last = new Error(j.message || 'Gumroad error ' + r.status); if (r.status < 500) throw last;
+    } catch (e) { last = e; if (!/Gumroad error 5|fetch|network/i.test(e.message || '') && e.name !== 'TypeError') throw e; }
+    await new Promise(x => setTimeout(x, 300 * (i + 1) * (i + 1)));
+  }
+  throw last;
+}
+function gumAdd(iso, period) { const d = new Date(iso && Date.parse(iso) ? iso : Date.now()); if (period === 'y') d.setUTCFullYear(d.getUTCFullYear() + 1); else d.setUTCMonth(d.getUTCMonth() + 1); return d.toISOString(); }
+async function handleGumroad(request, env, url) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  const key = String(env.GUMROAD_PING_KEY || '').trim();
+  if (!key || !env.GUMROAD_ACCESS_TOKEN || !env.ACCOUNTS) return json({ error: 'not set up' }, 503);
+  if (!sameText(url.searchParams.get('key') || '', key)) return json({ error: 'bad key' }, 401);
+  let f = {};
+  const ct = request.headers.get('Content-Type') || '';
+  try { if (/json/i.test(ct)) f = await request.json(); else { const fd = await request.formData(); for (const [k, v] of fd) f[k] = String(v); } } catch (e) { return json({ error: 'bad body' }, 400); }
+  if (env.GUMROAD_SELLER_ID && f.seller_id && String(f.seller_id) !== String(env.GUMROAD_SELLER_ID).trim()) return json({ error: 'wrong seller' }, 403);
+  const ev = String(url.searchParams.get('ev') || f.resource_name || 'sale');
+  const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+  const put = async body => (await A.fetch(new Request('https://acct/plan', { method: 'POST', body: JSON.stringify(body) }))).json();
+  const subId = String(f.subscription_id || '');
+  if (ev === 'sale') {
+    if (!f.sale_id) return json({ ok: 1, ignored: 'no sale id' });
+    let s; // never trust the notice itself: ask Gumroad about this sale
+    try { const j = await gumApi(env, 'sales/' + encodeURIComponent(f.sale_id)); s = j.sale; } catch (e) { return json({ error: 'could not check the sale: ' + e.message }, 502); }
+    if (!s) return json({ error: 'unknown sale' }, 404);
+    const sub = String(s.subscription_id || subId || '');
+    if (!sub) return json({ ok: 1, ignored: 'not a membership' });
+    const variantText = typeof s.variants === 'object' && s.variants ? Object.values(s.variants).join(' ') : String(s.variants_and_quantity || s.variants || f['variants[Tier]'] || '');
+    const period = /year|annual/i.test(String(s.recurrence || f.recurrence || '')) ? 'y' : 'm', tier = gumTier(env, s.product_id || f.product_id, s.product_permalink || f.product_permalink, variantText);
+    const when = s.created_at || f.sale_timestamp || new Date().toISOString();
+    const refunded = s.refunded === true || String(s.refunded) === 'true' || s.chargebacked === true;
+    const plan = { provider: 'gumroad', sub, customer: 'gs:' + sub, status: refunded ? 'expired' : 'active', tier, period, price: 'gumroad:' + tier + period, renews: refunded ? '' : gumAdd(when, period), ends: refunded ? new Date().toISOString() : '', trialEnds: '', at: Date.now(), evAt: Date.parse(when) / 1000 || Date.now() / 1000 };
+    const account = String(f['url_params[account]'] || (f.url_params && f.url_params.account) || '');
+    return json(await put({ id: account, customer: plan.customer, email: String(s.email || s.purchaser_email || f.email || '').toLowerCase(), plan }));
+  }
+  if (!subId) return json({ ok: 1, ignored: ev });
+  const now = Date.now() / 1000;
+  let patch = null;
+  if (ev === 'cancellation') patch = { status: 'cancelled' };
+  else if (ev === 'subscription_ended') patch = { status: 'expired', ends: new Date().toISOString(), renews: '' };
+  else if (ev === 'subscription_restarted') patch = { status: 'active', ends: '' };
+  else if (ev === 'refund') patch = String(f.refunded) === 'true' || f.refunded === true ? { status: 'expired', ends: new Date().toISOString(), renews: '' } : null;
+  else if (ev === 'subscription_updated') {
+    const tn = f['new_plan[tier][name]'] || (f.new_plan && f.new_plan.tier && f.new_plan.tier.name) || '', rc = f['new_plan[recurrence]'] || (f.new_plan && f.new_plan.recurrence) || '';
+    patch = {}; if (tn) patch.tier = /basic/i.test(tn) ? 1 : 2; if (rc) patch.period = /year|annual/i.test(rc) ? 'y' : 'm';
+    if (!Object.keys(patch).length) patch = null; else patch.price = 'gumroad:' + (patch.tier || '') + (patch.period || '');
+  }
+  if (!patch) return json({ ok: 1, ignored: ev });
+  patch.evAt = now;
+  return json(await put({ customer: 'gs:' + subId, patch }));
+}
+async function gumSetup(request, env, url) {
+  const key = String(env.GUMROAD_PING_KEY || '').trim();
+  if (!key || !env.GUMROAD_ACCESS_TOKEN) return json({ error: 'Set GUMROAD_PING_KEY and GUMROAD_ACCESS_TOKEN first.' }, 503);
+  if (!sameText(url.searchParams.get('key') || '', key)) return json({ error: 'bad key' }, 401);
+  const out = {};
+  for (const ev of GUM_EVENTS) {
+    const post = url.origin + '/api/gumroad?key=' + encodeURIComponent(key) + '&ev=' + ev;
+    try {
+      const have = await gumApi(env, 'resource_subscriptions', 'GET', { resource_name: ev });
+      if ((have.resource_subscriptions || []).some(x => x.post_url === post)) { out[ev] = 'already on'; continue; }
+      await gumApi(env, 'resource_subscriptions', 'PUT', { resource_name: ev, post_url: post });
+      out[ev] = 'on';
+    } catch (e) { out[ev] = 'failed: ' + e.message; }
+  }
+  return json({ ok: 1, notices: out });
 }
 // ---- Paddle (merchant of record: it handles sales tax and VAT) ----
 // PADDLE_CLIENT_TOKEN (text, the public client-side token), PADDLE_ENV ("sandbox" while testing), PADDLE_API_KEY (secret),
@@ -1082,7 +1188,11 @@ export class Accounts {
       if (!email && a.email && (await user(a.email))) email = a.email;
       if (!email) { if (a.email && a.plan) await st.put('p:' + a.email, a.plan); return ok({ ok: 1, parked: !!a.email }); } // linked when they sign up
       const u = await user(email); if (!u) return ok({ ok: 1 });
-      if (a.patch) { u.plan = Object.assign({}, u.plan || { status: 'incomplete', tier: 0 }, a.patch); }
+      if (a.patch) {
+        if (a.patch.evAt && u.plan && (u.plan.evAt || 0) > a.patch.evAt) return ok({ ok: 1, stale: 1 });
+        if (a.patch.status === 'cancelled' && !a.patch.ends) { a.patch.ends = (u.plan && u.plan.renews) || new Date(Date.now() + 30 * 864e5).toISOString(); a.patch.renews = ''; }
+        u.plan = Object.assign({}, u.plan || { status: 'incomplete', tier: 0 }, a.patch);
+      }
       else if (u.plan && u.plan.sub === a.plan.sub && (u.plan.evAt || 0) > (a.plan.evAt || 0)) return ok({ ok: 1, stale: 1 }); // an older Stripe event arriving late
       else { const keepTier = u.plan && u.plan.sub === a.plan.sub && !a.plan.price ? u.plan.tier : null; u.plan = Object.assign({}, a.plan); if (keepTier != null) u.plan.tier = keepTier; }
       const c = u.plan.customer; if (c) await st.put('c:' + c, email);
