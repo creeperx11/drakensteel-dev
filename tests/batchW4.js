@@ -6,6 +6,7 @@ if(!crypto.subtle.timingSafeEqual)crypto.subtle.timingSafeEqual=(a,b)=>a.length=
  const M=await import('file://'+tmp);fs.unlinkSync(tmp);const W=M.default;
  const env={DM_PASSWORD:'hunter2-forge',ASSETS:{fetch:async r=>new Response('PAGE '+new URL(r.url).pathname,{headers:{'Content-Type':'text/html'}})}};
  const go=(path,init)=>W.fetch(new Request('https://drakensteel.com'+path,init),env,{waitUntil(){}});
+ {const c=await go('/creator');ck('creator needs login',c.status===302&&c.headers.get('Location')==='/login?next=%2Fcreator');}
  let r=await go('/forge');ck('forge redirects to login',r.status===302&&r.headers.get('Location')==='/login?next=%2Fforge');ck('no browser popup',!r.headers.get('WWW-Authenticate'));
  r=await go('/login?next=%2Fforge');const page=await r.text();ck('login page',r.status===200&&/Sign in to your DM forge/.test(page)&&/name="password"/.test(page));
  const form=(pw,next)=>{const f=new URLSearchParams({password:pw,next:next||'/forge',remember:'on'});return{method:'POST',body:f,headers:{'Content-Type':'application/x-www-form-urlencoded'}}};

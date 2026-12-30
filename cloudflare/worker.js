@@ -79,7 +79,7 @@ async function dmAllowed(request, env) {
   const passOk = sameText(dec.slice(i + 1), pw);
   return userOk && passOk;
 }
-function safeNext(n) { return /^\/(forge|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
+function safeNext(n) { return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
 function loginPage(next, bad) {
   const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" href="/favicon.ico"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
@@ -110,7 +110,7 @@ async function handleLogin(request, env, url) {
   if (request.method === 'POST') {
     let f; try { f = await request.formData(); } catch (e) { return html(loginPage('/forge', true), 400); }
     const next = safeNext(String(f.get('next') || ''));
-    if (!sameText(String(f.get('password') || ''), env.DM_PASSWORD)) {
+    if (!sameText(String(f.get('password') || '').trim(), String(env.DM_PASSWORD).trim())) {
       await new Promise(r => setTimeout(r, 800)); // slow down guessing
       return html(loginPage(next, true), 401);
     }
@@ -181,11 +181,11 @@ export default {
       const r = await env.ASSETS.fetch(new Request(new URL('/Demo' + url.search, url), request));
       const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
     }
-    const pretty = p.match(/^\/(forge|play|tv)(?:-([a-z]{2}))?\/?$/);
-    const pageFile = pretty ? (pretty[1] === 'forge' ? 'GrandForge' : 'Player') + (pretty[2] ? '.' + pretty[2] : '') : '';
+    const pretty = p.match(/^\/(forge|creator|play|tv)(?:-([a-z]{2}))?\/?$/);
+    const pageFile = pretty ? (pretty[1] === 'forge' || pretty[1] === 'creator' ? 'GrandForge' : 'Player') + (pretty[2] ? '.' + pretty[2] : '') : '';
     const dmJs = /^\/dm\/[a-f0-9]{16}\.js$/.test(p);
     const assetReq = () => pageFile ? new Request(new URL('/' + pageFile + url.search, url), request) : request;
-    if (pageFile && pretty[1] !== 'forge') {
+    if (pageFile && pretty[1] !== 'forge' && pretty[1] !== 'creator') {
       const r = await env.ASSETS.fetch(assetReq());
       if (r.status === 404) return env.ASSETS.fetch(request);
       const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;

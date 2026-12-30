@@ -20,5 +20,5 @@ const q=await b.newPage({viewport:{width:420,height:860}});q.on('pageerror',x=>e
 Object.assign(o,await q.evaluate(()=>({phone:/Únete a la mesa/.test(document.body.innerText),langPick:/Language \/ Idioma/.test(dispHtml())})));
 const t=await b.newPage({viewport:{width:1600,height:900}});t.on('pageerror',x=>errs.push('tv:'+x.message));await t.goto('file://'+ROOT+'Player.es.html?tv');await t.waitForTimeout(2500);o.tv=await t.evaluate(()=>document.body.classList.contains('tv'));
 // the worker locks the Spanish DM page like the English one
-const W=fs.readFileSync(__P.join(__dirname,'..','cloudflare','worker.js'),'utf8');o.lock=W.includes('if (dmJs || pageFile)')&&W.includes("(forge|play|tv)(?:-([a-z]{2}))?")&&W.includes("pretty[1] === 'forge' ? 'GrandForge' : 'Player'")&&W.includes("(GrandForge|Player)(?:\\.([a-z]{2}))?");
+const W=fs.readFileSync(__P.join(__dirname,'..','cloudflare','worker.js'),'utf8');o.lock=W.includes('if (dmJs || pageFile)')&&W.includes("(forge|creator|play|tv)(?:-([a-z]{2}))?")&&W.includes("pretty[1] === 'forge' || pretty[1] === 'creator' ? 'GrandForge' : 'Player'")&&W.includes("(GrandForge|Player)(?:\\.([a-z]{2}))?");
 console.log(JSON.stringify(o));Object.keys(o).forEach(k=>{if(o[k]!==true)bad.push(k)});console.log(bad.length?'FAIL '+bad.join(', '):'pass');console.log('errs',JSON.stringify(errs));await b.close()})();
