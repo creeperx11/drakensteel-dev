@@ -82,7 +82,7 @@ async function dmAllowed(request, env) {
 function safeNext(n) { return /^\/(forge|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
 function loginPage(next, bad) {
   const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
+  return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" href="/favicon.ico"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
     + '*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(closest-side at 50% 0,rgba(225,29,72,.22),transparent 70%),#09090b;color:#f4f4f5;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px}'
     + '.card{width:100%;max-width:400px;background:#16161a;border:1px solid #26262c;border-radius:20px;padding:34px 30px;box-shadow:0 30px 90px -30px rgba(225,29,72,.45)}'
     + '.logo{display:block;text-align:center;font:600 24px Georgia,serif;letter-spacing:.22em;color:#fff;text-decoration:none;margin-bottom:6px}.logo b{color:#e11d48;font-weight:600}'
