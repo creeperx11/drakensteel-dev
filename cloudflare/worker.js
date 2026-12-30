@@ -212,6 +212,7 @@ export default {
     if (m) return handleLink(request, env, m[1], url);
     m = p.match(/^\/api\/bot\/([0-9a-f]{32})(?:\/(code))?$/);
     if (m) return handleBot(request, env, m[1], m[2]);
+    if (p.startsWith('/api/discord')) ['DISCORD_PUBLIC_KEY', 'DISCORD_APP_ID', 'DISCORD_BOT_TOKEN'].forEach(k => { if (typeof env[k] === 'string') env[k] = env[k].trim(); });
     if (p === '/api/discord') return handleDiscord(request, env);
     if (p === '/api/discord/register') return handleDiscordRegister(request, env);
     if (p === '/api/report') return handleReport(request, env, url);
