@@ -284,7 +284,7 @@ Set these on the **drakensteel** worker (Cloudflare → Workers → drakensteel 
 | STRIPE_PRICE_BASIC_MONTHLY | Text | price id of Basic, $8/month |
 | STRIPE_PRICE_BASIC_YEARLY | Text | price id of Basic, $80/year |
 | STRIPE_TRIAL_DAYS | Text | optional, e.g. 7 |
-| STRIPE_TAX | Text | optional: `off` to stop Stripe Tax (on by default) |
+| STRIPE_TAX | Text | optional: `on` to charge tax with Stripe Tax (off by default; set up Settings → Tax first) |
 | RESEND_API_KEY | Secret | for "forgot password" emails (resend.com) |
 | MAIL_FROM | Text | e.g. `DRAKENSTEEL <no-reply@drakensteel.com>` |
 | OWNER_EMAILS | Text | your own email, always Full |

@@ -713,7 +713,7 @@ export class Board {
 //   POST /api/stripe                            Stripe webhook (secret STRIPE_WEBHOOK_SECRET)
 // Settings: STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET (secrets), STRIPE_PRICE_FULL_MONTHLY,
 //   STRIPE_PRICE_FULL_YEARLY, STRIPE_PRICE_BASIC_MONTHLY, STRIPE_PRICE_BASIC_YEARLY (price ids, price_...),
-//   STRIPE_TRIAL_DAYS (optional), STRIPE_TAX (on unless "off": Stripe Tax on every checkout), RESEND_API_KEY (secret) and MAIL_FROM for the "forgot password"
+//   STRIPE_TRIAL_DAYS (optional), STRIPE_TAX ("on" for Stripe Tax on every checkout; off by default), RESEND_API_KEY (secret) and MAIL_FROM for the "forgot password"
 //   email, OWNER_EMAILS (comma list, always Full). License keys (/api/license) keep working beside this.
 const ACCT_COOKIE = 'ds_acct', ACCT_DAYS = 60, EMAIL_RE = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
 const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -837,7 +837,7 @@ async function handleAccount(request, env, url) {
       success_url: url.origin + '/account?paid=1', cancel_url: url.origin + '/account', allow_promotion_codes: 'true',
       'subscription_data[metadata][account]': u.id, 'metadata[account]': u.id };
     if (u.plan && u.plan.customer) { f.customer = u.plan.customer; f['customer_update[address]'] = 'auto'; f['customer_update[name]'] = 'auto'; } else f.customer_email = u.email;
-    if (env.STRIPE_TAX !== 'off') { // Stripe Tax: works out and collects sales tax / VAT from the buyer's address (turn Stripe Tax on in the dashboard first)
+    if (env.STRIPE_TAX === 'on') { // Stripe Tax: works out and collects sales tax / VAT from the buyer's address (turn Stripe Tax on in the dashboard first)
       f['automatic_tax[enabled]'] = 'true'; f.billing_address_collection = 'required'; f['tax_id_collection[enabled]'] = 'true';
     }
     const trial = Math.max(0, Math.min(60, parseInt(env.STRIPE_TRIAL_DAYS || '0', 10) || 0));

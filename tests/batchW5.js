@@ -26,7 +26,8 @@ if(!crypto.subtle.timingSafeEqual)crypto.subtle.timingSafeEqual=(a,b)=>a.length=
  const uid=mem.get('u:dm@example.com').id;
  [r,j]=await go('/api/account/checkout',{tier:'full',period:'y'});const cs=stripeCalls.find(c=>c[0]==='checkout/sessions');
  ck('checkout url',j&&j.url==='https://checkout.stripe.com/c/pay/cs_test_1');ck('checkout uses yearly Full price',cs&&cs[1]['line_items[0][price]']==='price_fy'&&cs[1].mode==='subscription');
- ck('checkout tied to account',cs&&cs[1].client_reference_id===uid&&cs[1].customer_email==='dm@example.com'&&cs[1]['subscription_data[metadata][account]']===uid);ck('stripe tax on',cs&&cs[1]['automatic_tax[enabled]']==='true'&&cs[1].billing_address_collection==='required');ck('secret key sent only to stripe',cs&&cs[2]==='Bearer sk_test_x');
+ ck('checkout tied to account',cs&&cs[1].client_reference_id===uid&&cs[1].customer_email==='dm@example.com'&&cs[1]['subscription_data[metadata][account]']===uid);ck('no tax by default',cs&&!cs[1]['automatic_tax[enabled]']&&!cs[1].billing_address_collection);ck('secret key sent only to stripe',cs&&cs[2]==='Bearer sk_test_x');
+ env.STRIPE_TAX='on';{const n0=stripeCalls.length;await go('/api/account/checkout',{tier:'basic',period:'m'});const c2=stripeCalls.slice(n0).find(c=>c[0]==='checkout/sessions');ck('tax when switched on',c2&&c2[1]['automatic_tax[enabled]']==='true'&&c2[1].billing_address_collection==='required'&&c2[1]['line_items[0][price]']==='price_bm');}delete env.STRIPE_TAX;
  // webhook
  const hook=async(ev,secret)=>{const raw=JSON.stringify(ev),t=Math.floor(Date.now()/1000),sig=nodeCrypto.createHmac('sha256',secret||'whsec_test').update(t+'.'+raw).digest('hex');const rr=await W.fetch(new Request('https://drakensteel.com/api/stripe',{method:'POST',headers:{'Stripe-Signature':'t='+t+',v1='+sig},body:raw}),env,{});return rr.status};
  ck('forged webhook refused',await hook({type:'customer.subscription.created',data:{object:{}}},'wrong')===400);
