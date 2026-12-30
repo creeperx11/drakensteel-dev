@@ -93,7 +93,15 @@ export default {
     if (m) {
       if (!SPACE_RE.test(m[1]) || !DOC_RE.test(m[2])) return json({ error: 'bad name' }, 400);
       if (request.method !== 'GET' && request.method !== 'PUT') return json({ error: 'method' }, 405, { Allow: 'GET, PUT' });
-      return env.VAULT.get(env.VAULT.idFromName(m[1])).fetch(request);
+      const stub = env.VAULT.get(env.VAULT.idFromName(m[1]));
+      const r = await stub.fetch(request);
+      if (request.method !== 'GET' || r.status !== 404) return r;
+      // Moving house: a save not here yet is copied from the old worker the first time it is asked for.
+      const o = await fromOld(env, url, p);
+      if (!o || o.status !== 200) return r;
+      const body = await o.arrayBuffer();
+      try { await stub.fetch(new Request(request.url, { method: 'PUT', body, headers: { 'Content-Length': String(body.byteLength) } })); } catch (e) {}
+      return new Response(body, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': 'no-store', ...SEC_HEADERS } });
     }
 
     // Page addresses: /forge (DM), /play (players), /tv (table display); -es etc. for other languages.
@@ -414,11 +422,22 @@ function board(env, name, op, args) { return env.BOARD.get(env.BOARD.idFromName(
 function cleanName(t, n) { return String(t || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/https?:\/\/\S+/gi, '').replace(/\s+/g, ' ').trim().slice(0, n || 32); }
 function nInt(v, max) { v = Math.floor(+v || 0); return v < 0 ? 0 : v > max ? max : v; }
 
+/* The old worker (env.OLD_ORIGIN, e.g. https://grandforge.<account>.workers.dev) still holds what was saved
+   before the move. Reads that find nothing here ask it once; when it is gone, they just find nothing. */
+async function fromOld(env, url, path) {
+  const o = String(env.OLD_ORIGIN || '').replace(/\/+$/, '');
+  if (!/^https:\/\//.test(o)) return null;
+  try { if (new URL(o).host === url.host) return null; return await fetch(o + path, { headers: { 'X-Forge-Copy': '1' }, signal: AbortSignal.timeout(4000) }); } catch (e) { return null; }
+}
+async function oldJson(env, url, path) { const r = await fromOld(env, url, path); if (!r || !r.ok) return null; try { return await r.json(); } catch (e) { return null; } }
+
 async function handleLeague(request, env, url) {
   if (request.method === 'GET') {
     const s = url.searchParams.get('s') || new Date().toISOString().slice(0, 7);
     if (!SEASON_RE.test(s)) return json({ error: 'bad season' }, 400);
-    return json(await board(env, 'league:' + s, 'top', {}));
+    const top = await board(env, 'league:' + s, 'top', {});
+    if (!top.n) { const o = await oldJson(env, url, '/api/league?s=' + s); if (o && o.n) return json(o); }
+    return json(top);
   }
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   let b; try { b = await request.json(); } catch (e) { return json({ error: 'bad json' }, 400); }
@@ -431,7 +450,15 @@ async function handleLeague(request, env, url) {
 }
 
 async function handleLink(request, env, room, url) {
-  if (request.method === 'GET') return json(await board(env, 'link:' + room, 'read', { since: +url.searchParams.get('since') || 0 }));
+  if (request.method === 'GET') {
+    const since = +url.searchParams.get('since') || 0, here = await board(env, 'link:' + room, 'read', { since });
+    const o = await oldJson(env, url, '/api/link/' + room + '?since=' + since);
+    if (o && Array.isArray(o.posts) && o.posts.length) {
+      const seen = new Set(here.posts.map(x => x.at + '|' + x.b));
+      here.posts = here.posts.concat(o.posts.filter(x => x && typeof x.b === 'string' && !seen.has(x.at + '|' + x.b))).sort((x, y) => x.at - y.at).slice(-100);
+    }
+    return json(here);
+  }
   if (request.method !== 'POST') return json({ error: 'method' }, 405);
   const t = await request.text();
   if (t.length > 16000 || !/^[A-Za-z0-9_-]+$/.test(t)) return json({ error: 'bad post' }, 400);

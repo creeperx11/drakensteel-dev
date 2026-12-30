@@ -17,7 +17,21 @@ The old file names (`GrandForge.html`, `Player.html`, `Player.html?tv`) forward 
 
 **Moving from the old address.** `grandforge.grandforge-dndforge.workers.dev` forwards to drakensteel.com. Saves live in each browser per address, so a browser that has a forge at the old address is asked once to **Move my forge to drakensteel.com**: it opens the new address and copies every save across (nothing is deleted at the old address). Browsers with nothing saved there are forwarded at once. Test: `tests/batchW2.js`.
 
-What keeps its old name on purpose: the Cloudflare worker (`grandforge`, renaming it would make a new worker without the cloud saves and relay), the browser save keys (`grandforge.*`), the table-code formula (`dndforge-…`, so tables on old and new pages still find each other), and the GitHub repositories.
+What keeps its old name on purpose: the browser save keys (`grandforge.*`), the table-code formula (`dndforge-…`, so tables on old and new pages still find each other), and the GitHub repositories.
+
+**The worker moved too.** The site now runs on a worker named **drakensteel** (`wrangler.jsonc`). The old **grandforge** worker stays up at its workers.dev address (`OLD_ORIGIN` in `wrangler.jsonc`) during the move:
+- a cloud save the new worker doesn't have yet is copied from the old one the first time someone opens it;
+- linked-table messages still waiting on the old worker are shown alongside the new ones;
+- this month's league is shown from the old worker until the new one has its own scores.
+
+When the old worker is deleted, all of this simply finds nothing. Wait at least three months, so everyone has opened their cloud saves once. Test: `tests/batchW3.js`.
+
+One-time setup in Cloudflare:
+1. **Workers & Pages → Create → Import a repository →** `creeperx11/dnd-forge`, branch **`live`**, and name the worker **drakensteel**.
+2. **Old worker grandforge → Settings → Domains & Routes:** remove `drakensteel.com`. Then **drakensteel → Settings → Domains & Routes → Add → Custom domain:** `drakensteel.com`.
+3. **drakensteel → Settings → Variables and secrets:** add again everything the old worker had (`DM_PASSWORD`, `DM_USER`, `GH_REPORT_TOKEN`, the `LICENSE_…` settings, the `DISCORD_…` settings). Secrets can't be copied, so type them in again.
+4. **Old worker grandforge → Settings → Build:** disconnect the repository, so it stops trying to build. Leave the worker itself running, and don't turn off its workers.dev address.
+5. **Discord** (if the bot is set up): channels linked with `/link` need linking once more on the new worker.
 
 ## Online at Cloudflare (free)
 
@@ -25,7 +39,7 @@ The forge runs at **https://drakensteel.com** as a Cloudflare Worker (`wrangler.
 
 - **The forge's own connection server.** DM, players and TV link through `/mqtt/…` on the same site first, and the public relays are kept as backups. Messages stay sealed with the table code, so the server can't read them.
 - **Cloud saves.** Click ☁ on the DM page (or the cloud button on the player page), then *Create a cloud code* (for example `FORGE-7KQ2-M9XP-4TCW-H3RV`). Type the same code on another device to restore. Everything is encrypted in the browser with that code before upload, so keep the code safe: lose it, and the save is gone. The DM can turn on auto-save every 15 minutes.
-- **DM page password.** In Cloudflare go to Workers & Pages → grandforge → Settings → Variables and secrets → Add, choose type **Secret**, name it `DM_PASSWORD` and give it a password. From then on, GrandForge.html asks for it (user name `dm`, or set a `DM_USER` variable). Player.html and the TV stay open.
+- **DM page password.** In Cloudflare go to Workers & Pages → drakensteel → Settings → Variables and secrets → Add, choose type **Secret**, name it `DM_PASSWORD` and give it a password. From then on, GrandForge.html asks for it (user name `dm`, or set a `DM_USER` variable). Player.html and the TV stay open.
 - **Installable app.** On a phone, use *Add to Home Screen*; on a computer, use the install icon in the address bar. The forge then opens like an app and still loads without internet (connecting to the table still needs internet).
 - **"New version" banner.** When a new version goes live, open pages offer a Reload button.
 - **Item share links.** Click 🔗 Share on an item (in the Armory or in a player's items) to copy a link. Anyone who opens it sees the item's picture and powers, with no table needed. The whole item is stored in the link itself.

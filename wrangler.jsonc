@@ -1,9 +1,10 @@
 // Cloudflare Worker for DRAKENSTEEL (site: drakensteel.com).
-// The worker keeps its name "grandforge": renaming it would make a new worker and lose its saved data.
+// The old worker "grandforge" keeps running at OLD_ORIGIN for a while: cloud saves, linked-table posts and
+// league scores not found here are read from it (cloud saves are copied over the first time).
 // Cloudflare builds this automatically from GitHub. The forge pages are the static
 // assets; cloudflare/worker.js adds the relay, cloud saves and the optional DM password.
 {
-  "name": "grandforge",
+  "name": "drakensteel",
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-06-01",
   "assets": {
@@ -26,5 +27,5 @@
   // Keep variables added in the Cloudflare dashboard (e.g. LICENSE_PROVIDER) when a push deploys.
   "keep_vars": true,
   // Error reports are filed as issues here; they stay off until the secret GH_REPORT_TOKEN is set.
-  "vars": { "REPORT_REPO": "creeperx11/grand-forge-reports" }
+  "vars": { "REPORT_REPO": "creeperx11/grand-forge-reports", "OLD_ORIGIN": "https://grandforge.grandforge-dndforge.workers.dev" }
 }
