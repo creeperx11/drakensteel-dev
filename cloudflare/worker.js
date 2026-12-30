@@ -135,7 +135,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: !!(env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: lemonOn(env) && env.LEMON_WEBHOOK_SECRET ? 'lemon' : (env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET ? 'stripe' : ''), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -216,6 +216,7 @@ export default {
     if (p === '/api/license') return handleLicense(request, env, url);
     if (p.startsWith('/api/account/')) return handleAccount(request, env, url);
     if (p === '/api/stripe') return handleStripe(request, env);
+    if (p === '/api/lemon') return handleLemon(request, env);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     if (/^\/p\/[a-f0-9]{16}\.js$/.test(p)) { const r = await env.ASSETS.fetch(request); const o = new Response(r.body, r); o.headers.set('Cache-Control', 'public, max-age=31536000, immutable'); return o; }
@@ -741,8 +742,8 @@ function planNow(u, env) {
   const p = u.plan;
   if (!p) return { tier: 0, status: 'none', active: false };
   const now = Date.now(), ends = p.ends ? Date.parse(p.ends) : 0;
-  const active = ['active', 'trialing', 'past_due'].includes(p.status) || (p.status === 'cancelled' && ends > now);
-  return { tier: active ? p.tier : 0, status: p.status === 'trialing' ? 'on_trial' : p.status, active, renews: p.renews || '', ends: p.ends || '', trialEnds: p.trialEnds || '', portal: !!p.customer, updatePay: p.status === 'past_due' && !!p.customer, period: p.period || '' };
+  const active = ['active', 'trialing', 'on_trial', 'past_due'].includes(p.status) || (p.status === 'cancelled' && ends > now);
+  return { tier: active ? p.tier : 0, status: p.status === 'trialing' ? 'on_trial' : p.status, active, renews: p.renews || '', ends: p.ends || '', trialEnds: p.trialEnds || '', portal: !!(p.customer || p.portal), updatePay: p.status === 'past_due' && !!(p.customer || p.updatePay), period: p.period || '' };
 }
 async function sendMail(env, to, subject, text) {
   if (!env.RESEND_API_KEY || !env.MAIL_FROM) return false;
@@ -817,7 +818,7 @@ async function handleAccount(request, env, url) {
   if (op === 'delete' && request.method === 'POST') {
     if (await pwHash(pw, u.salt) !== u.hash) return json({ error: 'Your password isn\u2019t right.' }, 401);
     await call('delete', { email: u.email });
-    return json({ ok: 1, note: planNow(u, env).active ? 'Your Stripe subscription has been left running: cancel it from the receipt email, or contact support.' : '' }, 200, { 'Set-Cookie': acctCookie('', 0) });
+    return json({ ok: 1, note: planNow(u, env).active ? 'Your subscription is still running: cancel it with the link in your receipt email, or contact support.' : '' }, 200, { 'Set-Cookie': acctCookie('', 0) });
   }
   if (op === 'cloud' && request.method === 'PUT') {
     const code = String(b.code || '');
@@ -826,6 +827,17 @@ async function handleAccount(request, env, url) {
     return json({ ok: 1 });
   }
   if (op === 'checkout' && request.method === 'POST') {
+    if (lemonOn(env)) { // Lemon Squeezy: its checkout link, with the email filled in and the account id passed back to us in the webhook
+      const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', link = lemonLink(env, tier, period);
+      if (!link) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
+      const pn = planNow(u, env);
+      if (pn.active && u.plan && u.plan.provider === 'lemon') { const pu = await lemonPortal(env, u.plan); if (pu) return json({ url: pu }); }
+      const q = new URL(link);
+      q.searchParams.set('checkout[email]', u.email);
+      q.searchParams.set('checkout[custom][account]', u.id);
+      q.searchParams.set('checkout[success_url]', url.origin + '/account?paid=1');
+      return json({ url: q.toString() });
+    }
     const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', price = priceOf(env, tier, period);
     if (!env.STRIPE_SECRET_KEY || !price) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
     const p = planNow(u, env);
@@ -846,13 +858,15 @@ async function handleAccount(request, env, url) {
     catch (e) { return json({ error: 'The checkout couldn\u2019t open: ' + e.message }, 502); }
   }
   if (op === 'portal' && request.method === 'POST') {
+    if (u.plan && u.plan.provider === 'lemon') { const pu = await lemonPortal(env, u.plan); return pu ? json({ url: pu }) : json({ error: 'The billing page isn\u2019t available right now. Use the link in your Lemon Squeezy receipt email.' }, 502); }
     if (!env.STRIPE_SECRET_KEY || !(u.plan && u.plan.customer)) return json({ error: 'No billing yet: pick a plan first.' }, 400);
     try { const ps = await stripe(env, 'billing_portal/sessions', { customer: u.plan.customer, return_url: url.origin + '/account' }); return json({ url: ps.url }); }
     catch (e) { return json({ error: 'The billing page couldn\u2019t open: ' + e.message }, 502); }
   }
   return json({ error: 'unknown' }, 404);
 }
-function checkoutReady(env) { const k = !!env.STRIPE_SECRET_KEY; return { fullM: k && !!priceOf(env, 'full', 'm'), fullY: k && !!priceOf(env, 'full', 'y'), basicM: k && !!priceOf(env, 'basic', 'm'), basicY: k && !!priceOf(env, 'basic', 'y') }; }
+function checkoutReady(env) { if (lemonOn(env)) return { fullM: !!lemonLink(env, 'full', 'm'), fullY: !!lemonLink(env, 'full', 'y'), basicM: !!lemonLink(env, 'basic', 'm'), basicY: !!lemonLink(env, 'basic', 'y'), provider: 'lemon' };
+  const k = !!env.STRIPE_SECRET_KEY; return { fullM: k && !!priceOf(env, 'full', 'm'), fullY: k && !!priceOf(env, 'full', 'y'), basicM: k && !!priceOf(env, 'basic', 'm'), basicY: k && !!priceOf(env, 'basic', 'y') }; }
 // Stripe tells us about every subscription change here (signed with STRIPE_WEBHOOK_SECRET).
 async function stripeSigOk(raw, header, secret) {
   const parts = {}; String(header || '').split(',').forEach(x => { const i = x.indexOf('='); if (i > 0) (parts[x.slice(0, i)] = parts[x.slice(0, i)] || []).push(x.slice(i + 1)); });
@@ -885,6 +899,49 @@ async function handleStripe(request, env) {
   };
   if (o.cancel_at_period_end && plan.status === 'active') plan.status = 'cancelled';
   return json(await send({ id: String((o.metadata && o.metadata.account) || ''), customer: plan.customer, plan }));
+}
+// ---- Lemon Squeezy (merchant of record: it handles sales tax and VAT) ----
+// LEMON_CHECKOUT_FULL_MONTHLY / _YEARLY, LEMON_CHECKOUT_BASIC_MONTHLY / _YEARLY: the variants' checkout links
+// (Lemon Squeezy → Products → the product → Share), LEMON_WEBHOOK_SECRET (secret, the webhook signing secret),
+// LEMON_API_KEY (secret, optional: fresh "Manage billing" links), LEMON_VARIANT_BASIC (comma list of Basic variant ids;
+// otherwise a variant or product named "Basic" is Basic and the rest Full).
+function lemonLink(env, tier, period) { const v = env['LEMON_CHECKOUT_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || ''; return /^https:\/\/[a-z0-9-]+\.lemonsqueezy\.com\//i.test(v) ? v : ''; }
+function lemonOn(env) { return !!(lemonLink(env, 'full', 'm') || lemonLink(env, 'full', 'y') || lemonLink(env, 'basic', 'm') || lemonLink(env, 'basic', 'y')); }
+async function lemonPortal(env, plan) {
+  if (env.LEMON_API_KEY && plan.sub) {
+    try { const r = await fetch('https://api.lemonsqueezy.com/v1/subscriptions/' + encodeURIComponent(plan.sub), { headers: { Authorization: 'Bearer ' + env.LEMON_API_KEY, Accept: 'application/vnd.api+json' } });
+      if (r.ok) { const j = await r.json(); const u = j.data && j.data.attributes && j.data.attributes.urls; if (u && u.customer_portal) return u.customer_portal; } } catch (e) {}
+  }
+  return plan.portal || '';
+}
+async function handleLemon(request, env) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  if (!env.LEMON_WEBHOOK_SECRET || !env.ACCOUNTS) return json({ error: 'not set up' }, 503);
+  const raw = await request.text();
+  const key = await crypto.subtle.importKey('raw', enc.encode(env.LEMON_WEBHOOK_SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const want = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(raw)))].map(x => x.toString(16).padStart(2, '0')).join('');
+  if (!sameText(String(request.headers.get('X-Signature') || ''), want)) return json({ error: 'bad signature' }, 401);
+  let e; try { e = JSON.parse(raw); } catch (x) { return json({ error: 'bad json' }, 400); }
+  const ev = (e.meta && e.meta.event_name) || '', d = (e.data && e.data.attributes) || {};
+  if (!/^subscription_/.test(ev) || e.data.type !== 'subscriptions') return json({ ok: 1, ignored: ev });
+  const custom = (e.meta && e.meta.custom_data) || {};
+  const basicIds = licIds(env.LEMON_VARIANT_BASIC), vid = String(d.variant_id || '');
+  const tier = basicIds.length ? (basicIds.includes(vid) ? 1 : 2) : planTierLemon(env, d);
+  const plan = {
+    provider: 'lemon', sub: String(e.data.id || ''), status: String(d.status || ''), tier,
+    period: /year|annual/i.test((d.variant_name || '') + ' ' + (d.product_name || '')) ? 'y' : 'm', price: vid, product: String(d.product_id || ''),
+    renews: d.cancelled ? '' : (d.renews_at || ''), ends: d.ends_at || '', trialEnds: d.trial_ends_at || '',
+    portal: (d.urls && d.urls.customer_portal) || '', updatePay: (d.urls && d.urls.update_payment_method) || '', at: Date.now(), evAt: Date.parse(d.updated_at || '') / 1000 || 0
+  };
+  const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+  const r = await A.fetch(new Request('https://acct/plan', { method: 'POST', body: JSON.stringify({ id: String(custom.account || ''), email: String(d.user_email || '').toLowerCase(), plan }) }));
+  return json(await r.json());
+}
+function planTierLemon(env, d) {
+  const id = String(d.product_id || '');
+  if (licIds(env.LICENSE_PRODUCT_BASIC).includes(id)) return 1;
+  if (licIds(env.LICENSE_PRODUCT).includes(id)) return 2;
+  return /basic/i.test((d.product_name || '') + ' ' + (d.variant_name || '')) ? 1 : 2;
 }
 export class Accounts {
   constructor(ctx) { this.ctx = ctx; this.st = ctx.storage; }

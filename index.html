@@ -280,7 +280,7 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
  // Monthly / yearly prices
  var bs=document.querySelectorAll('.toggle button');
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var p=b.dataset.p;document.querySelectorAll('[data-m]').forEach(function(e){e.textContent=e.dataset[p]})}});
- // Plan buttons go to the account page (sign in or sign up, then Stripe checkout), keeping the monthly/yearly choice
+ // Plan buttons go to the account page (sign in or sign up, then the store checkout), keeping the monthly/yearly choice
  document.querySelectorAll('.buy').forEach(function(a){a.addEventListener('click',function(){var y=document.querySelector('[data-y]');var yearly=y&&y.textContent===y.dataset.y&&y.dataset.y!==y.dataset.m;a.href='/account?plan='+a.dataset.tier+(yearly?'&period=y':'')})});
  // Fade sections in as they scroll into view
  var els=document.querySelectorAll('.reveal');

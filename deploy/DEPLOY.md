@@ -291,3 +291,21 @@ Set these on the **drakensteel** worker (Cloudflare → Workers → drakensteel 
 
 Webhook endpoint: `https://drakensteel.com/api/stripe`, events: `checkout.session.completed`,
 `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`.
+
+### Lemon Squeezy instead of Stripe (used whenever a LEMON_CHECKOUT_* link is set)
+
+Lemon Squeezy is the merchant of record, so it collects and pays sales tax and VAT. Set on the drakensteel worker:
+
+| Name | Type | Value |
+|---|---|---|
+| LEMON_CHECKOUT_BASIC_MONTHLY | Text | checkout link of the Basic $8/month variant (Products → Basic → Share) |
+| LEMON_CHECKOUT_BASIC_YEARLY | Text | checkout link of the Basic $80/year variant |
+| LEMON_CHECKOUT_FULL_MONTHLY | Text | checkout link of the Full DM $15/month variant |
+| LEMON_CHECKOUT_FULL_YEARLY | Text | checkout link of the Full DM $150/year variant |
+| LEMON_VARIANT_BASIC | Text | the two Basic variant ids, comma-separated (otherwise anything named "Basic" counts as Basic) |
+| LEMON_WEBHOOK_SECRET | Secret | the signing secret you typed when adding the webhook |
+| LEMON_API_KEY | Secret | optional: fresh "Manage billing" links (Settings → API) |
+
+Webhook (Settings → Webhooks → +): URL `https://drakensteel.com/api/lemon`, events `subscription_created`,
+`subscription_updated`, `subscription_cancelled`, `subscription_resumed`, `subscription_expired`, `subscription_paused`,
+`subscription_unpaused`, `subscription_payment_failed`, `subscription_payment_success`.
