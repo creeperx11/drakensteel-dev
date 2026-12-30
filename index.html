@@ -116,7 +116,7 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
   <nav class="links" aria-label="Main">
    <a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a><a href="play">I'm a player</a>
   </nav>
-  <a class="btn ghost" href="forge">Open my forge</a>
+  <a class="btn ghost" href="/account">Sign in</a> <a class="btn ghost" href="/app">Open my forge</a>
   <a class="btn pri" href="demo">Try the live demo</a>
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
  </div>
@@ -217,19 +217,19 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
     <h3>Free</h3><div class="who">For the DM alone</div>
     <div class="price">$0</div><div class="per">forever</div>
     <ul class="ticks"><li>Weapon and Armor forges</li><li>Every step, minigame and the Awakening</li><li>You roll every check yourself</li><li>Armory for every item you forge</li></ul>
-    <a class="btn ghost" href="forge">Start free</a>
+    <a class="btn ghost" href="/account?new=1">Start free</a>
    </div>
    <div class="plan reveal">
     <h3>Basic</h3><div class="who">For a weekly campaign</div>
     <div class="price"><span data-m="$8" data-y="$80">$8</span><small data-m=" /month" data-y=" /year"> /month</small></div><div class="per" data-m="or $80 a year" data-y="that's $6.67 a month">or $80 a year</div>
     <ul class="ticks"><li>Everything in Free</li><li>Players roll on their own phones</li><li>The table display and 3D forge on your TV</li><li>All 11 forges</li><li>Markets, shop and recipe book</li><li>Monster harvest and expeditions</li><li>Homebrew editor</li></ul>
-    <a class="btn ghost buy" data-tier="basic" href="forge#upgrade">Choose Basic</a>
+    <a class="btn ghost buy" data-tier="basic" href="/account?plan=basic">Choose Basic</a>
    </div>
    <div class="plan hot reveal">
     <h3>Full DM</h3><div class="who">The whole forge, every tool</div>
     <div class="price"><span data-m="$15" data-y="$150">$15</span><small data-m=" /month" data-y=" /year"> /month</small></div><div class="per" data-m="or $150 a year" data-y="that's $12.50 a month">or $150 a year</div>
     <ul class="ticks"><li>Everything in Basic</li><li>Living world, rivals, guilds and town</li><li>Forge campaign, planes and the mine</li><li>Legendary techniques and relics</li><li>Discord bot, linked tables and league</li></ul>
-    <a class="btn pri buy" data-tier="full" href="forge#upgrade">Choose Full DM</a>
+    <a class="btn pri buy" data-tier="full" href="/account?plan=full">Choose Full DM</a>
    </div>
   </div>
   <p class="note">Cancel anytime. Your items and saves stay yours, even on the free plan.</p>
@@ -261,7 +261,7 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
     <input name="code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC123" aria-label="Table code">
     <button class="btn pri" type="submit">Join</button>
    </form>
-   <p class="note">Running the game? <a href="forge" style="color:var(--red2)">Open the DM forge</a> · Big screen? <a href="tv" style="color:var(--cy)">Open the table display</a></p>
+   <p class="note">Running the game? <a href="/app" style="color:var(--red2)">Open the DM forge</a> · Big screen? <a href="tv" style="color:var(--cy)">Open the table display</a></p>
   </div>
  </div>
 </section>
@@ -270,7 +270,7 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
 <footer>
  <div class="wrap">
   <span class="logo" style="font-size:16px">DRAKEN<b>STEEL</b></span><span>Born of Dragonfire</span>
-  <nav><a href="demo">Live demo</a><a href="forge">DM forge</a><a href="play">Player</a><a href="tv">TV</a><a href="forge-es">Español</a><a href="extension.html">D&amp;D Beyond extension</a><a href="privacy.html">Privacy</a></nav>
+  <nav><a href="demo">Live demo</a><a href="/app">DM forge</a><a href="play">Player</a><a href="tv">TV</a><a href="forge-es">Español</a><a href="extension.html">D&amp;D Beyond extension</a><a href="privacy.html">Privacy</a></nav>
  </div>
  <div class="wrap" style="margin-top:14px;font-size:12px;color:#52525b">Not affiliated with Wizards of the Coast. Dungeons &amp; Dragons and D&amp;D Beyond are trademarks of their owners.</div>
 </footer>
@@ -280,9 +280,8 @@ footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}footer nav{
  // Monthly / yearly prices
  var bs=document.querySelectorAll('.toggle button');
  bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var p=b.dataset.p;document.querySelectorAll('[data-m]').forEach(function(e){e.textContent=e.dataset[p]})}});
- // Store links from the server, when the store is set up
- fetch('/api/license').then(function(r){return r.ok?r.json():null}).then(function(i){if(!i)return;
-  document.querySelectorAll('.buy').forEach(function(a){var u=a.dataset.tier==='basic'?(i.basicBuy||i.buy):i.buy;if(u&&/^https:\/\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener'}})}).catch(function(){});
+ // Plan buttons go to the account page (sign in or sign up, then Stripe checkout), keeping the monthly/yearly choice
+ document.querySelectorAll('.buy').forEach(function(a){a.addEventListener('click',function(){var y=document.querySelector('[data-y]');var yearly=y&&y.textContent===y.dataset.y&&y.dataset.y!==y.dataset.m;a.href='/account?plan='+a.dataset.tier+(yearly?'&period=y':'')})});
  // Fade sections in as they scroll into view
  var els=document.querySelectorAll('.reveal');
  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}

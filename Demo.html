@@ -2967,7 +2967,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "2558426f33e6", api: null };
+  var S = { build: "c2af5d65bd69", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -15057,6 +15057,29 @@ dispApply();setTimeout(function(){tourStart(false)},1800);
  if(typeof openInvite==='function'){var oi=openInvite;openInvite=function(){if(free()){try{u6Up(1)}catch(e){}return}return oi.apply(this,arguments)}}
  var us=u6Set;u6Set=function(t){var was=U6T,r=us.apply(this,arguments);try{if(free())drop();else if(was<1&&U6T>=1&&!NET.on&&NET.mode!=='claude')startP2P()}catch(e){}return r};
  if(free())drop();
+})();</script>
+<script>/* Smaller stock for the demo, Free and Basic: the demo and Free show 5 materials and 3 methods per step, Basic 10 and 5. Full shows everything. */
+(function(){
+ function cap(st){if(typeof EDITION==='undefined'||EDITION!=='core')return 0;var t=window.GF_DEMO?0:U6T;if(t>=2)return 0;var m=st.kind==='material';return t===1?(m?10:5):(m?5:3)}
+ var ro=rowOff;
+ rowOff=function(fk,st,row){if(ro(fk,st,row))return true;if(!row||row.trophy||row.legend||row.lost||!st||!st.rows)return false;var n=cap(st);if(!n)return false;var k=0;for(var i=0;i<st.rows.length;i++){var r=st.rows[i];if(r.trophy||r.legend||r.lost)continue;if(r===row)return k>=n;k++}return false};
+})();</script>
+<script>/* Accounts (drakensteel.com): the plan comes from the signed-in account, and the forge follows the account through cloud saves. A license key still works. */
+(function(){
+ if(typeof EDITION==='undefined'||EDITION!=='core'||!/^https?:$/.test(location.protocol))return;
+ window.ACCT=null;
+ function chip(){try{var b=document.getElementById('acctB');if(!b){b=document.createElement('a');b.id='acctB';b.className='nb';b.href='/account';b.target='_blank';b.rel='noopener';b.style.cssText='text-decoration:none;display:inline-flex;align-items:center;gap:6px';var s=[].slice.call(document.querySelectorAll('button')).filter(function(x){return x.textContent.trim()==='🔎'})[0];if(s&&s.parentNode)s.parentNode.insertBefore(b,s.nextSibling);else{b.style.cssText+=';position:fixed;top:8px;right:8px;z-index:60';document.body.appendChild(b)}}
+  b.textContent=ACCT?'👤 '+(ACCT.plan&&ACCT.plan.active?['Free','Basic','Full'][ACCT.plan.tier]:'Account'):'👤 Sign in';b.title=ACCT?'Signed in as '+ACCT.email:'Sign in to unlock your plan and sync your forge'}catch(e){}}
+ function link(code){return fetch('/api/account/cloud',{method:'PUT',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code})}).catch(function(){})}
+ function sync(j){try{if(!window.SITE||!SITE.cloudCode)return;var mine=SITE.cloudCode();
+  if(j.cloud&&j.cloud!==mine){SITE.setCloudCode(j.cloud);cloudSiteUse(j.cloud);CLOUD.auto=true;localStorage.setItem('grandforge.cloudAuto','on');setTimeout(function(){try{if(!armory().length)cloudLoad(true);else cloudLoad(false)}catch(e){}},800);return}
+  if(!j.cloud){var c=mine||SITE.newCloudCode();if(!mine){SITE.setCloudCode(c);cloudSiteUse(c)}CLOUD.auto=true;localStorage.setItem('grandforge.cloudAuto','on');try{cloudSave(true)}catch(e){}link(c);return}
+  if(!CLOUD.auto){CLOUD.auto=true;localStorage.setItem('grandforge.cloudAuto','on')}}catch(e){}}
+ var lg=licGate;
+ licGate=function(){fetch('/api/account/me',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(j){ACCT=j&&j.ok?j:null;chip();
+   if(ACCT){sync(ACCT);if(ACCT.plan&&ACCT.plan.active){u6Set(ACCT.plan.tier);return}}lg()},function(){chip();lg()})};
+ var up=u6Up;u6Up=function(w){up(w);try{var need=typeof w==='number'?w:u6Lv(w),g=document.getElementById('u6Links');if(!g)return;var go=function(){g.innerHTML='<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><a class="b pr" target="_blank" rel="noopener" style="text-decoration:none" href="/account?plan='+(need>=2?'full':'basic')+'">'+(ACCT?'Choose '+(need>=2?'Full DM':'Basic')+' ($'+(need>=2?'15':'8')+'/month)':'Sign in or create an account')+'</a><a class="b" target="_blank" rel="noopener" style="text-decoration:none" href="/#pricing">Compare plans</a></div><div class="hint">'+(ACCT?'Signed in as '+esc(ACCT.email)+'. After paying, reload this page.':'Your plan follows your account to every device.')+'</div>'};go();setTimeout(go,900)}catch(e){}};
+addEventListener('load',function(){setTimeout(chip,1500)});
 })();</script>
 <script>/* drakensteel.com/demo: the whole forge unlocked in the sandbox with the demo campaign. Nothing is saved. */
 (function(){

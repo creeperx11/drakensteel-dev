@@ -135,7 +135,7 @@ export default {
     const p = url.pathname;
 
     if (p === '/api/health') {
-      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
+      return json({ forge: 1, relay: 1, cloud: 1, dmLock: !!env.DM_PASSWORD, report: !!(env.REPORT_REPO && env.GH_REPORT_TOKEN), license: !!env.LICENSE_PROVIDER, accounts: !!env.ACCOUNTS, billing: !!(env.STRIPE_SECRET_KEY && env.STRIPE_WEBHOOK_SECRET), league: 1, link: 1, bot: !!env.DISCORD_PUBLIC_KEY, botRegister: !!(env.DISCORD_APP_ID && env.DISCORD_BOT_TOKEN) });
     }
 
     let m = p.match(/^\/mqtt\/([^/]+)$/);
@@ -171,6 +171,10 @@ export default {
       return new Response(null, { status: 301, headers: { Location: '/' + name + (m[2] ? '-' + m[2].toLowerCase() : '') + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=3600', ...SEC_HEADERS } });
     }
     if (p === '/login' || p === '/logout') return handleLogin(request, env, url);
+    if (/^\/(account|app)\/?$/.test(p)) { // the buyer's account page, and the buyer's forge (the sellable edition; its plan comes from the account)
+      const r = await env.ASSETS.fetch(new Request(new URL(p.startsWith('/account') ? '/account' : '/Demo', url), request));
+      const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
+    }
     if (/^\/demo\/?$/.test(p)) { // the public demo: the sellable edition, unlocked, in the sandbox
       const r = await env.ASSETS.fetch(new Request(new URL('/Demo' + url.search, url), request));
       const o = new Response(r.body, r); o.headers.set('Cache-Control', 'no-cache'); return o;
@@ -210,6 +214,8 @@ export default {
     if (p === '/api/discord/register') return handleDiscordRegister(request, env);
     if (p === '/api/report') return handleReport(request, env, url);
     if (p === '/api/license') return handleLicense(request, env, url);
+    if (p.startsWith('/api/account/')) return handleAccount(request, env, url);
+    if (p === '/api/stripe') return handleStripe(request, env);
 
     if (p.startsWith('/api/')) return json({ error: 'not found' }, 404);
     if (/^\/p\/[a-f0-9]{16}\.js$/.test(p)) { const r = await env.ASSETS.fetch(request); const o = new Response(r.body, r); o.headers.set('Cache-Control', 'public, max-age=31536000, immutable'); return o; }
@@ -691,4 +697,267 @@ export class Board {
     return json({ error: 'op' }, 400);
   }
   async alarm() { await this.ctx.storage.deleteAll(); }
+}
+
+/* ------------------------------------------------------------------ */
+/* Accounts: email + password sign-in, the plan bought with Stripe, forge sync     */
+/* ------------------------------------------------------------------ */
+// Routes (all JSON, same-origin, session in an HttpOnly cookie "ds_acct"):
+//   POST /api/account/signup {email,password}   POST /api/account/login {email,password}
+//   POST /api/account/logout                    GET  /api/account/me
+//   POST /api/account/forgot {email}            POST /api/account/reset {token,password}
+//   POST /api/account/password {old,password}   POST /api/account/delete {password}
+//   POST /api/account/checkout {tier,period}    -> {url} a Stripe Checkout page for this account
+//   POST /api/account/portal                    -> {url} the Stripe billing portal (change plan, card, cancel)
+//   PUT  /api/account/cloud {code}              the account's cloud-save code, so the forge follows you
+//   POST /api/stripe                            Stripe webhook (secret STRIPE_WEBHOOK_SECRET)
+// Settings: STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET (secrets), STRIPE_PRICE_FULL_MONTHLY,
+//   STRIPE_PRICE_FULL_YEARLY, STRIPE_PRICE_BASIC_MONTHLY, STRIPE_PRICE_BASIC_YEARLY (price ids, price_...),
+//   STRIPE_TRIAL_DAYS (optional), STRIPE_TAX (on unless "off": Stripe Tax on every checkout), RESEND_API_KEY (secret) and MAIL_FROM for the "forgot password"
+//   email, OWNER_EMAILS (comma list, always Full). License keys (/api/license) keep working beside this.
+const ACCT_COOKIE = 'ds_acct', ACCT_DAYS = 60, EMAIL_RE = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
+const b64u = a => btoa(String.fromCharCode(...new Uint8Array(a))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const randTok = (n = 32) => b64u(crypto.getRandomValues(new Uint8Array(n)));
+async function sha256(t) { return b64u(await crypto.subtle.digest('SHA-256', enc.encode(t))); }
+async function pwHash(pw, salt) {
+  const k = await crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveBits']);
+  return b64u(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode(salt), iterations: 100000 }, k, 256));
+}
+function acctTok(request) { const m = (request.headers.get('Cookie') || '').match(/(?:^|;\s*)ds_acct=([A-Za-z0-9_-]{20,80})/); return m ? m[1] : ''; }
+function acctCookie(tok, days) { return ACCT_COOKIE + '=' + tok + '; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=' + Math.round(days * 86400); }
+function sameOrigin(request, url) { const o = request.headers.get('Origin'); return !o || o === url.origin; }
+const STRIPE_PRICES = { 'STRIPE_PRICE_FULL_MONTHLY': [2, 'm'], 'STRIPE_PRICE_FULL_YEARLY': [2, 'y'], 'STRIPE_PRICE_BASIC_MONTHLY': [1, 'm'], 'STRIPE_PRICE_BASIC_YEARLY': [1, 'y'] };
+function priceOf(env, tier, period) { return String(env['STRIPE_PRICE_' + (tier === 'basic' ? 'BASIC' : 'FULL') + '_' + (period === 'y' ? 'YEARLY' : 'MONTHLY')] || ''); }
+function priceInfo(env, id) { for (const k in STRIPE_PRICES) if (id && env[k] === id) return STRIPE_PRICES[k]; return null; }
+async function stripe(env, path, form, method) {
+  const r = await fetch('https://api.stripe.com/v1/' + path, { method: method || (form ? 'POST' : 'GET'), headers: { Authorization: 'Bearer ' + env.STRIPE_SECRET_KEY, 'Content-Type': 'application/x-www-form-urlencoded' }, body: form ? new URLSearchParams(form).toString() : undefined });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error((j.error && j.error.message) || 'Stripe error ' + r.status);
+  return j;
+}
+// What the account's plan unlocks right now (0 Free, 1 Basic, 2 Full)
+function planNow(u, env) {
+  if (licIds(env.OWNER_EMAILS).map(e => e.toLowerCase()).includes(u.email)) return { tier: 2, status: 'owner', active: true };
+  const p = u.plan;
+  if (!p) return { tier: 0, status: 'none', active: false };
+  const now = Date.now(), ends = p.ends ? Date.parse(p.ends) : 0;
+  const active = ['active', 'trialing', 'past_due'].includes(p.status) || (p.status === 'cancelled' && ends > now);
+  return { tier: active ? p.tier : 0, status: p.status === 'trialing' ? 'on_trial' : p.status, active, renews: p.renews || '', ends: p.ends || '', trialEnds: p.trialEnds || '', portal: !!p.customer, updatePay: p.status === 'past_due' && !!p.customer, period: p.period || '' };
+}
+async function sendMail(env, to, subject, text) {
+  if (!env.RESEND_API_KEY || !env.MAIL_FROM) return false;
+  const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM, to: [to], subject, text }) });
+  return r.ok;
+}
+async function handleAccount(request, env, url) {
+  if (!env.ACCOUNTS) return json({ error: 'Accounts are not set up on this server yet.' }, 503);
+  const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+  const call = async (op, body) => { const r = await A.fetch(new Request('https://acct/' + op, { method: 'POST', body: JSON.stringify(body || {}) })); return r.json(); };
+  const op = url.pathname.slice('/api/account/'.length);
+  const tok = acctTok(request);
+  if (request.method !== 'GET' && !sameOrigin(request, url)) return json({ error: 'Wrong origin.' }, 403);
+  let b = {};
+  if (request.method === 'POST' || request.method === 'PUT') { try { b = await request.json(); } catch (e) { b = {}; } }
+  const email = String(b.email || '').trim().toLowerCase(), pw = String(b.password || '');
+  const pwBad = p => p.length < 8 ? 'Use at least 8 characters for your password.' : p.length > 200 ? 'That password is too long.' : '';
+  const me = async (u, setTok) => {
+    const out = { ok: 1, email: u.email, since: u.at, plan: planNow(u, env), cloud: u.cloud || '', info: licInfo(env), checkout: checkoutReady(env) };
+    return json(out, 200, setTok ? { 'Set-Cookie': acctCookie(setTok, ACCT_DAYS) } : {});
+  };
+  if (op === 'signup' && request.method === 'POST') {
+    if (!EMAIL_RE.test(email)) return json({ error: 'That doesn\u2019t look like an email address.' }, 400);
+    const bad = pwBad(pw); if (bad) return json({ error: bad }, 400);
+    const salt = randTok(16), hash = await pwHash(pw, salt), stok = randTok();
+    const r = await call('signup', { email, salt, hash, sess: await sha256(stok) });
+    if (r.error) return json(r, 409);
+    return me(r.user, stok);
+  }
+  if (op === 'login' && request.method === 'POST') {
+    const r = await call('salt', { email });
+    if (r.locked) return json({ error: 'Too many tries. Wait 15 minutes, or reset your password.' }, 429);
+    const hash = await pwHash(pw, r.salt || 'none:' + email);
+    const stok = randTok();
+    const v = await call('login', { email, hash, sess: await sha256(stok) });
+    if (v.error) { await new Promise(x => setTimeout(x, 600)); return json({ error: 'That email and password don\u2019t match.' }, 401); }
+    return me(v.user, stok);
+  }
+  if (op === 'logout') {
+    if (tok) await call('logout', { sess: await sha256(tok) });
+    return json({ ok: 1 }, 200, { 'Set-Cookie': acctCookie('', 0) });
+  }
+  if (op === 'forgot' && request.method === 'POST') {
+    if (!env.RESEND_API_KEY || !env.MAIL_FROM) return json({ error: 'Password reset emails are not set up yet. Contact support.' }, 503);
+    if (EMAIL_RE.test(email)) {
+      const rt = randTok();
+      const r = await call('forgot', { email, rt: await sha256(rt) });
+      if (r.ok) await sendMail(env, email, 'Reset your DRAKENSTEEL password', 'Someone (hopefully you) asked to reset the password for this DRAKENSTEEL account.\n\nChoose a new password here (the link works for one hour):\n' + url.origin + '/account#reset=' + rt + '\n\nIf it wasn\u2019t you, ignore this email: your password stays the same.');
+    }
+    return json({ ok: 1 }); // the same answer either way, so nobody can test which emails have accounts
+  }
+  if (op === 'reset' && request.method === 'POST') {
+    const bad = pwBad(pw); if (bad) return json({ error: bad }, 400);
+    const salt = randTok(16), stok = randTok();
+    const r = await call('reset', { rt: await sha256(String(b.token || '')), salt, hash: await pwHash(pw, salt), sess: await sha256(stok) });
+    if (r.error) return json({ error: 'That reset link has expired. Ask for a new one.' }, 400);
+    return me(r.user, stok);
+  }
+  if (op === 'webhook-test') return json({ error: 'no' }, 404);
+  // everything below needs a signed-in account
+  const s = tok ? await call('who', { sess: await sha256(tok) }) : {};
+  if (!s.user) return json({ error: 'Not signed in.', signedOut: 1 }, 401, tok ? { 'Set-Cookie': acctCookie('', 0) } : {});
+  const u = s.user;
+  if (op === 'me') return me(u);
+  if (op === 'password' && request.method === 'POST') {
+    const bad = pwBad(pw); if (bad) return json({ error: bad }, 400);
+    if (await pwHash(String(b.old || ''), u.salt) !== u.hash) return json({ error: 'Your current password isn\u2019t right.' }, 401);
+    const salt = randTok(16), stok = randTok();
+    const r = await call('setpw', { email: u.email, salt, hash: await pwHash(pw, salt), sess: await sha256(stok) });
+    return me(r.user, stok);
+  }
+  if (op === 'delete' && request.method === 'POST') {
+    if (await pwHash(pw, u.salt) !== u.hash) return json({ error: 'Your password isn\u2019t right.' }, 401);
+    await call('delete', { email: u.email });
+    return json({ ok: 1, note: planNow(u, env).active ? 'Your Stripe subscription has been left running: cancel it from the receipt email, or contact support.' : '' }, 200, { 'Set-Cookie': acctCookie('', 0) });
+  }
+  if (op === 'cloud' && request.method === 'PUT') {
+    const code = String(b.code || '');
+    if (code && !/^FORGE(-[A-Z0-9]{4}){5}$/.test(code)) return json({ error: 'bad code' }, 400);
+    await call('cloud', { email: u.email, code });
+    return json({ ok: 1 });
+  }
+  if (op === 'checkout' && request.method === 'POST') {
+    const tier = b.tier === 'basic' ? 'basic' : 'full', period = b.period === 'y' ? 'y' : 'm', price = priceOf(env, tier, period);
+    if (!env.STRIPE_SECRET_KEY || !price) return json({ error: 'The store isn\u2019t open yet. Check back soon!' }, 503);
+    const p = planNow(u, env);
+    if (p.active && u.plan && u.plan.customer) { // already paying: changing plan happens in the billing portal
+      const ps = await stripe(env, 'billing_portal/sessions', { customer: u.plan.customer, return_url: url.origin + '/account' });
+      return json({ url: ps.url });
+    }
+    const f = { mode: 'subscription', 'line_items[0][price]': price, 'line_items[0][quantity]': '1', client_reference_id: u.id,
+      success_url: url.origin + '/account?paid=1', cancel_url: url.origin + '/account', allow_promotion_codes: 'true',
+      'subscription_data[metadata][account]': u.id, 'metadata[account]': u.id };
+    if (u.plan && u.plan.customer) { f.customer = u.plan.customer; f['customer_update[address]'] = 'auto'; f['customer_update[name]'] = 'auto'; } else f.customer_email = u.email;
+    if (env.STRIPE_TAX !== 'off') { // Stripe Tax: works out and collects sales tax / VAT from the buyer's address (turn Stripe Tax on in the dashboard first)
+      f['automatic_tax[enabled]'] = 'true'; f.billing_address_collection = 'required'; f['tax_id_collection[enabled]'] = 'true';
+    }
+    const trial = Math.max(0, Math.min(60, parseInt(env.STRIPE_TRIAL_DAYS || '0', 10) || 0));
+    if (trial && !(u.plan && u.plan.customer)) f['subscription_data[trial_period_days]'] = String(trial);
+    try { const cs = await stripe(env, 'checkout/sessions', f); return json({ url: cs.url }); }
+    catch (e) { return json({ error: 'The checkout couldn\u2019t open: ' + e.message }, 502); }
+  }
+  if (op === 'portal' && request.method === 'POST') {
+    if (!env.STRIPE_SECRET_KEY || !(u.plan && u.plan.customer)) return json({ error: 'No billing yet: pick a plan first.' }, 400);
+    try { const ps = await stripe(env, 'billing_portal/sessions', { customer: u.plan.customer, return_url: url.origin + '/account' }); return json({ url: ps.url }); }
+    catch (e) { return json({ error: 'The billing page couldn\u2019t open: ' + e.message }, 502); }
+  }
+  return json({ error: 'unknown' }, 404);
+}
+function checkoutReady(env) { const k = !!env.STRIPE_SECRET_KEY; return { fullM: k && !!priceOf(env, 'full', 'm'), fullY: k && !!priceOf(env, 'full', 'y'), basicM: k && !!priceOf(env, 'basic', 'm'), basicY: k && !!priceOf(env, 'basic', 'y') }; }
+// Stripe tells us about every subscription change here (signed with STRIPE_WEBHOOK_SECRET).
+async function stripeSigOk(raw, header, secret) {
+  const parts = {}; String(header || '').split(',').forEach(x => { const i = x.indexOf('='); if (i > 0) (parts[x.slice(0, i)] = parts[x.slice(0, i)] || []).push(x.slice(i + 1)); });
+  const t = (parts.t || [])[0]; if (!t || Math.abs(Date.now() / 1000 - +t) > 600) return false;
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const want = [...new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(t + '.' + raw)))].map(x => x.toString(16).padStart(2, '0')).join('');
+  return (parts.v1 || []).some(v => sameText(v, want));
+}
+async function handleStripe(request, env) {
+  if (request.method !== 'POST') return json({ error: 'method' }, 405);
+  if (!env.STRIPE_WEBHOOK_SECRET || !env.ACCOUNTS) return json({ error: 'not set up' }, 503);
+  const raw = await request.text();
+  if (!(await stripeSigOk(raw, request.headers.get('Stripe-Signature'), env.STRIPE_WEBHOOK_SECRET))) return json({ error: 'bad signature' }, 400);
+  let e; try { e = JSON.parse(raw); } catch (x) { return json({ error: 'bad json' }, 400); }
+  const type = e.type || '', o = (e.data && e.data.object) || {};
+  const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+  const send = async body => (await A.fetch(new Request('https://acct/plan', { method: 'POST', body: JSON.stringify(body) }))).json();
+  const iso = t => t ? new Date(t * 1000).toISOString() : '';
+  if (type === 'checkout.session.completed') { // link the Stripe customer to the account straight away
+    return json(await send({ id: String(o.client_reference_id || (o.metadata && o.metadata.account) || ''), email: String((o.customer_details && o.customer_details.email) || o.customer_email || '').toLowerCase(), patch: { customer: String(o.customer || ''), sub: String(o.subscription || '') } }));
+  }
+  if (!/^customer\.subscription\./.test(type)) return json({ ok: 1, ignored: type });
+  const item = o.items && o.items.data && o.items.data[0], price = item && item.price && item.price.id, pi = priceInfo(env, price);
+  const interval = item && item.price && item.price.recurring && item.price.recurring.interval;
+  const plan = {
+    sub: String(o.id || ''), customer: String(o.customer || ''), status: type === 'customer.subscription.deleted' ? 'expired' : String(o.status || ''),
+    tier: pi ? pi[0] : 2, period: pi ? pi[1] : (interval === 'year' ? 'y' : 'm'), price: String(price || ''),
+    renews: o.cancel_at_period_end ? '' : iso(o.current_period_end || (item && item.current_period_end)), ends: o.cancel_at_period_end ? iso(o.cancel_at || o.current_period_end || (item && item.current_period_end)) : '',
+    trialEnds: iso(o.trial_end), at: Date.now(), evAt: +e.created || 0
+  };
+  if (o.cancel_at_period_end && plan.status === 'active') plan.status = 'cancelled';
+  return json(await send({ id: String((o.metadata && o.metadata.account) || ''), customer: plan.customer, plan }));
+}
+export class Accounts {
+  constructor(ctx) { this.ctx = ctx; this.st = ctx.storage; }
+  async fetch(request) {
+    const op = new URL(request.url).pathname.slice(1), a = await request.json(), st = this.st, now = Date.now();
+    const user = e => st.get('u:' + e);
+    const pub = u => u && ({ id: u.id, email: u.email, at: u.at, plan: u.plan || null, cloud: u.cloud || '', salt: u.salt, hash: u.hash });
+    const newSess = async (sess, email) => { await st.put('s:' + sess, { email, exp: now + ACCT_DAYS * 864e5 }); };
+    const ok = o => new Response(JSON.stringify(o));
+    if (op === 'signup') {
+      if (await user(a.email)) return ok({ error: 'There\u2019s already an account for that email. Sign in instead.' });
+      const u = { id: randTok(12), email: a.email, salt: a.salt, hash: a.hash, at: now, plan: null, cloud: '' };
+      const early = await st.get('p:' + a.email); // bought before making the account
+      if (early) { u.plan = early; await st.delete('p:' + a.email); }
+      await st.put({ ['u:' + a.email]: u, ['i:' + u.id]: a.email }); await newSess(a.sess, a.email);
+      return ok({ user: pub(u) });
+    }
+    if (op === 'salt') {
+      const u = await user(a.email), f = (await st.get('f:' + a.email)) || { n: 0, t: 0 };
+      return ok({ salt: u ? u.salt : '', locked: f.n >= 10 && now - f.t < 15 * 6e4 });
+    }
+    if (op === 'login') {
+      const u = await user(a.email);
+      if (!u || u.hash !== a.hash) {
+        const f = (await st.get('f:' + a.email)) || { n: 0, t: 0 };
+        await st.put('f:' + a.email, { n: now - f.t > 15 * 6e4 ? 1 : f.n + 1, t: now });
+        return ok({ error: 'bad' });
+      }
+      await st.delete('f:' + a.email); await newSess(a.sess, a.email);
+      return ok({ user: pub(u) });
+    }
+    if (op === 'who') {
+      const s = await st.get('s:' + a.sess);
+      if (!s || s.exp < now) { if (s) await st.delete('s:' + a.sess); return ok({}); }
+      const u = await user(s.email); return ok(u ? { user: pub(u) } : {});
+    }
+    if (op === 'logout') { await st.delete('s:' + a.sess); return ok({ ok: 1 }); }
+    if (op === 'forgot') {
+      if (!(await user(a.email))) return ok({});
+      await st.put('r:' + a.rt, { email: a.email, exp: now + 36e5 }); return ok({ ok: 1 });
+    }
+    if (op === 'reset') {
+      const r = await st.get('r:' + a.rt);
+      if (!r || r.exp < now) return ok({ error: 'expired' });
+      const u = await user(r.email); if (!u) return ok({ error: 'expired' });
+      u.salt = a.salt; u.hash = a.hash; await st.put('u:' + u.email, u); await st.delete('r:' + a.rt); await st.delete('f:' + u.email);
+      await this.dropSessions(u.email); await newSess(a.sess, u.email);
+      return ok({ user: pub(u) });
+    }
+    if (op === 'setpw') {
+      const u = await user(a.email); u.salt = a.salt; u.hash = a.hash; await st.put('u:' + u.email, u);
+      await this.dropSessions(u.email); await newSess(a.sess, u.email); return ok({ user: pub(u) });
+    }
+    if (op === 'cloud') { const u = await user(a.email); u.cloud = a.code; await st.put('u:' + u.email, u); return ok({ ok: 1 }); }
+    if (op === 'delete') { const u = await user(a.email); if (u) { await st.delete(['u:' + u.email, 'i:' + u.id, 'f:' + u.email]); await this.dropSessions(u.email); } return ok({ ok: 1 }); }
+    if (op === 'plan') {
+      let email = a.id ? await st.get('i:' + a.id) : '';
+      if (!email && a.customer) email = await st.get('c:' + a.customer);
+      if (!email && a.email && (await user(a.email))) email = a.email;
+      if (!email) { if (a.email && a.plan) await st.put('p:' + a.email, a.plan); return ok({ ok: 1, parked: !!a.email }); } // linked when they sign up
+      const u = await user(email); if (!u) return ok({ ok: 1 });
+      if (a.patch) { u.plan = Object.assign({}, u.plan || { status: 'incomplete', tier: 0 }, a.patch); }
+      else if (u.plan && u.plan.sub === a.plan.sub && (u.plan.evAt || 0) > (a.plan.evAt || 0)) return ok({ ok: 1, stale: 1 }); // an older Stripe event arriving late
+      else { const keepTier = u.plan && u.plan.sub === a.plan.sub && !a.plan.price ? u.plan.tier : null; u.plan = Object.assign({}, a.plan); if (keepTier != null) u.plan.tier = keepTier; }
+      const c = u.plan.customer; if (c) await st.put('c:' + c, email);
+      await st.put('u:' + email, u);
+      return ok({ ok: 1 });
+    }
+    return ok({ error: 'op' });
+  }
+  async dropSessions(email) {
+    const all = await this.st.list({ prefix: 's:' });
+    const gone = [...all].filter(([, v]) => v.email === email).map(([k]) => k);
+    while (gone.length) await this.st.delete(gone.splice(0, 128));
+  }
 }

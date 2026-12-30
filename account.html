@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Your account · DRAKENSTEEL</title>
+<meta name="theme-color" content="#09090b">
+<style>
+:root{--card:#16161a;--line:#26262c;--mut:#a1a1aa;--red:#e11d48;--red2:#fb7185;--green:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(closest-side at 50% 0,rgba(225,29,72,.2),transparent 70%) no-repeat,#09090b;background-size:100% 520px;color:#f4f4f5;font:16px/1.55 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+a{color:var(--red2);text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;gap:16px;max-width:980px;margin:0 auto;padding:22px 24px}
+.logo{font:600 21px Georgia,serif;letter-spacing:.22em;color:#fff}.logo b{color:var(--red);font-weight:600}.logo:hover{text-decoration:none}
+header nav{margin-left:auto;display:flex;gap:18px;font-size:15px}header nav a{color:#d4d4d8}
+main{max-width:980px;margin:0 auto;padding:16px 24px 64px}
+.auth{max-width:420px;margin:24px auto 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+h1{font:600 30px/1.2 Georgia,serif;margin:0 0 6px}h2{font:600 22px Georgia,serif;margin:0 0 10px}
+.sub{color:var(--mut);margin:0 0 22px}
+.tabs{display:flex;background:#0f0f12;border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:22px}
+.tabs button{flex:1;border:0;background:none;color:var(--mut);padding:9px;border-radius:9px;font:600 15px system-ui,sans-serif;cursor:pointer}
+.tabs button.on{background:#27272a;color:#fff}
+label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:14px 0 7px}
+input{width:100%;background:#000;border:1px solid #3f3f46;border-radius:12px;color:#fff;padding:12px 14px;font-size:16px}
+input:focus{outline:2px solid var(--red2);border-color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 18px;font:600 15px system-ui,sans-serif;cursor:pointer;border:1px solid transparent;color:#fff;text-decoration:none!important}
+.pri{background:linear-gradient(180deg,#f43f5e,#be123c);box-shadow:0 8px 28px -10px rgba(225,29,72,.8)}
+.ghost{border-color:#3f3f46;background:rgba(255,255,255,.02)}.ghost:hover{border-color:#71717a}
+.full{width:100%;margin-top:20px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.msg{border-radius:10px;padding:10px 12px;margin:0 0 14px;font-size:14px}
+.err{background:rgba(225,29,72,.12);border:1px solid rgba(225,29,72,.45);color:#fda4af}
+.okm{background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.4);color:#bbf7d0}
+.small{font-size:14px;color:var(--mut);margin-top:14px;text-align:center}
+.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:22px}
+.plan .tier{font:600 34px Georgia,serif;margin:4px 0}
+.pill{display:inline-block;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
+.pill.on{background:rgba(74,222,128,.14);color:var(--green)}.pill.off{background:#27272a;color:var(--mut)}.pill.warn{background:rgba(245,158,11,.15);color:#fcd34d}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.opt{border:1px solid var(--line);border-radius:14px;padding:16px;background:#111114}
+.opt h3{margin:0;font:600 19px Georgia,serif}.opt .p{font:600 26px Georgia,serif;margin:6px 0 10px}.opt .p small{font:500 14px system-ui;color:var(--mut)}
+.opt ul{margin:0 0 14px;padding-left:18px;color:#d4d4d8;font-size:14px}
+.toggle{display:inline-flex;border:1px solid #3f3f46;border-radius:999px;padding:3px;background:#0f0f12}
+.toggle button{border:0;background:none;color:var(--mut);padding:6px 14px;border-radius:999px;font:600 13px system-ui;cursor:pointer}.toggle button.on{background:#27272a;color:#fff}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:600}
+.danger{background:#3f0d18;border-color:#7f1d1d}
+.hidden{display:none!important}
+@media (max-width:760px){.grid,.choose{grid-template-columns:1fr}header nav .hide-sm{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <a class="logo" href="/">DRAKEN<b>STEEL</b></a>
+ <nav><a class="hide-sm" href="/#pricing">Pricing</a><a class="hide-sm" href="/demo">Live demo</a><a href="/app">Open my forge</a></nav>
+</header>
+<main>
+
+<!-- Signed out -->
+<section id="authV" class="auth hidden">
+ <div class="card">
+  <div class="tabs" role="tablist"><button id="tIn" class="on" onclick="tab('in')">Sign in</button><button id="tUp" onclick="tab('up')">Create account</button></div>
+  <div id="authMsg"></div>
+  <form id="fIn" onsubmit="return signIn(event)">
+   <h1>Welcome back</h1><p class="sub">Sign in to your DRAKENSTEEL account.</p>
+   <label for="inE">Email</label><input id="inE" type="email" autocomplete="email" required>
+   <label for="inP">Password</label><input id="inP" type="password" autocomplete="current-password" required>
+   <button class="btn pri full" type="submit">Sign in</button>
+   <p class="small"><a href="#" onclick="tab('forgot');return false">Forgot your password?</a></p>
+  </form>
+  <form id="fUp" class="hidden" onsubmit="return signUp(event)">
+   <h1>Create your account</h1><p class="sub">Your plan and your forge follow you to any device.</p>
+   <label for="upE">Email</label><input id="upE" type="email" autocomplete="email" required>
+   <label for="upP">Password</label><input id="upP" type="password" autocomplete="new-password" minlength="8" required>
+   <p class="small" style="text-align:left;margin-top:8px">At least 8 characters.</p>
+   <button class="btn pri full" type="submit">Create account</button>
+   <p class="small">By creating an account you agree to our <a href="/privacy.html">privacy policy</a>.</p>
+  </form>
+  <form id="fForgot" class="hidden" onsubmit="return forgot(event)">
+   <h1>Reset your password</h1><p class="sub">We'll email you a link to choose a new one.</p>
+   <label for="fgE">Email</label><input id="fgE" type="email" autocomplete="email" required>
+   <button class="btn pri full" type="submit">Send the link</button>
+   <p class="small"><a href="#" onclick="tab('in');return false">Back to sign in</a></p>
+  </form>
+  <form id="fReset" class="hidden" onsubmit="return reset(event)">
+   <h1>Choose a new password</h1><p class="sub">You'll be signed in straight away.</p>
+   <label for="rsP">New password</label><input id="rsP" type="password" autocomplete="new-password" minlength="8" required>
+   <button class="btn pri full" type="submit">Save and sign in</button>
+  </form>
+ </div>
+ <p class="small">Just want to look around? <a href="/demo">Try the live demo</a> · Players don't need an account: <a href="/play">join a table</a></p>
+</section>
+
+<!-- Signed in -->
+<section id="acctV" class="hidden">
+ <h1>Your account</h1>
+ <p class="sub" id="who"></p>
+ <div id="acctMsg"></div>
+ <div class="grid">
+  <div class="card plan">
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span style="color:var(--mut);font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase">Your plan</span><span id="pill" class="pill off"></span></div>
+   <div class="tier" id="tier"></div>
+   <div id="planLine" style="color:#d4d4d8"></div>
+   <div class="row">
+    <a class="btn pri" href="/app">Open my forge</a>
+    <button class="btn ghost hidden" id="portal" onclick="portal()">Manage billing</button>
+    <button class="btn ghost hidden" id="updPay" onclick="portal()">Update card</button>
+   </div>
+   <div id="chooseWrap" class="hidden">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:10px;flex-wrap:wrap"><h2 style="margin:0" id="chooseH">Choose a plan</h2><div class="toggle"><button class="on" data-p="m" onclick="per('m')">Monthly</button><button data-p="y" onclick="per('y')">Yearly · 2 months free</button></div></div>
+    <div class="choose">
+     <div class="opt"><h3>Basic</h3><div class="p"><span data-m="$8" data-y="$80">$8</span> <small data-m="/month" data-y="/year">/month</small></div><ul><li>Players roll on their phones</li><li>TV display and 3D forge</li><li>All 11 forges, markets, harvest</li></ul><button class="btn ghost full" style="margin:0" onclick="buy('basic')">Choose Basic</button></div>
+     <div class="opt" style="border-color:rgba(225,29,72,.55)"><h3>Full DM</h3><div class="p"><span data-m="$15" data-y="$150">$15</span> <small data-m="/month" data-y="/year">/month</small></div><ul><li>Everything in Basic</li><li>Living world, rivals, campaign</li><li>Legendary techniques, Discord bot</li></ul><button class="btn pri full" style="margin:0" onclick="buy('full')">Choose Full DM</button></div>
+    </div>
+    <p class="small" style="text-align:left">Payments are handled securely by Stripe. Your plan switches on a few seconds after you pay.</p>
+   </div>
+  </div>
+  <div class="card">
+   <h2>Your forge, everywhere</h2>
+   <p style="color:#d4d4d8;margin:0 0 10px">Open the forge while signed in and it saves to your account automatically. Sign in on another device and your items, campaign and settings come with you.</p>
+   <p id="syncLine" style="color:var(--mut);font-size:14px;margin:0"></p>
+   <details><summary>Change password</summary>
+    <form onsubmit="return chpw(event)"><label for="cpO">Current password</label><input id="cpO" type="password" autocomplete="current-password" required><label for="cpN">New password</label><input id="cpN" type="password" autocomplete="new-password" minlength="8" required><button class="btn ghost full" type="submit" style="margin-top:14px">Save new password</button></form>
+   </details>
+   <details><summary>Have a license key?</summary><p style="color:#d4d4d8;font-size:14px">Keys still work: open the forge, then <b>Settings → Edition</b> and paste your key. Signing in does the same job without a key.</p></details>
+   <details><summary style="color:#fda4af">Delete my account</summary>
+    <form onsubmit="return del(event)"><p style="color:#d4d4d8;font-size:14px">This removes your account and its link to your forge. Your forge stays in this browser. Cancel any subscription in <b>Manage billing</b> first.</p><label for="dlP">Password</label><input id="dlP" type="password" autocomplete="current-password" required><button class="btn danger full" type="submit" style="margin-top:14px">Delete my account for good</button></form>
+   </details>
+   <button class="btn ghost full" onclick="signOut()">Sign out</button>
+  </div>
+ </div>
+</section>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},Q=new URLSearchParams(location.search),PER=Q.get('period')==='y'?'y':'m',ME=null;
+function api(op,body,method){return fetch('/api/account/'+op,{method:method||(body?'POST':'GET'),headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'}).then(function(r){return r.json().catch(function(){return{error:'Something went wrong. Try again.'}}).then(function(j){j._s=r.status;return j})},function(){return{error:'Can\u2019t reach the server. Check your connection.'}})}
+function msg(el,t,ok){$(el).innerHTML=t?'<div class="msg '+(ok?'okm':'err')+'" role="'+(ok?'status':'alert')+'">'+t.replace(/[<>&]/g,function(c){return{'<':'&lt;','>':'&gt;','&':'&amp;'}[c]})+'</div>':''}
+function busy(f,on){var b=f.querySelector('button[type=submit]');if(b)b.disabled=on}
+window.tab=function(t){['fIn','fUp','fForgot','fReset'].forEach(function(i){$(i).classList.add('hidden')});$({in:'fIn',up:'fUp',forgot:'fForgot',reset:'fReset'}[t]).classList.remove('hidden');$('tIn').classList.toggle('on',t==='in'||t==='forgot');$('tUp').classList.toggle('on',t==='up');msg('authMsg','');var f=$({in:'inE',up:'upE',forgot:'fgE',reset:'rsP'}[t]);if(f)setTimeout(function(){f.focus()},30)};
+function signedIn(j){ME=j;var want=Q.get('plan');if(want&&!(j.plan&&j.plan.active)){history.replaceState(null,'','/account');buy(want==='basic'?'basic':'full');}show()}
+window.signIn=function(e){e.preventDefault();var f=e.target;busy(f,1);api('login',{email:$('inE').value,password:$('inP').value}).then(function(j){busy(f,0);if(j.error)return msg('authMsg',j.error);signedIn(j)});return false};
+window.signUp=function(e){e.preventDefault();var f=e.target;busy(f,1);api('signup',{email:$('upE').value,password:$('upP').value}).then(function(j){busy(f,0);if(j.error)return msg('authMsg',j.error);signedIn(j)});return false};
+window.forgot=function(e){e.preventDefault();var f=e.target;busy(f,1);api('forgot',{email:$('fgE').value}).then(function(j){busy(f,0);if(j.error)return msg('authMsg',j.error);msg('authMsg','If there\u2019s an account for that email, a reset link is on its way. Check your inbox (and spam).',1)});return false};
+var RT=(location.hash.match(/reset=([A-Za-z0-9_-]+)/)||[])[1];
+window.reset=function(e){e.preventDefault();var f=e.target;busy(f,1);api('reset',{token:RT,password:$('rsP').value}).then(function(j){busy(f,0);if(j.error)return msg('authMsg',j.error);history.replaceState(null,'','/account');signedIn(j)});return false};
+window.per=function(p){PER=p;document.querySelectorAll('.toggle button').forEach(function(b){b.classList.toggle('on',b.dataset.p===p)});document.querySelectorAll('[data-m]').forEach(function(e){e.textContent=e.dataset[p]})};
+window.buy=function(tier){msg('acctMsg','Opening the secure checkout\u2026',1);api('checkout',{tier:tier,period:PER}).then(function(j){if(j.error)return msg('acctMsg',j.error);location.href=j.url})};
+window.portal=function(){msg('acctMsg','Opening your billing page\u2026',1);api('portal',{}).then(function(j){if(j.error)return msg('acctMsg',j.error);location.href=j.url})};
+window.chpw=function(e){e.preventDefault();var f=e.target;busy(f,1);api('password',{old:$('cpO').value,password:$('cpN').value}).then(function(j){busy(f,0);if(j.error)return msg('acctMsg',j.error);f.reset();msg('acctMsg','Password changed. Other devices have been signed out.',1)});return false};
+window.del=function(e){e.preventDefault();if(!confirm('Delete your DRAKENSTEEL account for good?'))return false;api('delete',{password:$('dlP').value}).then(function(j){if(j.error)return msg('acctMsg',j.error);ME=null;show();msg('authMsg','Your account is deleted. '+(j.note||''),1)});return false};
+window.signOut=function(){api('logout',{}).then(function(){ME=null;show();msg('authMsg','You\u2019re signed out.',1)})};
+function fmt(d){if(!d)return'';var t=new Date(d);return isNaN(t)?'':t.toLocaleDateString(undefined,{year:'numeric',month:'long',day:'numeric'})}
+function show(){
+ $('authV').classList.toggle('hidden',!!ME);$('acctV').classList.toggle('hidden',!ME);
+ if(!ME){if(RT)tab('reset');else if(Q.get('plan')||Q.get('new'))tab('up');return}
+ var p=ME.plan||{},names=['Free','Basic','Full DM'];
+ $('who').textContent='Signed in as '+ME.email;
+ $('tier').textContent=names[p.tier||0];
+ var pill=$('pill'),line='';
+ if(p.status==='owner'){pill.className='pill on';pill.textContent='Owner';line='Everything is unlocked.'}
+ else if(!p.active){pill.className='pill off';pill.textContent=p.status&&p.status!=='none'?'Ended':'No plan';line=p.status&&p.status!=='none'?'Your subscription has ended. Pick a plan to switch everything back on: your forge is still here.':'You\u2019re on the Free plan: the Weapon and Armor forges, rolled by you alone.'}
+ else if(p.status==='on_trial'){pill.className='pill on';pill.textContent='Trial';line='Free trial until '+fmt(p.trialEnds)+'.'}
+ else if(p.status==='past_due'){pill.className='pill warn';pill.textContent='Payment failed';line='Your last payment didn\u2019t go through. Update your card to keep your plan.'}
+ else if(p.status==='cancelled'){pill.className='pill warn';pill.textContent='Cancelled';line='Your plan stays on until '+fmt(p.ends)+', then switches to Free.'}
+ else{pill.className='pill on';pill.textContent='Active';line=(p.period==='y'?'Yearly':'Monthly')+' plan'+(p.renews?', renews '+fmt(p.renews):'')+'.'}
+ $('planLine').textContent=line;
+ $('portal').classList.toggle('hidden',!p.portal);
+ $('updPay').classList.toggle('hidden',!p.updatePay);
+ var up=!p.active||(p.tier===1&&p.status!=='owner');$('chooseWrap').classList.toggle('hidden',!up);$('chooseH').textContent=p.active&&p.tier===1?'Upgrade to Full DM':'Choose a plan';
+ $('syncLine').textContent=ME.cloud?'\u2601 Your forge is linked to this account.':'Not linked yet: open your forge once while signed in.';
+ per(PER);
+}
+api('me').then(function(j){if(j&&j.ok)ME=j;if(ME&&Q.get('plan')&&!(ME.plan&&ME.plan.active)){var w=Q.get('plan');history.replaceState(null,'','/account');buy(w==='basic'?'basic':'full')}if(Q.get('paid'))msg('acctMsg','Thank you! Your plan switches on in a few seconds. Refresh this page if it hasn\u2019t yet.',1);show()});
+})();
+</script>
+</body>
+</html>

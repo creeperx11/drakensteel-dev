@@ -267,3 +267,27 @@ Over plain http (Part 1 with other devices), the browser sends this password une
 | `port is already allocated` | Something else is using port 80/443 (or 8080 locally). Stop it, or change `WEB_PORT`. |
 | D&D Beyond panel stays blank | Make sure the ⚙ URL starts with `https://` and ends with `/Player.html`. |
 | Too many requests (429) | Raise `rate`/`burst` in `nginx/nginx.conf` and `nginx/forge/site.inc`, then rebuild. |
+
+## Buyer accounts and Stripe billing
+
+Buyers make an account at drakensteel.com/account (email + password), choose a plan, pay on Stripe Checkout,
+and their plan unlocks in the forge at drakensteel.com/app on any device they sign in on. License keys keep working.
+
+Set these on the **drakensteel** worker (Cloudflare → Workers → drakensteel → Settings → Variables and Secrets):
+
+| Name | Type | Value |
+|---|---|---|
+| STRIPE_SECRET_KEY | Secret | Stripe → Developers → API keys → Secret key (`sk_live_…`, or `sk_test_…` to test) |
+| STRIPE_WEBHOOK_SECRET | Secret | Stripe → Developers → Webhooks → your endpoint → Signing secret (`whsec_…`) |
+| STRIPE_PRICE_FULL_MONTHLY | Text | price id of Full DM, $15/month (`price_…`) |
+| STRIPE_PRICE_FULL_YEARLY | Text | price id of Full DM, $150/year |
+| STRIPE_PRICE_BASIC_MONTHLY | Text | price id of Basic, $8/month |
+| STRIPE_PRICE_BASIC_YEARLY | Text | price id of Basic, $80/year |
+| STRIPE_TRIAL_DAYS | Text | optional, e.g. 7 |
+| STRIPE_TAX | Text | optional: `off` to stop Stripe Tax (on by default) |
+| RESEND_API_KEY | Secret | for "forgot password" emails (resend.com) |
+| MAIL_FROM | Text | e.g. `DRAKENSTEEL <no-reply@drakensteel.com>` |
+| OWNER_EMAILS | Text | your own email, always Full |
+
+Webhook endpoint: `https://drakensteel.com/api/stripe`, events: `checkout.session.completed`,
+`customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`.
