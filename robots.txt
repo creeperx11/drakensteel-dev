@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /forge
+Disallow: /play
+Disallow: /tv
+Disallow: /login
+Disallow: /dm/
+Disallow: /p/
+
+Sitemap: https://drakensteel.com/sitemap.xml
