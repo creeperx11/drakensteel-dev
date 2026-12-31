@@ -3,7 +3,7 @@
   <url><loc>https://drakensteel.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://drakensteel.com/demo</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://drakensteel.com/account</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://drakensteel.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://drakensteel.com/refund.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
-  <url><loc>https://drakensteel.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://drakensteel.com/terms</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://drakensteel.com/refund</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://drakensteel.com/privacy</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
