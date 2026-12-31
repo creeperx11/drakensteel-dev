@@ -79,7 +79,7 @@ async function dmAllowed(request, env) {
   const passOk = sameText(dec.slice(i + 1), pw);
   return userOk && passOk;
 }
-function safeNext(n) { if (n === '/api/discord/register') return n; return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
+function safeNext(n) { if (n === '/api/discord/register' || n === '/api/account/gifts') return n; return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
 function loginPage(next, bad) {
   const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   return '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" href="/favicon.ico"><meta name="robots" content="noindex"><title>Sign in · DRAKENSTEEL</title><style>'
@@ -807,6 +807,11 @@ async function stripe(env, path, form, method) {
 // What the account's plan unlocks right now (0 Free, 1 Basic, 2 Full)
 function planNow(u, env) {
   if (licIds(env.OWNER_EMAILS).map(e => e.toLowerCase()).includes(u.email)) return { tier: 2, status: 'owner', active: true };
+  const paid = planPaid(u), g = u.gift;
+  if (g && (!g.until || g.until > Date.now()) && g.tier > (paid.active ? paid.tier : 0)) return { tier: g.tier, status: 'gift', active: true, ends: g.until ? new Date(g.until).toISOString() : '' };
+  return paid;
+}
+function planPaid(u) {
   const p = u.plan;
   if (!p) return { tier: 0, status: 'none', active: false };
   const now = Date.now(), ends = p.ends ? Date.parse(p.ends) : 0;
@@ -818,6 +823,36 @@ async function sendMail(env, to, subject, text) {
   const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM, to: [to], subject, text }) });
   return r.ok;
 }
+// Free plans for influencers and testers: only the owner can open this page (DM password or an owner email signed in).
+// A gift is kept by email, so it works before the person has made an account.
+async function handleGifts(request, env, call) {
+  if (!(await dmAllowed(request, env))) {
+    if (request.method === 'GET') return Response.redirect(new URL('/login?next=%2Fapi%2Faccount%2Fgifts', request.url).toString(), 302);
+    return json({ error: 'owner only' }, 401);
+  }
+  const H = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  let msg = '';
+  if (request.method === 'POST') {
+    const f = await request.formData().catch(() => null);
+    const email = String((f && f.get('email')) || '').trim().toLowerCase();
+    if (!EMAIL_RE.test(email)) msg = '\u274C That doesn\u2019t look like an email address.';
+    else if (f.get('do') === 'revoke') { await call('gift-del', { email }); msg = '\u2705 Removed the free plan for ' + email + '.'; }
+    else {
+      const tier = f.get('tier') === 'basic' ? 1 : 2, days = Math.max(0, Math.min(3650, parseInt(f.get('days'), 10) || 0));
+      const note = String(f.get('note') || '').replace(/[\u0000-\u001f]/g, ' ').slice(0, 80);
+      await call('gift-set', { email, tier, until: days ? Date.now() + days * 864e5 : 0, note });
+      msg = '\u2705 ' + email + ' now has ' + (tier === 2 ? 'Full DM' : 'Basic') + ' free' + (days ? ' for ' + days + ' days' : ' with no end date') + '. Tell them to sign in at drakensteel.com/account with that email.';
+    }
+  }
+  const L = ((await call('gift-list', {})).list || []).sort((a, b) => b.at - a.at);
+  const day = t => t ? new Date(t).toISOString().slice(0, 10) : 'never';
+  const rows = L.map(g => '<tr><td>' + H(g.email) + '</td><td>' + (g.tier === 2 ? 'Full DM' : 'Basic') + '</td><td>' + (g.until && g.until < Date.now() ? 'ended ' + day(g.until) : day(g.until)) + '</td><td>' + (g.has ? '\u2705 yes' : 'not yet') + '</td><td>' + H(g.note) + '</td><td><form method="post"><input type="hidden" name="do" value="revoke"><input type="hidden" name="email" value="' + H(g.email) + '"><button>Remove</button></form></td></tr>').join('');
+  const css = 'body{font:16px/1.5 system-ui,sans-serif;background:#1a1c1e;color:#f1efe9;max-width:980px;margin:0 auto;padding:24px}h1{font-family:Georgia,serif}h1 b{color:#d6b25e}label{display:block;margin:10px 0 4px;color:#a7a59e;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}input,select{background:#121416;color:#f1efe9;border:2px solid #3a3f44;padding:10px;font-size:16px;width:100%;box-sizing:border-box}button{background:#059669;color:#fff;border:2px solid #c9a24a;padding:10px 16px;font-weight:700;cursor:pointer}td form button{background:#3a3f44;border-color:#555;padding:4px 10px}table{width:100%;border-collapse:collapse;margin-top:16px}td,th{border-bottom:1px solid #3a3f44;padding:8px;text-align:left;font-size:14px}.box{background:#26292c;border:2px solid #3a3f44;padding:20px;margin-top:16px}.msg{background:#0f3b2e;border:1px solid #10b981;padding:10px;margin-top:12px}.grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}@media(max-width:700px){.grid{grid-template-columns:1fr}}';
+  return new Response('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Free plans \u00b7 DRAKENSTEEL</title><style>' + css + '</style><h1>DRAKEN<b>STEEL</b> \u00b7 free plans</h1><p>Give someone a plan without paying: influencers, testers, friends. It switches on when they sign in at drakensteel.com/account with this email, even if they make the account later. Only you can open this page.</p>' + (msg ? '<div class="msg">' + H(msg) + '</div>' : '') +
+    '<form class="box" method="post"><div class="grid"><div><label>Email</label><input name="email" type="email" required placeholder="creator@example.com"></div><div><label>Plan</label><select name="tier"><option value="full">Full DM</option><option value="basic">Basic</option></select></div><div><label>How long</label><select name="days"><option value="30">1 month</option><option value="90" selected>3 months</option><option value="180">6 months</option><option value="365">1 year</option><option value="0">No end date</option><option value="7">7 days (testing)</option></select></div></div><label>Note (only you see it)</label><input name="note" maxlength="80" placeholder="TikTok @name, tester, \u2026"><p><button>Give the free plan</button></p></form>' +
+    '<div class="box"><b>' + L.length + ' free plan' + (L.length === 1 ? '' : 's') + '</b><table><tr><th>Email</th><th>Plan</th><th>Ends</th><th>Account made</th><th>Note</th><th></th></tr>' + (rows || '<tr><td colspan=6>None yet.</td></tr>') + '</table></div><p><a style="color:#6ee7b7" href="/account">Your account</a></p>',
+    { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+}
 async function handleAccount(request, env, url) {
   if (!env.ACCOUNTS) return json({ error: 'Accounts are not set up on this server yet.' }, 503);
   const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
@@ -825,11 +860,14 @@ async function handleAccount(request, env, url) {
   const op = url.pathname.slice('/api/account/'.length);
   const tok = acctTok(request);
   if (request.method !== 'GET' && !sameOrigin(request, url)) return json({ error: 'Wrong origin.' }, 403);
+  if (op === 'gifts') return handleGifts(request, env, call);
   let b = {};
   if (request.method === 'POST' || request.method === 'PUT') { try { b = await request.json(); } catch (e) { b = {}; } }
   const email = String(b.email || '').trim().toLowerCase(), pw = String(b.password || '');
   const pwBad = p => p.length < 8 ? 'Use at least 8 characters for your password.' : p.length > 200 ? 'That password is too long.' : '';
+  const withGift = async u => { if (u && u.email) { const g = await call('gift-get', { email: u.email }); u.gift = g.g || null; } return u; };
   const me = async (u, setTok) => {
+    await withGift(u);
     const out = { ok: 1, email: u.email, since: u.at, plan: planNow(u, env), cloud: u.cloud || '', info: licInfo(env), checkout: checkoutReady(env) };
     return json(out, 200, setTok ? { 'Set-Cookie': acctCookie(setTok, ACCT_DAYS) } : {});
   };
@@ -874,7 +912,7 @@ async function handleAccount(request, env, url) {
   // everything below needs a signed-in account
   const s = tok ? await call('who', { sess: await sha256(tok) }) : {};
   if (!s.user) return json({ error: 'Not signed in.', signedOut: 1 }, 401, tok ? { 'Set-Cookie': acctCookie('', 0) } : {});
-  const u = s.user;
+  const u = await withGift(s.user);
   if (op === 'me') return me(u);
   if (op === 'verify' && request.method === 'POST') { // re-check the signed-in account's password (DM tools in the forge)
     const r = await call('salt', { email: u.email });
@@ -1211,6 +1249,14 @@ export class Accounts {
     const pub = u => u && ({ id: u.id, email: u.email, at: u.at, plan: u.plan || null, cloud: u.cloud || '', salt: u.salt, hash: u.hash });
     const newSess = async (sess, email) => { await st.put('s:' + sess, { email, exp: now + ACCT_DAYS * 864e5 }); };
     const ok = o => new Response(JSON.stringify(o));
+    if (op === 'gift-get') { const g = await st.get('g:' + a.email); return ok({ g: g ? { tier: g.tier, until: g.until || 0 } : null }); }
+    if (op === 'gift-set') { await st.put('g:' + a.email, { tier: a.tier === 1 ? 1 : 2, until: +a.until || 0, note: a.note || '', at: now }); return ok({ ok: 1 }); }
+    if (op === 'gift-del') { await st.delete('g:' + a.email); return ok({ ok: 1 }); }
+    if (op === 'gift-list') {
+      const L = await st.list({ prefix: 'g:' }), out = [];
+      for (const [k, g] of L) { const e = k.slice(2); out.push({ email: e, tier: g.tier, until: g.until || 0, note: g.note || '', at: g.at || 0, has: !!(await st.get('u:' + e)) }); }
+      return ok({ list: out });
+    }
     if (op === 'signup') {
       if (await user(a.email)) return ok({ error: 'There\u2019s already an account for that email. Sign in instead.' });
       const u = { id: randTok(12), email: a.email, salt: a.salt, hash: a.hash, at: now, plan: null, cloud: '' };
