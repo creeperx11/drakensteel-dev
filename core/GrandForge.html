@@ -2976,7 +2976,7 @@ window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&
  *   app install     web app manifest + offline service worker
  */
 var SITE = (function () {
-  var S = { build: "09d51f33125d", api: null };
+  var S = { build: "0f39c0b0a356", api: null };
   var web = /^https?:$/.test(location.protocol) && !(window.claude && typeof claude.use === 'function');
   var base = location.pathname.replace(/[^\/]*$/, '');
   S.web = web;
@@ -10364,11 +10364,43 @@ function armReplay(i){var x=armory()[i];if(!x)return;var H=(x.hist||[]);if(!H.le
   RPL=setInterval(function(){var L=document.getElementById('rplL');if(!L||!document.getElementById('rplO').classList.contains('vi')){clearInterval(RPL);return}if(k<H.length){var h=H[k++],d=document.createElement('div');d.className='rpls';d.innerHTML='<b>'+esc(h[0])+'</b> — '+esc(h[1]);d.style.borderColor=h[2]==='bd'?'#f87171':h[2]==='my'||h[2]==='g'?'#fde68a':'#3f3f46';L.appendChild(d);sfx('tick')}else{clearInterval(RPL);document.getElementById('rplEnd').innerHTML='<div class="reveal" style="margin-top:12px;text-align:center;padding:14px;border:1px solid #fde68a;border-radius:12px"><div style="color:#fde68a;letter-spacing:4px;font-weight:800">'+esc(String(x.tier).toUpperCase())+'</div><div style="font-size:1.3rem;margin-top:4px">'+esc(x.name)+'</div></div>';sfx('awaken',.7)}},1100)}
 
 // ---- 9. Foundry VTT export ----
+// Foundry VTT, dnd5e system (checked against dnd5e 6.2): a full weapon or armor with its attack button, properties, range, mastery, weight and price.
+var FVTT_BASE={sling:[0,.1,'icons/weapons/slings/sling-leather.webp'],shortbow:[2,25,'icons/weapons/bows/shortbow-leather.webp'],dart:[.25,.05,'icons/weapons/thrown/dart-feathered.webp'],lightcrossbow:[5,25,'icons/weapons/crossbows/crossbow-simple-brown.webp'],quarterstaff:[4,.2,'icons/weapons/staves/staff-ornate-green.webp'],blowgun:[1,10,'icons/commodities/wood/log-rough-hickory-brown.webp'],heavycrossbow:[18,50,'icons/weapons/crossbows/crossbow-loaded-black.webp'],longbow:[2,50,'icons/weapons/bows/longbow-recurve-leather-brown.webp'],musket:[10,500,'icons/weapons/guns/gun-blunderbuss-gold.webp'],handcrossbow:[3,75,'icons/weapons/crossbows/crossbow-slotted.webp'],pistol:[3,250,'icons/weapons/guns/gun-purple.webp'],flail:[2,10,'icons/weapons/maces/flail-ball-grey.webp'],whip:[3,2,'icons/sundries/survival/leather-strap-brown.webp'],greataxe:[7,30,'icons/weapons/axes/axe-double-black.webp'],shortsword:[2,10,'icons/weapons/swords/sword-guard-worn-purple.webp'],longsword:[3,15,'icons/weapons/swords/greatsword-guard.webp'],greatsword:[6,50,'icons/weapons/swords/greatsword-crossguard-steel.webp'],scimitar:[3,25,'icons/weapons/swords/scimitar-worn-blue.webp'],maul:[10,10,'icons/weapons/hammers/hammer-double-stone-worn.webp'],morningstar:[4,15,'icons/weapons/maces/mace-cube-spiked-steel.webp'],warpick:[2,5,'icons/weapons/axes/pickaxe-iron-green.webp'],battleaxe:[4,10,'icons/weapons/axes/axe-battle-black.webp'],trident:[4,5,'icons/weapons/polearms/trident-silver-blue.webp'],warhammer:[5,15,'icons/weapons/hammers/hammer-drilling-spiked.webp'],pike:[18,5,'icons/weapons/polearms/spear-hooked-spike.webp'],glaive:[6,20,'icons/weapons/polearms/glaive-simple.webp'],halberd:[6,20,'icons/weapons/polearms/halberd-engraved-black.webp'],rapier:[2,25,'icons/weapons/swords/sword-guard-bronze.webp'],lance:[6,10,'icons/weapons/polearms/spear-simple-engraved.webp'],mace:[4,5,'icons/weapons/maces/mace-flanged-steel.webp'],javelin:[2,.5,'icons/weapons/polearms/javelin-flared.webp'],club:[2,.1,'icons/weapons/clubs/club-banded-brown.webp'],greatclub:[10,.2,'icons/weapons/clubs/club-heavy-barbed-grey.webp'],lighthammer:[2,2,'icons/weapons/hammers/shorthammer-double-stone-engraved.webp'],spear:[3,1,'icons/weapons/polearms/spear-flared-green.webp'],dagger:[1,2,'icons/weapons/daggers/dagger-straight-blue.webp'],sickle:[2,1,'icons/weapons/sickles/sickle-curved.webp'],handaxe:[2,5,'icons/weapons/axes/axe-broad-black.webp'],
+ shield:[6,10,'icons/equipment/shield/round-wooden-boss-steel-brown.webp'],ringmail:[40,30,'icons/equipment/chest/breastplate-banded-simple-leather-brown.webp'],chainmail:[55,75,'icons/equipment/chest/breastplate-metal-scaled-grey.webp'],plate:[65,1500,'icons/equipment/chest/breastplate-collared-steel.webp'],splint:[60,200,'icons/equipment/chest/breastplate-layered-steel.webp'],padded:[8,5,'icons/equipment/chest/breastplate-quilted-brown.webp'],studded:[13,45,'icons/equipment/chest/breastplate-rivited-red.webp'],leather:[10,10,'icons/equipment/chest/breastplate-scale-leather.webp'],breastplate:[20,400,'icons/equipment/chest/breastplate-collared-steel-grey.webp'],scalemail:[45,50,'icons/equipment/chest/breastplate-banded-steel.webp'],halfplate:[40,750,'icons/equipment/chest/breastplate-cuirass-steel-grey.webp'],hide:[12,10,'icons/equipment/chest/vest-cloth-tattered-tan.webp'],chainshirt:[20,50,'icons/equipment/chest/breastplate-scale-grey.webp']};
+// 2024 guide prices for a magic item of each rarity
+var FVTT_PRICE={common:100,uncommon:400,rare:4000,veryRare:40000,legendary:200000,artifact:0};
+function fvttId(){var A='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789',o='';for(var i=0;i<16;i++)o+=A[Math.floor(Math.random()*62)];return o}
+function fvttDmg(d,type){var m=/^(\d+)d(\d+)/.exec(d||'');return{number:m?+m[1]:1,denomination:m?+m[2]:4,bonus:'',types:type?[type]:[],custom:{enabled:false,formula:''},scaling:{number:1}}}
 function foundryOf(x){var R=rarityOf(x),rar={common:'common',uncommon:'uncommon',rare:'rare','very-rare':'veryRare',legendary:'legendary',artifact:'artifact'}[R.r]||'rare',st=statOf(x)||{},isW=st.kind==='weapon',isA=st.kind==='armor';
-  var md=String(x.md||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').split(/\n{2,}/).map(function(p){return'<p>'+p.replace(/\n/g,'<br>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/^#+\s*/,'')+'</p>'}).join('');
-  var o={name:x.name.split(',')[0],type:isW?'weapon':'equipment',img:isW?'icons/svg/sword.svg':isA?'icons/svg/shield.svg':'icons/svg/item-bag.svg',system:{description:{value:md},rarity:rar,attunement:R.att?'required':'',quantity:1,identified:true},flags:{'grand-forge':{tier:x.tier,forge:x.forge,owner:x.owner||'',date:x.date}}};
-  if(isW){var m=/^(\d+d\d+)/.exec(st.dmg||'');o.system.damage={base:{number:m?+m[1].split('d')[0]:1,denomination:m?+m[1].split('d')[1]:8,types:[(/(slashing|piercing|bludgeoning)/.exec(st.dmg||'')||[])[1]||'slashing']}};o.system.magicalBonus=magicBonus(x)}
-  if(isA){o.system.armor={value:parseInt(st.ac,10)||10,magicalBonus:magicBonus(x)}}
+  var fk=Object.keys(DATA).find(function(k){return DATA[k].title===x.forge})||'weapon',w=st.w||null;
+  var md=String(x.md||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').split(/\n{2,}/).map(function(p){return'<p>'+p.replace(/\n/g,'<br>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*\n]+)\*/g,'<em>$1</em>').replace(/^#+\s*/,'')+'</p>'}).join('');
+  var base=w?FVTT_BASE[w[0]==='scale'?'scalemail':w[0]]:null;
+  var o={name:x.name.split(',')[0],type:'equipment',img:base?base[2]:fk==='arcane'?'icons/weapons/wands/wand-gem-violet.webp':fk==='jewelry'?'icons/equipment/finger/ring-band-engraved-gold.webp':fk==='still'?'icons/consumables/potions/bottle-round-corked-orante-red.webp':fk==='instrument'?'icons/tools/instruments/lute-gold-brown.webp':'icons/svg/item-bag.svg',
+   system:{description:{value:md,chat:''},source:{custom:'DRAKENSTEEL',rules:'2024',book:'',license:''},identified:true,quantity:1,rarity:rar,attunement:R.att?'required':'',attuned:false,equipped:false,
+    weight:{value:base?base[0]:1,units:'lb'},price:{value:FVTT_PRICE[rar]||0,denomination:'gp'},properties:['mgc']},
+   flags:{drakensteel:{tier:x.tier,forge:x.forge,owner:x.owner||'',date:x.date}}};
+  var S=o.system,mb=magicBonus(x);
+  if(isW&&w){o.type='weapon';var props=w[4]||'',P={Finesse:'fin',Light:'lgt',Heavy:'hvy',Reach:'rch',Thrown:'thr','Two-Handed':'two',Versatile:'ver',Ammunition:'amm',Loading:'lod'};
+    Object.keys(P).forEach(function(k){if(new RegExp('\\b'+k+'\\b').test(props))S.properties.push(P[k])});
+    var rg=/range (\d+)\/(\d+)/.exec(props),rngd=fk==='ranged'&&!/Thrown/.test(props)||/Ammunition/.test(props);
+    S.type={value:(w[6]==='martial'?'martial':'simple')+(fk==='ranged'?'R':'M'),baseItem:w[0]};
+    S.damage={base:fvttDmg(w[2],w[3])};S.damage.base.bonus=st.flat?String(st.flat):'';
+    var vers=(props.match(/Versatile \((\d+d\d+)\)/)||[])[1];if(vers)S.damage.versatile=fvttDmg(vers,'');
+    S.range={value:rg?+rg[1]:null,long:rg?+rg[2]:null,units:'ft',reach:null};
+    S.magicalBonus=mb?String(mb):null;S.mastery=String(w[5]||'').toLowerCase();if(['cleave','graze','nick','push','sap','slow','topple','vex'].indexOf(S.mastery)<0)S.mastery='';
+    S.proficient=null;S.ammunition={};
+    // extra dice from its powers (for example +1d6 fire) roll with every hit
+    var extra=[],re=new RegExp('\\+(\\d+d\\d+)\\s+('+DMG_T+')','gi'),m,txt=(x.pw||[]).filter(function(p){return!p.bad}).map(function(p){return p.e||''}).join(' ');while((m=re.exec(txt))&&extra.length<4)extra.push(fvttDmg(m[1],m[2].toLowerCase()));
+    var id=fvttId();S.activities={};S.activities[id]={_id:id,type:'attack',name:'',img:'',sort:0,activation:{type:'action',value:1,condition:'',override:false},consumption:{targets:[],scaling:{allowed:false,max:''},spellSlot:true},description:{chatFlavor:''},duration:{concentration:false,value:'',units:'inst',special:'',override:false},effects:[],
+     range:{value:rngd?'':'5',units:'ft',special:'',override:false},target:{template:{count:'',contiguous:false,type:'',size:'',width:'',height:'',units:''},affects:{count:'',type:'',choice:false,special:''},prompt:false,override:false},
+     attack:{ability:'',bonus:st.atk?String(st.atk):'',critical:{threshold:null},flat:false,type:{value:rngd?'ranged':'melee',classification:'weapon'}},damage:{critical:{bonus:''},includeBase:true,parts:extra},uses:{spent:0,recovery:[],max:''},appliedEffects:[]}}
+  else if(isA&&w){var sh=w[3]==='Shield',kind=sh?'shield':/Light/.test(w[3])?'light':/Medium/.test(w[3])?'medium':'heavy',ac2=Math.min(3,((x.pw||[]).map(function(p){return p.bad?'':p.e||''}).join(' ').match(/\+(\d)\s*AC\b/gi)||[]).reduce(function(t,v){return t+(+v.replace(/\D/g,''))},0));
+    S.type={value:kind,baseItem:sh?'shield':w[0]==='scale'?'scalemail':w[0]};
+    S.armor={value:sh?2:parseInt(w[2],10)||10,dex:kind==='medium'?2:kind==='heavy'?0:null,magicalBonus:mb+ac2?String(mb+ac2):null};
+    S.strength=(/Str (\d+)/.exec(w[4]||'')||[])[1]?+(/Str (\d+)/.exec(w[4]))[1]:null;if(w[5])S.properties.push('stealthDisadvantage');S.proficient=null;S.activities={}}
+  else if(fk==='still'){o.type='consumable';S.type={value:'potion',subtype:''};S.uses={max:'1',spent:0,recovery:[],autoDestroy:true};S.activities={}}
+  else if(fk==='instrument'){o.type='tool';S.type={value:'music',baseItem:''};S.ability='cha';S.activities={}}
+  else{S.type={value:fk==='jewelry'?'ring':fk==='vehicle'?'vehicle':'wondrous',baseItem:''};if(fk==='arcane')S.properties.push('foc');S.armor={value:null};S.activities={}}
   return o}
 
 // ---- 10. Compare two items ----
@@ -12936,7 +12968,7 @@ function openExport(i){var L=exList(i);if(!L.length){toast('The Armory is empty'
   var b=function(k,t,d){return'<div style="margin:0 0 10px"><button class="nb" onclick="exGo(\''+k+'\','+a+')">'+t+'</button><div class="hint" style="margin:3px 0 0">'+d+'</div></div>'};
   var h='<p class="hint" style="margin-top:0">Take '+who+' to your virtual tabletop. Rarity and attunement follow the 2024 rules.</p>'+
    b('ddb','🐉 D&amp;D Beyond homebrew text','Copies each field ready to paste into D&amp;D Beyond → Homebrew → Create Magic Item (name, type, rarity, attunement, description).')+
-   b(i==null?'fmacro':'foundry','🎲 Foundry VTT'+(i==null?' (macro)':' (item file)'),i==null?'A Script macro that adds every item to the Items tab of a dnd5e world in one go.':'A dnd5e item file: in Foundry, right-click the Items tab → Import Data.')+
+   b(i==null?'fmacro':'foundry','🎲 Foundry VTT'+(i==null?' (macro)':' (item file)'),i==null?'A Script macro that adds every item to the Items tab of a dnd5e world in one go.':'A dnd5e item file with its attack, damage, properties, mastery and price. In Foundry: Items tab → Create Item (any name) → right-click it → Import Data → choose this file.')+
    (i==null?'':b('fmacro','🎲 Foundry VTT (macro)','The same item as a one-click Script macro.'))+
    b('roll20','📜 Roll20 handout','Copies a formatted handout. In Roll20 make a handout and paste it into Description &amp; Notes.')+
    b('roll20f','⇩ Roll20 handout file','The same handout as a web page to keep or print.')+
