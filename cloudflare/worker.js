@@ -64,6 +64,17 @@ function dmCookieOf(request) {
   const m = (request.headers.get('Cookie') || '').match(/(?:^|;\s*)ds_dm=([0-9]+)\.([A-Za-z0-9_-]+)/);
   return m ? { exp: +m[1], sig: m[2] } : null;
 }
+// DM login lockout: 10 wrong passwords from one connection in 15 minutes blocks it for 15 minutes.
+// Counts live in the Accounts storage so every Cloudflare server shares them. Without it, only the slow-down applies.
+async function dmTries(env, request, op) {
+  if (!env.ACCOUNTS) return { locked: false };
+  const ip = request.headers.get('CF-Connecting-IP') || request.headers.get('X-Forwarded-For') || 'unknown';
+  try {
+    const A = env.ACCOUNTS.get(env.ACCOUNTS.idFromName('main'));
+    const r = await A.fetch(new Request('https://acct/dmf-' + op, { method: 'POST', body: JSON.stringify({ ip }) }));
+    return await r.json();
+  } catch (e) { return { locked: false }; }
+}
 async function dmAllowed(request, env) {
   const pw = env.DM_PASSWORD;
   if (!pw) return true;
@@ -75,9 +86,11 @@ async function dmAllowed(request, env) {
   try { dec = atob(h.slice(6).trim()); } catch (e) { return false; }
   const i = dec.indexOf(':');
   if (i < 0) return false;
+  if ((await dmTries(env, request, 'get')).locked) return false;
   const userOk = sameText(dec.slice(0, i), env.DM_USER || 'dm');
   const passOk = sameText(dec.slice(i + 1), pw);
-  return userOk && passOk;
+  if (!(userOk && passOk)) { await dmTries(env, request, 'add'); return false; }
+  return true;
 }
 function safeNext(n) { if (n === '/api/discord/register' || n === '/api/account/gifts') return n; return /^\/(forge|creator|tv|play|demo)?(-[a-z]{2})?\/?(\?[\w=&%-]*)?$/.test(n || '') ? n : '/forge'; }
 function loginPage(next, bad) {
@@ -93,7 +106,7 @@ function loginPage(next, bad) {
     + '.bad{background:rgba(225,29,72,.12);border:1px solid rgba(225,29,72,.45);color:#fda4af;border-radius:10px;padding:10px 12px;margin:0 0 16px;font-size:14px;text-align:center}'
     + '.foot{margin-top:22px;text-align:center;font-size:14px;color:#71717a}.foot a{color:#fda4af;text-decoration:none}'
     + '</style></head><body><main class="card"><a class="logo" href="/">DRAKEN<b>STEEL</b></a><p>Sign in to your DM forge</p>'
-    + (bad ? '<div class="bad" role="alert">That password isn&#39;t right. Try again.</div>' : '')
+    + (bad === 'locked' ? '<div class="bad" role="alert">Too many wrong passwords. Wait 15 minutes, then try again.</div>' : bad ? '<div class="bad" role="alert">That password isn&#39;t right. Try again.</div>' : '')
     + '<form method="post" action="/login"><input type="hidden" name="next" value="' + esc(next) + '">'
     + '<input type="text" name="username" value="dm" autocomplete="username" hidden>'
     + '<label for="pw">Password</label><input id="pw" type="password" name="password" autocomplete="current-password" required autofocus>'
@@ -110,10 +123,13 @@ async function handleLogin(request, env, url) {
   if (request.method === 'POST') {
     let f; try { f = await request.formData(); } catch (e) { return html(loginPage('/forge', true), 400); }
     const next = safeNext(String(f.get('next') || ''));
+    if ((await dmTries(env, request, 'get')).locked) return html(loginPage(next, 'locked'), 429, { 'Retry-After': '900' });
     if (!sameText(String(f.get('password') || '').trim(), String(env.DM_PASSWORD).trim())) {
+      const t = await dmTries(env, request, 'add');
       await new Promise(r => setTimeout(r, 800)); // slow down guessing
-      return html(loginPage(next, true), 401);
+      return html(loginPage(next, t.locked ? 'locked' : true), t.locked ? 429 : 401, t.locked ? { 'Retry-After': '900' } : {});
     }
+    await dmTries(env, request, 'clear');
     const exp = Date.now() + DM_DAYS * 864e5, keep = !!f.get('remember');
     const cookie = DM_COOKIE + '=' + exp + '.' + (await dmSign(env, exp)) + '; Path=/; HttpOnly; Secure; SameSite=Lax' + (keep ? '; Max-Age=' + DM_DAYS * 86400 : '');
     return new Response(null, { status: 303, headers: { Location: next, 'Set-Cookie': cookie, 'Cache-Control': 'no-store', ...SEC_HEADERS } });
@@ -203,6 +219,10 @@ export default {
     }
 
 /*@EB{*/    // Google Search Console ownership check for this site (served as-is, no .html redirect).
+    if (p === '/.well-known/security.txt' || p === '/security.txt') { // how to report a security problem (RFC 9116)
+      const exp = new Date(Date.now() + 180 * 864e5).toISOString().slice(0, 10) + 'T00:00:00.000Z';
+      return new Response('Contact: https://github.com/creeperx11/drakensteel/issues\nExpires: ' + exp + '\nPreferred-Languages: en, es\nCanonical: https://drakensteel.com/.well-known/security.txt\nPolicy: https://drakensteel.com/terms\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=86400', ...SEC_HEADERS } });
+    }
     if (p === '/google5438a2f6a18b5e85.html') {
       return new Response('google-site-verification: google5438a2f6a18b5e85.html', { headers: { 'Content-Type': 'text/html; charset=utf-8', ...SEC_HEADERS } });
     }
@@ -1249,6 +1269,12 @@ export class Accounts {
     const pub = u => u && ({ id: u.id, email: u.email, at: u.at, plan: u.plan || null, cloud: u.cloud || '', salt: u.salt, hash: u.hash });
     const newSess = async (sess, email) => { await st.put('s:' + sess, { email, exp: now + ACCT_DAYS * 864e5 }); };
     const ok = o => new Response(JSON.stringify(o));
+    if (op.startsWith('dmf-')) { // DM login lockout counts, one per connection
+      const k = 'dmf:' + String(a.ip || '').slice(0, 80), f = (await st.get(k)) || { n: 0, t: 0 }, fresh = now - f.t > 15 * 6e4;
+      if (op === 'dmf-get') return ok({ locked: !fresh && f.n >= 10 });
+      if (op === 'dmf-clear') { await st.delete(k); return ok({ locked: false }); }
+      const n = fresh ? 1 : f.n + 1; await st.put(k, { n, t: now }); return ok({ locked: n >= 10 });
+    }
     if (op === 'gift-get') { const g = await st.get('g:' + a.email); return ok({ g: g ? { tier: g.tier, until: g.until || 0 } : null }); }
     if (op === 'gift-set') { await st.put('g:' + a.email, { tier: a.tier === 1 ? 1 : 2, until: +a.until || 0, note: a.note || '', at: now }); return ok({ ok: 1 }); }
     if (op === 'gift-del') { await st.delete('g:' + a.email); return ok({ ok: 1 }); }
